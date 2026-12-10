@@ -70,6 +70,7 @@ for (const file of files) {
     for (const k of ['name', 'openingHours', 'ticket']) lt(file, `${p}.${k}`, x[k]);
     arr(file, `${p}.highlights`, x.highlights, (h, hp) => lt(file, hp, h));
     lt(file, `${p}.note`, x.note, true);
+    lt(file, `${p}.area`, x.area, true);
     const story = (st, sp) => {
       lt(file, `${sp}.title`, st.title);
       lt(file, `${sp}.body`, st.body);

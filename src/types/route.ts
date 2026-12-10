@@ -61,6 +61,7 @@ export interface Exhibit {
 }
 
 export interface Spot {
+  area?: LText; // 合集型行程里用来按区域分组
   name: LText;
   openingHours: LText;
   ticket: LText;
