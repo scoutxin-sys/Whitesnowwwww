@@ -16,6 +16,12 @@ const ui = {
   notFound: { zh: '找不到这条行程', en: 'Trip not found', ja: '旅程が見つかりません' },
   backHome: { zh: '回到首页', en: 'Back to home', ja: 'トップへ戻る' },
   checkedAt: { zh: '核对日期', en: 'Last checked', ja: '確認日' },
+  staleBadge: { zh: '待复核', en: 'Needs re-check', ja: '要再確認' },
+  staleNote: {
+    zh: '这条行程的资料超过30天没有复核，票价、时间可能已经变了，出发前请看官网。',
+    en: 'This trip hasn\'t been re-checked in over 30 days — fares and times may have changed, so check the official sites before you go.',
+    ja: 'この旅程は30日以上再確認されていません。料金や時間が変わっている可能性があるので、出発前に公式サイトをご確認ください。',
+  },
   language: { zh: '语言', en: 'Language', ja: '言語' },
 
   tabTimeline: { zh: '时间表', en: 'Schedule', ja: 'スケジュール' },

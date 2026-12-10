@@ -10,6 +10,7 @@ import TransportTab from '../components/tabs/TransportTab';
 import SpotsTab from '../components/tabs/SpotsTab';
 import FoodCultureTab from '../components/tabs/FoodCultureTab';
 import TipsTab from '../components/tabs/TipsTab';
+import { isStale } from '../utils/freshness';
 
 const tabs = [
   { key: 'timeline', label: 'tabTimeline', Comp: TimelineTab },
@@ -96,6 +97,11 @@ export default function RouteDetailPage() {
         ))}
       </nav>
       <main className="content" role="tabpanel">
+        {isStale(route.checkedAt) && (
+          <p className="stale-note" role="note">
+            ⚠️ {t('staleNote')} · {t('checkedAt')}: {route.checkedAt}
+          </p>
+        )}
         <Comp route={route} />
         <SourceList route={route} />
       </main>
