@@ -486,6 +486,40 @@
             "ja": "明治から昭和初期にかけて、小樽には商社や大手銀行の支店が集まり「北のウォール街」と呼ばれました。運河近くの日本銀行旧小樽支店は国の重要文化財。日銀の東京本店、大阪支店に次いで3番目に多額の費用をかけて建てられたといわれ、現在は金融資料館として公開されています（開館時間・料金は公式サイトでご確認ください）。"
           }
         }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "运河边的柳树发芽，天气还凉",
+            "en": "Willows bud along the canal; still cool",
+            "ja": "運河沿いの柳が芽吹く、まだ肌寒い"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "坐运河游船，傍晚煤气灯亮起；7月下旬有小樽潮祭",
+            "en": "Canal cruises, gas lamps at dusk; Otaru Ushio Festival in late July",
+            "ja": "運河クルーズ、夕暮れのガス灯。7月下旬はおたる潮まつり"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "仓库墙上的爬山虎变红",
+            "en": "Ivy on the warehouses turns red",
+            "ja": "倉庫の蔦が赤く色づく"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "2月的「小樽雪灯之路」，运河上漂着浮球蜡烛",
+            "en": "The Snow Light Path in February, with floating candles on the canal",
+            "ja": "2月の「小樽雪あかりの路」、運河に浮き玉キャンドル"
+          }
+        }
       ]
     },
     {
@@ -551,7 +585,41 @@
         "zh": "1978年和1983年两种说法都有（北一硝子接手三号馆的年份），以官方介绍为准。",
         "en": "Sources give different years for when Kitaichi took over Building No. 3 — check the official history.",
         "ja": "三号館を譲り受けた年は資料によって異なります。公式の沿革でご確認ください。"
-      }
+      },
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "工房体验做玻璃",
+            "en": "Try glassmaking at a workshop",
+            "ja": "ガラス作り体験"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "玻璃风铃、凉杯最有夏天感",
+            "en": "Glass wind chimes and cool tumblers",
+            "ja": "風鈴やグラスが夏らしい"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "灯光透过彩色玻璃，很温暖",
+            "en": "Warm light through coloured glass",
+            "ja": "色ガラス越しの灯りが温かい"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "167盏石油灯照亮的咖啡厅，外面下雪更有气氛",
+            "en": "The café lit by 167 oil lamps — magical when it snows outside",
+            "ja": "167個の石油ランプが灯るカフェ、外の雪と相まって幻想的"
+          }
+        }
+      ]
     },
     {
       "name": {
@@ -616,7 +684,41 @@
         "zh": "每年3月会在本馆特设会场举办「小樽创作音乐盒展」。",
         "en": "Each March the main building hosts the Otaru Original Music Box Exhibition.",
         "ja": "毎年3月には本館特設会場で「小樽創作オルゴール展」が開かれます。"
-      }
+      },
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "门口的蒸汽钟每15分钟响一次",
+            "en": "The steam clock out front plays every 15 minutes",
+            "ja": "前の蒸気時計は15分ごとに鳴る"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "店里凉快，适合躲雨躲热",
+            "en": "Cool indoors — a refuge from heat or rain",
+            "ja": "店内は涼しく雨宿りにも"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "音乐盒的音色在安静季节更好听",
+            "en": "Music boxes sound sweetest in the quiet season",
+            "ja": "静かな季節にオルゴールの音色が映える"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "圣诞季的特别音乐盒和装饰",
+            "en": "Christmas music boxes and decorations",
+            "ja": "クリスマスシーズンの限定オルゴールと装飾"
+          }
+        }
+      ]
     }
   ],
   "limitedEvents": [

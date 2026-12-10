@@ -817,3 +817,75 @@ h4 {
   padding-bottom: 6px;
   border-bottom: 2px solid var(--primary);
 }
+
+/* 景点的四季风景 */
+.four-seasons {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.four-seasons li {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 10px;
+  align-items: start;
+  line-height: 1.6;
+}
+
+/* 北海道总览 */
+.overview-entry {
+  background: linear-gradient(135deg, var(--primary-soft), var(--surface));
+  border-color: var(--primary);
+}
+.overview .card p { margin: 0 0 10px; }
+.procon h3 { margin: 4px 0 6px; font-size: 1rem; }
+.procon ul { margin: 0 0 12px; padding-left: 1.2em; }
+.procon li { margin-bottom: 4px; }
+.verdict {
+  margin: 4px 0 0 !important;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--primary-soft);
+}
+.compass {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  max-width: 360px;
+  margin: 0 auto 12px;
+}
+.compass button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 4px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+  min-height: 56px;
+}
+.compass button b { font-size: 1.15rem; }
+.compass button small { color: var(--muted); font-size: 0.75rem; line-height: 1.2; text-align: center; }
+.compass button.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+.compass button.active small { color: rgba(255, 255, 255, 0.85); }
+.region-detail h3 { margin: 0 0 6px; }
+.region-detail h4 { margin: 14px 0 6px; }
+.season-grid { margin: 10px 0 0; display: grid; gap: 10px; }
+.season-grid div {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+}
+.season-grid dt { font-weight: 600; font-size: 0.9rem; color: var(--primary); }
+.season-grid dd { margin: 4px 0 0; }
+.related-trips { margin: 0; padding-left: 1.2em; }
+.related-trips li { margin-bottom: 6px; }
+@media (min-width: 640px) {
+  .season-grid { grid-template-columns: 1fr 1fr; }
+}

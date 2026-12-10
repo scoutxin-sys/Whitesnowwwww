@@ -71,6 +71,11 @@ for (const file of files) {
     arr(file, `${p}.highlights`, x.highlights, (h, hp) => lt(file, hp, h));
     lt(file, `${p}.note`, x.note, true);
     lt(file, `${p}.area`, x.area, true);
+    if (x.fourSeasons !== undefined)
+      arr(file, `${p}.fourSeasons`, x.fourSeasons, (fs, fp) => {
+        if (!SEASONS.includes(fs.season)) errors.push(`${file}: ${fp}.season 必须是 ${SEASONS.join('/')}`);
+        lt(file, `${fp}.text`, fs.text);
+      });
     const story = (st, sp) => {
       lt(file, `${sp}.title`, st.title);
       lt(file, `${sp}.body`, st.body);
@@ -106,8 +111,43 @@ for (const file of files) {
   });
 }
 
+// 北海道总览 data/overview.json
+{
+  const f = 'overview.json';
+  let o;
+  try {
+    o = JSON.parse(await readFile(new URL('../data/overview.json', import.meta.url), 'utf8'));
+  } catch (e) {
+    errors.push(`${f}: 读取或 JSON 格式错误 — ${e.message}`);
+  }
+  if (o) {
+    const CATS = ['scenery', 'flora', 'fauna', 'history', 'culture', 'food'];
+    for (const k of ['title', 'lead', 'verdict']) lt(f, k, o[k]);
+    if (!DATE.test(o.checkedAt ?? '')) errors.push(`${f}: checkedAt 必须是 YYYY-MM-DD`);
+    for (const k of ['intro', 'pros', 'cons']) arr(f, k, o[k], (x, p) => lt(f, p, x));
+    for (const c of CATS) lt(f, `categories.${c}`, o.categories?.[c]);
+    arr(f, 'regions', o.regions, (g, gp) => {
+      if (!['N', 'S', 'E', 'W', 'C'].includes(g.compass)) errors.push(`${f}: ${gp}.compass 必须是 N/S/E/W/C`);
+      lt(f, `${gp}.name`, g.name);
+      lt(f, `${gp}.short`, g.short);
+      lt(f, `${gp}.summary`, g.summary);
+      arr(f, `${gp}.routeIds`, g.routeIds, (id, ip) => {
+        if (!ids.has(id)) errors.push(`${f}: ${ip} 指向不存在的行程 "${id}"`);
+      });
+      arr(f, `${gp}.seasons`, g.seasons, (s, sp) => {
+        if (!SEASONS.includes(s.season)) errors.push(`${f}: ${sp}.season 不正确`);
+        for (const c of CATS) lt(f, `${sp}.${c}`, s[c]);
+      });
+    });
+    arr(f, 'sources', o.sources, (x, p) => {
+      if (!/^https?:\/\//.test(x.url ?? '')) errors.push(`${f}: ${p}.url 不是有效链接`);
+      if (!DATE.test(x.checkedAt ?? '')) errors.push(`${f}: ${p}.checkedAt 必须是 YYYY-MM-DD`);
+    });
+  }
+}
+
 if (errors.length) {
   console.error(`数据校验失败（${errors.length} 处）：\n` + errors.map((e) => '  - ' + e).join('\n'));
   process.exit(1);
 }
-console.log(`数据校验通过：${files.length} 条行程`);
+console.log(`数据校验通过：${files.length} 条行程 + 北海道总览`);

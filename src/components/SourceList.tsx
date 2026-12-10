@@ -1,7 +1,7 @@
 import { useLang } from '../i18n/LangContext';
-import type { Route } from '../types/route';
+import type { Source } from '../types/route';
 
-export default function SourceList({ route }: { route: Route }) {
+export default function SourceList({ route }: { route: { sources: Source[]; checkedAt: string } }) {
   const { t } = useLang();
   return (
     <section className="sources">

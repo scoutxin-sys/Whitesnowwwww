@@ -5,14 +5,28 @@
     "en": "Hoshino Resorts TOMAMU Winter Overnight: Rime Ice Terrace + Ice Village",
     "ja": "星野リゾート トマム 冬の1泊2日：霧氷テラス＋アイスヴィレッジ"
   },
-  "region": { "id": "tomamu", "name": { "zh": "占冠・TOMAMU", "en": "Shimukappu / Tomamu", "ja": "占冠・トマム" }, "order": 3 },
-  "seasons": ["winter"],
+  "region": {
+    "id": "tomamu",
+    "name": {
+      "zh": "占冠・TOMAMU",
+      "en": "Shimukappu / Tomamu",
+      "ja": "占冠・トマム"
+    },
+    "order": 4
+  },
+  "seasons": [
+    "winter"
+  ],
   "summary": {
     "zh": "坐JR特急到TOMAMU站，搭免费接驳车进度假村。滑雪或玩室内造浪池，晚上逛冰雕成的「冰之村」，第二天清晨坐缆车上山看挂满霜花的树。",
     "en": "Take the limited express to Tomamu Station and the free shuttle into the resort. Ski or splash in the indoor wave pool, wander the Ice Village after dark, and ride the gondola up at dawn to see frost-covered trees.",
     "ja": "特急でトマム駅へ、無料送迎バスでリゾートへ。スキーや屋内ウェーブプールを楽しみ、夜は氷の街アイスヴィレッジへ。翌朝はゴンドラで霧氷の世界へ。"
   },
-  "duration": { "zh": "两天一夜", "en": "1 night, 2 days", "ja": "1泊2日" },
+  "duration": {
+    "zh": "两天一夜",
+    "en": "1 night, 2 days",
+    "ja": "1泊2日"
+  },
   "emoji": "❄️",
   "checkedAt": "2026-12-10",
   "timeline": [
@@ -89,7 +103,11 @@
     {
       "day": 1,
       "time": "19:00",
-      "title": { "zh": "晚餐", "en": "Dinner", "ja": "夕食" },
+      "title": {
+        "zh": "晚餐",
+        "en": "Dinner",
+        "ja": "夕食"
+      },
       "note": {
         "zh": "度假村内有多家餐厅，旺季建议提前预约。",
         "en": "Several restaurants in the resort — book ahead in peak season.",
@@ -113,7 +131,11 @@
     {
       "day": 2,
       "time": "10:30",
-      "title": { "zh": "退房，预约回程接驳车", "en": "Check out and book the return shuttle", "ja": "チェックアウト、帰りの送迎バスを予約" },
+      "title": {
+        "zh": "退房，预约回程接驳车",
+        "en": "Check out and book the return shuttle",
+        "ja": "チェックアウト、帰りの送迎バスを予約"
+      },
       "note": {
         "zh": "从酒店去TOMAMU站的接驳车要预约，退房前在前台订好。",
         "en": "Shuttles from the hotels to the station need a reservation — book at the front desk before checking out.",
@@ -123,47 +145,135 @@
     {
       "day": 2,
       "time": "11:30",
-      "title": { "zh": "坐JR特急回札幌", "en": "Limited express back to Sapporo", "ja": "特急で札幌へ" }
+      "title": {
+        "zh": "坐JR特急回札幌",
+        "en": "Limited express back to Sapporo",
+        "ja": "特急で札幌へ"
+      }
     }
   ],
   "transportOptions": [
     {
       "id": "jr-shuttle",
       "icon": "🚄",
-      "name": { "zh": "JR特急 + 免费接驳车", "en": "JR limited express + free shuttle", "ja": "JR特急＋無料送迎バス" },
+      "name": {
+        "zh": "JR特急 + 免费接驳车",
+        "en": "JR limited express + free shuttle",
+        "ja": "JR特急＋無料送迎バス"
+      },
       "summary": {
         "zh": "从札幌出发最常用的方式：特急到TOMAMU站，再坐度假村的免费接驳车。",
         "en": "The usual way from Sapporo: limited express to Tomamu Station, then the resort's free shuttle.",
         "ja": "札幌からの定番。特急でトマム駅へ、そこからリゾートの無料送迎バス。"
       },
-      "totalTime": { "zh": "单程约2小时（含接驳）", "en": "One way: about 2 hr incl. shuttle", "ja": "片道約2時間（送迎込み）" },
-      "totalFare": { "zh": "单程 ¥5,880（接驳车免费）", "en": "One way: ¥5,880 (shuttle free)", "ja": "片道5,880円（送迎は無料）" },
+      "totalTime": {
+        "zh": "单程约2小时（含接驳）",
+        "en": "One way: about 2 hr incl. shuttle",
+        "ja": "片道約2時間（送迎込み）"
+      },
+      "totalFare": {
+        "zh": "单程 ¥5,880（接驳车免费）",
+        "en": "One way: ¥5,880 (shuttle free)",
+        "ja": "片道5,880円（送迎は無料）"
+      },
       "pros": [
-        { "zh": "不用开雪路，坐着就到", "en": "No snow driving — just sit back", "ja": "雪道の運転なし、座っていれば着く" },
-        { "zh": "接驳车配合列车时间，下车就能坐", "en": "Shuttles are timed to meet the trains", "ja": "送迎バスは列車に合わせて運行" }
+        {
+          "zh": "不用开雪路，坐着就到",
+          "en": "No snow driving — just sit back",
+          "ja": "雪道の運転なし、座っていれば着く"
+        },
+        {
+          "zh": "接驳车配合列车时间，下车就能坐",
+          "en": "Shuttles are timed to meet the trains",
+          "ja": "送迎バスは列車に合わせて運行"
+        }
       ],
       "cons": [
-        { "zh": "TOMAMU站只停部分特急，班次少，要先查好时刻", "en": "Only some limited expresses stop at Tomamu, so check times in advance", "ja": "トマム駅に停まる特急は一部のみ。事前に時刻確認を" },
-        { "zh": "回程接驳车需要预约", "en": "The return shuttle must be booked", "ja": "帰りの送迎は予約制" }
+        {
+          "zh": "TOMAMU站只停部分特急，班次少，要先查好时刻",
+          "en": "Only some limited expresses stop at Tomamu, so check times in advance",
+          "ja": "トマム駅に停まる特急は一部のみ。事前に時刻確認を"
+        },
+        {
+          "zh": "回程接驳车需要预约",
+          "en": "The return shuttle must be booked",
+          "ja": "帰りの送迎は予約制"
+        }
       ],
       "legs": [
         {
-          "from": { "zh": "JR札幌站", "en": "JR Sapporo Station", "ja": "JR札幌駅" },
-          "to": { "zh": "JR TOMAMU站", "en": "JR Tomamu Station", "ja": "JRトマム駅" },
-          "mode": { "zh": "JR特急「大空」或「十胜」", "en": "JR limited express Ozora or Tokachi", "ja": "JR特急「おおぞら」「とかち」" },
-          "duration": { "zh": "约1小时30分～1小时45分", "en": "About 1 hr 30–45 min", "ja": "約1時間30分〜1時間45分" },
-          "fare": { "zh": "对号座 ¥5,880（车票 ¥3,520 + 特急券 ¥2,360）；绿色车厢 ¥8,150", "en": "Reserved seat ¥5,880 (fare ¥3,520 + express ¥2,360); Green Car ¥8,150", "ja": "指定席5,880円（乗車券3,520円＋特急券2,360円）、グリーン車8,150円" },
-          "boardingPoint": { "zh": "JR札幌站，站台以检票口电子屏为准", "en": "JR Sapporo Station — check the departure board for the platform", "ja": "JR札幌駅（ホームは改札の発車案内でご確認ください）" },
-          "note": { "zh": "有的特急不停TOMAMU站，订票时看清停靠站。", "en": "Some limited expresses pass Tomamu without stopping — check the stops when booking.", "ja": "トマム駅を通過する特急もあるので停車駅を確認して予約を。" }
+          "from": {
+            "zh": "JR札幌站",
+            "en": "JR Sapporo Station",
+            "ja": "JR札幌駅"
+          },
+          "to": {
+            "zh": "JR TOMAMU站",
+            "en": "JR Tomamu Station",
+            "ja": "JRトマム駅"
+          },
+          "mode": {
+            "zh": "JR特急「大空」或「十胜」",
+            "en": "JR limited express Ozora or Tokachi",
+            "ja": "JR特急「おおぞら」「とかち」"
+          },
+          "duration": {
+            "zh": "约1小时30分～1小时45分",
+            "en": "About 1 hr 30–45 min",
+            "ja": "約1時間30分〜1時間45分"
+          },
+          "fare": {
+            "zh": "对号座 ¥5,880（车票 ¥3,520 + 特急券 ¥2,360）；绿色车厢 ¥8,150",
+            "en": "Reserved seat ¥5,880 (fare ¥3,520 + express ¥2,360); Green Car ¥8,150",
+            "ja": "指定席5,880円（乗車券3,520円＋特急券2,360円）、グリーン車8,150円"
+          },
+          "boardingPoint": {
+            "zh": "JR札幌站，站台以检票口电子屏为准",
+            "en": "JR Sapporo Station — check the departure board for the platform",
+            "ja": "JR札幌駅（ホームは改札の発車案内でご確認ください）"
+          },
+          "note": {
+            "zh": "有的特急不停TOMAMU站，订票时看清停靠站。",
+            "en": "Some limited expresses pass Tomamu without stopping — check the stops when booking.",
+            "ja": "トマム駅を通過する特急もあるので停車駅を確認して予約を。"
+          }
         },
         {
-          "from": { "zh": "JR TOMAMU站", "en": "JR Tomamu Station", "ja": "JRトマム駅" },
-          "to": { "zh": "TOMAMU The Tower / RISONARE Tomamu", "en": "Tomamu The Tower / Risonare Tomamu", "ja": "トマム ザ・タワー／リゾナーレトマム" },
-          "mode": { "zh": "度假村免费接驳车", "en": "Free resort shuttle", "ja": "無料送迎バス" },
-          "duration": { "zh": "The Tower 约5分钟 / RISONARE 约10分钟", "en": "About 5 min to The Tower / 10 min to Risonare", "ja": "ザ・タワー約5分／リゾナーレ約10分" },
-          "fare": { "zh": "免费", "en": "Free", "ja": "無料" },
-          "boardingPoint": { "zh": "TOMAMU站前（车不在时用2号站台的专用电话叫车）", "en": "In front of Tomamu Station (if no bus, use the phone on Platform 2)", "ja": "トマム駅前（バスがいなければ2番ホームの専用電話で呼び出し）" },
-          "note": { "zh": "回程从酒店到车站要预约。", "en": "Return trips from the hotel to the station must be booked.", "ja": "ホテルから駅への帰りは予約制。" }
+          "from": {
+            "zh": "JR TOMAMU站",
+            "en": "JR Tomamu Station",
+            "ja": "JRトマム駅"
+          },
+          "to": {
+            "zh": "TOMAMU The Tower / RISONARE Tomamu",
+            "en": "Tomamu The Tower / Risonare Tomamu",
+            "ja": "トマム ザ・タワー／リゾナーレトマム"
+          },
+          "mode": {
+            "zh": "度假村免费接驳车",
+            "en": "Free resort shuttle",
+            "ja": "無料送迎バス"
+          },
+          "duration": {
+            "zh": "The Tower 约5分钟 / RISONARE 约10分钟",
+            "en": "About 5 min to The Tower / 10 min to Risonare",
+            "ja": "ザ・タワー約5分／リゾナーレ約10分"
+          },
+          "fare": {
+            "zh": "免费",
+            "en": "Free",
+            "ja": "無料"
+          },
+          "boardingPoint": {
+            "zh": "TOMAMU站前（车不在时用2号站台的专用电话叫车）",
+            "en": "In front of Tomamu Station (if no bus, use the phone on Platform 2)",
+            "ja": "トマム駅前（バスがいなければ2番ホームの専用電話で呼び出し）"
+          },
+          "note": {
+            "zh": "回程从酒店到车站要预约。",
+            "en": "Return trips from the hotel to the station must be booked.",
+            "ja": "ホテルから駅への帰りは予約制。"
+          }
         }
       ],
       "usedInTimeline": true
@@ -171,66 +281,170 @@
     {
       "id": "from-new-chitose",
       "icon": "✈️",
-      "name": { "zh": "从新千岁机场直接去", "en": "Straight from New Chitose Airport", "ja": "新千歳空港から直接" },
+      "name": {
+        "zh": "从新千岁机场直接去",
+        "en": "Straight from New Chitose Airport",
+        "ja": "新千歳空港から直接"
+      },
       "summary": {
         "zh": "如果是飞到新千岁机场，不必绕回札幌：在南千岁站换乘特急就能到TOMAMU站。",
         "en": "Flying into New Chitose? No need to go via Sapporo — change to the limited express at Minami-Chitose.",
         "ja": "新千歳空港に着くなら札幌に戻る必要なし。南千歳で特急に乗り換えてトマムへ。"
       },
-      "totalTime": { "zh": "单程约80分钟（不含接驳）", "en": "One way: about 80 min (excl. shuttle)", "ja": "片道約80分（送迎除く）" },
-      "totalFare": { "zh": "单程约 ¥3,590～4,960", "en": "One way: about ¥3,590–4,960", "ja": "片道約3,590〜4,960円" },
+      "totalTime": {
+        "zh": "单程约80分钟（不含接驳）",
+        "en": "One way: about 80 min (excl. shuttle)",
+        "ja": "片道約80分（送迎除く）"
+      },
+      "totalFare": {
+        "zh": "单程约 ¥3,590～4,960",
+        "en": "One way: about ¥3,590–4,960",
+        "ja": "片道約3,590〜4,960円"
+      },
       "pros": [
-        { "zh": "比从札幌出发近", "en": "Shorter than going from Sapporo", "ja": "札幌発より近い" }
+        {
+          "zh": "比从札幌出发近",
+          "en": "Shorter than going from Sapporo",
+          "ja": "札幌発より近い"
+        }
       ],
       "cons": [
-        { "zh": "要在南千岁换乘，带滑雪装备时不方便", "en": "A change at Minami-Chitose — awkward with ski gear", "ja": "南千歳で乗り換えがあり、スキー用具があると大変" }
+        {
+          "zh": "要在南千岁换乘，带滑雪装备时不方便",
+          "en": "A change at Minami-Chitose — awkward with ski gear",
+          "ja": "南千歳で乗り換えがあり、スキー用具があると大変"
+        }
       ],
       "legs": [
         {
-          "from": { "zh": "新千岁机场站", "en": "New Chitose Airport Station", "ja": "新千歳空港駅" },
-          "to": { "zh": "JR TOMAMU站", "en": "JR Tomamu Station", "ja": "JRトマム駅" },
-          "mode": { "zh": "JR快速 → 南千岁换乘特急「大空」「十胜」", "en": "JR rapid → change at Minami-Chitose to Ozora / Tokachi", "ja": "JR快速 → 南千歳で特急「おおぞら」「とかち」に乗り換え" },
-          "duration": { "zh": "约80分钟", "en": "About 80 min", "ja": "約80分" },
-          "fare": { "zh": "约 ¥3,590～4,960（依座位而定）", "en": "About ¥3,590–4,960 depending on seat", "ja": "約3,590〜4,960円（座席による）" },
-          "boardingPoint": { "zh": "新千岁机场站（国内线航站楼地下）", "en": "New Chitose Airport Station (below the domestic terminal)", "ja": "新千歳空港駅（国内線ターミナル地下）" },
-          "note": { "zh": "到站后同样坐免费接驳车进度假村。", "en": "Then take the same free shuttle into the resort.", "ja": "到着後は同じく無料送迎バスでリゾートへ。" }
+          "from": {
+            "zh": "新千岁机场站",
+            "en": "New Chitose Airport Station",
+            "ja": "新千歳空港駅"
+          },
+          "to": {
+            "zh": "JR TOMAMU站",
+            "en": "JR Tomamu Station",
+            "ja": "JRトマム駅"
+          },
+          "mode": {
+            "zh": "JR快速 → 南千岁换乘特急「大空」「十胜」",
+            "en": "JR rapid → change at Minami-Chitose to Ozora / Tokachi",
+            "ja": "JR快速 → 南千歳で特急「おおぞら」「とかち」に乗り換え"
+          },
+          "duration": {
+            "zh": "约80分钟",
+            "en": "About 80 min",
+            "ja": "約80分"
+          },
+          "fare": {
+            "zh": "约 ¥3,590～4,960（依座位而定）",
+            "en": "About ¥3,590–4,960 depending on seat",
+            "ja": "約3,590〜4,960円（座席による）"
+          },
+          "boardingPoint": {
+            "zh": "新千岁机场站（国内线航站楼地下）",
+            "en": "New Chitose Airport Station (below the domestic terminal)",
+            "ja": "新千歳空港駅（国内線ターミナル地下）"
+          },
+          "note": {
+            "zh": "到站后同样坐免费接驳车进度假村。",
+            "en": "Then take the same free shuttle into the resort.",
+            "ja": "到着後は同じく無料送迎バスでリゾートへ。"
+          }
         }
       ]
     },
     {
       "id": "bus-liner",
       "icon": "🚌",
-      "name": { "zh": "度假村巴士（札幌、机场、带广等出发）", "en": "Resort bus liners (from Sapporo, the airport, Obihiro, etc.)", "ja": "バスライナー（札幌・空港・帯広など発）" },
+      "name": {
+        "zh": "度假村巴士（札幌、机场、带广等出发）",
+        "en": "Resort bus liners (from Sapporo, the airport, Obihiro, etc.)",
+        "ja": "バスライナー（札幌・空港・帯広など発）"
+      },
       "summary": {
         "zh": "星野 TOMAMU 冬季会开直达巴士，行李多、不想换乘时很方便。其中带广出发的有免费班次。",
         "en": "Hoshino Resorts TOMAMU runs direct buses in winter — handy with lots of luggage. There's even a free bus from Obihiro.",
         "ja": "冬は星野リゾート トマムへの直行バスが運行。荷物が多いときに便利で、帯広発には無料便も。"
       },
-      "totalTime": { "zh": "依出发地而定", "en": "Depends on departure point", "ja": "出発地による" },
-      "totalFare": { "zh": "带广出发免费；其他路线以官网为准", "en": "Free from Obihiro; other routes see official site", "ja": "帯広発は無料、その他は公式サイトで確認" },
+      "totalTime": {
+        "zh": "依出发地而定",
+        "en": "Depends on departure point",
+        "ja": "出発地による"
+      },
+      "totalFare": {
+        "zh": "带广出发免费；其他路线以官网为准",
+        "en": "Free from Obihiro; other routes see official site",
+        "ja": "帯広発は無料、その他は公式サイトで確認"
+      },
       "pros": [
-        { "zh": "直接送到度假村门口，不用换乘", "en": "Door to door, no changes", "ja": "リゾートまで乗り換えなし" }
+        {
+          "zh": "直接送到度假村门口，不用换乘",
+          "en": "Door to door, no changes",
+          "ja": "リゾートまで乗り換えなし"
+        }
       ],
       "cons": [
-        { "zh": "需要预约，班次少", "en": "Reservations required, few departures", "ja": "予約制で便数が少ない" },
-        { "zh": "2026-27季札幌、机场出发的班次还没确认，要看官网", "en": "Sapporo and airport departures for 2026-27 not yet confirmed — see official site", "ja": "2026-27シーズンの札幌・空港発は未確認。公式サイトで確認を" }
+        {
+          "zh": "需要预约，班次少",
+          "en": "Reservations required, few departures",
+          "ja": "予約制で便数が少ない"
+        },
+        {
+          "zh": "2026-27季札幌、机场出发的班次还没确认，要看官网",
+          "en": "Sapporo and airport departures for 2026-27 not yet confirmed — see official site",
+          "ja": "2026-27シーズンの札幌・空港発は未確認。公式サイトで確認を"
+        }
       ],
       "legs": [
         {
-          "from": { "zh": "带广站", "en": "Obihiro Station", "ja": "帯広駅" },
-          "to": { "zh": "星野 TOMAMU", "en": "Hoshino Resorts TOMAMU", "ja": "星野リゾート トマム" },
-          "mode": { "zh": "免费接驳巴士（每天1班）", "en": "Free shuttle bus (1 a day)", "ja": "無料送迎バス（1日1便）" },
-          "duration": { "zh": "以官网为准", "en": "See official site", "ja": "公式サイトで確認" },
-          "fare": { "zh": "免费", "en": "Free", "ja": "無料" },
-          "boardingPoint": { "zh": "带广站（以预约确认为准）", "en": "Obihiro Station (as per booking)", "ja": "帯広駅（予約時の案内に従う）" },
-          "note": { "zh": "运行期间 2026年12月18日～2027年4月4日。", "en": "Runs 18 Dec 2026 – 4 Apr 2027.", "ja": "運行期間2026年12月18日〜2027年4月4日。" }
+          "from": {
+            "zh": "带广站",
+            "en": "Obihiro Station",
+            "ja": "帯広駅"
+          },
+          "to": {
+            "zh": "星野 TOMAMU",
+            "en": "Hoshino Resorts TOMAMU",
+            "ja": "星野リゾート トマム"
+          },
+          "mode": {
+            "zh": "免费接驳巴士（每天1班）",
+            "en": "Free shuttle bus (1 a day)",
+            "ja": "無料送迎バス（1日1便）"
+          },
+          "duration": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "fare": {
+            "zh": "免费",
+            "en": "Free",
+            "ja": "無料"
+          },
+          "boardingPoint": {
+            "zh": "带广站（以预约确认为准）",
+            "en": "Obihiro Station (as per booking)",
+            "ja": "帯広駅（予約時の案内に従う）"
+          },
+          "note": {
+            "zh": "运行期间 2026年12月18日～2027年4月4日。",
+            "en": "Runs 18 Dec 2026 – 4 Apr 2027.",
+            "ja": "運行期間2026年12月18日〜2027年4月4日。"
+          }
         }
       ]
     }
   ],
   "spots": [
     {
-      "name": { "zh": "冰之村（Ice Village）", "en": "Ice Village", "ja": "アイスヴィレッジ" },
+      "name": {
+        "zh": "冰之村（Ice Village）",
+        "en": "Ice Village",
+        "ja": "アイスヴィレッジ"
+      },
       "openingHours": {
         "zh": "2026年12月20日～2027年3月10日（预定），17:00～22:00（21:30最后入场），天气不好时可能调整",
         "en": "20 Dec 2026 – 10 Mar 2027 (planned), 17:00–22:00 (last entry 21:30); may change with weather",
@@ -242,21 +456,41 @@
         "ja": "7歳以上600円、6歳以下無料。ザ・タワー、リゾナーレ宿泊者は無料（一部プラン除く）"
       },
       "highlights": [
-        { "zh": "整片用冰和雪建成的小村庄，夜里灯光透过冰墙特别梦幻", "en": "A whole village of ice and snow, glowing through its ice walls at night", "ja": "氷と雪でできた街。夜は氷の壁越しに明かりがともり幻想的" },
-        { "zh": "冰之教堂、冰之酒店、冰吧、冰滑梯", "en": "Ice chapel, ice hotel, ice bar and ice slide", "ja": "氷の教会・氷のホテル・氷のBar・氷の滑り台" },
-        { "zh": "本季新增：冰之美术馆、冰之下午茶、冰之照相馆、冰之教堂音乐会", "en": "New this season: Ice Museum, ice afternoon tea, ice photo studio and chapel concerts", "ja": "今季新登場：氷の美術館、氷のアフタヌーンティー、氷の写真館、氷の教会コンサート" }
+        {
+          "zh": "整片用冰和雪建成的小村庄，夜里灯光透过冰墙特别梦幻",
+          "en": "A whole village of ice and snow, glowing through its ice walls at night",
+          "ja": "氷と雪でできた街。夜は氷の壁越しに明かりがともり幻想的"
+        },
+        {
+          "zh": "冰之教堂、冰之酒店、冰吧、冰滑梯",
+          "en": "Ice chapel, ice hotel, ice bar and ice slide",
+          "ja": "氷の教会・氷のホテル・氷のBar・氷の滑り台"
+        },
+        {
+          "zh": "本季新增：冰之美术馆、冰之下午茶、冰之照相馆、冰之教堂音乐会",
+          "en": "New this season: Ice Museum, ice afternoon tea, ice photo studio and chapel concerts",
+          "ja": "今季新登場：氷の美術館、氷のアフタヌーンティー、氷の写真館、氷の教会コンサート"
+        }
       ],
       "exhibits": [
         {
           "icon": "⛪",
-          "name": { "zh": "冰之教堂", "en": "Ice Chapel", "ja": "氷の教会" },
+          "name": {
+            "zh": "冰之教堂",
+            "en": "Ice Chapel",
+            "ja": "氷の教会"
+          },
           "description": {
             "zh": "用冰建成的教堂，本季改为用一整块无接缝的冰打造，宾客可以360度围在四周。",
             "en": "A chapel made of ice. This season it's been rebuilt from a single seamless block, with guests able to gather all the way around.",
             "ja": "氷でできた教会。今季は継ぎ目のない一枚氷でつくられ、参列者が360度ぐるりと囲めるデザインに。"
           },
           "story": {
-            "title": { "zh": "20年的冰之教堂", "en": "Twenty years of the Ice Chapel", "ja": "20年続く氷の教会" },
+            "title": {
+              "zh": "20年的冰之教堂",
+              "en": "Twenty years of the Ice Chapel",
+              "ja": "20年続く氷の教会"
+            },
             "body": {
               "zh": "冰之教堂每年冬天重新建造，到春天就融化消失，已经持续了大约20年。本季新开的「冰之美术馆」专门介绍它这些年的历史和诞生的故事——一座每年只存在几个月的教堂，靠的是一年又一年重新造出来。",
               "en": "The Ice Chapel is rebuilt every winter and melts away each spring — a cycle now about twenty years old. This season's new Ice Museum tells its history and how it came to be: a chapel that exists for only a few months a year, kept alive by being built anew every winter.",
@@ -266,7 +500,11 @@
         },
         {
           "icon": "🛏️",
-          "name": { "zh": "冰之酒店", "en": "Ice Hotel", "ja": "氷のホテル" },
+          "name": {
+            "zh": "冰之酒店",
+            "en": "Ice Hotel",
+            "ja": "氷のホテル"
+          },
           "description": {
             "zh": "真的可以在冰做的房间里睡一晚，会提供寒冷地区专用的睡袋，据说能暖暖和和睡到天亮。本季还有在冰之酒店里享用的下午茶。",
             "en": "You really can sleep overnight in a room made of ice — cold-weather sleeping bags keep you warm until morning. This season you can also have afternoon tea inside.",
@@ -280,30 +518,88 @@
         },
         {
           "icon": "🍸",
-          "name": { "zh": "冰吧、冰滑梯", "en": "Ice Bar and Ice Slide", "ja": "氷のBar・氷の滑り台" },
+          "name": {
+            "zh": "冰吧、冰滑梯",
+            "en": "Ice Bar and Ice Slide",
+            "ja": "氷のBar・氷の滑り台"
+          },
           "description": {
             "zh": "在冰做的吧台喝一杯，杯子也是冰做的；冰滑梯大人小孩都能玩。",
             "en": "Have a drink at a bar made of ice, and ride the ice slide — fun for adults and kids alike.",
             "ja": "氷のカウンターで一杯。氷の滑り台は大人も子どもも楽しめます。"
           }
         }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "冰之村约3月中旬结束（以官网为准）",
+            "en": "Ice Village closes around mid-March (see official site)",
+            "ja": "アイスヴィレッジは3月中旬ごろまで（公式サイトで確認）"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "冰之村所在的地方夏天是一片草地",
+            "en": "In summer the Ice Village site is just a meadow",
+            "ja": "夏はアイスヴィレッジの場所は草原に"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "秋天开始降温，为冬天做准备",
+            "en": "Temperatures drop and preparations begin",
+            "ja": "冷え込みが始まり冬の準備"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "零下二三十度才能做出的冰屋、冰滑梯、冰酒吧",
+            "en": "Ice domes, ice slides and an ice bar that only −20 to −30 °C can make",
+            "ja": "マイナス20〜30℃だからこそ作れる氷のドームや滑り台、アイスバー"
+          }
+        }
       ]
     },
     {
-      "name": { "zh": "雾凇平台（Rime Ice Terrace）", "en": "Rime Ice Terrace", "ja": "霧氷テラス" },
+      "name": {
+        "zh": "雾凇平台（Rime Ice Terrace）",
+        "en": "Rime Ice Terrace",
+        "ja": "霧氷テラス"
+      },
       "openingHours": {
         "zh": "2026年12月1日～2027年4月5日；缆车运行时间以官网当天公告为准",
         "en": "1 Dec 2026 – 5 Apr 2027; check the official site for gondola hours on the day",
         "ja": "2026年12月1日〜2027年4月5日。ゴンドラの運行時間は当日の公式案内を確認"
       },
-      "ticket": { "zh": "缆车票价以官网为准", "en": "See official site for gondola fares", "ja": "ゴンドラ料金は公式サイトで確認" },
+      "ticket": {
+        "zh": "缆车票价以官网为准",
+        "en": "See official site for gondola fares",
+        "ja": "ゴンドラ料金は公式サイトで確認"
+      },
       "highlights": [
-        { "zh": "坐「云海缆车」约13分钟上山", "en": "About 13 minutes up on the Unkai Gondola", "ja": "雲海ゴンドラで約13分" },
-        { "zh": "寒冷的清晨，树枝挂满白色霜花，整片山林像被冻住了一样", "en": "On cold mornings the trees are coated in white rime, as if the forest froze solid", "ja": "冷え込んだ朝、木々が真っ白な霧氷に包まれる" }
+        {
+          "zh": "坐「云海缆车」约13分钟上山",
+          "en": "About 13 minutes up on the Unkai Gondola",
+          "ja": "雲海ゴンドラで約13分"
+        },
+        {
+          "zh": "寒冷的清晨，树枝挂满白色霜花，整片山林像被冻住了一样",
+          "en": "On cold mornings the trees are coated in white rime, as if the forest froze solid",
+          "ja": "冷え込んだ朝、木々が真っ白な霧氷に包まれる"
+        }
       ],
       "stories": [
         {
-          "title": { "zh": "什么是「雾凇」？", "en": "What is rime ice?", "ja": "霧氷ってなに？" },
+          "title": {
+            "zh": "什么是「雾凇」？",
+            "en": "What is rime ice?",
+            "ja": "霧氷ってなに？"
+          },
           "body": {
             "zh": "气温在零度以下时，空气里的雾滴仍然是液体（叫「过冷却」），一碰到树枝就会瞬间冻住，一层层堆起来，就成了白色的雾凇。它需要低温、湿度和无风等条件，太阳一晒就会掉落，所以清晨最容易看到。",
             "en": "Below freezing, tiny fog droplets can stay liquid ('supercooled'). The moment they touch a branch they freeze, building up layer by layer into white rime ice. It needs cold, moisture and calm air, and falls away once the sun hits it — which is why early morning is best.",
@@ -311,34 +607,126 @@
           }
         },
         {
-          "title": { "zh": "员工发现的绝景", "en": "A view discovered by the staff", "ja": "スタッフが見つけた絶景" },
+          "title": {
+            "zh": "员工发现的绝景",
+            "en": "A view discovered by the staff",
+            "ja": "スタッフが見つけた絶景"
+          },
           "body": {
             "zh": "同一座山顶，夏天是有名的「云海平台」。它的诞生来自员工：负责维护缆车的工作人员在山顶作业时常常看到脚下的云海，觉得「应该让客人也看看」，于是2005年先试营业，2006年正式开放，至今已接待超过170万人。冬天则换成了欣赏雾凇的「雾凇平台」。",
             "en": "In summer the same summit is home to the famous Unkai (Sea of Clouds) Terrace — and it was the staff who discovered it. Gondola maintenance crews working up top kept seeing a sea of clouds below and thought guests should see it too. After a trial run in 2005 it opened properly in 2006 and has welcomed more than 1.7 million visitors. In winter it becomes the Rime Ice Terrace.",
             "ja": "同じ山頂は、夏には有名な「雲海テラス」に。その誕生のきっかけはスタッフでした。ゴンドラの整備で山頂にいたスタッフにとって見慣れた雲海を「お客さまにも見てもらいたい」と、2005年に試験的に開設、2006年に本格オープン。これまでに170万人以上が訪れています。冬は霧氷を楽しむ「霧氷テラス」になります。"
           }
         }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "缆车停运期间，以官网为准",
+            "en": "Gondola may be closed between seasons (see official site)",
+            "ja": "シーズン間はゴンドラ運休あり（公式サイトで確認）"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "夏天变成「云海平台」：早晨缆车上山，看脚下翻滚的云海（约5月～10月）",
+            "en": "In summer it becomes the Unkai Terrace: ride up at dawn to see a sea of clouds below (about May–Oct)",
+            "ja": "夏は「雲海テラス」に。早朝ゴンドラで上がり眼下の雲海を（5月〜10月ごろ）"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "云海加上山上的红叶",
+            "en": "Sea of clouds plus autumn colour",
+            "ja": "雲海と紅葉"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "树枝挂满雾凇，像开满白花",
+            "en": "Branches coated in rime, as if in white bloom",
+            "ja": "樹木が霧氷に覆われ、白い花が咲いたよう"
+          }
+        }
       ]
     },
     {
-      "name": { "zh": "星野 TOMAMU（度假村整体）", "en": "Hoshino Resorts TOMAMU (the resort)", "ja": "星野リゾート トマム（リゾート全体）" },
+      "name": {
+        "zh": "星野 TOMAMU（度假村整体）",
+        "en": "Hoshino Resorts TOMAMU (the resort)",
+        "ja": "星野リゾート トマム（リゾート全体）"
+      },
       "openingHours": {
         "zh": "各设施时间不同；Mina-Mina Beach、木林之汤的开放时间随时期变化",
         "en": "Varies by facility; Mina-Mina Beach and Kirin no Yu hours change through the season",
         "ja": "施設により異なる。ミナミナビーチ・木林の湯の営業時間は時期により変動"
       },
-      "ticket": { "zh": "住宿费以预订为准", "en": "Room rates as booked", "ja": "宿泊料金は予約時に確認" },
+      "ticket": {
+        "zh": "住宿费以预订为准",
+        "en": "Room rates as booked",
+        "ja": "宿泊料金は予約時に確認"
+      },
       "highlights": [
-        { "zh": "两家酒店：高层塔楼「TOMAMU The Tower」和全套房的「RISONARE Tomamu」", "en": "Two hotels: the high-rise Tomamu The Tower and all-suite Risonare Tomamu", "ja": "高層の「トマム ザ・タワー」と全室スイートの「リゾナーレトマム」" },
-        { "zh": "滑雪场、室内造浪池「Mina-Mina Beach」、温泉「木林之汤」", "en": "Ski area, Mina-Mina Beach indoor wave pool and Kirin no Yu bath", "ja": "スキー場、屋内ウェーブプール「ミナミナビーチ」、「木林の湯」" }
+        {
+          "zh": "两家酒店：高层塔楼「TOMAMU The Tower」和全套房的「RISONARE Tomamu」",
+          "en": "Two hotels: the high-rise Tomamu The Tower and all-suite Risonare Tomamu",
+          "ja": "高層の「トマム ザ・タワー」と全室スイートの「リゾナーレトマム」"
+        },
+        {
+          "zh": "滑雪场、室内造浪池「Mina-Mina Beach」、温泉「木林之汤」",
+          "en": "Ski area, Mina-Mina Beach indoor wave pool and Kirin no Yu bath",
+          "ja": "スキー場、屋内ウェーブプール「ミナミナビーチ」、「木林の湯」"
+        }
       ],
       "stories": [
         {
-          "title": { "zh": "从破产到重生", "en": "From bankruptcy to rebirth", "ja": "経営破綻からの再生" },
+          "title": {
+            "zh": "从破产到重生",
+            "en": "From bankruptcy to rebirth",
+            "ja": "経営破綻からの再生"
+          },
           "body": {
             "zh": "TOMAMU 在1980年代作为大型度假区开发，山里立起了罕见的超高层酒店。可是只靠冬季滑雪客，夏天人少、亏损越来越大，最后运营公司破产。2004年前后星野集团接手（全面运营是2005年），想办法让夏天也有人来——员工发现的「云海」就成了转折点。如今这里一年四季都热闹。",
             "en": "Tomamu was developed as a big resort in the 1980s, complete with unusual skyscraper hotels in the mountains. But relying on winter skiers left summers empty and losses mounting, and the operator went bankrupt. Hoshino Resorts stepped in around 2004 (taking over fully in 2005) and set out to bring people in summer too — and the 'sea of clouds' spotted by staff became the turning point. Today the resort is busy year-round.",
             "ja": "トマムは1980年代に大規模リゾートとして開発され、山の中に珍しい超高層ホテルが建ちました。しかし冬のスキー客頼みで夏の集客が伸びず赤字が膨らみ、運営会社は経営破綻。2004年ごろ星野リゾートが運営に乗り出し（全面運営は2005年）、夏にも人を呼ぶ工夫を重ねます。スタッフが見つけた「雲海」が転機となり、いまでは一年中にぎわうリゾートになりました。"
+          }
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "滑雪季结束，山上残雪和新芽",
+            "en": "Ski season ends; lingering snow and new buds",
+            "ja": "スキーシーズンが終わり、残雪と新芽"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "云海、可以在室内造浪泳池「微笑海滩」玩水，林间散步",
+            "en": "Sea of clouds, the indoor wave pool Mina-Mina Beach, forest walks",
+            "ja": "雲海、屋内波のプール「ミナミナビーチ」、森の散策"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "森林红叶、温泉",
+            "en": "Autumn woods and hot springs",
+            "ja": "森の紅葉と温泉"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "粉雪滑雪、冰之村，一年里最热闹的季节",
+            "en": "Powder skiing and the Ice Village — the busiest season",
+            "ja": "パウダースノーとアイスヴィレッジ、一年でいちばん賑わう季節"
           }
         }
       ]
@@ -346,7 +734,11 @@
   ],
   "limitedEvents": [
     {
-      "name": { "zh": "冰之村（2026-27季）", "en": "Ice Village (2026-27 season)", "ja": "アイスヴィレッジ（2026-27シーズン）" },
+      "name": {
+        "zh": "冰之村（2026-27季）",
+        "en": "Ice Village (2026-27 season)",
+        "ja": "アイスヴィレッジ（2026-27シーズン）"
+      },
       "period": {
         "zh": "2026年12月20日～2027年3月10日（预定）",
         "en": "20 Dec 2026 – 10 Mar 2027 (planned)",
@@ -359,7 +751,11 @@
       }
     },
     {
-      "name": { "zh": "雾凇平台（冬季限定）", "en": "Rime Ice Terrace (winter only)", "ja": "霧氷テラス（冬季限定）" },
+      "name": {
+        "zh": "雾凇平台（冬季限定）",
+        "en": "Rime Ice Terrace (winter only)",
+        "ja": "霧氷テラス（冬季限定）"
+      },
       "period": {
         "zh": "2026年12月1日～2027年4月5日",
         "en": "1 Dec 2026 – 5 Apr 2027",
@@ -375,17 +771,29 @@
   "foodCulture": [
     {
       "kind": "food",
-      "name": { "zh": "冰之村的「极寒」美食", "en": "'Extreme cold' food at the Ice Village", "ja": "アイスヴィレッジの「極寒」グルメ" },
+      "name": {
+        "zh": "冰之村的「极寒」美食",
+        "en": "'Extreme cold' food at the Ice Village",
+        "ja": "アイスヴィレッジの「極寒」グルメ"
+      },
       "description": {
         "zh": "冰之村里有餐厅，本季推出了以「极寒」为主题的新菜单，在冰屋里吃热食是很特别的体验。",
         "en": "The Ice Village has its own restaurant, with a new 'extreme cold' themed menu this season — hot food inside an ice house is quite an experience.",
         "ja": "アイスヴィレッジにはレストランがあり、今季は「極寒」がテーマの新メニューも。氷の中で温かい料理を味わう特別な体験です。"
       },
-      "where": { "zh": "冰之村", "en": "Ice Village", "ja": "アイスヴィレッジ" }
+      "where": {
+        "zh": "冰之村",
+        "en": "Ice Village",
+        "ja": "アイスヴィレッジ"
+      }
     },
     {
       "kind": "culture",
-      "name": { "zh": "占冠村和 TOMAMU", "en": "Shimukappu Village and Tomamu", "ja": "占冠村とトマム" },
+      "name": {
+        "zh": "占冠村和 TOMAMU",
+        "en": "Shimukappu Village and Tomamu",
+        "ja": "占冠村とトマム"
+      },
       "description": {
         "zh": "TOMAMU 位于北海道中部的占冠村，夹在札幌和带广之间的山里，冬天非常寒冷，正因为冷，才有雾凇和冰之村。",
         "en": "Tomamu lies in Shimukappu Village in the mountains of central Hokkaido, between Sapporo and Obihiro. It's bitterly cold in winter — which is exactly what makes the rime ice and Ice Village possible.",
@@ -436,19 +844,75 @@
     }
   ],
   "sources": [
-    { "title": "星野リゾート トマム【公式】ウィンターシーズン", "url": "https://www.snowtomamu.jp/winter/", "checkedAt": "2026-12-10" },
-    { "title": "アイスヴィレッジ｜星野リゾート トマム【公式】", "url": "https://www.snowtomamu.jp/winter/icevillage/", "checkedAt": "2026-12-10" },
-    { "title": "今年も無料バス運行！帯広←→星野リゾート トマム【公式】", "url": "https://www.snowtomamu.jp/winter/topics/obihiro/", "checkedAt": "2026-12-10" },
-    { "title": "星野リゾート トマム発着バスライナー【公式】（2025-26）", "url": "https://www.snowtomamu.jp/bus_25w/", "checkedAt": "2026-12-10" },
-    { "title": "北海道・トマムに雪と氷の街「アイスヴィレッジ」オープン（マイナビニュース）", "url": "https://news.mynavi.jp/article/20261008-5084660/", "checkedAt": "2026-12-10" },
-    { "title": "星野リゾート トマム、氷の街「アイスヴィレッジ」が今年もオープン（グルメ Watch）", "url": "https://gourmet.watch.impress.co.jp/docs/news/2070236.html", "checkedAt": "2026-12-10" },
-    { "title": "クラブメッド北海道トマム宿泊者が利用できる星野リゾート施設一覧", "url": "https://travelling-with-family.com/clubmed-tomamu-hoshino-resorts/", "checkedAt": "2026-12-10" },
-    { "title": "JRトマム駅より送迎はありますか？（じゃらんnet）", "url": "https://www.jalan.net/yad315616/qa/0003909400.html", "checkedAt": "2026-12-10" },
-    { "title": "特急「おおぞら」「とかち」の料金と割引きっぷ", "url": "https://jr-group.jp/ozora-ryokin/", "checkedAt": "2026-12-10" },
-    { "title": "札幌からトマム駅 運賃・料金（駅探）", "url": "https://ekitan.com/transit/fare/sf-200/st-318", "checkedAt": "2026-12-10" },
-    { "title": "新千歳空港からトマムリゾートへ（トラベリスト）", "url": "https://travelist.jp/airport_CTS/guide/posts/p242", "checkedAt": "2026-12-10" },
-    { "title": "星野リゾート トマム（Wikipedia）", "url": "https://ja.wikipedia.org/wiki/%E6%98%9F%E9%87%8E%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88_%E3%83%88%E3%83%9E%E3%83%A0", "checkedAt": "2026-12-10" },
-    { "title": "夏も稼ぐスキー場の元祖・星野リゾート トマムの魅力創出20年の軌跡（Forbes JAPAN）", "url": "https://forbesjapan.com/articles/detail/79924", "checkedAt": "2026-12-10" },
-    { "title": "雲海テラス リニューアルオープン（ニューズキャスト）", "url": "https://newscast.jp/news/3750390", "checkedAt": "2026-12-10" }
+    {
+      "title": "星野リゾート トマム【公式】ウィンターシーズン",
+      "url": "https://www.snowtomamu.jp/winter/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "アイスヴィレッジ｜星野リゾート トマム【公式】",
+      "url": "https://www.snowtomamu.jp/winter/icevillage/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "今年も無料バス運行！帯広←→星野リゾート トマム【公式】",
+      "url": "https://www.snowtomamu.jp/winter/topics/obihiro/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "星野リゾート トマム発着バスライナー【公式】（2025-26）",
+      "url": "https://www.snowtomamu.jp/bus_25w/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "北海道・トマムに雪と氷の街「アイスヴィレッジ」オープン（マイナビニュース）",
+      "url": "https://news.mynavi.jp/article/20261008-5084660/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "星野リゾート トマム、氷の街「アイスヴィレッジ」が今年もオープン（グルメ Watch）",
+      "url": "https://gourmet.watch.impress.co.jp/docs/news/2070236.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "クラブメッド北海道トマム宿泊者が利用できる星野リゾート施設一覧",
+      "url": "https://travelling-with-family.com/clubmed-tomamu-hoshino-resorts/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "JRトマム駅より送迎はありますか？（じゃらんnet）",
+      "url": "https://www.jalan.net/yad315616/qa/0003909400.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "特急「おおぞら」「とかち」の料金と割引きっぷ",
+      "url": "https://jr-group.jp/ozora-ryokin/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "札幌からトマム駅 運賃・料金（駅探）",
+      "url": "https://ekitan.com/transit/fare/sf-200/st-318",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "新千歳空港からトマムリゾートへ（トラベリスト）",
+      "url": "https://travelist.jp/airport_CTS/guide/posts/p242",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "星野リゾート トマム（Wikipedia）",
+      "url": "https://ja.wikipedia.org/wiki/%E6%98%9F%E9%87%8E%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88_%E3%83%88%E3%83%9E%E3%83%A0",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "夏も稼ぐスキー場の元祖・星野リゾート トマムの魅力創出20年の軌跡（Forbes JAPAN）",
+      "url": "https://forbesjapan.com/articles/detail/79924",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "雲海テラス リニューアルオープン（ニューズキャスト）",
+      "url": "https://newscast.jp/news/3750390",
+      "checkedAt": "2026-12-10"
+    }
   ]
 }

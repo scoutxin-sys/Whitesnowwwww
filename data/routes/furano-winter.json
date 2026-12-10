@@ -12,7 +12,7 @@
       "en": "Furano / Biei",
       "ja": "富良野・美瑛"
     },
-    "order": 4
+    "order": 5
   },
   "seasons": [
     "winter"
@@ -876,6 +876,40 @@
             "ja": "営業はおおむね12:00〜20:00、ラストオーダーは早め。冬はカウンター席が人気。"
           }
         }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "森林里残雪融化，小屋里的手作工艺品",
+            "en": "Snowmelt in the forest; handmade crafts in the huts",
+            "ja": "森の残雪が解け、小屋に手作りクラフト"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "林间凉爽，木屋和绿树最搭",
+            "en": "Cool in the woods; wooden huts among green",
+            "ja": "森が涼しく、木の小屋と緑がよく合う"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "落叶铺满木栈道",
+            "en": "Fallen leaves on the boardwalk",
+            "ja": "落ち葉が木道を覆う"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "木屋窗户透出暖光，地上是雪，最像童话",
+            "en": "Warm light in the windows and snow underfoot — the most fairy-tale season",
+            "ja": "窓の灯りと雪、いちばん童話らしい季節"
+          }
+        }
       ]
     },
     {
@@ -910,6 +944,40 @@
           "en": "In winter, the Ice Milk Factory's ice cream is sold on the cheese factory's 2nd floor",
           "ja": "冬期はアイスミルク工房のアイスをチーズ工房2階売店で販売"
         }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "新鲜牛奶做的奶酪、冰淇淋",
+            "en": "Cheese and ice cream from fresh milk",
+            "ja": "搾りたて牛乳のチーズやアイス"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "看完薰衣草田回程顺路来",
+            "en": "An easy stop after the lavender fields",
+            "ja": "ラベンダー畑の帰りに"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "秋收季节的南瓜、马铃薯配奶酪",
+            "en": "Harvest pumpkin and potato with cheese",
+            "ja": "収穫期のかぼちゃやじゃがいもとチーズ"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "室内工坊做黄油、冰淇淋",
+            "en": "Indoor butter- and ice-cream-making",
+            "ja": "屋内でバターやアイス作り"
+          }
+        }
       ]
     },
     {
@@ -939,6 +1007,40 @@
           "en": "Non-skiers can ride up for views of the Furano basin and the Tokachi range",
           "ja": "スキーをしなくてもロープウェーで富良野盆地や十勝岳連峰の眺め"
         }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "春滑：雪还在，阳光温暖（以营业期为准）",
+            "en": "Spring skiing on sunny days (check season dates)",
+            "ja": "春スキー（営業期間は公式サイトで確認）"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "缆车上山看富良野盆地和十胜岳连峰",
+            "en": "Ride the ropeway for views over the Furano basin and Tokachi range",
+            "ja": "ロープウェイで富良野盆地と十勝岳連峰"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "山上红叶",
+            "en": "Autumn colour on the slopes",
+            "ja": "山の紅葉"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "粉雪滑雪",
+            "en": "Powder skiing",
+            "ja": "パウダースノー"
+          }
+        }
       ]
     },
     {
@@ -967,6 +1069,40 @@
           "zh": "「Furano Marché 2」有室内中庭，下雪天也能坐着休息",
           "en": "Furano Marché 2 has an indoor atrium — somewhere warm on a snowy day",
           "ja": "フラノマルシェ2のアトリウムなら雪の日でもひと休み"
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "当季的芦笋",
+            "en": "Seasonal asparagus",
+            "ja": "旬のアスパラ"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "哈密瓜、玉米和薰衣草商品最多",
+            "en": "Melon, sweetcorn and lavender goods",
+            "ja": "メロン、とうもろこし、ラベンダー商品"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "洋葱、马铃薯、南瓜收获",
+            "en": "Onions, potatoes and pumpkins harvested",
+            "ja": "玉ねぎ、じゃがいも、かぼちゃの収穫"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "滑雪后买伴手礼、吃热食",
+            "en": "Souvenirs and hot food after skiing",
+            "ja": "スキー後のおみやげと温かい食事"
+          }
         }
       ]
     },
@@ -1012,7 +1148,41 @@
         "zh": "园内餐厅11～3月每周三休息。美瑛站坐出租车约12分钟。",
         "en": "The restaurant closes on Wednesdays Nov–Mar. About 12 min by taxi from Biei Station.",
         "ja": "レストランは11〜3月の水曜定休。美瑛駅からタクシーで約12分。"
-      }
+      },
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "5月底前后开始种花，山丘还在准备",
+            "en": "Planting begins around late May",
+            "ja": "5月末ごろから植え付けが始まる"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "7～9月薰衣草、向日葵、一串红像彩色地毯一样铺满山坡（最佳季节）",
+            "en": "July–September: lavender, sunflowers and salvia spread over the hills like a striped carpet — the best season",
+            "ja": "7〜9月、ラベンダーやヒマワリ、サルビアが丘をじゅうたんのように彩る（ベストシーズン）"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "10月还有晚开的花，之后进入收尾",
+            "en": "Late blooms into October before the season ends",
+            "ja": "10月まで遅咲きの花、その後シーズン終了"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "变成雪上乐园：雪上摩托拉的雪橇、雪地坦克",
+            "en": "Becomes a snow park: snowmobile-towed rafts and snow buggies",
+            "ja": "雪の遊び場に。スノーラフトやバギー"
+          }
+        }
+      ]
     },
     {
       "name": {
@@ -1051,7 +1221,41 @@
         "zh": "在美瑛町。冬天回程末班巴士在点灯前就开走了，建议包车或参加巴士团。天气差时会停止点灯。",
         "en": "In Biei. In winter the last bus back leaves before the lights come on, so hire a taxi or join a tour. Cancelled in bad weather.",
         "ja": "美瑛町。冬は帰りの最終バスが点灯前に出てしまうので、観光タクシーかツアーで。悪天候時は中止。"
-      }
+      },
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "融雪后池水开始变蓝",
+            "en": "Turns blue again after the thaw",
+            "ja": "雪解け後、青さが戻る"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "晴天无风的早上最蓝，倒映着枯树",
+            "en": "Bluest on calm, sunny mornings, reflecting the dead trees",
+            "ja": "晴れて風のない朝がいちばん青く、立ち枯れの木を映す"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "周围红叶配蓝水",
+            "en": "Autumn colour around blue water",
+            "ja": "紅葉と青い水"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "池面结冰积雪，晚上点灯（期间以官网为准）",
+            "en": "Frozen and snow-covered, lit up at night (see official site for dates)",
+            "ja": "凍って雪に覆われ、夜はライトアップ（期間は公式サイトで確認）"
+          }
+        }
+      ]
     }
   ],
   "limitedEvents": [

@@ -1,0 +1,970 @@
+{
+  "id": "drift-ice-okhotsk",
+  "title": {
+    "zh": "鄂霍次克海流冰合集：网走、纹别、知床",
+    "en": "Okhotsk Drift Ice Guide: Abashiri, Monbetsu, Shiretoko",
+    "ja": "オホーツク流氷まとめ：網走・紋別・知床"
+  },
+  "region": {
+    "id": "doto",
+    "name": {
+      "zh": "道东（网走・知床・钏路）",
+      "en": "Eastern Hokkaido (Abashiri, Shiretoko, Kushiro)",
+      "ja": "道東（網走・知床・釧路）"
+    },
+    "order": 7
+  },
+  "seasons": [
+    "winter"
+  ],
+  "summary": {
+    "zh": "每年1月下旬到3月，从遥远的阿穆尔河口漂来的流冰把鄂霍次克海岸变成一片白色冰原。这里是全世界会结冰的海里最靠南的地方。坐破冰船在冰海里破冰前进，穿上防寒服在流冰上漂浮，在罗臼看站在冰上的虎头海雕——按区域整理看流冰的方式、交通和背后的故事。",
+    "en": "From late January to March, ice that drifted all the way from the mouth of the Amur River turns the Okhotsk coast into a white plain — the southernmost frozen sea in the world. Crunch through it on an icebreaker, float among the floes in a drysuit, or watch Steller's sea eagles perched on the ice at Rausu. Ways to see it, how to get there and the stories behind it, by area.",
+    "ja": "1月下旬から3月、アムール川の河口から流れてきた流氷がオホーツク海沿岸を白い氷原に変えます。ここは世界で凍る海の南限。砕氷船で氷を割って進み、ドライスーツで流氷に浮かび、羅臼では氷の上のオオワシを眺める――流氷の楽しみ方・交通・物語をエリア別に。"
+  },
+  "duration": {
+    "zh": "两晚三天起",
+    "en": "2 nights / 3 days or more",
+    "ja": "2泊3日〜"
+  },
+  "emoji": "🧊",
+  "checkedAt": "2026-12-10",
+  "timeline": [
+    {
+      "day": 1,
+      "time": "10:00",
+      "title": {
+        "zh": "飞到女满别机场，坐巴士到网走",
+        "en": "Fly into Memanbetsu, bus to Abashiri",
+        "ja": "女満別空港へ、バスで網走へ"
+      },
+      "note": {
+        "zh": "机场到网走巴士总站约35分钟，¥1,050。",
+        "en": "About 35 min to Abashiri Bus Terminal, ¥1,050.",
+        "ja": "網走バスターミナルまで約35分、1,050円。"
+      }
+    },
+    {
+      "day": 1,
+      "time": "13:00",
+      "title": {
+        "zh": "天都山「鄂霍次克流冰馆」",
+        "en": "Okhotsk Ryu-hyo Museum on Mt. Tento",
+        "ja": "天都山「オホーツク流氷館」"
+      },
+      "note": {
+        "zh": "在零下15℃的房间摸真正的流冰，看「流冰天使」海天使（クリオネ）。顶楼展望台可以眺望鄂霍次克海和知床连山。",
+        "en": "Touch real drift ice in a −15 °C room and see clione, the 'angels of the drift ice'. The rooftop looks out over the Okhotsk Sea and the Shiretoko range.",
+        "ja": "−15℃の部屋で本物の流氷に触れ、「流氷の天使」クリオネに会えます。屋上からはオホーツク海と知床連山。"
+      }
+    },
+    {
+      "day": 1,
+      "time": "16:00",
+      "title": {
+        "zh": "入住网走，晚餐吃海鲜",
+        "en": "Check in at Abashiri, seafood dinner",
+        "ja": "網走泊、夕食は海の幸"
+      }
+    },
+    {
+      "day": 2,
+      "time": "09:30",
+      "title": {
+        "zh": "坐破冰船「极光号」出海",
+        "en": "Icebreaker Aurora cruise",
+        "ja": "砕氷船「おーろら」で出航"
+      },
+      "note": {
+        "zh": "约1小时。流冰是否靠岸每天都不同，看不到流冰时就是普通的海上游览。",
+        "en": "About 1 hour. Whether the ice is in varies day to day — without it, it's an ordinary cruise.",
+        "ja": "約1時間。流氷の状況は日によって違い、流氷がない日は通常の遊覧に。"
+      }
+    },
+    {
+      "day": 2,
+      "time": "11:30",
+      "title": {
+        "zh": "坐「流冰物语号」到知床斜里",
+        "en": "Ryuhyo Monogatari train to Shiretoko-Shari",
+        "ja": "「流氷物語号」で知床斜里へ"
+      },
+      "note": {
+        "zh": "北浜到浜小清水之间会减速，让你从车窗看流冰。只在特定日子运行，全车对号座。",
+        "en": "The train slows between Kitahama and Hama-Koshimizu so you can watch the ice. Runs only on set days; all seats reserved.",
+        "ja": "北浜〜浜小清水間は減速運転で車窓から流氷を。運転日限定、全車指定席。"
+      }
+    },
+    {
+      "day": 2,
+      "time": "14:00",
+      "title": {
+        "zh": "从斜里坐巴士到宇登吕温泉",
+        "en": "Bus from Shari to Utoro Onsen",
+        "ja": "斜里からバスでウトロ温泉へ"
+      }
+    },
+    {
+      "day": 3,
+      "time": "08:30",
+      "title": {
+        "zh": "宇登吕流冰漫步（Drift ice walk）",
+        "en": "Drift ice walk at Utoro",
+        "ja": "ウトロで流氷ウォーク"
+      },
+      "note": {
+        "zh": "穿上全身防寒防水服，在导游带领下走上流冰、在冰缝里漂浮。要预约，流冰没靠岸时可能取消。",
+        "en": "Pull on a full drysuit and, with a guide, walk out on the floes and float between them. Booking required; cancelled if the ice isn't in.",
+        "ja": "ドライスーツを着てガイドと流氷の上を歩き、氷の間にぷかぷか浮かびます。要予約、流氷が来ていないと中止も。"
+      }
+    },
+    {
+      "day": 3,
+      "time": "12:00",
+      "title": {
+        "zh": "坐巴士回女满别机场",
+        "en": "Bus back to Memanbetsu Airport",
+        "ja": "バスで女満別空港へ"
+      },
+      "note": {
+        "zh": "宇登吕到机场约2小时多，冬季班次少，先查好时刻。",
+        "en": "A little over 2 hr from Utoro; few winter buses — check times.",
+        "ja": "ウトロから2時間強。冬は便が少ないので時刻確認を。"
+      }
+    }
+  ],
+  "transportOptions": [
+    {
+      "id": "fly-memanbetsu",
+      "icon": "✈️",
+      "name": {
+        "zh": "飞女满别机场 + 巴士 / 流冰物语号",
+        "en": "Fly to Memanbetsu + bus / Ryuhyo Monogatari train",
+        "ja": "女満別空港へ空路＋バス・流氷物語号"
+      },
+      "summary": {
+        "zh": "时间表用的走法：飞到离网走最近的女满别机场，网走→斜里坐观光列车，斜里→宇登吕坐巴士。",
+        "en": "The schedule's route: fly to Memanbetsu (nearest to Abashiri), take the sightseeing train from Abashiri to Shari, then a bus to Utoro.",
+        "ja": "スケジュールで使うルート。網走に近い女満別空港へ飛び、網走→斜里は観光列車、斜里→ウトロはバス。"
+      },
+      "totalTime": {
+        "zh": "机场→网走约35分钟；网走→宇登吕约2小时",
+        "en": "Airport → Abashiri about 35 min; Abashiri → Utoro about 2 hr",
+        "ja": "空港→網走約35分、網走→ウトロ約2時間"
+      },
+      "totalFare": {
+        "zh": "机场巴士 ¥1,050；流冰物语号 ¥2,040（含指定席）",
+        "en": "Airport bus ¥1,050; Ryuhyo Monogatari ¥2,040 incl. reserved seat",
+        "ja": "空港バス1,050円、流氷物語号2,040円（指定席込み）"
+      },
+      "pros": [
+        {
+          "zh": "省下从札幌过来的5小时车程",
+          "en": "Skips the 5-hour trip from Sapporo",
+          "ja": "札幌からの5時間を短縮"
+        },
+        {
+          "zh": "可以坐会减速看流冰的观光列车",
+          "en": "Ride the train that slows for the ice",
+          "ja": "流氷を眺める減速運転の列車に乗れる"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "流冰物语号只在部分日子运行",
+          "en": "The train runs only on set days",
+          "ja": "流氷物語号は運転日限定"
+        },
+        {
+          "zh": "暴风雪时飞机、巴士可能停运",
+          "en": "Blizzards can ground flights and buses",
+          "ja": "吹雪で欠航・運休も"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "女满别机场",
+            "en": "Memanbetsu Airport",
+            "ja": "女満別空港"
+          },
+          "to": {
+            "zh": "网走巴士总站",
+            "en": "Abashiri Bus Terminal",
+            "ja": "網走バスターミナル"
+          },
+          "mode": {
+            "zh": "机场连络巴士",
+            "en": "Airport bus",
+            "ja": "空港連絡バス"
+          },
+          "duration": {
+            "zh": "约35分钟",
+            "en": "About 35 min",
+            "ja": "約35分"
+          },
+          "fare": {
+            "zh": "¥1,050",
+            "en": "¥1,050",
+            "ja": "1,050円"
+          },
+          "boardingPoint": {
+            "zh": "机场巴士站",
+            "en": "Airport bus stop",
+            "ja": "空港バス乗り場"
+          }
+        },
+        {
+          "from": {
+            "zh": "JR网走站",
+            "en": "JR Abashiri Station",
+            "ja": "JR網走駅"
+          },
+          "to": {
+            "zh": "JR知床斜里站",
+            "en": "JR Shiretoko-Shari Station",
+            "ja": "JR知床斜里駅"
+          },
+          "mode": {
+            "zh": "「流冰物语号」（钏网本线）",
+            "en": "Ryuhyo Monogatari (Senmo Line)",
+            "ja": "流氷物語号（釧網本線）"
+          },
+          "duration": {
+            "zh": "约1小时",
+            "en": "About 1 hr",
+            "ja": "約1時間"
+          },
+          "fare": {
+            "zh": "车票 ¥1,040 + 指定席 ¥1,000",
+            "en": "Fare ¥1,040 + reserved ¥1,000",
+            "ja": "乗車券1,040円＋指定席券1,000円"
+          },
+          "boardingPoint": {
+            "zh": "JR网走站",
+            "en": "JR Abashiri Station",
+            "ja": "JR網走駅"
+          },
+          "note": {
+            "zh": "运行日：2027年1月30日、31日，2月1日～28日，3月6日、7日。",
+            "en": "Runs 30–31 Jan, 1–28 Feb, 6–7 Mar 2027.",
+            "ja": "運転日：2027年1月30・31日、2月1〜28日、3月6・7日。"
+          }
+        },
+        {
+          "from": {
+            "zh": "斜里巴士总站",
+            "en": "Shari Bus Terminal",
+            "ja": "斜里バスターミナル"
+          },
+          "to": {
+            "zh": "宇登吕温泉巴士总站",
+            "en": "Utoro Onsen Bus Terminal",
+            "ja": "ウトロ温泉バスターミナル"
+          },
+          "mode": {
+            "zh": "斜里巴士",
+            "en": "Shari Bus",
+            "ja": "斜里バス"
+          },
+          "duration": {
+            "zh": "约50分钟",
+            "en": "About 50 min",
+            "ja": "約50分"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "boardingPoint": {
+            "zh": "斜里巴士总站（JR知床斜里站旁）",
+            "en": "Shari Bus Terminal (by JR Shiretoko-Shari)",
+            "ja": "斜里バスターミナル（JR知床斜里駅前）"
+          }
+        }
+      ],
+      "usedInTimeline": true
+    },
+    {
+      "id": "jr-okhotsk",
+      "icon": "🚄",
+      "name": {
+        "zh": "从札幌坐JR特急「鄂霍次克」",
+        "en": "JR limited express Okhotsk from Sapporo",
+        "ja": "札幌から特急「オホーツク」"
+      },
+      "summary": {
+        "zh": "不坐飞机的话，札幌到网走有直达特急，一天2班来回。",
+        "en": "Without flying, a direct limited express links Sapporo and Abashiri twice a day each way.",
+        "ja": "飛行機を使わないなら、札幌〜網走の直通特急が1日2往復。"
+      },
+      "totalTime": {
+        "zh": "单程约5小时20分",
+        "en": "About 5 hr 20 min one way",
+        "ja": "片道約5時間20分"
+      },
+      "totalFare": {
+        "zh": "单程 ¥10,870（普通车指定席）",
+        "en": "One way ¥10,870 (reserved seat)",
+        "ja": "片道10,870円（普通車指定席）"
+      },
+      "pros": [
+        {
+          "zh": "一车直达，沿途是雪原风景",
+          "en": "Direct, through snowy countryside",
+          "ja": "乗り換えなしで雪原の車窓"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "时间长，班次少",
+          "en": "Long and infrequent",
+          "ja": "時間が長く本数が少ない"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "JR札幌站",
+            "en": "JR Sapporo Station",
+            "ja": "JR札幌駅"
+          },
+          "to": {
+            "zh": "JR网走站",
+            "en": "JR Abashiri Station",
+            "ja": "JR網走駅"
+          },
+          "mode": {
+            "zh": "特急「鄂霍次克」",
+            "en": "Limited express Okhotsk",
+            "ja": "特急オホーツク"
+          },
+          "duration": {
+            "zh": "约5小时20分",
+            "en": "About 5 hr 20 min",
+            "ja": "約5時間20分"
+          },
+          "fare": {
+            "zh": "¥10,870（2026年4月起的指定席价格）",
+            "en": "¥10,870 (reserved, from April 2026)",
+            "ja": "10,870円（2026年4月現在の指定席）"
+          },
+          "boardingPoint": {
+            "zh": "JR札幌站",
+            "en": "JR Sapporo Station",
+            "ja": "JR札幌駅"
+          }
+        }
+      ]
+    },
+    {
+      "id": "monbetsu",
+      "icon": "🛫",
+      "name": {
+        "zh": "去纹别看卡林可号",
+        "en": "To Monbetsu for the Garinko",
+        "ja": "紋別でガリンコ号へ"
+      },
+      "summary": {
+        "zh": "纹别有自己的机场（鄂霍次克纹别机场），到卡林可号码头开车约10分钟。",
+        "en": "Monbetsu has its own airport (Okhotsk-Monbetsu); the Garinko pier is about 10 min by car.",
+        "ja": "紋別にはオホーツク紋別空港があり、ガリンコ号乗り場まで車で約10分。"
+      },
+      "totalTime": {
+        "zh": "机场→码头约10分钟",
+        "en": "Airport → pier about 10 min",
+        "ja": "空港→乗り場約10分"
+      },
+      "totalFare": {
+        "zh": "以官网为准",
+        "en": "See official site",
+        "ja": "公式サイトで確認"
+      },
+      "pros": [
+        {
+          "zh": "和网走、知床错开，可以多看一种破冰船",
+          "en": "See a different kind of icebreaker",
+          "ja": "網走・知床とは違う砕氷船を体験"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "和网走之间距离较远，最好分开安排",
+          "en": "Far from Abashiri — plan separately",
+          "ja": "網走から距離があるので別日程で"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "鄂霍次克纹别机场",
+            "en": "Okhotsk-Monbetsu Airport",
+            "ja": "オホーツク紋別空港"
+          },
+          "to": {
+            "zh": "卡林可号码头（海洋公园）",
+            "en": "Garinko pier (Kaiyo Koen)",
+            "ja": "ガリンコ号乗り場（海洋公園）"
+          },
+          "mode": {
+            "zh": "出租车",
+            "en": "Taxi",
+            "ja": "タクシー"
+          },
+          "duration": {
+            "zh": "约10分钟",
+            "en": "About 10 min",
+            "ja": "約10分"
+          },
+          "fare": {
+            "zh": "按表计费",
+            "en": "Metered",
+            "ja": "メーター料金"
+          },
+          "boardingPoint": {
+            "zh": "机场出租车乘车处",
+            "en": "Airport taxi rank",
+            "ja": "空港タクシー乗り場"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tour",
+      "icon": "🎫",
+      "name": {
+        "zh": "流冰巴士团",
+        "en": "Drift-ice bus tours",
+        "ja": "流氷バスツアー"
+      },
+      "summary": {
+        "zh": "各大旅行社都有包含破冰船、住宿的流冰团，自己不开车、不想查时刻的话最省事。",
+        "en": "Major agencies sell drift-ice tours with icebreaker and hotels — easiest if you'd rather not drive or plan connections.",
+        "ja": "大手旅行会社に砕氷船と宿泊込みの流氷ツアーあり。運転せず乗り継ぎも考えたくないなら手軽。"
+      },
+      "totalTime": {
+        "zh": "两天一夜～三天两夜",
+        "en": "2–3 days",
+        "ja": "1泊2日〜2泊3日"
+      },
+      "totalFare": {
+        "zh": "以各旅行社为准",
+        "en": "Varies by agency",
+        "ja": "旅行会社による"
+      },
+      "pros": [
+        {
+          "zh": "交通、住宿、船票一次搞定",
+          "en": "Transport, hotel and cruise in one",
+          "ja": "交通・宿・乗船がまとめて手配"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "自由时间少",
+          "en": "Little free time",
+          "ja": "自由時間が少ない"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "札幌 / 机场",
+            "en": "Sapporo / airport",
+            "ja": "札幌・空港"
+          },
+          "to": {
+            "zh": "网走、纹别、知床",
+            "en": "Abashiri, Monbetsu, Shiretoko",
+            "ja": "網走・紋別・知床"
+          },
+          "mode": {
+            "zh": "旅行团巴士",
+            "en": "Tour bus",
+            "ja": "ツアーバス"
+          },
+          "duration": {
+            "zh": "两天～三天",
+            "en": "2–3 days",
+            "ja": "2〜3日"
+          },
+          "fare": {
+            "zh": "以各旅行社为准",
+            "en": "Varies",
+            "ja": "ツアーによる"
+          },
+          "boardingPoint": {
+            "zh": "以预约为准",
+            "en": "As booked",
+            "ja": "予約時の案内"
+          }
+        }
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "area": {
+        "zh": "网走",
+        "en": "Abashiri",
+        "ja": "網走"
+      },
+      "name": {
+        "zh": "网走流冰观光破冰船「极光号（おーろら）」",
+        "en": "Abashiri icebreaker Aurora",
+        "ja": "網走流氷観光砕氷船おーろら"
+      },
+      "openingHours": {
+        "zh": "2027年1月20日～3月14日（预约网站资料）；2月班次参考 9:30、11:00、12:30、14:00、15:30",
+        "en": "20 Jan – 14 Mar 2027 (booking-site dates); February departures e.g. 9:30, 11:00, 12:30, 14:00, 15:30",
+        "ja": "2027年1月20日〜3月14日（予約サイト掲載）。2月の便は9:30・11:00・12:30・14:00・15:30など"
+      },
+      "ticket": {
+        "zh": "成人约 ¥7,000、小学生约 ¥3,330、幼儿免费（预约网站价格，以官网为准）",
+        "en": "Adult about ¥7,000, elementary about ¥3,330, under 6 free (booking-site prices — see official site)",
+        "ja": "大人約7,000円、小学生約3,330円、幼児無料（予約サイト価格、公式サイトで確認）"
+      },
+      "highlights": [
+        {
+          "zh": "约1小时，船身压上流冰、把冰碾碎前进，甲板上能听到冰裂开的声音",
+          "en": "About an hour — the hull rides up onto the ice and crushes it, and you hear it crack from the deck",
+          "ja": "約1時間。船体が流氷に乗り上げて砕きながら進み、甲板で氷の割れる音が聞こえます"
+        },
+        {
+          "zh": "运气好能看到海豹和海雕",
+          "en": "With luck, seals and sea eagles",
+          "ja": "運がよければアザラシやワシも"
+        }
+      ],
+      "note": {
+        "zh": "码头在「道之驿 流冰街道网走」。每班预约少于20人时可能停开。",
+        "en": "Departs from Michi-no-Eki Ryuhyo Kaido Abashiri. A sailing may be cancelled if fewer than 20 people book.",
+        "ja": "乗り場は道の駅 流氷街道網走。予約が20名以下の便は運休することも。"
+      }
+    },
+    {
+      "area": {
+        "zh": "网走",
+        "en": "Abashiri",
+        "ja": "網走"
+      },
+      "name": {
+        "zh": "鄂霍次克流冰馆（天都山）",
+        "en": "Okhotsk Ryu-hyo Museum (Mt. Tento)",
+        "ja": "オホーツク流氷館（天都山）"
+      },
+      "openingHours": {
+        "zh": "冬季（11～4月）9:00～16:30；夏季（5～10月）8:30～18:00；年末年始 10:00～15:00；全年无休",
+        "en": "Winter (Nov–Apr) 9:00–16:30; summer (May–Oct) 8:30–18:00; New Year 10:00–15:00; open daily",
+        "ja": "冬期（11〜4月）9:00〜16:30、夏期（5〜10月）8:30〜18:00、年末年始10:00〜15:00、無休"
+      },
+      "ticket": {
+        "zh": "成人 ¥990、高中生 ¥880、中小学生 ¥770；展望台免费",
+        "en": "Adult ¥990, high school ¥880, elementary/junior high ¥770; observation deck free",
+        "ja": "大人990円、高校生880円、小中学生770円。展望台は無料"
+      },
+      "highlights": [
+        {
+          "zh": "零下15℃的「流冰体感露台」，四周是约100吨真正的流冰，湿毛巾一甩就冻硬",
+          "en": "The −15 °C 'drift ice terrace', surrounded by about 100 tonnes of real ice — swing a wet towel and it freezes stiff",
+          "ja": "−15℃の「流氷体感テラス」は約100トンの本物の流氷に囲まれ、濡れタオルを振ると凍ります"
+        },
+        {
+          "zh": "「流冰天使」海天使（クリオネ）的饲养展示",
+          "en": "Live clione, the 'angels of the drift ice'",
+          "ja": "「流氷の天使」クリオネを飼育展示"
+        },
+        {
+          "zh": "顶楼看鄂霍次克海、知床连山，流冰季能看到白色的海",
+          "en": "Rooftop views of the Okhotsk Sea and Shiretoko range — a white sea in ice season",
+          "ja": "屋上からオホーツク海と知床連山、流氷期は白い海"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "流冰从哪里来？",
+            "en": "Where does the drift ice come from?",
+            "ja": "流氷はどこから来るの？"
+          },
+          "body": {
+            "zh": "流冰诞生在俄罗斯和中国交界的阿穆尔河（黑龙江）河口附近。大量淡水注入让海水盐分变低、容易结冰。12月初在大陆沿岸冻成的冰，被北风和海流推着南下，大约花一个半月才漂到北海道。鄂霍次克海是全世界会结冰的海里最靠南的地方，网走的「流冰初日」平年是1月21日左右，流冰最远覆盖整个鄂霍次克海是在3月中旬，到6月就全部融化。",
+            "en": "Drift ice is born near the mouth of the Amur River on the Russia–China border, where fresh water makes the sea less salty and quick to freeze. Ice formed along the continental coast in early December is pushed south by north winds and currents, taking about a month and a half to reach Hokkaido. The Okhotsk is the southernmost frozen sea in the world; at Abashiri the first ice is usually sighted around 21 January, the ice covers the most sea in mid-March, and it's all gone by June.",
+            "ja": "流氷はロシアと中国の国境を流れるアムール川の河口付近で生まれます。大量の真水で塩分が薄くなった海は凍りやすいのです。12月初めに大陸沿岸で生まれた氷は、北風と海流に押されて約1か月半かけて北海道へ。オホーツク海は世界で凍る海の南限で、網走の流氷初日の平年値は1月21日ごろ。流氷が最も広がるのは3月中旬で、6月にはすべて溶けてしまいます。"
+          }
+        }
+      ]
+    },
+    {
+      "area": {
+        "zh": "纹别",
+        "en": "Monbetsu",
+        "ja": "紋別"
+      },
+      "name": {
+        "zh": "流冰破冰船「卡林可号（ガリンコ号）」",
+        "en": "Garinko icebreaker",
+        "ja": "流氷砕氷船ガリンコ号"
+      },
+      "openingHours": {
+        "zh": "冬季流冰期运行（2027年日期以官网为准）；夏天也有航班",
+        "en": "Runs in drift-ice season (2027 dates on the official site); summer sailings too",
+        "ja": "流氷期に運航（2027年の日程は公式サイトで確認）。夏も運航"
+      },
+      "ticket": {
+        "zh": "以官网为准",
+        "en": "See official site",
+        "ja": "公式サイトで確認"
+      },
+      "highlights": [
+        {
+          "zh": "船头两根巨大的螺旋钻「阿基米德螺旋」，一边转一边把流冰削碎前进",
+          "en": "Two giant Archimedean screws on the bow bore through the ice as they turn",
+          "ja": "船首の2本の巨大なアルキメディアン・スクリューが回転しながら流氷を砕いて進む"
+        },
+        {
+          "zh": "2021年起由新船「卡林可号III IMERU」运行",
+          "en": "The new Garinko III IMERU has sailed since 2021",
+          "ja": "2021年から新造船「ガリンコ号III IMERU」が就航"
+        },
+        {
+          "zh": "2027年2月11日～14日有「纹别流冰节」",
+          "en": "Monbetsu Drift Ice Festival 11–14 Feb 2027",
+          "ja": "もんべつ流氷まつりは2027年2月11〜14日"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "从阿拉斯加油田来的船",
+            "en": "A boat born for Alaskan oilfields",
+            "ja": "アラスカの油田から来た船"
+          },
+          "body": {
+            "zh": "卡林可号的螺旋钻原本是为了阿拉斯加油田开发设计的：在冰上和海上都能走的实验船，用来运送人员和物资。后来纹别市接手，加装座位改造，1987年让初代卡林可号以「世界第一艘流冰破冰观光船」的身份登场。",
+            "en": "The Garinko's screw drive was first designed for Alaskan oil development — an experimental craft that could move on ice and water to carry people and supplies. Monbetsu took it over, fitted seats, and in 1987 the first Garinko debuted as the world's first drift-ice sightseeing icebreaker.",
+            "ja": "ガリンコ号の仕組みは、もともとアラスカ油田開発のため、氷上と海上を移動して人や資材を運ぶ実験船として開発されたもの。紋別市が譲り受けて座席を付けるなど改造し、1987年に世界初の流氷砕氷観光船として初代ガリンコ号がデビューしました。"
+          }
+        }
+      ],
+      "note": {
+        "zh": "码头在纹别「海洋公园」，和鄂霍次克卡林可塔同一区域。",
+        "en": "Departs from Kaiyo Koen in Monbetsu, by the Okhotsk Garinko Tower.",
+        "ja": "乗り場は紋別の海洋公園、オホーツクタワーと同じ敷地。"
+      }
+    },
+    {
+      "area": {
+        "zh": "知床・宇登吕",
+        "en": "Shiretoko / Utoro",
+        "ja": "知床・ウトロ"
+      },
+      "name": {
+        "zh": "知床宇登吕 流冰漫步",
+        "en": "Shiretoko Utoro drift ice walk",
+        "ja": "知床ウトロ 流氷ウォーク"
+      },
+      "openingHours": {
+        "zh": "流冰靠岸期间（约2月～3月），各导游公司日期不同",
+        "en": "While the ice is in (about Feb–Mar); dates vary by operator",
+        "ja": "流氷接岸期（おおむね2〜3月）、催行日は事業者による"
+      },
+      "ticket": {
+        "zh": "以各导游公司为准（一般含防寒服租借、保险、导游费）",
+        "en": "Varies by operator (usually includes drysuit rental, insurance and guide)",
+        "ja": "事業者による（ドライスーツのレンタル・保険・ガイド料込みが一般的）"
+      },
+      "highlights": [
+        {
+          "zh": "穿上全身防水的干式潜水服，走上流冰，掉进冰缝也会浮起来",
+          "en": "Walk out on the floes in a full drysuit — fall into a gap and you just float",
+          "ja": "全身ドライスーツで流氷の上を歩き、氷の隙間に落ちてもぷかぷか浮かぶ"
+        },
+        {
+          "zh": "躺在冰海里看天空，是只有流冰季才有的体验",
+          "en": "Lie back in the icy sea and look up at the sky — only in drift-ice season",
+          "ja": "氷の海に寝転んで空を見上げる、流氷期だけの体験"
+        }
+      ],
+      "note": {
+        "zh": "一定要跟持证导游参加，绝对不要自己走上流冰。",
+        "en": "Always go with a licensed guide — never walk onto the ice on your own.",
+        "ja": "必ずガイド付きで。自分だけで流氷に乗るのは絶対にやめましょう。"
+      }
+    },
+    {
+      "area": {
+        "zh": "知床・罗臼",
+        "en": "Shiretoko / Rausu",
+        "ja": "知床・羅臼"
+      },
+      "name": {
+        "zh": "罗臼 流冰与海雕游船",
+        "en": "Rausu drift ice & sea eagle cruise",
+        "ja": "羅臼 流氷とワシのクルーズ"
+      },
+      "openingHours": {
+        "zh": "约1月下旬～3月中旬",
+        "en": "About late Jan – mid Mar",
+        "ja": "1月下旬〜3月中旬ごろ"
+      },
+      "ticket": {
+        "zh": "以各船公司为准（观光路线约1小时，摄影路线约2小时半）",
+        "en": "Varies by operator (sightseeing about 1 hr, photography about 2.5 hr)",
+        "ja": "運航会社による（観光コース約1時間、撮影コース約2時間30分）"
+      },
+      "highlights": [
+        {
+          "zh": "翅膀张开约2米的虎头海雕（オオワシ）和白尾海雕（オジロワシ）站在流冰上",
+          "en": "Steller's and white-tailed sea eagles, wingspans around 2 m, perched on the ice",
+          "ja": "翼を広げると約2mのオオワシ・オジロワシが流氷の上に"
+        },
+        {
+          "zh": "对岸就是国后岛",
+          "en": "Kunashir Island across the strait",
+          "ja": "対岸には国後島"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "跟着流冰来的海雕",
+            "en": "Eagles that follow the ice",
+            "ja": "流氷とともに来るワシ"
+          },
+          "body": {
+            "zh": "冬天流冰涌进根室海峡时，虎头海雕和白尾海雕也会跟着来。卫星追踪证实虎头海雕是从俄罗斯飞来过冬的。它们在这里吃鲑鱼和流冰带来的鱼，养足体力，春天再回西伯利亚育雏。北海道过冬的虎头海雕约1,500只、白尾海雕约1,000只，两者都是日本的国家天然纪念物。知床能在2005年登录世界自然遗产，这些海雕的越冬地和流冰孕育的生态系统就是重要原因。",
+            "en": "When drift ice pours into the Nemuro Strait each winter, Steller's and white-tailed sea eagles come with it. Satellite tracking shows the Steller's fly in from Russia. They feed on salmon and fish brought by the ice, then return to Siberia in spring to raise chicks. About 1,500 Steller's and 1,000 white-tailed eagles winter in Hokkaido; both are designated Natural Monuments of Japan. These wintering grounds, and the ecosystem the ice sustains, are key reasons Shiretoko became a World Natural Heritage site in 2005.",
+            "ja": "冬に流氷が根室海峡へ押し寄せると、オオワシやオジロワシもついてきます。衛星追跡でオオワシはロシアから渡ってくることがわかっています。ここでサケや流氷が運ぶ魚を食べて栄養を蓄え、春にシベリアへ戻って子育てをするのです。道内の越冬数はオオワシ約1,500羽、オジロワシ約1,000羽と推定され、どちらも国の天然記念物。こうした越冬地や流氷がもたらす生態系は、知床が2005年に世界自然遺産に登録された大きな理由です。"
+          }
+        }
+      ],
+      "note": {
+        "zh": "冬季知床横断道路封闭，从宇登吕去罗臼要绕路，建议分开安排或参加团。",
+        "en": "The Shiretoko Pass road is closed in winter, so Utoro to Rausu is a long detour — plan separately or join a tour.",
+        "ja": "冬は知床横断道路が通行止めで、ウトロから羅臼は大回り。別日程かツアーで。"
+      }
+    }
+  ],
+  "limitedEvents": [
+    {
+      "name": {
+        "zh": "流冰季",
+        "en": "Drift ice season",
+        "ja": "流氷シーズン"
+      },
+      "period": {
+        "zh": "约1月下旬～3月（最佳约2月中旬～3月上旬）",
+        "en": "About late Jan – Mar (best mid-Feb to early Mar)",
+        "ja": "1月下旬〜3月ごろ（見頃は2月中旬〜3月上旬）"
+      },
+      "description": {
+        "zh": "每年流冰到来和离开的时间差很多，靠不靠岸也看风向，出发前看当地的流冰信息。",
+        "en": "Arrival and departure vary a lot year to year, and the wind decides whether it reaches shore — check local ice reports.",
+        "ja": "流氷の到来・離岸は年によって大きく違い、風向きで接岸も変わります。現地の流氷情報を確認。"
+      }
+    },
+    {
+      "name": {
+        "zh": "流冰物语号",
+        "en": "Ryuhyo Monogatari train",
+        "ja": "流氷物語号"
+      },
+      "period": {
+        "zh": "2027年1月30日、31日，2月1日～28日，3月6日、7日",
+        "en": "30–31 Jan, 1–28 Feb, 6–7 Mar 2027",
+        "ja": "2027年1月30・31日、2月1〜28日、3月6・7日"
+      },
+      "description": {
+        "zh": "网走～知床斜里的观光列车，全车对号座。",
+        "en": "Abashiri–Shiretoko-Shari sightseeing train, all seats reserved.",
+        "ja": "網走〜知床斜里の観光列車、全車指定席。"
+      }
+    },
+    {
+      "name": {
+        "zh": "纹别流冰节",
+        "en": "Monbetsu Drift Ice Festival",
+        "ja": "もんべつ流氷まつり"
+      },
+      "period": {
+        "zh": "2027年2月11日～14日",
+        "en": "11–14 Feb 2027",
+        "ja": "2027年2月11日〜14日"
+      },
+      "description": {
+        "zh": "在纹别举办的冬季祭典。",
+        "en": "Winter festival in Monbetsu.",
+        "ja": "紋別の冬のまつり。"
+      }
+    }
+  ],
+  "foodCulture": [
+    {
+      "kind": "culture",
+      "name": {
+        "zh": "流冰下面是丰饶的海",
+        "en": "A rich sea beneath the ice",
+        "ja": "流氷の下は豊かな海"
+      },
+      "description": {
+        "zh": "流冰带来大量浮游生物，春天冰融化后养活了鄂霍次克海的鱼贝类，所以这一带的扇贝、毛蟹、鲑鱼特别有名。",
+        "en": "The ice carries plankton that, when it melts in spring, feeds the Okhotsk's fish and shellfish — which is why scallops, hairy crab and salmon from here are so prized.",
+        "ja": "流氷はプランクトンを運び、春に溶けるとオホーツク海の魚介を育みます。ホタテや毛ガニ、サケが有名なのはそのため。"
+      }
+    },
+    {
+      "kind": "food",
+      "name": {
+        "zh": "鄂霍次克的海鲜",
+        "en": "Okhotsk seafood",
+        "ja": "オホーツクの海の幸"
+      },
+      "description": {
+        "zh": "网走、纹别的扇贝、毛蟹，知床的鲑鱼、鳟鱼。冬天的海鲜丼、火锅最暖身。",
+        "en": "Scallops and hairy crab at Abashiri and Monbetsu, salmon and trout in Shiretoko — seafood bowls and hot pots warm you up in winter.",
+        "ja": "網走・紋別のホタテや毛ガニ、知床のサケ・マス。冬は海鮮丼や鍋で温まって。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "level": "warning",
+      "text": {
+        "zh": "流冰每天都在动，风向一变就可能离岸。安排两三天，看到的机会更大。",
+        "en": "The ice moves daily and can drift off with a change of wind — allow 2–3 days for better odds.",
+        "ja": "流氷は毎日動き、風向きで離岸することも。2〜3日あると見られる確率が上がります。"
+      }
+    },
+    {
+      "level": "warning",
+      "text": {
+        "zh": "海边体感温度可能低于零下20℃，要穿最厚的防寒衣、防滑靴，相机电池多带几颗。",
+        "en": "Wind chill on the coast can drop below −20 °C — wear your warmest gear and non-slip boots, and bring spare camera batteries.",
+        "ja": "海辺の体感温度は−20℃を下回ることも。最大限の防寒と滑りにくい靴、カメラの予備電池を。"
+      }
+    },
+    {
+      "level": "warning",
+      "text": {
+        "zh": "绝对不要自己走上流冰，冰会裂开、漂走，非常危险。",
+        "en": "Never walk onto the ice on your own — it cracks and drifts away.",
+        "ja": "自分だけで流氷に乗らないこと。割れたり流されたりして非常に危険です。"
+      }
+    },
+    {
+      "level": "info",
+      "text": {
+        "zh": "冬季知床横断道路封闭，宇登吕和罗臼之间要绕很远。",
+        "en": "The Shiretoko Pass road is closed in winter; Utoro–Rausu is a long way round.",
+        "ja": "冬は知床横断道路が通行止め。ウトロ〜羅臼は大回りに。"
+      }
+    },
+    {
+      "level": "info",
+      "text": {
+        "zh": "暴风雪会让飞机、列车、巴士停运，回程留点缓冲。",
+        "en": "Blizzards can stop flights, trains and buses — leave slack before your trip home.",
+        "ja": "吹雪で飛行機・列車・バスが止まることも。帰りに余裕を。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "網走流氷観光砕氷船おーろら 乗船チケット（VELTRA）",
+      "url": "https://www.veltra.com/jp/a/163100",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "網走流氷観光砕氷船おーろら（HOKKAIDO LOVE!）",
+      "url": "https://www.visit-hokkaido.jp/event/detail_10045.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "オホーツク流氷館・天都山展望台（HOKKAIDO LOVE!）",
+      "url": "https://www.visit-hokkaido.jp/spot/detail_10137.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "オホーツク流氷館（ぐうたび北海道）",
+      "url": "https://www.gutabi.jp/spot/detail/82",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "流氷砕氷船ガリンコ号（HOKKAIDO LOVE!）",
+      "url": "https://www.visit-hokkaido.jp/spot/detail_10015.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "ガリンコ号（ANA 紋別特集）",
+      "url": "https://www.ana.co.jp/ja/jp/domestic/area/hokkaido/local_tokubetsu-mombetsu/garinko/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "ガリンコ号III IMERU（skyticket）",
+      "url": "https://skyticket.jp/guide/462782/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "北海道流氷ツアー 2027（阪急交通社）",
+      "url": "https://www.hankyu-travel.com/kokunai/ryuhyo/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "北海道流氷ツアー 2027（JTB）",
+      "url": "https://www.jtb.co.jp/season/winter/driftice/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "流氷のしくみ（稚内地方気象台）",
+      "url": "https://www.data.jma.go.jp/wakkanai/kishou/ryuhyou.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "網走で流氷接岸初日（ウェザーニュース）",
+      "url": "https://weathernews.jp/news/202602/020156/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "流氷特集（JR北海道）",
+      "url": "https://www.jrhokkaido.co.jp/travel/ryuhyo/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "特急オホーツクの料金",
+      "url": "https://jr-group.jp/ohotsuku-ryokin/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "女満別空港 交通アクセス（北海道エアポート）",
+      "url": "https://www.hokkaido-airports.com/ja/memanbetsu/access/transportation",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "女満別空港から主要目的地へ（ローチケ）",
+      "url": "https://tour.l-tike.com/contents/media/article20260710.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "知床の冬のアクティビティ（るるぶ&more）",
+      "url": "https://rurubu.jp/andmore/article/20456",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "流氷ウォーク（環境省 国立公園）",
+      "url": "https://www.env.go.jp/nature/nationalparks/try/all/act1113.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "羅臼の流氷とバードウォッチング（旅行読売）",
+      "url": "https://tabi-mag.jp/nemuro-presstour06/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "知床のオオワシ・オジロワシ（環境省資料）",
+      "url": "https://hokkaido.env.go.jp/earth/mat/data/m_2_2_1/m_2_2_1_07.pdf",
+      "checkedAt": "2026-12-10"
+    }
+  ]
+}

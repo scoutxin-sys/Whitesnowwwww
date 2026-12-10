@@ -5,14 +5,28 @@
     "en": "Sapporo City Winter Day: Shrine → Market → TV Tower → Tanukikoji",
     "ja": "冬の札幌まち歩き：神宮→市場→テレビ塔→狸小路"
   },
-  "region": { "id": "sapporo", "name": { "zh": "札幌", "en": "Sapporo", "ja": "札幌" }, "order": 1 },
-  "seasons": ["winter"],
+  "region": {
+    "id": "sapporo",
+    "name": {
+      "zh": "札幌",
+      "en": "Sapporo",
+      "ja": "札幌"
+    },
+    "order": 1
+  },
+  "seasons": [
+    "winter"
+  ],
   "summary": {
     "zh": "从格兰美居酒店出发：上午去雪中的北海道神宫，中午在二条市场吃海鲜丼，傍晚登电视塔看灯海亮起，晚上逛狸小路，再沿大通公园走回酒店。",
     "en": "From the Grand Mercure: a snowy morning at Hokkaido Shrine, seafood bowls at Nijo Market, sunset and illuminations from the TV Tower, an evening on Tanukikoji, then a stroll back along Odori Park.",
     "ja": "グランドメルキュールを起点に、雪の北海道神宮、二条市場の海鮮丼、テレビ塔から見るイルミネーション、夜の狸小路をめぐり、大通公園を歩いてホテルへ。"
   },
-  "duration": { "zh": "一日游", "en": "Day trip", "ja": "日帰り" },
+  "duration": {
+    "zh": "一日游",
+    "en": "Day trip",
+    "ja": "日帰り"
+  },
   "emoji": "⛩️",
   "checkedAt": "2026-12-10",
   "timeline": [
@@ -44,7 +58,11 @@
     },
     {
       "time": "09:30",
-      "title": { "zh": "参拜北海道神宫", "en": "Visit Hokkaido Shrine", "ja": "北海道神宮を参拝" },
+      "title": {
+        "zh": "参拜北海道神宫",
+        "en": "Visit Hokkaido Shrine",
+        "ja": "北海道神宮を参拝"
+      },
       "note": {
         "zh": "冬季（11～2月）7:00～16:00。参拜后可以在境内的六花亭神宫茶屋店歇脚。",
         "en": "Winter hours (Nov–Feb) 7:00–16:00. Afterwards, rest at the Rokkatei Jingu Chaya shop on the grounds.",
@@ -134,65 +152,205 @@
     {
       "id": "subway-day-pass",
       "icon": "🚇",
-      "name": { "zh": "地铁一日券 + 步行", "en": "Subway day pass + walking", "ja": "地下鉄1日乗車券＋徒歩" },
+      "name": {
+        "zh": "地铁一日券 + 步行",
+        "en": "Subway day pass + walking",
+        "ja": "地下鉄1日乗車券＋徒歩"
+      },
       "summary": {
         "zh": "这条路线只坐几段东西线，其余都能走。买张一日券，或用信用卡触碰乘车自动封顶。",
         "en": "This route only needs a few rides on the Tozai Line; the rest is walkable. Get a day pass, or tap a credit card and fares cap automatically.",
         "ja": "このルートで乗るのは東西線の数区間だけ、あとは歩けます。1日乗車券か、クレジットカードのタッチ乗車なら自動で上限運賃に。"
       },
-      "totalTime": { "zh": "坐车合计约20分钟，其余步行", "en": "About 20 min on trains in total; the rest on foot", "ja": "乗車は合計約20分、あとは徒歩" },
+      "totalTime": {
+        "zh": "坐车合计约20分钟，其余步行",
+        "en": "About 20 min on trains in total; the rest on foot",
+        "ja": "乗車は合計約20分、あとは徒歩"
+      },
       "totalFare": {
         "zh": "平日 ¥830 / 周末节假日 ¥520（一日券或刷卡封顶）",
         "en": "¥830 weekdays / ¥520 weekends & holidays (day pass or card cap)",
         "ja": "平日830円／土日祝520円（1日乗車券またはタッチ決済の上限）"
       },
       "pros": [
-        { "zh": "下雪天地铁最准时，站内也暖和", "en": "The subway runs on time in snow, and stations are warm", "ja": "雪の日も地下鉄は時間どおりで、駅の中は暖かい" },
-        { "zh": "东西线一条线就能串起酒店、神宫和市场", "en": "One line — the Tozai — links the hotel, the shrine and the market", "ja": "東西線1本でホテル・神宮・市場がつながる" }
+        {
+          "zh": "下雪天地铁最准时，站内也暖和",
+          "en": "The subway runs on time in snow, and stations are warm",
+          "ja": "雪の日も地下鉄は時間どおりで、駅の中は暖かい"
+        },
+        {
+          "zh": "东西线一条线就能串起酒店、神宫和市场",
+          "en": "One line — the Tozai — links the hotel, the shrine and the market",
+          "ja": "東西線1本でホテル・神宮・市場がつながる"
+        }
       ],
       "cons": [
-        { "zh": "只坐3～4段的话，一日券不一定比单买划算", "en": "With only 3–4 rides, a day pass may not beat single tickets", "ja": "3〜4回の乗車だけなら、1日乗車券が得とは限らない" }
+        {
+          "zh": "只坐3～4段的话，一日券不一定比单买划算",
+          "en": "With only 3–4 rides, a day pass may not beat single tickets",
+          "ja": "3〜4回の乗車だけなら、1日乗車券が得とは限らない"
+        }
       ],
       "legs": [
         {
-          "from": { "zh": "格兰美居札幌大通公园酒店", "en": "Grand Mercure Sapporo Odori Park", "ja": "グランドメルキュール札幌大通公園" },
-          "to": { "zh": "圆山公园站", "en": "Maruyama-Koen Station", "ja": "円山公園駅" },
-          "mode": { "zh": "步行3分钟 + 地铁东西线（2站）", "en": "3 min walk + Tozai Line (2 stops)", "ja": "徒歩3分＋地下鉄東西線（2駅）" },
-          "duration": { "zh": "约10分钟", "en": "About 10 min", "ja": "約10分" },
-          "fare": { "zh": "单买 ¥210起（一日券内）", "en": "From ¥210 single (covered by day pass)", "ja": "210円〜（1日乗車券なら追加なし）" },
-          "boardingPoint": { "zh": "西11丁目站（1号出口步行约3分钟）", "en": "Nishi-Juitchome Station (about 3 min from Exit 1)", "ja": "西11丁目駅（1番出口から徒歩約3分）" }
+          "from": {
+            "zh": "格兰美居札幌大通公园酒店",
+            "en": "Grand Mercure Sapporo Odori Park",
+            "ja": "グランドメルキュール札幌大通公園"
+          },
+          "to": {
+            "zh": "圆山公园站",
+            "en": "Maruyama-Koen Station",
+            "ja": "円山公園駅"
+          },
+          "mode": {
+            "zh": "步行3分钟 + 地铁东西线（2站）",
+            "en": "3 min walk + Tozai Line (2 stops)",
+            "ja": "徒歩3分＋地下鉄東西線（2駅）"
+          },
+          "duration": {
+            "zh": "约10分钟",
+            "en": "About 10 min",
+            "ja": "約10分"
+          },
+          "fare": {
+            "zh": "单买 ¥210起（一日券内）",
+            "en": "From ¥210 single (covered by day pass)",
+            "ja": "210円〜（1日乗車券なら追加なし）"
+          },
+          "boardingPoint": {
+            "zh": "西11丁目站（1号出口步行约3分钟）",
+            "en": "Nishi-Juitchome Station (about 3 min from Exit 1)",
+            "ja": "西11丁目駅（1番出口から徒歩約3分）"
+          }
         },
         {
-          "from": { "zh": "圆山公园站", "en": "Maruyama-Koen Station", "ja": "円山公園駅" },
-          "to": { "zh": "北海道神宫", "en": "Hokkaido Shrine", "ja": "北海道神宮" },
-          "mode": { "zh": "步行", "en": "On foot", "ja": "徒歩" },
-          "duration": { "zh": "约15分钟", "en": "About 15 min", "ja": "約15分" },
-          "fare": { "zh": "免费", "en": "Free", "ja": "無料" },
-          "boardingPoint": { "zh": "穿过圆山公园", "en": "Through Maruyama Park", "ja": "円山公園を抜けて" }
+          "from": {
+            "zh": "圆山公园站",
+            "en": "Maruyama-Koen Station",
+            "ja": "円山公園駅"
+          },
+          "to": {
+            "zh": "北海道神宫",
+            "en": "Hokkaido Shrine",
+            "ja": "北海道神宮"
+          },
+          "mode": {
+            "zh": "步行",
+            "en": "On foot",
+            "ja": "徒歩"
+          },
+          "duration": {
+            "zh": "约15分钟",
+            "en": "About 15 min",
+            "ja": "約15分"
+          },
+          "fare": {
+            "zh": "免费",
+            "en": "Free",
+            "ja": "無料"
+          },
+          "boardingPoint": {
+            "zh": "穿过圆山公园",
+            "en": "Through Maruyama Park",
+            "ja": "円山公園を抜けて"
+          }
         },
         {
-          "from": { "zh": "圆山公园站", "en": "Maruyama-Koen Station", "ja": "円山公園駅" },
-          "to": { "zh": "巴士中心前站 → 二条市场", "en": "Bus Center-mae Station → Nijo Market", "ja": "バスセンター前駅 → 二条市場" },
-          "mode": { "zh": "地铁东西线 + 步行3分钟", "en": "Tozai Line + 3 min walk", "ja": "地下鉄東西線＋徒歩3分" },
-          "duration": { "zh": "约15分钟", "en": "About 15 min", "ja": "約15分" },
-          "fare": { "zh": "单买约 ¥210～250（一日券内）", "en": "About ¥210–250 single (covered by day pass)", "ja": "約210〜250円（1日乗車券なら追加なし）" },
-          "boardingPoint": { "zh": "圆山公园站，往「新札幌」方向", "en": "Maruyama-Koen Station, towards Shin-Sapporo", "ja": "円山公園駅（新さっぽろ方面）" }
+          "from": {
+            "zh": "圆山公园站",
+            "en": "Maruyama-Koen Station",
+            "ja": "円山公園駅"
+          },
+          "to": {
+            "zh": "巴士中心前站 → 二条市场",
+            "en": "Bus Center-mae Station → Nijo Market",
+            "ja": "バスセンター前駅 → 二条市場"
+          },
+          "mode": {
+            "zh": "地铁东西线 + 步行3分钟",
+            "en": "Tozai Line + 3 min walk",
+            "ja": "地下鉄東西線＋徒歩3分"
+          },
+          "duration": {
+            "zh": "约15分钟",
+            "en": "About 15 min",
+            "ja": "約15分"
+          },
+          "fare": {
+            "zh": "单买约 ¥210～250（一日券内）",
+            "en": "About ¥210–250 single (covered by day pass)",
+            "ja": "約210〜250円（1日乗車券なら追加なし）"
+          },
+          "boardingPoint": {
+            "zh": "圆山公园站，往「新札幌」方向",
+            "en": "Maruyama-Koen Station, towards Shin-Sapporo",
+            "ja": "円山公園駅（新さっぽろ方面）"
+          }
         },
         {
-          "from": { "zh": "二条市场", "en": "Nijo Market", "ja": "二条市場" },
-          "to": { "zh": "札幌电视塔 → 狸小路", "en": "Sapporo TV Tower → Tanukikoji", "ja": "さっぽろテレビ塔 → 狸小路" },
-          "mode": { "zh": "步行", "en": "On foot", "ja": "徒歩" },
-          "duration": { "zh": "各约5～10分钟", "en": "About 5–10 min each", "ja": "それぞれ約5〜10分" },
-          "fare": { "zh": "免费", "en": "Free", "ja": "無料" },
-          "boardingPoint": { "zh": "都在大通站周边", "en": "All around Odori Station", "ja": "いずれも大通駅周辺" }
+          "from": {
+            "zh": "二条市场",
+            "en": "Nijo Market",
+            "ja": "二条市場"
+          },
+          "to": {
+            "zh": "札幌电视塔 → 狸小路",
+            "en": "Sapporo TV Tower → Tanukikoji",
+            "ja": "さっぽろテレビ塔 → 狸小路"
+          },
+          "mode": {
+            "zh": "步行",
+            "en": "On foot",
+            "ja": "徒歩"
+          },
+          "duration": {
+            "zh": "各约5～10分钟",
+            "en": "About 5–10 min each",
+            "ja": "それぞれ約5〜10分"
+          },
+          "fare": {
+            "zh": "免费",
+            "en": "Free",
+            "ja": "無料"
+          },
+          "boardingPoint": {
+            "zh": "都在大通站周边",
+            "en": "All around Odori Station",
+            "ja": "いずれも大通駅周辺"
+          }
         },
         {
-          "from": { "zh": "狸小路", "en": "Tanukikoji", "ja": "狸小路" },
-          "to": { "zh": "格兰美居札幌大通公园酒店", "en": "Grand Mercure Sapporo Odori Park", "ja": "グランドメルキュール札幌大通公園" },
-          "mode": { "zh": "步行（或地铁东西线 大通→西11丁目 1站）", "en": "On foot (or Tozai Line Odori → Nishi-11-chome, 1 stop)", "ja": "徒歩（または東西線 大通→西11丁目 1駅）" },
-          "duration": { "zh": "步行约15～20分钟 / 地铁约5分钟", "en": "About 15–20 min walk / about 5 min by subway", "ja": "徒歩約15〜20分／地下鉄約5分" },
-          "fare": { "zh": "步行免费 / 地铁 ¥210（一日券内）", "en": "Free on foot / ¥210 by subway (covered by day pass)", "ja": "徒歩は無料／地下鉄210円（1日乗車券なら追加なし）" },
-          "boardingPoint": { "zh": "大通站", "en": "Odori Station", "ja": "大通駅" }
+          "from": {
+            "zh": "狸小路",
+            "en": "Tanukikoji",
+            "ja": "狸小路"
+          },
+          "to": {
+            "zh": "格兰美居札幌大通公园酒店",
+            "en": "Grand Mercure Sapporo Odori Park",
+            "ja": "グランドメルキュール札幌大通公園"
+          },
+          "mode": {
+            "zh": "步行（或地铁东西线 大通→西11丁目 1站）",
+            "en": "On foot (or Tozai Line Odori → Nishi-11-chome, 1 stop)",
+            "ja": "徒歩（または東西線 大通→西11丁目 1駅）"
+          },
+          "duration": {
+            "zh": "步行约15～20分钟 / 地铁约5分钟",
+            "en": "About 15–20 min walk / about 5 min by subway",
+            "ja": "徒歩約15〜20分／地下鉄約5分"
+          },
+          "fare": {
+            "zh": "步行免费 / 地铁 ¥210（一日券内）",
+            "en": "Free on foot / ¥210 by subway (covered by day pass)",
+            "ja": "徒歩は無料／地下鉄210円（1日乗車券なら追加なし）"
+          },
+          "boardingPoint": {
+            "zh": "大通站",
+            "en": "Odori Station",
+            "ja": "大通駅"
+          }
         }
       ],
       "note": {
@@ -205,83 +363,247 @@
     {
       "id": "pay-as-you-go",
       "icon": "💳",
-      "name": { "zh": "交通IC卡按次付费", "en": "Pay as you go with an IC card", "ja": "交通系ICカードで都度払い" },
+      "name": {
+        "zh": "交通IC卡按次付费",
+        "en": "Pay as you go with an IC card",
+        "ja": "交通系ICカードで都度払い"
+      },
       "summary": {
         "zh": "只坐三四段的话，用 Kitaca、Suica 等IC卡每次刷卡也很方便。",
         "en": "For just three or four rides, tapping an IC card such as Kitaca or Suica each time is simple.",
         "ja": "3〜4回しか乗らないなら、KitacaやSuicaなどのICカードで都度払いも手軽です。"
       },
-      "totalTime": { "zh": "同上", "en": "Same as above", "ja": "同上" },
-      "totalFare": { "zh": "按区间计费，起步 ¥210", "en": "Distance-based, from ¥210", "ja": "区間制、初乗り210円" },
+      "totalTime": {
+        "zh": "同上",
+        "en": "Same as above",
+        "ja": "同上"
+      },
+      "totalFare": {
+        "zh": "按区间计费，起步 ¥210",
+        "en": "Distance-based, from ¥210",
+        "ja": "区間制、初乗り210円"
+      },
       "pros": [
-        { "zh": "不用研究买哪种票", "en": "No need to work out which ticket to buy", "ja": "どの切符を買うか考えなくていい" }
+        {
+          "zh": "不用研究买哪种票",
+          "en": "No need to work out which ticket to buy",
+          "ja": "どの切符を買うか考えなくていい"
+        }
       ],
       "cons": [
-        { "zh": "坐得多了反而比一日券贵", "en": "More rides can cost more than a day pass", "ja": "乗る回数が多いと1日乗車券より高くなる" }
+        {
+          "zh": "坐得多了反而比一日券贵",
+          "en": "More rides can cost more than a day pass",
+          "ja": "乗る回数が多いと1日乗車券より高くなる"
+        }
       ],
       "legs": [
         {
-          "from": { "zh": "任意地铁站", "en": "Any subway station", "ja": "各地下鉄駅" },
-          "to": { "zh": "任意地铁站", "en": "Any subway station", "ja": "各地下鉄駅" },
-          "mode": { "zh": "札幌市营地铁", "en": "Sapporo Municipal Subway", "ja": "札幌市営地下鉄" },
-          "duration": { "zh": "按区间", "en": "Varies", "ja": "区間による" },
-          "fare": { "zh": "1区 ¥210 / 2区 ¥250 / 3区 ¥290 / 4区 ¥330 / 5区 ¥360 / 6区 ¥380", "en": "Zone 1 ¥210 / 2 ¥250 / 3 ¥290 / 4 ¥330 / 5 ¥360 / 6 ¥380", "ja": "1区210円／2区250円／3区290円／4区330円／5区360円／6区380円" },
-          "boardingPoint": { "zh": "检票口刷IC卡", "en": "Tap your IC card at the gate", "ja": "改札でICカードをタッチ" }
+          "from": {
+            "zh": "任意地铁站",
+            "en": "Any subway station",
+            "ja": "各地下鉄駅"
+          },
+          "to": {
+            "zh": "任意地铁站",
+            "en": "Any subway station",
+            "ja": "各地下鉄駅"
+          },
+          "mode": {
+            "zh": "札幌市营地铁",
+            "en": "Sapporo Municipal Subway",
+            "ja": "札幌市営地下鉄"
+          },
+          "duration": {
+            "zh": "按区间",
+            "en": "Varies",
+            "ja": "区間による"
+          },
+          "fare": {
+            "zh": "1区 ¥210 / 2区 ¥250 / 3区 ¥290 / 4区 ¥330 / 5区 ¥360 / 6区 ¥380",
+            "en": "Zone 1 ¥210 / 2 ¥250 / 3 ¥290 / 4 ¥330 / 5 ¥360 / 6 ¥380",
+            "ja": "1区210円／2区250円／3区290円／4区330円／5区360円／6区380円"
+          },
+          "boardingPoint": {
+            "zh": "检票口刷IC卡",
+            "en": "Tap your IC card at the gate",
+            "ja": "改札でICカードをタッチ"
+          }
         }
       ]
     }
   ],
   "spots": [
     {
-      "name": { "zh": "北海道神宫", "en": "Hokkaido Shrine", "ja": "北海道神宮" },
+      "name": {
+        "zh": "北海道神宫",
+        "en": "Hokkaido Shrine",
+        "ja": "北海道神宮"
+      },
       "openingHours": {
         "zh": "冬季（11～2月）7:00～16:00；新年期间时间不同，以官方公告为准",
         "en": "Winter (Nov–Feb) 7:00–16:00; New Year hours differ — check official notices",
         "ja": "冬期（11〜2月）7:00〜16:00。年末年始は時間が異なるため公式の案内をご確認ください"
       },
-      "ticket": { "zh": "免费", "en": "Free", "ja": "無料" },
+      "ticket": {
+        "zh": "免费",
+        "en": "Free",
+        "ja": "無料"
+      },
       "highlights": [
-        { "zh": "被积雪覆盖的鸟居和参道，冬天格外庄严", "en": "Snow-covered torii gates and approach paths — especially solemn in winter", "ja": "雪に覆われた鳥居と参道は冬ならではの荘厳さ" },
-        { "zh": "供奉开拓北海道的「开拓三神」和明治天皇", "en": "Enshrines the three 'pioneer deities' of Hokkaido's settlement and Emperor Meiji", "ja": "北海道開拓の守り神「開拓三神」と明治天皇をお祀り" },
-        { "zh": "境内的六花亭神宫茶屋店，有这里才吃得到的点心", "en": "The Rokkatei Jingu Chaya shop on the grounds sells sweets you can only get here", "ja": "境内の六花亭 神宮茶屋店にはここでしか味わえない銘菓も" }
+        {
+          "zh": "被积雪覆盖的鸟居和参道，冬天格外庄严",
+          "en": "Snow-covered torii gates and approach paths — especially solemn in winter",
+          "ja": "雪に覆われた鳥居と参道は冬ならではの荘厳さ"
+        },
+        {
+          "zh": "供奉开拓北海道的「开拓三神」和明治天皇",
+          "en": "Enshrines the three 'pioneer deities' of Hokkaido's settlement and Emperor Meiji",
+          "ja": "北海道開拓の守り神「開拓三神」と明治天皇をお祀り"
+        },
+        {
+          "zh": "境内的六花亭神宫茶屋店，有这里才吃得到的点心",
+          "en": "The Rokkatei Jingu Chaya shop on the grounds sells sweets you can only get here",
+          "ja": "境内の六花亭 神宮茶屋店にはここでしか味わえない銘菓も"
+        }
       ],
       "stories": [
         {
-          "title": { "zh": "为开拓者建的神社", "en": "A shrine for the pioneers", "ja": "開拓者たちのための神社" },
+          "title": {
+            "zh": "为开拓者建的神社",
+            "en": "A shrine for the pioneers",
+            "ja": "開拓者たちのための神社"
+          },
           "body": {
             "zh": "1869年，明治政府开始大规模开拓北海道。为了给远道而来的开拓民一个心灵寄托，奉明治天皇之意举行了「北海道镇座神祭」，这就是北海道神宫的起源。当时负责规划札幌市街的开拓判官岛义勇，选定了圆山脚下作为神社的位置。供奉的是大国魂神、大那牟遅神、少彦名神这「开拓三神」；1964年又增祀了明治天皇，现在共供奉四位神明。",
             "en": "In 1869 the Meiji government began settling Hokkaido in earnest. To give the newly arrived pioneers somewhere to turn for comfort, a founding ceremony was held at Emperor Meiji's wish — the origin of Hokkaido Shrine. Shima Yoshitake, the official laying out Sapporo's streets, chose the foot of Mount Maruyama as its site. The shrine honours three 'pioneer deities' — Okunitama, Onamuchi and Sukunahikona — and in 1964 Emperor Meiji was added, making four.",
             "ja": "1869年、明治政府による北海道開拓が本格的に始まりました。開拓民の心のよりどころにと、明治天皇の聖旨により「北海道鎮座神祭」が行われたのが北海道神宮の起源です。札幌の市街設計に着手した開拓判官・島義勇が、円山の地に社殿を置くことを決めました。御祭神は大国魂神・大那牟遅神・少彦名神の「開拓三神」。1964年には明治天皇を増祀し、現在は四柱の神をお祀りしています。"
           }
         }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "约1,400棵樱花和梅花，5月初在神宫境内和圆山公园赏花",
+            "en": "Cherry and plum blossom in the shrine grounds and Maruyama Park in early May",
+            "ja": "5月上旬、境内と円山公園で桜と梅"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "6月中旬的「北海道神宫例祭（札幌祭）」，神轿游行穿过市中心",
+            "en": "The Hokkaido Shrine Festival in mid-June, when portable shrines parade through the city",
+            "ja": "6月中旬の北海道神宮例祭（札幌まつり）、神輿が市内を練り歩く"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "参道两旁的树林变色，很安静",
+            "en": "Quiet woods turning colour along the approach",
+            "ja": "参道の森が色づき静か"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "新年参拜人潮，雪中的鸟居和神殿",
+            "en": "New Year pilgrims; torii and halls under snow",
+            "ja": "初詣の人波、雪の鳥居と社殿"
+          }
+        }
       ]
     },
     {
-      "name": { "zh": "札幌二条市场", "en": "Sapporo Nijo Market", "ja": "札幌二条市場" },
+      "name": {
+        "zh": "札幌二条市场",
+        "en": "Sapporo Nijo Market",
+        "ja": "札幌二条市場"
+      },
       "openingHours": {
         "zh": "约7:00～18:00（各店不同，周三休息的店较多）",
         "en": "About 7:00–18:00 (varies by shop; many close Wednesdays)",
         "ja": "7:00ごろ〜18:00ごろ（店舗により異なる、水曜定休の店が多め）"
       },
-      "ticket": { "zh": "免费", "en": "Free", "ja": "無料" },
+      "ticket": {
+        "zh": "免费",
+        "en": "Free",
+        "ja": "無料"
+      },
       "highlights": [
-        { "zh": "被称为「札幌市民的厨房」，螃蟹、海胆、三文鱼子一应俱全", "en": "Known as 'Sapporo's kitchen' — crab, sea urchin, salmon roe and more", "ja": "「札幌市民の台所」。カニ・ウニ・イクラなどがずらり" },
-        { "zh": "早上就开门的海鲜丼店，适合早午餐", "en": "Seafood-bowl restaurants open early — ideal for brunch", "ja": "朝から営業する海鮮丼の店はブランチにも" },
-        { "zh": "有拱廊遮挡，下雪天也好逛", "en": "Covered arcades make it easy to explore even in snow", "ja": "アーケードがあり雪の日も歩きやすい" }
+        {
+          "zh": "被称为「札幌市民的厨房」，螃蟹、海胆、三文鱼子一应俱全",
+          "en": "Known as 'Sapporo's kitchen' — crab, sea urchin, salmon roe and more",
+          "ja": "「札幌市民の台所」。カニ・ウニ・イクラなどがずらり"
+        },
+        {
+          "zh": "早上就开门的海鲜丼店，适合早午餐",
+          "en": "Seafood-bowl restaurants open early — ideal for brunch",
+          "ja": "朝から営業する海鮮丼の店はブランチにも"
+        },
+        {
+          "zh": "有拱廊遮挡，下雪天也好逛",
+          "en": "Covered arcades make it easy to explore even in snow",
+          "ja": "アーケードがあり雪の日も歩きやすい"
+        }
       ],
       "stories": [
         {
-          "title": { "zh": "从河边的鱼摊开始", "en": "It started with fish stalls by the river", "ja": "川辺の魚売りから始まった" },
+          "title": {
+            "zh": "从河边的鱼摊开始",
+            "en": "It started with fish stalls by the river",
+            "ja": "川辺の魚売りから始まった"
+          },
           "body": {
             "zh": "明治初期，石狩海边的渔民把鱼运到这里叫卖，这就是二条市场的起点。当时创成川对岸一带排满了鱼市。后来一场大火把这一带烧毁，鱼市重建后，除了鲜鱼，还出现了卖荞麦面的小摊和居酒屋，慢慢变成今天这个热闹的市场，历史已经超过125年。",
             "en": "In the early Meiji years, fishermen from the Ishikari coast brought their catch here to sell — the beginning of Nijo Market. Fish stalls lined the far bank of the Sosei River. After a great fire destroyed the area, the market was rebuilt, and soba stands and izakaya joined the fishmongers, slowly growing into the bustling market you see today, more than 125 years on.",
             "ja": "明治初期、石狩浜の漁師が魚を運んで売り始めたのが二条市場の始まりです。かつては創成川の対岸に魚の市場がずらりと並んでいました。大火で一帯が焼失した後に魚市場が再建されると、鮮魚だけでなくそば屋や居酒屋も現れ、今のにぎやかな市場へ。その歴史は125年以上に及びます。"
           }
         }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "春天的北海道产芦笋、毛蟹",
+            "en": "Hokkaido asparagus and hairy crab in spring",
+            "ja": "春は北海道産アスパラや毛ガニ"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "夏天的海胆、玉米、哈密瓜",
+            "en": "Sea urchin, sweetcorn and melon in summer",
+            "ja": "夏はウニ、とうもろこし、メロン"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "秋天的鲑鱼、鲑鱼子（筋子）",
+            "en": "Autumn salmon and salmon roe",
+            "ja": "秋は鮭といくら（筋子）"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "冬天的螃蟹、扇贝最肥美",
+            "en": "Crab and scallops at their best in winter",
+            "ja": "冬はカニやホタテが旬"
+          }
+        }
       ]
     },
     {
-      "name": { "zh": "札幌电视塔", "en": "Sapporo TV Tower", "ja": "さっぽろテレビ塔" },
+      "name": {
+        "zh": "札幌电视塔",
+        "en": "Sapporo TV Tower",
+        "ja": "さっぽろテレビ塔"
+      },
       "openingHours": {
         "zh": "9:00～22:00（最后入场21:50）；2027年1月1日休息",
         "en": "9:00–22:00 (last entry 21:50); closed 1 Jan 2027",
@@ -293,13 +615,29 @@
         "ja": "大人（高校生以上）1,200円、小・中学生600円、昼・夜チケット1,700円"
       },
       "highlights": [
-        { "zh": "离地90.38米的展望台，大通公园一直延伸到远处的山", "en": "The observation deck at 90.38 m looks straight down Odori Park to the mountains", "ja": "地上90.38mの展望台から、大通公園の先に山並みまで見渡せる" },
-        { "zh": "傍晚看日落，再看大通公园的灯饰亮起", "en": "Catch the sunset, then watch Odori Park's illuminations switch on", "ja": "夕焼けからイルミネーション点灯まで楽しめる" },
-        { "zh": "生日前后3天凭证件免费登塔", "en": "Free entry within 3 days of your birthday (with ID)", "ja": "誕生日の前後3日間は証明書提示で無料" }
+        {
+          "zh": "离地90.38米的展望台，大通公园一直延伸到远处的山",
+          "en": "The observation deck at 90.38 m looks straight down Odori Park to the mountains",
+          "ja": "地上90.38mの展望台から、大通公園の先に山並みまで見渡せる"
+        },
+        {
+          "zh": "傍晚看日落，再看大通公园的灯饰亮起",
+          "en": "Catch the sunset, then watch Odori Park's illuminations switch on",
+          "ja": "夕焼けからイルミネーション点灯まで楽しめる"
+        },
+        {
+          "zh": "生日前后3天凭证件免费登塔",
+          "en": "Free entry within 3 days of your birthday (with ID)",
+          "ja": "誕生日の前後3日間は証明書提示で無料"
+        }
       ],
       "stories": [
         {
-          "title": { "zh": "看着札幌长大的塔", "en": "The tower that watched Sapporo grow up", "ja": "札幌の成長を見守ってきた塔" },
+          "title": {
+            "zh": "看着札幌长大的塔",
+            "en": "The tower that watched Sapporo grow up",
+            "ja": "札幌の成長を見守ってきた塔"
+          },
           "body": {
             "zh": "电视塔1957年在大通公园东端落成，最初是为了发送电视信号。设计者是被称为「塔博士」的内藤多仲，东京塔也出自他手。塔身上的大电子钟是札幌人看了几十年的风景。2025年3月，电视塔被登录为国家有形文化财。塔里还有个吉祥物「电视爸爸」，在纪念品店能看到。",
             "en": "The TV Tower went up at the east end of Odori Park in 1957 to broadcast television signals. It was designed by Naito Tachu, the 'Doctor of Towers', who also designed Tokyo Tower. Its big digital clock has been part of Sapporo's skyline for decades, and in March 2025 the tower was registered as a national Tangible Cultural Property. Look out for its mascot, 'TV Tou-san' (TV Dad), in the gift shop.",
@@ -311,20 +649,82 @@
         "zh": "札幌市民成人 ¥800。活动期间营业时间可能调整。",
         "en": "Sapporo residents pay ¥800. Hours may change during events.",
         "ja": "札幌市民は大人800円。イベントにより営業時間が変わる場合あり。"
-      }
+      },
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "大通公园的郁金香和丁香（5月下旬丁香节）",
+            "en": "Tulips and lilacs in Odori Park (Lilac Festival late May)",
+            "ja": "大通公園のチューリップとライラック（5月下旬にライラックまつり）"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "大通啤酒花园（7月下旬～8月中旬）从塔上看一整条公园",
+            "en": "Odori Beer Garden (late Jul – mid Aug) seen from the tower",
+            "ja": "大通ビアガーデン（7月下旬〜8月中旬）をタワーから一望"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "9月的「札幌秋季美食节」，公园的银杏树变黄",
+            "en": "Sapporo Autumn Fest in September; ginkgo trees turn gold",
+            "ja": "9月の「さっぽろオータムフェスト」、イチョウが黄葉"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "2月札幌雪祭的大雪雕、11月下旬起白色灯光节",
+            "en": "Snow sculptures of the Snow Festival in February; White Illumination from late November",
+            "ja": "2月のさっぽろ雪まつりの大雪像、11月下旬からホワイトイルミネーション"
+          }
+        }
+      ]
     },
     {
-      "name": { "zh": "札幌狸小路商店街", "en": "Sapporo Tanukikoji Shopping Street", "ja": "札幌狸小路商店街" },
-      "openingHours": { "zh": "各店不同", "en": "Varies by shop", "ja": "店舗により異なる" },
-      "ticket": { "zh": "免费", "en": "Free", "ja": "無料" },
+      "name": {
+        "zh": "札幌狸小路商店街",
+        "en": "Sapporo Tanukikoji Shopping Street",
+        "ja": "札幌狸小路商店街"
+      },
+      "openingHours": {
+        "zh": "各店不同",
+        "en": "Varies by shop",
+        "ja": "店舗により異なる"
+      },
+      "ticket": {
+        "zh": "免费",
+        "en": "Free",
+        "ja": "無料"
+      },
       "highlights": [
-        { "zh": "1～7丁目东西约900米、约200家店，全程有拱廊", "en": "About 900 m from blocks 1 to 7, around 200 shops, all under cover", "ja": "1丁目〜7丁目まで東西約900m、約200店舗、全蓋アーケード" },
-        { "zh": "药妆、伴手礼、居酒屋、汤咖喱都能在这里找到", "en": "Drugstores, souvenirs, izakaya, soup curry — it's all here", "ja": "ドラッグストア、おみやげ、居酒屋、スープカレーまで何でもそろう" },
-        { "zh": "狸神社「本阵狸大明神社」，摸摸狸猫求好运", "en": "The Honjin Tanuki Daimyojin shrine — give the tanuki a pat for luck", "ja": "狸神社「本陣狸大明神社」で狸をなでて運気アップ" }
+        {
+          "zh": "1～7丁目东西约900米、约200家店，全程有拱廊",
+          "en": "About 900 m from blocks 1 to 7, around 200 shops, all under cover",
+          "ja": "1丁目〜7丁目まで東西約900m、約200店舗、全蓋アーケード"
+        },
+        {
+          "zh": "药妆、伴手礼、居酒屋、汤咖喱都能在这里找到",
+          "en": "Drugstores, souvenirs, izakaya, soup curry — it's all here",
+          "ja": "ドラッグストア、おみやげ、居酒屋、スープカレーまで何でもそろう"
+        },
+        {
+          "zh": "狸神社「本阵狸大明神社」，摸摸狸猫求好运",
+          "en": "The Honjin Tanuki Daimyojin shrine — give the tanuki a pat for luck",
+          "ja": "狸神社「本陣狸大明神社」で狸をなでて運気アップ"
+        }
       ],
       "stories": [
         {
-          "title": { "zh": "为什么叫「狸小路」？", "en": "Why 'Raccoon Dog Lane'?", "ja": "なぜ「狸小路」？" },
+          "title": {
+            "zh": "为什么叫「狸小路」？",
+            "en": "Why 'Raccoon Dog Lane'?",
+            "ja": "なぜ「狸小路」？"
+          },
           "body": {
             "zh": "明治6年（1873年）前后，这一带开始出现商铺和饭馆，被人叫作「狸小路」。名字的来历众说纷纭：一说当年这里有些女子很会招揽男客，人们把她们比作会骗人的狸猫；另一说是这里真的有狸猫出没。1891年的《札幌繁昌记》里写着「狸小路乃绰号也」——一个外号，就这么变成了正式名称。",
             "en": "Around 1873 shops and eateries began to spring up here, and people started calling it 'Tanukikoji'. Nobody's quite sure why. One theory says women here were so good at sweet-talking male customers that they were likened to tanuki, Japan's trickster raccoon dogs; another says real tanuki lived nearby. An 1891 guide to Sapporo notes simply that 'Tanukikoji is a nickname' — and the nickname stuck as the official name.",
@@ -332,38 +732,134 @@
           }
         },
         {
-          "title": { "zh": "从四国请来的狸猫神", "en": "A tanuki god from Shikoku", "ja": "四国から迎えた狸の神様" },
+          "title": {
+            "zh": "从四国请来的狸猫神",
+            "en": "A tanuki god from Shikoku",
+            "ja": "四国から迎えた狸の神様"
+          },
           "body": {
             "zh": "1973年狸小路迎来百年纪念，商店街从爱媛县松山市的山口灵神分灵了「本阵狸」，建了这座狸神社，保佑生意兴隆。狸地藏据说有「八德」，从生意兴隆到平安生产都管。神社几经搬迁，参拜前可以先在商店街官网查一下现在的位置。",
             "en": "For Tanukikoji's centenary in 1973, the street invited a 'Honjin Tanuki' spirit from Yamaguchi Reijin shrine in Matsuyama, Ehime, and built this shrine to bring good business. The tanuki statue is said to bestow eight virtues, from prosperity to safe childbirth. The shrine has moved more than once, so check the shopping street's website for its current spot.",
             "ja": "1973年の狸小路百年記念を機に、愛媛県松山市の山口霊神から「本陣狸」を分神して創建されたのが狸神社。商売繁盛をはじめ、安産など「八徳」のご利益があるといわれます。何度か移設されているので、参拝前に商店街の公式サイトで現在の場所を確認しましょう。"
           }
         }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "有拱顶，四季都能逛",
+            "en": "Covered arcade — fine in any season",
+            "ja": "アーケードなので季節を問わず"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "7月下旬的狸祭（狸まつり）",
+            "en": "Tanuki Festival in late July",
+            "ja": "7月下旬の狸まつり"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "逛累了吃一碗汤咖喱",
+            "en": "Warm up with soup curry",
+            "ja": "歩き疲れたらスープカレー"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "下雪天不用撑伞的商店街",
+            "en": "Shop without an umbrella when it snows",
+            "ja": "雪の日も傘いらず"
+          }
+        }
       ]
     },
     {
-      "name": { "zh": "格兰美居札幌大通公园酒店", "en": "Grand Mercure Sapporo Odori Park", "ja": "グランドメルキュール札幌大通公園" },
+      "name": {
+        "zh": "格兰美居札幌大通公园酒店",
+        "en": "Grand Mercure Sapporo Odori Park",
+        "ja": "グランドメルキュール札幌大通公園"
+      },
       "openingHours": {
         "zh": "入住 15:00，退房 11:00",
         "en": "Check-in 15:00, check-out 11:00",
         "ja": "チェックイン15:00・チェックアウト11:00"
       },
-      "ticket": { "zh": "住宿费以预订为准", "en": "Room rates as booked", "ja": "宿泊料金は予約時にご確認ください" },
+      "ticket": {
+        "zh": "住宿费以预订为准",
+        "en": "Room rates as booked",
+        "ja": "宿泊料金は予約時にご確認ください"
+      },
       "highlights": [
-        { "zh": "地址：札幌市中央区北1条西11丁目1-1", "en": "Address: 1-1 Kita 1-jo Nishi 11-chome, Chuo-ku, Sapporo", "ja": "住所：札幌市中央区北1条西11丁目1番地1" },
-        { "zh": "地铁东西线「西11丁目」站1号出口步行约3分钟", "en": "About 3 min from Exit 1 of Nishi-Juitchome Station (Tozai Line)", "ja": "地下鉄東西線「西11丁目」駅1番出口から徒歩約3分" },
-        { "zh": "就在大通公园西侧，晚上散步回来一路都是灯饰", "en": "Right by the west end of Odori Park — the walk back at night is lined with lights", "ja": "大通公園の西側。夜はイルミネーションを眺めながら帰れる" }
+        {
+          "zh": "地址：札幌市中央区北1条西11丁目1-1",
+          "en": "Address: 1-1 Kita 1-jo Nishi 11-chome, Chuo-ku, Sapporo",
+          "ja": "住所：札幌市中央区北1条西11丁目1番地1"
+        },
+        {
+          "zh": "地铁东西线「西11丁目」站1号出口步行约3分钟",
+          "en": "About 3 min from Exit 1 of Nishi-Juitchome Station (Tozai Line)",
+          "ja": "地下鉄東西線「西11丁目」駅1番出口から徒歩約3分"
+        },
+        {
+          "zh": "就在大通公园西侧，晚上散步回来一路都是灯饰",
+          "en": "Right by the west end of Odori Park — the walk back at night is lined with lights",
+          "ja": "大通公園の西側。夜はイルミネーションを眺めながら帰れる"
+        }
       ],
       "note": {
         "zh": "2024年4月起以现在的名字营业。有没有大浴场各网站说法不一，入住前以官网为准。电话 011-271-2711。",
         "en": "Operating under its current name since April 2024. Sites disagree on whether there's a large public bath — check the official site. Tel. 011-271-2711.",
         "ja": "2024年4月から現在の名称で営業。大浴場の有無は情報が分かれているため公式サイトでご確認ください。電話011-271-2711。"
-      }
+      },
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "出门就是大通公园的花坛",
+            "en": "Step out to Odori Park's flower beds",
+            "ja": "目の前は大通公園の花壇"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "走到啤酒花园只要几分钟",
+            "en": "Minutes from the beer garden",
+            "ja": "ビアガーデンまで数分"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "秋季美食节就在门口",
+            "en": "Autumn Fest on the doorstep",
+            "ja": "オータムフェストがすぐそこ"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "雪祭会场就在旁边，回酒店取暖很方便",
+            "en": "Next to the Snow Festival site — easy to pop back and warm up",
+            "ja": "雪まつり会場のすぐそば、ホテルで暖まれる"
+          }
+        }
+      ]
     }
   ],
   "limitedEvents": [
     {
-      "name": { "zh": "札幌白色灯树节（第46届）", "en": "46th Sapporo White Illumination", "ja": "2026さっぽろホワイトイルミネーション（第46回）" },
+      "name": {
+        "zh": "札幌白色灯树节（第46届）",
+        "en": "46th Sapporo White Illumination",
+        "ja": "2026さっぽろホワイトイルミネーション（第46回）"
+      },
       "period": {
         "zh": "大通会场 2026年11月20日～12月25日 16:30～22:00（12月23～25日到24:00）；站前通会场到2027年2月11日，南一条通等到3月14日",
         "en": "Odori venue 20 Nov – 25 Dec 2026, 16:30–22:00 (until midnight 23–25 Dec); Ekimae-dori until 11 Feb 2027, Minami 1-jo-dori and others until 14 Mar",
@@ -376,7 +872,11 @@
       }
     },
     {
-      "name": { "zh": "慕尼黑圣诞市集 in 札幌（第25届）", "en": "25th Munich Christmas Market in Sapporo", "ja": "第25回 ミュンヘン・クリスマス市 in Sapporo" },
+      "name": {
+        "zh": "慕尼黑圣诞市集 in 札幌（第25届）",
+        "en": "25th Munich Christmas Market in Sapporo",
+        "ja": "第25回 ミュンヘン・クリスマス市 in Sapporo"
+      },
       "period": {
         "zh": "2026年11月20日～12月25日 11:00～21:00（最后点餐20:45）",
         "en": "20 Nov – 25 Dec 2026, 11:00–21:00 (last orders 20:45)",
@@ -389,7 +889,11 @@
       }
     },
     {
-      "name": { "zh": "札幌雪祭", "en": "Sapporo Snow Festival", "ja": "さっぽろ雪まつり" },
+      "name": {
+        "zh": "札幌雪祭",
+        "en": "Sapporo Snow Festival",
+        "ja": "さっぽろ雪まつり"
+      },
       "period": {
         "zh": "2027年2月4日～11日（据活动日历网站，以官方公布为准）",
         "en": "4–11 Feb 2027 (per event calendars — confirm with the official site)",
@@ -410,37 +914,65 @@
   "foodCulture": [
     {
       "kind": "food",
-      "name": { "zh": "二条市场海鲜丼", "en": "Nijo Market seafood bowls", "ja": "二条市場の海鮮丼" },
+      "name": {
+        "zh": "二条市场海鲜丼",
+        "en": "Nijo Market seafood bowls",
+        "ja": "二条市場の海鮮丼"
+      },
       "description": {
         "zh": "满满铺着海胆、三文鱼子、螃蟹的海鲜丼是二条市场的招牌。很多店8点前就开门。",
         "en": "Bowls piled with sea urchin, salmon roe and crab are Nijo Market's signature. Many places open before 8 a.m.",
         "ja": "ウニ・イクラ・カニがたっぷりの海鮮丼は二条市場の名物。8時前から開く店も多くあります。"
       },
-      "where": { "zh": "例：「大磯」7:30～15:30、17:00～22:00（周日节假日到16:00，周三休）", "en": "e.g. Oiso: 7:30–15:30, 17:00–22:00 (Sun & holidays until 16:00; closed Wed)", "ja": "例：「大磯」7:30〜15:30・17:00〜22:00（日祝は〜16:00、水曜定休）" }
+      "where": {
+        "zh": "例：「大磯」7:30～15:30、17:00～22:00（周日节假日到16:00，周三休）",
+        "en": "e.g. Oiso: 7:30–15:30, 17:00–22:00 (Sun & holidays until 16:00; closed Wed)",
+        "ja": "例：「大磯」7:30〜15:30・17:00〜22:00（日祝は〜16:00、水曜定休）"
+      }
     },
     {
       "kind": "food",
-      "name": { "zh": "六花亭 神宫茶屋店", "en": "Rokkatei Jingu Chaya", "ja": "六花亭 神宮茶屋店" },
+      "name": {
+        "zh": "六花亭 神宫茶屋店",
+        "en": "Rokkatei Jingu Chaya",
+        "ja": "六花亭 神宮茶屋店"
+      },
       "description": {
         "zh": "北海道代表性的点心老铺六花亭在神宫境内的小店，有些点心只有这里才吃得到。坐在店前还能远眺鸟居。",
         "en": "A small outpost of Hokkaido confectioner Rokkatei inside the shrine grounds, with some sweets sold only here. Sit out front for a view of the torii.",
         "ja": "北海道を代表する菓子店・六花亭の境内店。ここでしか味わえない銘菓もあり、店先では鳥居を眺めながらひと休みできます。"
       },
-      "where": { "zh": "北海道神宫境内", "en": "Hokkaido Shrine grounds", "ja": "北海道神宮境内" }
+      "where": {
+        "zh": "北海道神宫境内",
+        "en": "Hokkaido Shrine grounds",
+        "ja": "北海道神宮境内"
+      }
     },
     {
       "kind": "food",
-      "name": { "zh": "札幌晚餐三选一：汤咖喱、成吉思汗烤羊肉、味噌拉面", "en": "Sapporo dinner trio: soup curry, Genghis Khan lamb, miso ramen", "ja": "札幌の夜ごはん：スープカレー・ジンギスカン・味噌ラーメン" },
+      "name": {
+        "zh": "札幌晚餐三选一：汤咖喱、成吉思汗烤羊肉、味噌拉面",
+        "en": "Sapporo dinner trio: soup curry, Genghis Khan lamb, miso ramen",
+        "ja": "札幌の夜ごはん：スープカレー・ジンギスカン・味噌ラーメン"
+      },
       "description": {
         "zh": "这三样都是札幌的代表味道，狸小路和周边都能找到。冷天来一碗热汤咖喱或味噌拉面最舒服。",
         "en": "All three are classic Sapporo flavours, easy to find on and around Tanukikoji. On a cold night, a hot soup curry or miso ramen hits the spot.",
         "ja": "どれも札幌を代表する味で、狸小路周辺で見つかります。寒い夜には熱々のスープカレーや味噌ラーメンを。"
       },
-      "where": { "zh": "狸小路及周边", "en": "Tanukikoji and around", "ja": "狸小路周辺" }
+      "where": {
+        "zh": "狸小路及周边",
+        "en": "Tanukikoji and around",
+        "ja": "狸小路周辺"
+      }
     },
     {
       "kind": "culture",
-      "name": { "zh": "大通公园", "en": "Odori Park", "ja": "大通公園" },
+      "name": {
+        "zh": "大通公园",
+        "en": "Odori Park",
+        "ja": "大通公園"
+      },
       "description": {
         "zh": "横贯札幌市中心的带状公园，东端是电视塔，西端靠近这次住的酒店。冬天有灯饰、圣诞市集和雪祭，是札幌一年四季的舞台。",
         "en": "A long strip of park running through central Sapporo, with the TV Tower at its east end and your hotel near its west end. In winter it hosts the illuminations, Christmas market and Snow Festival — Sapporo's year-round stage.",
@@ -449,7 +981,11 @@
     },
     {
       "kind": "culture",
-      "name": { "zh": "札幌的地下街", "en": "Sapporo's underground walkways", "ja": "札幌の地下街" },
+      "name": {
+        "zh": "札幌的地下街",
+        "en": "Sapporo's underground walkways",
+        "ja": "札幌の地下街"
+      },
       "description": {
         "zh": "札幌站到大通、薄野之间有地下步行空间和地下街相连，暴风雪天可以完全不出地面。",
         "en": "Underground walkways and malls link Sapporo Station, Odori and Susukino, so on a blizzard day you can stay below ground.",
@@ -508,25 +1044,105 @@
     }
   ],
   "sources": [
-    { "title": "北海道神宮（ようこそさっぽろ）", "url": "https://www.sapporo.travel/spot/facility/hokkaido_shrine/", "checkedAt": "2026-12-10" },
-    { "title": "北海道神宮の楽しみ方完全ガイド（LIVE JAPAN）", "url": "https://livejapan.com/ja/in-hokkaido/in-pref-hokkaido/in-sapporo_chitose/article-a1000375/", "checkedAt": "2026-12-10" },
-    { "title": "北海道神宮の営業時間はいつ？季節で変わる開門・閉門時間", "url": "https://reatta.jp/82/", "checkedAt": "2026-12-10" },
-    { "title": "北海道神宮 参拝ガイド（feelgoodgood）", "url": "https://feelgoodgood.com/hokkaido-jingu/", "checkedAt": "2026-12-10" },
-    { "title": "二条市場（HOKKAIDO LOVE!）", "url": "https://www.visit-hokkaido.jp/spot/detail_10002.html", "checkedAt": "2026-12-10" },
-    { "title": "二条市場（札幌）完全ガイド（さつろぐ）", "url": "https://johnny88.jp/sapporo-2jyou-market/", "checkedAt": "2026-12-10" },
-    { "title": "札幌で早朝から新鮮グルメ！二条市場（楽天トラベル）", "url": "https://travel.rakuten.co.jp/mytrip/howto/nijoichiba-guide", "checkedAt": "2026-12-10" },
-    { "title": "さっぽろテレビ塔 展望台入場料金・営業時間", "url": "https://www.tv-tower.co.jp/pricetime.html", "checkedAt": "2026-12-10" },
-    { "title": "さっぽろテレビ塔完全ガイド（さつろぐ）", "url": "https://johnny88.jp/sapporo-tv-tower/", "checkedAt": "2026-12-10" },
-    { "title": "狸小路商店街（Wikipedia）", "url": "https://ja.wikipedia.org/wiki/%E7%8B%B8%E5%B0%8F%E8%B7%AF%E5%95%86%E5%BA%97%E8%A1%97", "checkedAt": "2026-12-10" },
-    { "title": "「本陣狸大明神社」移設のお知らせ（札幌狸小路商店街）", "url": "https://tanukikoji.or.jp/news-event/202109221082/", "checkedAt": "2026-12-10" },
-    { "title": "狸小路商店街（HOKKAIDO LOVE!）", "url": "https://www.visit-hokkaido.jp/spot/detail_10003.html", "checkedAt": "2026-12-10" },
-    { "title": "グランドメルキュール札幌大通公園（近畿日本ツーリスト）", "url": "https://yado.knt.co.jp/map/S010155/", "checkedAt": "2026-12-10" },
-    { "title": "グランドメルキュール札幌大通公園（阪急交通社）", "url": "https://www.hankyu-travel.com/kokunai/facility/detail/htl106.php", "checkedAt": "2026-12-10" },
-    { "title": "さっぽろホワイトイルミネーション 大通会場", "url": "https://www.sapporo.travel/white-illumination/event/illumination/odori/", "checkedAt": "2026-12-10" },
-    { "title": "さっぽろホワイトイルミネーション＆クリスマス市 徹底ガイド2026-27（鉄道チャンネル）", "url": "https://tetsudo-ch.com/13041314.html", "checkedAt": "2026-12-10" },
-    { "title": "北海道の冬イベント2026-27カレンダー", "url": "https://tripguidespot.com/hokkaido-winter-events-calendar/", "checkedAt": "2026-12-10" },
-    { "title": "乗車料金（札幌市交通局）", "url": "https://www.city.sapporo.jp/st/josyaken/ryokin/ryoukin.html", "checkedAt": "2026-12-10" },
-    { "title": "札幌市営地下鉄 クレカ乗車の上限運賃サービス（AMP）", "url": "https://ampmedia.jp/2026/03/18/sapporo-st-260318/", "checkedAt": "2026-12-10" },
-    { "title": "ドニチカキップ2026", "url": "https://monomoney-living.com/sapporo-donichika-2026/", "checkedAt": "2026-12-10" }
+    {
+      "title": "北海道神宮（ようこそさっぽろ）",
+      "url": "https://www.sapporo.travel/spot/facility/hokkaido_shrine/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "北海道神宮の楽しみ方完全ガイド（LIVE JAPAN）",
+      "url": "https://livejapan.com/ja/in-hokkaido/in-pref-hokkaido/in-sapporo_chitose/article-a1000375/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "北海道神宮の営業時間はいつ？季節で変わる開門・閉門時間",
+      "url": "https://reatta.jp/82/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "北海道神宮 参拝ガイド（feelgoodgood）",
+      "url": "https://feelgoodgood.com/hokkaido-jingu/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "二条市場（HOKKAIDO LOVE!）",
+      "url": "https://www.visit-hokkaido.jp/spot/detail_10002.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "二条市場（札幌）完全ガイド（さつろぐ）",
+      "url": "https://johnny88.jp/sapporo-2jyou-market/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "札幌で早朝から新鮮グルメ！二条市場（楽天トラベル）",
+      "url": "https://travel.rakuten.co.jp/mytrip/howto/nijoichiba-guide",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "さっぽろテレビ塔 展望台入場料金・営業時間",
+      "url": "https://www.tv-tower.co.jp/pricetime.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "さっぽろテレビ塔完全ガイド（さつろぐ）",
+      "url": "https://johnny88.jp/sapporo-tv-tower/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "狸小路商店街（Wikipedia）",
+      "url": "https://ja.wikipedia.org/wiki/%E7%8B%B8%E5%B0%8F%E8%B7%AF%E5%95%86%E5%BA%97%E8%A1%97",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "「本陣狸大明神社」移設のお知らせ（札幌狸小路商店街）",
+      "url": "https://tanukikoji.or.jp/news-event/202109221082/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "狸小路商店街（HOKKAIDO LOVE!）",
+      "url": "https://www.visit-hokkaido.jp/spot/detail_10003.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "グランドメルキュール札幌大通公園（近畿日本ツーリスト）",
+      "url": "https://yado.knt.co.jp/map/S010155/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "グランドメルキュール札幌大通公園（阪急交通社）",
+      "url": "https://www.hankyu-travel.com/kokunai/facility/detail/htl106.php",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "さっぽろホワイトイルミネーション 大通会場",
+      "url": "https://www.sapporo.travel/white-illumination/event/illumination/odori/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "さっぽろホワイトイルミネーション＆クリスマス市 徹底ガイド2026-27（鉄道チャンネル）",
+      "url": "https://tetsudo-ch.com/13041314.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "北海道の冬イベント2026-27カレンダー",
+      "url": "https://tripguidespot.com/hokkaido-winter-events-calendar/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "乗車料金（札幌市交通局）",
+      "url": "https://www.city.sapporo.jp/st/josyaken/ryokin/ryoukin.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "札幌市営地下鉄 クレカ乗車の上限運賃サービス（AMP）",
+      "url": "https://ampmedia.jp/2026/03/18/sapporo-st-260318/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "ドニチカキップ2026",
+      "url": "https://monomoney-living.com/sapporo-donichika-2026/",
+      "checkedAt": "2026-12-10"
+    }
   ]
 }
