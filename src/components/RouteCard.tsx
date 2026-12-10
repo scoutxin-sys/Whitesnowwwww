@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { useLang } from '../i18n/LangContext';
 import { seasonLabel } from '../i18n/ui';
 import type { Route } from '../types/route';
+import { isStale } from '../utils/freshness';
 
 export default function RouteCard({ route }: { route: Route }) {
   const { lang, l, t } = useLang();
@@ -23,6 +24,7 @@ export default function RouteCard({ route }: { route: Route }) {
         <p>{l(route.summary)}</p>
         <small className="muted">
           {t('checkedAt')}: {route.checkedAt}
+          {isStale(route.checkedAt) && <span className="stale-badge">⚠️ {t('staleBadge')}</span>}
         </small>
       </div>
     </Link>
