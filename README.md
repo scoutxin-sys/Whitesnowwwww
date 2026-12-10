@@ -1,4 +1,4 @@
-# Hokkaido_trip · 北海道行程手册
+# whitesnowww · 
 
 手机优先的北海道旅行行程 PWA（Vite + React + TypeScript），支持中文 / English / 日本語，可离线查看、可添加到主屏幕。
 
