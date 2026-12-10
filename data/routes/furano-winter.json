@@ -1,0 +1,526 @@
+{
+  "id": "furano-winter",
+  "title": {
+    "zh": "札幌→富良野 冬季两日游：森林小屋、奶酪工坊、雪场与青池点灯",
+    "en": "Sapporo → Furano Winter Overnight: Forest Cabins, Cheese Factory, Slopes & the Lit-up Blue Pond",
+    "ja": "札幌発 冬の富良野1泊2日：ニングルテラス・チーズ工房・スキー場・青い池ライトアップ"
+  },
+  "region": { "id": "furano", "name": { "zh": "富良野・美瑛", "en": "Furano / Biei", "ja": "富良野・美瑛" }, "order": 4 },
+  "seasons": ["winter"],
+  "summary": {
+    "zh": "坐高速巴士到富良野，中午吃当地的「富良野蛋包咖喱饭」，逛免费参观的奶酪工坊，傍晚走进雪林里亮着灯的小木屋商店街「宁格尔小屋」，在日剧里的咖啡馆自己磨豆。第二天滑雪或坐缆车，想看雪夜里的蓝色光影可以加美瑛「青池」点灯。",
+    "en": "Ride the highway bus to Furano, lunch on the local 'Furano omu-curry', visit the free cheese factory, then stroll the lantern-lit log cabins of Ningle Terrace in the snowy woods and grind your own beans at the café from a TV drama. Ski or ride the ropeway the next day — and add the illuminated Blue Pond in Biei if you can.",
+    "ja": "高速バスで富良野へ。お昼は名物「富良野オムカレー」、見学無料のチーズ工房を回り、夕方は雪の森に明かりがともるニングルテラスへ。ドラマに登場した喫茶店では自分で豆を挽けます。翌日はスキーやロープウェー、余裕があれば美瑛「青い池」のライトアップも。"
+  },
+  "duration": { "zh": "两天一夜", "en": "1 night, 2 days", "ja": "1泊2日" },
+  "emoji": "🧀",
+  "checkedAt": "2026-12-10",
+  "timeline": [
+    {
+      "day": 1,
+      "time": "09:00",
+      "title": {
+        "zh": "札幌站前坐「高速富良野号」巴士",
+        "en": "Highway bus 'Furano-go' from Sapporo Station",
+        "ja": "札幌駅前から高速ふらの号に乗車"
+      },
+      "note": {
+        "zh": "约2小时40分，直达不用换车。班次时间请在北海道中央巴士官网查当天时刻。",
+        "en": "About 2 hr 40 min, direct. Check the day's timetable on the Hokkaido Chuo Bus site.",
+        "ja": "約2時間40分、乗り換えなし。当日の時刻は北海道中央バスの公式サイトで確認を。"
+      }
+    },
+    {
+      "day": 1,
+      "time": "11:45",
+      "title": {
+        "zh": "到富良野站，午饭吃「富良野蛋包咖喱饭」",
+        "en": "Arrive at Furano Station — lunch on Furano omu-curry",
+        "ja": "富良野駅に到着、お昼は富良野オムカレー"
+      },
+      "note": {
+        "zh": "站前和市中心有好几家参加的店，盘子中间插着小旗子的就是。吃完可以顺路逛「Furano Marché」买伴手礼。",
+        "en": "Several participating restaurants near the station and in town — look for the little flag in the middle of the plate. Browse Furano Marché for souvenirs after.",
+        "ja": "駅前や市街地に提供店がいくつも。お皿の真ん中に旗が立っているのが目印。食後はフラノマルシェでおみやげ探しも。"
+      }
+    },
+    {
+      "day": 1,
+      "time": "13:30",
+      "title": {
+        "zh": "富良野奶酪工坊（免费参观）",
+        "en": "Furano Cheese Factory (free)",
+        "ja": "富良野チーズ工房（見学無料）"
+      },
+      "note": {
+        "zh": "从富良野站坐出租车过去比较方便。冬季（11～3月）只开到16:00，做黄油、冰淇淋的体验要预约。",
+        "en": "Easiest by taxi from Furano Station. Winter hours (Nov–Mar) end at 16:00; butter and ice-cream workshops need booking.",
+        "ja": "富良野駅からタクシーが便利。冬期（11〜3月）は16:00まで。バター・アイスクリーム作り体験は要予約。"
+      }
+    },
+    {
+      "day": 1,
+      "time": "15:30",
+      "title": {
+        "zh": "入住新富良野王子大饭店",
+        "en": "Check in at the New Furano Prince Hotel",
+        "ja": "新富良野プリンスホテルにチェックイン"
+      },
+      "note": {
+        "zh": "宁格尔小屋和森之时计都在这家饭店的林子里，住这里晚上走过去最方便。也可以选富良野站附近的酒店，再坐出租车过去。",
+        "en": "Ningle Terrace and Mori no Tokei are in this hotel's woods, so staying here makes the evening easy. Hotels near Furano Station work too — take a taxi over.",
+        "ja": "ニングルテラスも森の時計もこのホテルの林の中なので、泊まれば夜も歩いてすぐ。富良野駅周辺に泊まってタクシーで行くのも可。"
+      }
+    },
+    {
+      "day": 1,
+      "time": "17:00",
+      "title": {
+        "zh": "宁格尔小屋（Ningle Terrace）看雪中灯光",
+        "en": "Ningle Terrace — cabins glowing in the snow",
+        "ja": "ニングルテラスで雪の中の灯りを"
+      },
+      "note": {
+        "zh": "冬季（12～3月）12:00～20:45。天黑后木屋的灯光最美。",
+        "en": "Winter (Dec–Mar) 12:00–20:45. Prettiest after dark when the cabins light up.",
+        "ja": "冬期（12〜3月）12:00〜20:45。暗くなってからの灯りがいちばんきれい。"
+      }
+    },
+    {
+      "day": 1,
+      "time": "18:00",
+      "title": {
+        "zh": "「森之时计」咖啡馆，自己磨一杯咖啡",
+        "en": "Mori no Tokei café — grind your own coffee",
+        "ja": "珈琲 森の時計で自分で豆を挽く"
+      },
+      "note": {
+        "zh": "坐吧台座就可以像日剧里一样自己磨豆。最后点单时间较早，晚饭前去比较稳。",
+        "en": "Sit at the counter to grind your beans just like in the drama. Last orders are fairly early, so go before dinner.",
+        "ja": "カウンター席ならドラマのように自分で豆挽き。ラストオーダーが早めなので夕食前に。"
+      }
+    },
+    {
+      "day": 1,
+      "time": "19:30",
+      "title": { "zh": "晚餐", "en": "Dinner", "ja": "夕食" },
+      "note": {
+        "zh": "饭店里或富良野市区的餐厅，旺季建议预约。",
+        "en": "In the hotel or in town — book ahead in peak season.",
+        "ja": "ホテル内か富良野市街で。繁忙期は予約がおすすめ。"
+      }
+    },
+    {
+      "day": 2,
+      "time": "08:30",
+      "title": {
+        "zh": "富良野滑雪场：滑雪或坐缆车看雪景",
+        "en": "Furano Ski Resort: ski, or ride up for the view",
+        "ja": "富良野スキー場でスキー、またはロープウェーで雪景色"
+      },
+      "note": {
+        "zh": "雪场 8:30 开门。不滑雪的话坐缆车上山看十胜岳连峰和富良野盆地的雪景。",
+        "en": "Lifts open at 8:30. Non-skiers can ride up for views over the Furano basin and the Tokachi range.",
+        "ja": "8:30から営業。スキーをしない人もロープウェーで富良野盆地や十勝岳連峰の雪景色を。"
+      }
+    },
+    {
+      "day": 2,
+      "time": "13:00",
+      "title": {
+        "zh": "退房，回富良野站",
+        "en": "Check out and head back to Furano Station",
+        "ja": "チェックアウトして富良野駅へ"
+      }
+    },
+    {
+      "day": 2,
+      "time": "14:00",
+      "title": {
+        "zh": "坐高速巴士回札幌（约17:00到）",
+        "en": "Highway bus back to Sapporo (arrive around 17:00)",
+        "ja": "高速バスで札幌へ（17時ごろ着）"
+      },
+      "note": {
+        "zh": "想看美瑛「青池」点灯的话，改成参加含青池的巴士一日游，或从旭川出发自驾、包车，见「交通」页。",
+        "en": "Want to see the illuminated Blue Pond in Biei? Swap this for a bus tour that includes it, or drive / hire a taxi via Asahikawa — see Getting There.",
+        "ja": "美瑛「青い池」のライトアップを見たいなら、青い池を含むバスツアーや旭川経由のレンタカー・観光タクシーに。「交通」タブ参照。"
+      }
+    }
+  ],
+  "transportOptions": [
+    {
+      "id": "highway-bus",
+      "icon": "🚌",
+      "name": { "zh": "高速巴士「高速富良野号」", "en": "Highway bus 'Furano-go'", "ja": "高速ふらの号" },
+      "summary": {
+        "zh": "冬天从札幌去富良野最简单的方式：一车直达，不用换乘，也最便宜。",
+        "en": "The simplest way from Sapporo in winter: one direct bus, no changes, and the cheapest.",
+        "ja": "冬の札幌から富良野へはこれがいちばん簡単。乗り換えなしの直行で、料金も安め。"
+      },
+      "totalTime": { "zh": "单程约2小时40分", "en": "One way: about 2 hr 40 min", "ja": "片道約2時間40分" },
+      "totalFare": { "zh": "单程约 ¥2,700（以官网为准）", "en": "One way: about ¥2,700 (see official site)", "ja": "片道約2,700円（公式サイトで確認）" },
+      "pros": [
+        { "zh": "直达，带行李不用换车", "en": "Direct — no changes with luggage", "ja": "直行で荷物があっても楽" },
+        { "zh": "比JR便宜", "en": "Cheaper than JR", "ja": "JRより安い" }
+      ],
+      "cons": [
+        { "zh": "大雪时可能晚点", "en": "Can run late in heavy snow", "ja": "大雪だと遅れることも" }
+      ],
+      "legs": [
+        {
+          "from": { "zh": "札幌站前", "en": "Sapporo Station (front)", "ja": "札幌駅前" },
+          "to": { "zh": "富良野站前", "en": "Furano Station (front)", "ja": "富良野駅前" },
+          "mode": { "zh": "北海道中央巴士「高速富良野号」", "en": "Hokkaido Chuo Bus 'Furano-go'", "ja": "北海道中央バス 高速ふらの号" },
+          "duration": { "zh": "约2小时40分", "en": "About 2 hr 40 min", "ja": "約2時間40分" },
+          "fare": { "zh": "约 ¥2,700（依区间和预约方式变动）", "en": "About ¥2,700 (varies by section and booking)", "ja": "約2,700円（区間・予約方法により変動）" },
+          "boardingPoint": { "zh": "札幌站前巴士总站（站台以官网为准）", "en": "Sapporo Station bus terminal (see official site for the stop)", "ja": "札幌駅前バスターミナル（のりばは公式サイトで確認）" },
+          "note": { "zh": "班次和时刻随季节变化，出发前在北海道中央巴士官网确认。", "en": "Schedules change by season — check Hokkaido Chuo Bus before you go.", "ja": "運行日・時刻は季節で変わるので北海道中央バスで事前確認を。" }
+        },
+        {
+          "from": { "zh": "富良野站", "en": "Furano Station", "ja": "富良野駅" },
+          "to": { "zh": "富良野奶酪工坊 / 新富良野王子大饭店", "en": "Cheese Factory / New Furano Prince Hotel", "ja": "チーズ工房／新富良野プリンスホテル" },
+          "mode": { "zh": "出租车（或巴士「薰衣草号」到饭店）", "en": "Taxi (or the Lavender bus to the hotel)", "ja": "タクシー（ホテルへはラベンダー号も）" },
+          "duration": { "zh": "出租车约10分钟", "en": "About 10 min by taxi", "ja": "タクシー約10分" },
+          "fare": { "zh": "按表计费", "en": "Metered", "ja": "メーター料金" },
+          "boardingPoint": { "zh": "富良野站前出租车乘车处", "en": "Taxi rank in front of Furano Station", "ja": "富良野駅前タクシー乗り場" }
+        }
+      ],
+      "usedInTimeline": true
+    },
+    {
+      "id": "jr",
+      "icon": "🚄",
+      "name": { "zh": "JR：特急「神威」到泷川，换根室本线", "en": "JR: Kamui express to Takikawa, then the Nemuro Line", "ja": "JR：特急カムイで滝川、根室本線に乗り換え" },
+      "summary": {
+        "zh": "冬天没有札幌直达富良野的列车（直达的「富良野薰衣草特快」只在夏季运行），要在泷川换车。",
+        "en": "There's no direct train in winter (the Furano Lavender Express runs only in summer), so change at Takikawa.",
+        "ja": "冬は札幌〜富良野の直通列車なし（フラノラベンダーエクスプレスは夏のみ）。滝川で乗り換え。"
+      },
+      "totalTime": { "zh": "单程约2小时45分～3小时", "en": "One way: about 2 hr 45 min – 3 hr", "ja": "片道約2時間45分〜3時間" },
+      "totalFare": { "zh": "以JR北海道官网为准", "en": "See JR Hokkaido", "ja": "JR北海道公式サイトで確認" },
+      "pros": [
+        { "zh": "火车不怕堵车，比较准时", "en": "Trains avoid road delays", "ja": "道路の渋滞と無関係" },
+        { "zh": "可以用JR周游券", "en": "Covered by JR rail passes", "ja": "JRのフリーパスが使える" }
+      ],
+      "cons": [
+        { "zh": "要换车，泷川到富良野的普通列车班次少", "en": "A change, and few local trains from Takikawa", "ja": "乗り換えあり、滝川〜富良野の普通列車は本数が少ない" },
+        { "zh": "2026年3月起北海道的特急全部是对号座，要提前买指定席", "en": "Since March 2026 all Hokkaido limited expresses are reserved-only — book a seat", "ja": "2026年3月から道内特急は全車指定席。事前に指定席を" }
+      ],
+      "legs": [
+        {
+          "from": { "zh": "JR札幌站", "en": "JR Sapporo Station", "ja": "JR札幌駅" },
+          "to": { "zh": "泷川站", "en": "Takikawa Station", "ja": "滝川駅" },
+          "mode": { "zh": "特急「神威」或「丁香」", "en": "Limited express Kamui or Lilac", "ja": "特急カムイ・ライラック" },
+          "duration": { "zh": "约55分钟", "en": "About 55 min", "ja": "約55分" },
+          "fare": { "zh": "以JR北海道官网为准（全车指定席）", "en": "See JR Hokkaido (all seats reserved)", "ja": "JR北海道で確認（全車指定席）" },
+          "boardingPoint": { "zh": "JR札幌站（站台看检票口电子屏）", "en": "JR Sapporo Station — check the departure board", "ja": "JR札幌駅（ホームは発車案内で確認）" }
+        },
+        {
+          "from": { "zh": "泷川站", "en": "Takikawa Station", "ja": "滝川駅" },
+          "to": { "zh": "富良野站", "en": "Furano Station", "ja": "富良野駅" },
+          "mode": { "zh": "根室本线普通列车", "en": "Nemuro Line local train", "ja": "根室本線 普通列車" },
+          "duration": { "zh": "约45分钟～1小时", "en": "About 45 min – 1 hr", "ja": "約45分〜1時間" },
+          "fare": { "zh": "以JR北海道官网为准", "en": "See JR Hokkaido", "ja": "JR北海道で確認" },
+          "boardingPoint": { "zh": "泷川站（换乘时间请提前查好）", "en": "Takikawa Station (check the connection time)", "ja": "滝川駅（乗り継ぎ時間を事前に確認）" },
+          "note": { "zh": "班次少，错过一班可能要等很久。", "en": "Infrequent — missing one can mean a long wait.", "ja": "本数が少なく、乗り遅れると長く待つことも。" }
+        }
+      ]
+    },
+    {
+      "id": "asahikawa-airport",
+      "icon": "✈️",
+      "name": { "zh": "从旭川机场 / 旭川站坐「薰衣草号」巴士", "en": "Lavender bus from Asahikawa Airport / Station", "ja": "旭川空港・旭川駅からラベンダー号" },
+      "summary": {
+        "zh": "如果飞到旭川机场，这班巴士经过富良野站，直接开到新富良野王子大饭店门口。",
+        "en": "Flying into Asahikawa? This bus stops at Furano Station and runs right to the New Furano Prince Hotel.",
+        "ja": "旭川空港に着くなら、富良野駅を経由して新富良野プリンスホテルまで行くこのバスが便利。"
+      },
+      "totalTime": { "zh": "机场→饭店约1小时20分", "en": "Airport → hotel: about 1 hr 20 min", "ja": "空港→ホテル約1時間20分" },
+      "totalFare": { "zh": "以巴士公司官网为准", "en": "See the bus company", "ja": "バス会社で確認" },
+      "pros": [
+        { "zh": "一车到饭店，带滑雪装备也方便", "en": "One bus to the hotel — easy with ski gear", "ja": "ホテルまで1本、スキー用具があっても楽" }
+      ],
+      "cons": [
+        { "zh": "班次跟航班不一定衔接，先查时刻", "en": "Not always timed to flights — check first", "ja": "便と接続しないこともあるので時刻確認を" }
+      ],
+      "legs": [
+        {
+          "from": { "zh": "旭川站前 / 旭川机场", "en": "Asahikawa Station / Asahikawa Airport", "ja": "旭川駅前／旭川空港" },
+          "to": { "zh": "富良野站 / 新富良野王子大饭店", "en": "Furano Station / New Furano Prince Hotel", "ja": "富良野駅／新富良野プリンスホテル" },
+          "mode": { "zh": "富良野巴士「薰衣草号」", "en": "Furano Bus 'Lavender-go'", "ja": "ふらのバス ラベンダー号" },
+          "duration": { "zh": "旭川站→饭店约2小时；机场→饭店约1小时20分", "en": "About 2 hr from Asahikawa Station; 1 hr 20 min from the airport", "ja": "旭川駅から約2時間、空港から約1時間20分" },
+          "fare": { "zh": "依上下车地点而定，以官网为准", "en": "Depends on stops — see official site", "ja": "乗降場所により異なる。公式サイトで確認" },
+          "boardingPoint": { "zh": "旭川站前 / 旭川机场巴士站", "en": "Asahikawa Station / Asahikawa Airport bus stop", "ja": "旭川駅前／旭川空港バス乗り場" },
+          "note": { "zh": "上车时记得拿整理券。", "en": "Take a numbered ticket when you board.", "ja": "乗車時に整理券を取りましょう。" }
+        }
+      ]
+    },
+    {
+      "id": "tour-bus",
+      "icon": "🎫",
+      "name": { "zh": "札幌出发的富良野・美瑛一日游巴士（含青池点灯）", "en": "Furano & Biei day tour from Sapporo (incl. Blue Pond illumination)", "ja": "札幌発 富良野・美瑛バスツアー（青い池ライトアップ付き）" },
+      "summary": {
+        "zh": "冬天去美瑛「青池」没有方便的公共交通，参加旅行社的巴士团最省事。一般上午从札幌出发，傍晚看完青池点灯再回札幌。",
+        "en": "There's no convenient public transport to Biei's Blue Pond in winter, so a tour is easiest — usually leaving Sapporo late morning and ending with the evening illumination.",
+        "ja": "冬の美瑛・青い池は公共交通では行きにくいので、バスツアーがいちばん手軽。札幌を午前に出て、夕方のライトアップで締めくくるのが一般的。"
+      },
+      "totalTime": { "zh": "一天", "en": "Full day", "ja": "1日" },
+      "totalFare": { "zh": "以各旅行社为准", "en": "Varies by operator", "ja": "ツアー会社による" },
+      "pros": [
+        { "zh": "能看到冬天的青池点灯和白须瀑布", "en": "Includes the winter Blue Pond and Shirahige Falls", "ja": "冬の青い池・白ひげの滝も行ける" },
+        { "zh": "不用自己开雪路", "en": "No snow driving", "ja": "雪道の運転なし" }
+      ],
+      "cons": [
+        { "zh": "每个景点停留时间短", "en": "Short stops at each place", "ja": "各スポットの滞在は短め" },
+        { "zh": "天气差时点灯可能取消", "en": "The illumination can be cancelled in bad weather", "ja": "悪天候でライトアップ中止のことも" }
+      ],
+      "legs": [
+        {
+          "from": { "zh": "札幌市内（集合地点依旅行社而定）", "en": "Central Sapporo (meeting point varies)", "ja": "札幌市内（集合場所はツアーによる）" },
+          "to": { "zh": "富良野、美瑛、青池，再回札幌", "en": "Furano, Biei, the Blue Pond and back", "ja": "富良野・美瑛・青い池を巡って札幌へ" },
+          "mode": { "zh": "旅行社巴士团", "en": "Organized bus tour", "ja": "バスツアー" },
+          "duration": { "zh": "一天", "en": "Full day", "ja": "1日" },
+          "fare": { "zh": "以各旅行社为准", "en": "Varies by operator", "ja": "ツアー会社による" },
+          "boardingPoint": { "zh": "以预约确认信为准", "en": "As per your booking", "ja": "予約時の案内に従う" }
+        }
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "name": { "zh": "宁格尔小屋（Ningle Terrace）", "en": "Ningle Terrace", "ja": "ニングルテラス" },
+      "openingHours": {
+        "zh": "冬季（12～3月）12:00～20:45；夏季 11:00～19:45；11月有休业期间，各店可能不同",
+        "en": "Winter (Dec–Mar) 12:00–20:45; summer 11:00–19:45; closed for a period in November; shops may vary",
+        "ja": "冬期（12〜3月）12:00〜20:45、夏期11:00〜19:45。11月に休業期間あり、店舗により異なる場合あり"
+      },
+      "ticket": { "zh": "免费进入", "en": "Free entry", "ja": "入場無料" },
+      "highlights": [
+        { "zh": "约15栋小木屋散落在新富良野王子大饭店的林子里，用木栈道连起来", "en": "About 15 log cabins scattered through the New Furano Prince Hotel's woods, linked by boardwalks", "ja": "新富良野プリンスホテルの林の中に約15棟のログハウスが点在し、ウッドデッキでつながる" },
+        { "zh": "每间小屋里都是手工艺人的工作室和小店：木工、玻璃、蜡烛、银饰等", "en": "Each cabin is a craftsperson's workshop-shop: woodwork, glass, candles, silver and more", "ja": "それぞれのログハウスはクラフト作家の工房兼ショップ。木工・ガラス・キャンドル・シルバーなど" },
+        { "zh": "冬天积雪的屋顶配上暖黄的灯光，像童话里的小人村", "en": "In winter, snow-heaped roofs and warm lights make it look like a fairy-tale village", "ja": "冬は雪の積もった屋根とあたたかい灯りで、まるで童話の小人の村" }
+      ],
+      "stories": [
+        {
+          "title": { "zh": "「宁格尔」是谁？", "en": "Who are the Ningle?", "ja": "ニングルってだれ？" },
+          "body": {
+            "zh": "「宁格尔（ニングル）」是编剧仓本聪笔下住在北海道森林里的小人，身高只有15公分左右，是森林里的「智者」。仓本聪1977年搬到富良野住下，写了《来自北国》等一系列以富良野为舞台的作品。这片小木屋商店街就以这些森林小人命名，在雪夜里散步时，说不定真会觉得树后面有人在看你。",
+            "en": "The Ningle are tiny forest folk — about 15 cm tall and very wise — created by screenwriter Sō Kuramoto, who moved to Furano in 1977 and set a whole series of works here, including 'From the North'. This cabin village takes its name from them; walk it on a snowy night and you may half expect someone small to be watching from behind a tree.",
+            "ja": "ニングルは、脚本家・倉本聰さんの作品に登場する北海道の森に住む身長15cmほどの「知恵者」。倉本さんは1977年に富良野へ移り住み、『北の国から』など富良野を舞台にした作品を生み出しました。ニングルテラスはこの森の住人にちなんだ名前。雪の夜に歩けば、木の陰から誰かが見ている気がするかもしれません。"
+          }
+        }
+      ],
+      "exhibits": [
+        {
+          "icon": "☕",
+          "name": { "zh": "珈琲 森之时计", "en": "Mori no Tokei café", "ja": "珈琲 森の時計" },
+          "description": {
+            "zh": "宁格尔小屋最里面的咖啡馆，是2005年日剧《温柔时光（優しい時間）》里主角经营的同名咖啡馆，店里的气氛还保留着。窗外就是雪林。",
+            "en": "The café at the far end of Ningle Terrace — the same-named café run by the hero of the 2005 TV drama 'Yasashii Jikan' (Gentle Time), still with its on-screen atmosphere. The window looks straight onto the snowy woods.",
+            "ja": "ニングルテラスのいちばん奥にある喫茶店。2005年のドラマ『優しい時間』で主人公が営む同名の喫茶店として登場し、今もその雰囲気が残っています。窓の外は雪の森。"
+          },
+          "story": {
+            "title": { "zh": "像剧里一样自己磨豆", "en": "Grind your beans like in the drama", "ja": "ドラマのように豆を挽く" },
+            "body": {
+              "zh": "剧里常出现的吧台座位还在。坐吧台点咖啡，店员会把手摇磨豆机递给你，让你像剧中客人一样自己慢慢磨豆，再由店员冲煮。咖啡的价格各篇报道写得不一样，以店内为准。",
+              "en": "The counter that appeared again and again in the drama is still here. Order coffee at the counter and you'll be handed a hand mill to grind your own beans slowly, like the guests in the show, before the staff brew it. Prices vary between reports, so check in the café.",
+              "ja": "ドラマに何度も登場したカウンター席は今もそのまま。カウンターで注文すると手挽きのミルを渡され、ドラマのお客さんのように自分でゆっくり豆を挽けます（抽出はスタッフ）。料金は記事によって異なるので店内で確認を。"
+            }
+          },
+          "tip": {
+            "zh": "营业约 12:00～20:00，最后点单比较早，冬季吧台位很抢手。",
+            "en": "Open roughly 12:00–20:00 with fairly early last orders; counter seats go fast in winter.",
+            "ja": "営業はおおむね12:00〜20:00、ラストオーダーは早め。冬はカウンター席が人気。"
+          }
+        }
+      ]
+    },
+    {
+      "name": { "zh": "富良野奶酪工坊", "en": "Furano Cheese Factory", "ja": "富良野チーズ工房" },
+      "openingHours": {
+        "zh": "9:00～17:00（11～3月到16:00），年末年始休息，可能有临时休业",
+        "en": "9:00–17:00 (until 16:00 Nov–Mar); closed over New Year; occasional closures",
+        "ja": "9:00〜17:00（11〜3月は16:00まで）。年末年始休業、臨時休業あり"
+      },
+      "ticket": {
+        "zh": "免费参观；隔壁「手作体验工坊」做黄油、冰淇淋、奶酪需预约，费用以官网为准",
+        "en": "Free; butter, ice-cream and cheese workshops next door need booking — see official site for prices",
+        "ja": "見学無料。隣の手づくり体験工房（バター・アイス・チーズ作り）は要予約、料金は公式サイトで確認"
+      },
+      "highlights": [
+        { "zh": "隔着一楼的玻璃看奶酪的制作室和熟成库", "en": "Watch the cheese-making room and aging cellar through glass on the ground floor", "ja": "1階のガラス越しにチーズの製造室と熟成庫を見学" },
+        { "zh": "可以试吃，买富良野产的奶酪当伴手礼", "en": "Tastings and Furano-made cheese to take home", "ja": "試食やおみやげのチーズ選びも" },
+        { "zh": "冬天「富良野冰牛奶工坊」的冰淇淋改在奶酪工坊二楼卖", "en": "In winter, the Ice Milk Factory's ice cream is sold on the cheese factory's 2nd floor", "ja": "冬期はアイスミルク工房のアイスをチーズ工房2階売店で販売" }
+      ]
+    },
+    {
+      "name": { "zh": "富良野滑雪场", "en": "Furano Ski Resort", "ja": "富良野スキー場" },
+      "openingHours": {
+        "zh": "2026年11月28日～2027年5月5日，8:30～16:00或日落（依天气、积雪调整）",
+        "en": "28 Nov 2026 – 5 May 2027, 8:30–16:00 or sunset (subject to weather and snow)",
+        "ja": "2026年11月28日〜2027年5月5日、8:30〜16:00または日没（天候・積雪で変更あり）"
+      },
+      "ticket": {
+        "zh": "缆车、缆车点数券和一日券价格以官网为准",
+        "en": "See official site for lift, point-ticket and ropeway prices",
+        "ja": "リフト券・ポイント券・ロープウェー料金は公式サイトで確認"
+      },
+      "highlights": [
+        { "zh": "北海道中部的干粉雪，有富良野区和北之峰区两个区域", "en": "Dry powder in central Hokkaido across the Furano and Kitanomine zones", "ja": "北海道中央部のパウダースノー、富良野ゾーンと北の峰ゾーン" },
+        { "zh": "不滑雪也能坐缆车上山看富良野盆地和十胜岳连峰", "en": "Non-skiers can ride up for views of the Furano basin and the Tokachi range", "ja": "スキーをしなくてもロープウェーで富良野盆地や十勝岳連峰の眺め" }
+      ]
+    },
+    {
+      "name": { "zh": "Furano Marché（富良野市集）", "en": "Furano Marché", "ja": "フラノマルシェ" },
+      "openingHours": { "zh": "以官网为准", "en": "See official site", "ja": "公式サイトで確認" },
+      "ticket": { "zh": "免费", "en": "Free", "ja": "無料" },
+      "highlights": [
+        { "zh": "富良野市中心以「本地食物」为主题的市集：农产品、面包、甜点、咖啡馆", "en": "A 'local food' market in central Furano: produce, bakery, sweets and cafés", "ja": "富良野の中心街にある「地元の食」がテーマの施設。農産物・パン・スイーツ・カフェ" },
+        { "zh": "「Furano Marché 2」有室内中庭，下雪天也能坐着休息", "en": "Furano Marché 2 has an indoor atrium — somewhere warm on a snowy day", "ja": "フラノマルシェ2のアトリウムなら雪の日でもひと休み" }
+      ]
+    },
+    {
+      "name": { "zh": "白金青池（美瑛，冬季点灯）", "en": "Shirogane Blue Pond (Biei, winter illumination)", "ja": "白金青い池（美瑛・冬のライトアップ）" },
+      "openingHours": {
+        "zh": "点灯 2026年10月22日～2027年4月21日，至21:00；开始时间：12月16:30、1月17:00、2月17:30、3月18:00",
+        "en": "Illumination 22 Oct 2026 – 21 Apr 2027, until 21:00; starts Dec 16:30, Jan 17:00, Feb 17:30, Mar 18:00",
+        "ja": "ライトアップ2026年10月22日〜2027年4月21日、21:00まで。点灯開始は12月16:30、1月17:00、2月17:30、3月18:00"
+      },
+      "ticket": { "zh": "免费（停车场普通车 ¥1,000）", "en": "Free (parking ¥1,000 per car)", "ja": "無料（駐車場は普通車1,000円）" },
+      "highlights": [
+        { "zh": "冬天池面结冰积雪，看不到蓝色的水，但灯光把雪地和枯树照成一片蓝色", "en": "In winter the pond is frozen and snow-covered — no blue water, but the lights turn the snow and bare trees blue", "ja": "冬は凍って雪に覆われ青い水面は見えませんが、照明で雪原と立ち枯れの木々が青く染まります" },
+        { "zh": "灯光约12分钟一个循环，会变换不同效果", "en": "The lighting cycles through patterns about every 12 minutes", "ja": "照明は約12分で1サイクル、さまざまなパターンに変化" },
+        { "zh": "附近白金温泉的「白须瀑布」也有点灯", "en": "Shirahige Falls at nearby Shirogane Onsen is lit up too", "ja": "近くの白金温泉「白ひげの滝」もライトアップ" }
+      ],
+      "note": {
+        "zh": "在美瑛町，离富良野有一段距离，冬天没有方便的公共交通，建议参加巴士团或包车。天气差时会停止点灯。",
+        "en": "In Biei, some way from Furano, with no convenient public transport in winter — take a tour or hire a taxi. Cancelled in bad weather.",
+        "ja": "美瑛町にあり富良野からは距離があります。冬は公共交通が不便なのでツアーや観光タクシーで。悪天候時は中止。"
+      }
+    }
+  ],
+  "limitedEvents": [
+    {
+      "name": { "zh": "白金青池 冬季点灯", "en": "Shirogane Blue Pond winter illumination", "ja": "白金青い池ライトアップ" },
+      "period": { "zh": "2026年10月22日～2027年4月21日", "en": "22 Oct 2026 – 21 Apr 2027", "ja": "2026年10月22日〜2027年4月21日" },
+      "description": {
+        "zh": "每天傍晚到21:00，免费。天气差时取消。",
+        "en": "Every evening until 21:00, free. Cancelled in bad weather.",
+        "ja": "毎日夕方〜21:00、無料。悪天候時は中止。"
+      }
+    },
+    {
+      "name": { "zh": "富良野滑雪场 2026-27季", "en": "Furano Ski Resort 2026-27 season", "ja": "富良野スキー場 2026-27シーズン" },
+      "period": { "zh": "2026年11月28日～2027年5月5日", "en": "28 Nov 2026 – 5 May 2027", "ja": "2026年11月28日〜2027年5月5日" },
+      "description": {
+        "zh": "雪季期间有各种活动，详情看滑雪场官网的活动页。",
+        "en": "Various events through the season — see the resort's events page.",
+        "ja": "シーズン中はさまざまなイベントあり。スキー場公式のイベントページで確認を。"
+      }
+    }
+  ],
+  "foodCulture": [
+    {
+      "kind": "food",
+      "name": { "zh": "富良野蛋包咖喱饭（オムカレー）", "en": "Furano omu-curry", "ja": "富良野オムカレー" },
+      "description": {
+        "zh": "2006年3月开始的地方美食，参加的店都要遵守共同的「六条规则」：用富良野的食材、配一瓶「富良野牛奶」、盘子中间插一面小旗子等，价格上限在2024年4月改为税前 ¥1,500。每家店的做法都不一样，可以比较看看。",
+        "en": "A local dish launched in March 2006. Every participating restaurant follows six shared rules — Furano ingredients, a bottle of Furano milk on the side, a little flag in the middle of the plate and more — with a price cap of ¥1,500 before tax since April 2024. Each place makes it its own way.",
+        "ja": "2006年3月に提供が始まったご当地グルメ。富良野産の食材を使う、「ふらの牛乳」を付ける、真ん中に旗を立てるなど、提供店共通の「6か条」があり、価格の上限は2024年4月から税抜1,500円。お店ごとの違いを食べ比べるのも楽しい。"
+      },
+      "where": { "zh": "富良野市内的参加店", "en": "Participating restaurants in Furano", "ja": "富良野市内の提供店" },
+      "price": { "zh": "税前 ¥1,500 以内", "en": "Up to ¥1,500 before tax", "ja": "税抜1,500円以内" }
+    },
+    {
+      "kind": "food",
+      "name": { "zh": "富良野奶酪和冰淇淋", "en": "Furano cheese and ice cream", "ja": "富良野のチーズとアイス" },
+      "description": {
+        "zh": "奶酪工坊用富良野的牛奶做奶酪，冬天在工坊二楼也能吃到牛奶冰淇淋。",
+        "en": "The cheese factory makes cheese from Furano milk, and in winter its milk ice cream is sold upstairs.",
+        "ja": "チーズ工房では富良野の牛乳でチーズづくり。冬は2階でアイスミルクも。"
+      },
+      "where": { "zh": "富良野奶酪工坊", "en": "Furano Cheese Factory", "ja": "富良野チーズ工房" }
+    },
+    {
+      "kind": "culture",
+      "name": { "zh": "仓本聪和《来自北国》", "en": "Sō Kuramoto and 'From the North'", "ja": "倉本聰と『北の国から』" },
+      "description": {
+        "zh": "日剧《来自北国（北の国から）》讲黑板五郎带着两个孩子回到故乡富良野生活的故事，让富良野成为全日本知名的地方。编剧仓本聪1977年搬来富良野，之后的《温柔时光》《风之花园》也都以这里为舞台，被称为「富良野三部曲」。宁格尔小屋和森之时计都和他的作品有关。",
+        "en": "The TV drama 'Kita no Kuni kara' (From the North), in which Goro Kuroita brings his two children back to his hometown of Furano, made Furano famous across Japan. Writer Sō Kuramoto moved here in 1977, and his later dramas 'Yasashii Jikan' and 'Kaze no Garden' are set here too — the 'Furano trilogy'. Ningle Terrace and Mori no Tokei both connect to his work.",
+        "ja": "黒板五郎が二人の子どもを連れて故郷・富良野に帰ってくるところから始まるドラマ『北の国から』で、富良野は全国に知られるようになりました。脚本家の倉本聰さんは1977年に富良野へ移住。『優しい時間』『風のガーデン』も富良野が舞台で「富良野3部作」と呼ばれます。ニングルテラスも森の時計も倉本作品ゆかりの場所です。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "level": "warning",
+      "text": {
+        "zh": "冬天没有札幌直达富良野的火车，坐JR要在泷川换车；北海道的特急2026年3月起全部是对号座，记得先买指定席。",
+        "en": "No direct train in winter — change at Takikawa. Since March 2026 every Hokkaido limited express is reserved-only, so book your seat.",
+        "ja": "冬は直通列車がなく滝川で乗り換え。2026年3月から道内特急は全車指定席なので事前に予約を。"
+      }
+    },
+    {
+      "level": "warning",
+      "text": {
+        "zh": "富良野比札幌冷很多，晚上逛宁格尔小屋要穿最厚的衣服，鞋子要防滑。",
+        "en": "Furano is much colder than Sapporo. Wear your warmest layers and non-slip boots for the evening at Ningle Terrace.",
+        "ja": "富良野は札幌よりかなり寒いです。夜のニングルテラスは一番暖かい服装と滑りにくい靴で。"
+      }
+    },
+    {
+      "level": "warning",
+      "text": {
+        "zh": "奶酪工坊冬季16:00就关门，下午不要去太晚。",
+        "en": "The cheese factory closes at 16:00 in winter — don't leave it too late.",
+        "ja": "チーズ工房は冬は16:00まで。午後遅くならないように。"
+      }
+    },
+    {
+      "level": "info",
+      "text": {
+        "zh": "宁格尔小屋11月有休业期间，各家小店的营业日也可能不同，出发前可以打电话给新富良野王子大饭店确认。",
+        "en": "Ningle Terrace closes for a period in November and individual shops may vary — call the New Furano Prince Hotel to check.",
+        "ja": "ニングルテラスは11月に休業期間があり、店舗ごとに異なる場合も。新富良野プリンスホテルに確認を。"
+      }
+    },
+    {
+      "level": "info",
+      "text": {
+        "zh": "青池冬天看不到蓝色的水面，看的是雪地上的蓝色灯光，期待值要调整一下。",
+        "en": "In winter you won't see the Blue Pond's blue water — it's the blue lighting on the snow you're there for.",
+        "ja": "冬の青い池は青い水面ではなく、雪面を照らす青いライトアップを楽しむものです。"
+      }
+    }
+  ],
+  "sources": [
+    { "title": "高速ふらの号 札幌→富良野（バス比較なび）", "url": "https://www.bushikaku.net/bus/2391964/", "checkedAt": "2026-12-10" },
+    { "title": "札幌〜富良野（高速ふらの号）（乗換案内 ジョルダン）", "url": "https://mb.jorudan.co.jp/os/bexp/line/0161/", "checkedAt": "2026-12-10" },
+    { "title": "札幌到富良野交通方式整理（watabi）", "url": "https://watabi.org/articles/sapporo-to-furano-transport", "checkedAt": "2026-12-10" },
+    { "title": "新千歳空港から富良野へ（トラベリスト）", "url": "https://travelist.jp/airport_CTS/guide/posts/p237", "checkedAt": "2026-12-10" },
+    { "title": "特急「カムイ」「ライラック」の料金（JR北海道）", "url": "https://jr-group.jp/kamui-ryokin/", "checkedAt": "2026-12-10" },
+    { "title": "富良野・美瑛へ列車で（JR北海道）", "url": "https://www.jrhokkaido.co.jp/travel/furanobiei/train/", "checkedAt": "2026-12-10" },
+    { "title": "ラベンダー号 旭川⇒富良野（バス比較なび）", "url": "https://www.bushikaku.net/bus/2644006/", "checkedAt": "2026-12-10" },
+    { "title": "旭川空港から富良野へ（トラベリスト）", "url": "https://travelist.jp/airport_AKJ/guide/posts/p1380", "checkedAt": "2026-12-10" },
+    { "title": "ニングルテラス｜新富良野プリンスホテル【公式】", "url": "https://www.princehotels.co.jp/shinfurano/facility/ningle_terrace/", "checkedAt": "2026-12-10" },
+    { "title": "ニングルテラス（HOKKAIDO LOVE!）", "url": "https://www.visit-hokkaido.jp/spot/detail_11270.html", "checkedAt": "2026-12-10" },
+    { "title": "ニングルテラス 森の中に「小人の世界」（北海道新聞）", "url": "https://www.hokkaido-np.co.jp/article/1199260/", "checkedAt": "2026-12-10" },
+    { "title": "珈琲 森の時計（るるぶ&more）", "url": "https://rurubu.jp/andmore/spot/80001148", "checkedAt": "2026-12-10" },
+    { "title": "ドラマのように豆も挽ける「珈琲 森の時計」（ウォーカープラス）", "url": "https://www.walkerplus.com/trend/matome/article/119304/amp/", "checkedAt": "2026-12-10" },
+    { "title": "富良野チーズ工房（HOKKAIDO LOVE!）", "url": "https://www.visit-hokkaido.jp/spot/detail_10290.html", "checkedAt": "2026-12-10" },
+    { "title": "ふらのアイスミルク工房（HOKKAIDO LOVE!）", "url": "https://www.visit-hokkaido.jp/spot/detail_10292.html", "checkedAt": "2026-12-10" },
+    { "title": "富良野手づくり体験工房（るるぶ&more）", "url": "https://rurubu.jp/andmore/spot/80001160", "checkedAt": "2026-12-10" },
+    { "title": "富良野スキー場【公式】ウィンター", "url": "https://www.princehotels.co.jp/ski/furano/winter/", "checkedAt": "2026-12-10" },
+    { "title": "富良野スキー場 リフト券【公式】", "url": "https://www.princehotels.co.jp/ski/furano/winter/lift/", "checkedAt": "2026-12-10" },
+    { "title": "富良野スキー場 イベント 2026-2027【公式】", "url": "https://www.princehotels.co.jp/ski/furano/winter/event_2026_2027/", "checkedAt": "2026-12-10" },
+    { "title": "フラノマルシェ（ぐうたび北海道）", "url": "https://www.gutabi.jp/spot/detail/61", "checkedAt": "2026-12-10" },
+    { "title": "白金青い池ライトアップ（日本旅行）", "url": "https://www.nta.co.jp/media/tripa/articles/hNC8D", "checkedAt": "2026-12-10" },
+    { "title": "冬季白金青池點燈攻略（watabi）", "url": "https://watabi.org/articles/biei-blue-pond-illumination-guide", "checkedAt": "2026-12-10" },
+    { "title": "冬の青い池と白ひげの滝（地球の歩き方）", "url": "https://www.arukikata.co.jp/tokuhain/243886/", "checkedAt": "2026-12-10" },
+    { "title": "富良野オムカレーのルール（農林水産省）", "url": "https://www.maff.go.jp/j/nousin/noukan/nougyo_kinou/attach/pdf/ningenokyouiku-15.pdf", "checkedAt": "2026-12-10" },
+    { "title": "富良野オムカレーの取り組み（北海道大学）", "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/61436/402Abe.pdf", "checkedAt": "2026-12-10" },
+    { "title": "私のなかの歴史 倉本聰さん（北海道新聞）", "url": "https://www.hokkaido-np.co.jp/series/my_history_skuramoto/", "checkedAt": "2026-12-10" },
+    { "title": "「北の国から」再放送に寄せて 倉本聰さん（北海道新聞）", "url": "https://www.hokkaido-np.co.jp/article/1220460/", "checkedAt": "2026-12-10" }
+  ]
+}

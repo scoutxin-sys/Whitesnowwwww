@@ -91,7 +91,7 @@ export default function HomePage() {
                 📍 {l(reg.name)}
                 <span className="muted">
                   {' '}
-                  · {items.length} {t('tripsCount')}
+                  · {items.length} {t(items.length === 1 ? 'tripsCountOne' : 'tripsCount')}
                 </span>
               </h2>
               {items.map((r) => (

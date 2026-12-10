@@ -11,6 +11,7 @@ const ui = {
   allRegions: { zh: '全部区域', en: 'All areas', ja: 'すべてのエリア' },
   allSeasons: { zh: '全部季节', en: 'All seasons', ja: 'すべての季節' },
   tripsCount: { zh: '条行程', en: 'trips', ja: '件' },
+  tripsCountOne: { zh: '条行程', en: 'trip', ja: '件' },
   noRoutes: { zh: '这个季节暂时还没有行程', en: 'No trips for this season yet', ja: 'この季節の旅程はまだありません' },
   back: { zh: '返回', en: 'Back', ja: '戻る' },
   notFound: { zh: '找不到这条行程', en: 'Trip not found', ja: '旅程が見つかりません' },
