@@ -60,6 +60,11 @@ export interface Exhibit {
   tip?: LText; // 观看小贴士
 }
 
+export interface SeasonNote {
+  season: Season;
+  text: LText;
+}
+
 export interface Spot {
   area?: LText; // 合集型行程里用来按区域分组
   name: LText;
@@ -69,6 +74,7 @@ export interface Spot {
   note?: LText;
   stories?: Story[]; // 景点整体的背景故事
   exhibits?: Exhibit[]; // 分馆解说
+  fourSeasons?: SeasonNote[]; // 四季风景
 }
 
 export interface LimitedEvent {
@@ -112,5 +118,35 @@ export interface Route {
   limitedEvents: LimitedEvent[];
   foodCulture: FoodCultureItem[];
   tips: Tip[];
+  sources: Source[];
+}
+
+/** 北海道总览（data/overview.json） */
+export type OverviewCategory = 'scenery' | 'flora' | 'fauna' | 'history' | 'culture' | 'food';
+
+export interface OverviewSeason extends Record<OverviewCategory, LText> {
+  season: Season;
+}
+
+export interface OverviewRegion {
+  id: string;
+  compass: 'N' | 'S' | 'E' | 'W' | 'C';
+  name: LText;
+  short: LText; // 罗盘按钮上的短名
+  summary: LText;
+  routeIds: string[];
+  seasons: OverviewSeason[];
+}
+
+export interface Overview {
+  checkedAt: string;
+  title: LText;
+  lead: LText;
+  intro: LText[];
+  pros: LText[];
+  cons: LText[];
+  verdict: LText;
+  categories: Record<OverviewCategory, LText>;
+  regions: OverviewRegion[];
   sources: Source[];
 }

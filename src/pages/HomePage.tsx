@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { routes } from '../data/loadRoutes';
 import { useLang } from '../i18n/LangContext';
 import { seasonLabel } from '../i18n/ui';
@@ -82,6 +83,15 @@ export default function HomePage() {
         </div>
       </header>
       <main className="content">
+        <Link to="/overview" className="route-card overview-entry">
+          <span className="route-card-emoji" aria-hidden>
+            🗾
+          </span>
+          <div>
+            <h2>{t('overviewCardTitle')} ›</h2>
+            <p className="muted">{t('overviewCardText')}</p>
+          </div>
+        </Link>
         {groups.length === 0 ? (
           <p className="empty">{t('noRoutes')}</p>
         ) : (

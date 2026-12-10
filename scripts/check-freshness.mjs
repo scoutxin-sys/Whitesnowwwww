@@ -20,8 +20,12 @@ const staleRoutes = [];
 const staleSources = [];
 const urls = new Map(); // url -> [file, title]
 
-for (const file of files) {
-  const r = JSON.parse(await readFile(new URL(file, dir), 'utf8'));
+// 行程文件 + 北海道总览（data/overview.json）
+const docs = [];
+for (const file of files) docs.push([file, JSON.parse(await readFile(new URL(file, dir), 'utf8'))]);
+docs.push(['overview.json', JSON.parse(await readFile(new URL('../data/overview.json', import.meta.url), 'utf8'))]);
+
+for (const [file, r] of docs) {
   if (age(r.checkedAt) > STALE_DAYS) staleRoutes.push(`- \`${file}\`：行程核对日期 ${r.checkedAt}（${age(r.checkedAt)} 天前）`);
   for (const s of r.sources ?? []) {
     if (age(s.checkedAt) > STALE_DAYS)

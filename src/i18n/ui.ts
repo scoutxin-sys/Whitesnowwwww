@@ -23,6 +23,7 @@ const ui = {
     en: 'This trip hasn\'t been re-checked in over 30 days — fares and times may have changed, so check the official sites before you go.',
     ja: 'この旅程は30日以上再確認されていません。料金や時間が変わっている可能性があるので、出発前に公式サイトをご確認ください。',
   },
+  fourSeasons: { zh: '四季风景', en: 'Through the seasons', ja: '四季の風景' },
   language: { zh: '语言', en: 'Language', ja: '言語' },
 
   tabTimeline: { zh: '时间表', en: 'Schedule', ja: 'スケジュール' },
@@ -78,6 +79,23 @@ const ui = {
     ja: 'オフラインで使えます',
   },
   close: { zh: '关闭', en: 'Close', ja: '閉じる' },
+  overviewCardTitle: { zh: '北海道总览', en: 'Hokkaido at a glance', ja: '北海道ガイド' },
+  overviewCardText: {
+    zh: '先了解北海道：整体介绍与评价，东南西北 × 春夏秋冬的风景、动植物、历史和美食。',
+    en: 'Start here: an introduction and honest verdict, then north, south, east and west through all four seasons — landscape, wildlife, history and food.',
+    ja: 'まずはここから。北海道の概要と評価、東西南北×春夏秋冬の風景・動植物・歴史・グルメ。',
+  },
+  overviewPros: { zh: '优点', en: 'Highlights', ja: 'ここが魅力' },
+  overviewCons: { zh: '要注意的地方', en: 'Things to know', ja: '気をつけたいこと' },
+  verdict: { zh: '整体评价', en: 'Verdict', ja: '総評' },
+  byRegionSeason: { zh: '东南西北 × 春夏秋冬', en: 'Region by region, season by season', ja: '東西南北 × 春夏秋冬' },
+  relatedTrips: { zh: '相关行程', en: 'Trips here', ja: 'このエリアの旅程' },
+  noTripsYet: { zh: '这个区域暂时还没有详细行程。', en: 'No detailed trips for this area yet.', ja: 'このエリアの詳しい旅程はまだありません。' },
+  compassN: { zh: '北', en: 'N', ja: '北' },
+  compassS: { zh: '南', en: 'S', ja: '南' },
+  compassE: { zh: '东', en: 'E', ja: '東' },
+  compassW: { zh: '西', en: 'W', ja: '西' },
+  compassC: { zh: '中', en: 'C', ja: '中' },
 } satisfies Record<string, Record<Lang, string>>;
 
 export type UiKey = keyof typeof ui;

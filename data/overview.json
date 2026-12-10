@@ -1,0 +1,949 @@
+{
+  "checkedAt": "2026-12-10",
+  "title": {
+    "zh": "北海道总览",
+    "en": "Hokkaido at a Glance",
+    "ja": "北海道ガイド"
+  },
+  "lead": {
+    "zh": "日本最北的大岛：一个地方，四种完全不同的季节。",
+    "en": "Japan's northernmost main island — one place, four completely different seasons.",
+    "ja": "日本最北の島。ひとつの土地に、まったく違う四つの季節。"
+  },
+  "intro": [
+    {
+      "zh": "北海道约8.3万平方公里，占日本国土约两成，人口约500万。地广人稀，开车一两个小时看不到城镇是常事。这里原本是阿伊努人的土地，1869年明治政府设「开拓使」并改名「北海道」，札幌的棋盘式街道、红砖建筑、牧场和啤酒都是开拓时代留下的。",
+      "en": "Hokkaido covers about 83,000 km² — roughly a fifth of Japan — yet has only about 5 million people. An hour or two's drive without passing a town is normal. This was the land of the Ainu; in 1869 the Meiji government set up the Development Commission and named it Hokkaido. Sapporo's grid streets, red-brick buildings, dairy farms and beer all date from that pioneering era.",
+      "ja": "北海道の面積は約8.3万km²で日本の約2割、人口は約500万人。車で1〜2時間町がないのも珍しくありません。もとはアイヌの人々の大地で、1869年に明治政府が開拓使を置き「北海道」と命名。札幌の碁盤の目の街並み、赤レンガ、牧場やビールは開拓時代の名残です。"
+    },
+    {
+      "zh": "全道有6座国立公园（大雪山、知床、阿寒摩周、钏路湿原、支笏洞爷、利尻礼文佐吕别），火山、湖泊、湿原、原始森林、流冰海岸都有。知床在2005年成为世界自然遗产。棕熊、虾夷鹿、丹顶鹤、海雕、海豹都生活在这里。",
+      "en": "There are six national parks — Daisetsuzan, Shiretoko, Akan-Mashu, Kushiro Shitsugen, Shikotsu-Toya and Rishiri-Rebun-Sarobetsu — with volcanoes, lakes, wetlands, old-growth forest and drift-ice coasts. Shiretoko became a World Natural Heritage site in 2005. Brown bears, Ezo deer, red-crowned cranes, sea eagles and seals all live here.",
+      "ja": "道内には大雪山・知床・阿寒摩周・釧路湿原・支笏洞爺・利尻礼文サロベツの6つの国立公園があり、火山、湖、湿原、原生林、流氷の海岸まで揃います。知床は2005年に世界自然遺産に。ヒグマ、エゾシカ、タンチョウ、オオワシ、アザラシが暮らす土地です。"
+    },
+    {
+      "zh": "季节的反差是北海道最大的魅力：冬天粉雪、流冰、雪祭；春天比本州晚一个月的樱花；夏天凉爽的花田；秋天日本最早的红叶和满载的收获。",
+      "en": "The contrast between seasons is the real draw: powder snow, drift ice and snow festivals in winter; cherry blossom a month later than in Honshu; cool summers of flower fields; and Japan's earliest autumn colour alongside a bountiful harvest.",
+      "ja": "季節のコントラストこそ最大の魅力。冬はパウダースノーと流氷と雪まつり、春は本州より1か月遅い桜、夏は涼しい花畑、秋は日本一早い紅葉と実りの季節。"
+    }
+  ],
+  "pros": [
+    {
+      "zh": "世界级的粉雪和滑雪场",
+      "en": "World-class powder snow and ski resorts",
+      "ja": "世界屈指のパウダースノーとスキー場"
+    },
+    {
+      "zh": "海鲜、乳制品、蔬菜都是日本顶级，而且便宜",
+      "en": "Seafood, dairy and vegetables among Japan's best — and good value",
+      "ja": "海鮮・乳製品・野菜は日本トップクラス、しかも手頃"
+    },
+    {
+      "zh": "大自然近在咫尺：野生动物、火山、湖泊、流冰",
+      "en": "Wild nature close at hand: wildlife, volcanoes, lakes, drift ice",
+      "ja": "野生動物、火山、湖、流氷――大自然が身近"
+    },
+    {
+      "zh": "夏天凉爽，比本州舒服很多",
+      "en": "Cool summers — far more comfortable than Honshu",
+      "ja": "夏は涼しく本州よりずっと快適"
+    },
+    {
+      "zh": "温泉多，冬天泡雪见温泉是一绝",
+      "en": "Hot springs everywhere — soaking amid snow is unforgettable",
+      "ja": "温泉が多く、冬の雪見風呂は格別"
+    }
+  ],
+  "cons": [
+    {
+      "zh": "非常大：札幌到知床开车约6小时，别把行程排太满",
+      "en": "It's huge: Sapporo to Shiretoko is about 6 hours by car — don't overpack your plans",
+      "ja": "とにかく広い。札幌〜知床は車で約6時間、詰め込みすぎに注意"
+    },
+    {
+      "zh": "地方的公共交通班次少，很多地方自驾更方便",
+      "en": "Rural public transport is sparse; many places are easier by car",
+      "ja": "地方の公共交通は本数が少なく、車が便利な場所が多い"
+    },
+    {
+      "zh": "冬天的雪路很难开、航班和JR可能因暴风雪停运",
+      "en": "Winter roads are tough and blizzards can cancel flights and trains",
+      "ja": "冬の雪道は運転が難しく、吹雪で飛行機やJRが止まることも"
+    },
+    {
+      "zh": "很多景点冬季关闭（如知床五湖、部分山路）",
+      "en": "Many sights close in winter (e.g. Shiretoko Five Lakes, some mountain roads)",
+      "ja": "冬季閉鎖の観光地も多い（知床五湖、一部の山岳道路など）"
+    },
+    {
+      "zh": "夏天和雪祭期间住宿贵且难订",
+      "en": "Summer and Snow Festival lodging is pricey and books out",
+      "ja": "夏と雪まつりの時期は宿が高く取りにくい"
+    }
+  ],
+  "verdict": {
+    "zh": "日本最值得「按季节反复去」的地方。第一次去冬天选札幌＋小樽＋一个滑雪场，夏天选富良野美瑛＋道东；想看最震撼的自然，2月去鄂霍次克海看流冰。",
+    "en": "The part of Japan most worth revisiting season by season. First winter trip: Sapporo + Otaru + a ski resort. First summer: Furano/Biei + the east. For nature at its most dramatic, go to the Sea of Okhotsk in February for the drift ice.",
+    "ja": "「季節を変えて何度も訪れたい」日本一の場所。初めての冬は札幌＋小樽＋スキー場、夏は富良野・美瑛＋道東。最も圧倒的な自然なら2月のオホーツク海の流氷を。"
+  },
+  "categories": {
+    "scenery": {
+      "zh": "风景・山川河流",
+      "en": "Landscape: mountains, rivers, lakes",
+      "ja": "風景・山と川と湖"
+    },
+    "flora": {
+      "zh": "花草树木",
+      "en": "Flowers & trees",
+      "ja": "花と木々"
+    },
+    "fauna": {
+      "zh": "飞禽走兽",
+      "en": "Wildlife",
+      "ja": "鳥と動物"
+    },
+    "history": {
+      "zh": "历史故事",
+      "en": "History & stories",
+      "ja": "歴史と物語"
+    },
+    "culture": {
+      "zh": "人文情调",
+      "en": "Culture & atmosphere",
+      "ja": "人と文化"
+    },
+    "food": {
+      "zh": "当季美食",
+      "en": "Seasonal food",
+      "ja": "旬の味"
+    }
+  },
+  "regions": [
+    {
+      "id": "north",
+      "compass": "N",
+      "name": {
+        "zh": "北・道北（稚内・利尻礼文・宗谷）",
+        "en": "North: Wakkanai, Rishiri & Rebun, Soya",
+        "ja": "北・道北（稚内・利尻礼文・宗谷）"
+      },
+      "short": {
+        "zh": "道北",
+        "en": "Far north",
+        "ja": "道北"
+      },
+      "summary": {
+        "zh": "日本的最北端。宗谷岬天气好时能望见库页岛，海上浮着利尻山和花之岛礼文。人少、风大、天地辽阔。",
+        "en": "Japan's northern tip. From Cape Soya you can see Sakhalin on clear days, with Mt. Rishiri and Rebun, the island of flowers, rising from the sea. Few people, strong winds, huge skies.",
+        "ja": "日本の最北端。宗谷岬からは晴れればサハリン、海には利尻山と花の浮島・礼文島。人が少なく風が強く、空が広い。"
+      },
+      "routeIds": [],
+      "seasons": [
+        {
+          "season": "spring",
+          "scenery": {
+            "zh": "残雪的利尻山倒映在海上，佐吕别原野的湿地开始返青",
+            "en": "Snow-capped Mt. Rishiri reflected in the sea; the Sarobetsu wetlands turn green",
+            "ja": "残雪の利尻山が海に映え、サロベツ原野が緑づく"
+          },
+          "flora": {
+            "zh": "5月起礼文岛的高山植物开花，海拔很低就能看到",
+            "en": "From May, alpine flowers bloom on Rebun at almost sea level",
+            "ja": "5月から礼文島で高山植物が海抜ほぼ0mで咲き始める"
+          },
+          "fauna": {
+            "zh": "候鸟北归，在湖沼停留",
+            "en": "Migrating birds stop over on the lakes heading north",
+            "ja": "渡り鳥が北へ帰る途中で湖沼に立ち寄る"
+          },
+          "history": {
+            "zh": "江户时代，松田传十郎、间宫林藏从这一带出发去探察库页岛",
+            "en": "In the Edo period, explorers like Mamiya Rinzo set out from here to survey Sakhalin",
+            "ja": "江戸時代、間宮林蔵らがこの地から樺太探検へ"
+          },
+          "culture": {
+            "zh": "稚内的路牌同时写俄语，能感受到国境的味道",
+            "en": "Road signs in Wakkanai include Russian — you feel the border",
+            "ja": "稚内にはロシア語の看板も、国境の町の空気"
+          },
+          "food": {
+            "zh": "春天的北寄贝、樱鳟",
+            "en": "Surf clams and cherry salmon",
+            "ja": "ホッキ貝やサクラマス"
+          }
+        },
+        {
+          "season": "summer",
+          "scenery": {
+            "zh": "礼文岛的「桃岩」「澄海岬」，海水蓝得透明；最佳季节",
+            "en": "Rebun's Momoiwa and Sukai Cape with crystal-blue water — the best season",
+            "ja": "礼文島の桃岩や澄海岬、透明な青い海。ベストシーズン"
+          },
+          "flora": {
+            "zh": "礼文敦盛草、雪绒花等约300种花（6～8月），佐吕别原野的萱草",
+            "en": "About 300 kinds of flowers on Rebun (Jun–Aug), day-lilies at Sarobetsu",
+            "ja": "礼文島は6〜8月に約300種の花、サロベツのエゾカンゾウ"
+          },
+          "fauna": {
+            "zh": "天卖岛有大群的海鸟（角嘴海雀等）在夜里归巢",
+            "en": "On Teuri Island, huge colonies of seabirds like rhinoceros auklets return at dusk",
+            "ja": "天売島では夕暮れにウトウなどの海鳥が大群で巣へ戻る"
+          },
+          "history": {
+            "zh": "利尻、礼文从江户时代起靠鲱鱼和海带繁荣",
+            "en": "Rishiri and Rebun prospered on herring and kelp from the Edo period",
+            "ja": "利尻・礼文は江戸時代からニシンと昆布で栄えた"
+          },
+          "culture": {
+            "zh": "岛上悠闲的徒步和自行车",
+            "en": "Slow island hikes and cycling",
+            "ja": "島のトレッキングやサイクリング"
+          },
+          "food": {
+            "zh": "利尻、礼文的海胆（约6～8月）和利尻海带",
+            "en": "Sea urchin from Rishiri and Rebun (around Jun–Aug) and Rishiri kombu",
+            "ja": "利尻・礼文のウニ（6〜8月ごろ）と利尻昆布"
+          }
+        },
+        {
+          "season": "autumn",
+          "scenery": {
+            "zh": "宗谷丘陵的草原变成金色，风车排成一列",
+            "en": "The Soya hills turn gold, lined with wind turbines",
+            "ja": "宗谷丘陵の草原が金色に、風車が並ぶ"
+          },
+          "flora": {
+            "zh": "草原与白色贝壳路",
+            "en": "Grassland and a road of white shells",
+            "ja": "草原と白い貝殻の道"
+          },
+          "fauna": {
+            "zh": "天鹅等候鸟从北方飞来过境",
+            "en": "Swans and other migrants arrive from the north",
+            "ja": "白鳥などの渡り鳥が北から"
+          },
+          "history": {
+            "zh": "宗谷岬有纪念日本最北端的碑，也有关于国境的历史纪念碑",
+            "en": "Cape Soya has the northernmost-point monument and memorials to the border's history",
+            "ja": "宗谷岬には日本最北端の碑と国境の歴史を伝える碑"
+          },
+          "culture": {
+            "zh": "人少安静，适合自驾",
+            "en": "Quiet and empty — great for driving",
+            "ja": "人が少なく静かでドライブ向き"
+          },
+          "food": {
+            "zh": "秋鲑、扇贝",
+            "en": "Autumn salmon and scallops",
+            "ja": "秋鮭やホタテ"
+          }
+        },
+        {
+          "season": "winter",
+          "scenery": {
+            "zh": "海面封冻、狂风暴雪的边境之地",
+            "en": "A border land of frozen seas and fierce blizzards",
+            "ja": "海が凍り吹雪が吹きつける最果ての地"
+          },
+          "flora": {
+            "zh": "一片白，偶尔有冰雪覆盖的针叶林",
+            "en": "All white, with snow-laden conifers",
+            "ja": "一面の白と雪をまとった針葉樹"
+          },
+          "fauna": {
+            "zh": "稚内拔海港有斑海豹来过冬",
+            "en": "Spotted seals winter at Bakkai harbour in Wakkanai",
+            "ja": "稚内の抜海港にゴマフアザラシが越冬"
+          },
+          "history": {
+            "zh": "这里是日本离俄罗斯最近的地方之一，曾有和库页岛之间的航线",
+            "en": "One of Japan's closest points to Russia, once linked to Sakhalin by ferry",
+            "ja": "ロシアに最も近い場所のひとつ、かつてサハリン航路も"
+          },
+          "culture": {
+            "zh": "2月的「日本最北端 稚内」犬拉雪橇大会（以官网为准）",
+            "en": "Wakkanai's dog-sled races in February (see official site)",
+            "ja": "2月の稚内の犬ぞり大会（公式サイトで確認）"
+          },
+          "food": {
+            "zh": "冬季的章鱼涮涮锅（たこしゃぶ）",
+            "en": "Octopus shabu-shabu",
+            "ja": "たこしゃぶ"
+          }
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "compass": "W",
+      "name": {
+        "zh": "西・道央西部（小樽・积丹・二世古・洞爷）",
+        "en": "West: Otaru, Shakotan, Niseko, Toya",
+        "ja": "西・道央西部（小樽・積丹・ニセコ・洞爺）"
+      },
+      "short": {
+        "zh": "道央西部",
+        "en": "West coast",
+        "ja": "道央西部"
+      },
+      "summary": {
+        "zh": "日本海沿岸的港町和半岛。小樽有运河和怀旧建筑，积丹有「积丹蓝」的海，二世古有世界级的粉雪，洞爷湖、登别有火山和温泉。（行政上属于道央。）",
+        "en": "Sea of Japan port towns and peninsulas: Otaru's canal and old buildings, Shakotan's 'Shakotan blue' sea, Niseko's world-class powder, and the volcanoes and hot springs of Toya and Noboribetsu. (Officially part of central Hokkaido.)",
+        "ja": "日本海沿いの港町と半島。小樽の運河とレトロ建築、「積丹ブルー」の海、ニセコの世界的パウダースノー、洞爺湖・登別の火山と温泉。（行政上は道央）"
+      },
+      "routeIds": [
+        "otaru-winter",
+        "hokkaido-ski-resorts"
+      ],
+      "seasons": [
+        {
+          "season": "spring",
+          "scenery": {
+            "zh": "被称为「虾夷富士」的羊蹄山残雪，洞爷湖开始泛舟",
+            "en": "Snow lingers on Mt. Yotei, the 'Ezo Fuji'; boats return to Lake Toya",
+            "ja": "「蝦夷富士」羊蹄山の残雪、洞爺湖に遊覧船"
+          },
+          "flora": {
+            "zh": "小樽手宫公园的樱花，二世古的山野菜",
+            "en": "Cherry blossom in Otaru's Temiya Park; wild mountain greens in Niseko",
+            "ja": "小樽・手宮公園の桜、ニセコの山菜"
+          },
+          "fauna": {
+            "zh": "鲱鱼曾在春天大群洄游到这片海",
+            "en": "Herring once came to these shores in vast spring shoals",
+            "ja": "かつて春にはニシンの大群が押し寄せた"
+          },
+          "history": {
+            "zh": "明治到昭和初期的鲱鱼渔业让这一带极其富有，留下「鲱鱼御殿」",
+            "en": "Herring fishing from Meiji to early Showa made the coast rich — the 'herring mansions' remain",
+            "ja": "明治〜昭和初期のニシン漁で栄え、「ニシン御殿」が残る"
+          },
+          "culture": {
+            "zh": "小樽从北海道的「金融中心」变成怀旧观光城市",
+            "en": "Otaru went from Hokkaido's financial hub to a nostalgic tourist town",
+            "ja": "小樽は「北のウォール街」から懐かしさの観光地へ"
+          },
+          "food": {
+            "zh": "春天的鲱鱼、虾蛄（小樽）",
+            "en": "Herring and mantis shrimp (Otaru)",
+            "ja": "ニシン、シャコ（小樽）"
+          }
+        },
+        {
+          "season": "summer",
+          "scenery": {
+            "zh": "积丹半岛的「积丹蓝」海和神威岬",
+            "en": "The 'Shakotan blue' sea and Cape Kamui",
+            "ja": "積丹半島の積丹ブルーと神威岬"
+          },
+          "flora": {
+            "zh": "神威岬步道旁的萱草、二世古的田园",
+            "en": "Day-lilies by the Cape Kamui path; Niseko's farmland",
+            "ja": "神威岬のエゾカンゾウ、ニセコの田園"
+          },
+          "fauna": {
+            "zh": "海鸥、海鸟在断崖上筑巢",
+            "en": "Gulls and seabirds nesting on the cliffs",
+            "ja": "断崖に営巣するカモメや海鳥"
+          },
+          "history": {
+            "zh": "神威岬的传说：源义经离去后，阿伊努少女化作岩石；过去女性禁止进入",
+            "en": "Cape Kamui legend: an Ainu maiden turned to stone after Yoshitsune left; women were once barred from the cape",
+            "ja": "神威岬の伝説：義経との別れでアイヌの娘が岩に。かつては女人禁制"
+          },
+          "culture": {
+            "zh": "二世古夏天有漂流、骑行；洞爷湖每晚放烟花（约4月底～10月）",
+            "en": "Rafting and cycling in Niseko; nightly fireworks at Lake Toya (about late Apr – Oct)",
+            "ja": "ニセコのラフティング、洞爺湖のロングラン花火（4月末〜10月ごろ）"
+          },
+          "food": {
+            "zh": "积丹的生海胆盖饭（约6～8月）",
+            "en": "Raw sea-urchin bowls in Shakotan (about Jun–Aug)",
+            "ja": "積丹の生ウニ丼（6〜8月ごろ）"
+          }
+        },
+        {
+          "season": "autumn",
+          "scenery": {
+            "zh": "羊蹄山、二世古安努普利的红叶",
+            "en": "Autumn colour on Mt. Yotei and Niseko Annupuri",
+            "ja": "羊蹄山・ニセコアンヌプリの紅葉"
+          },
+          "flora": {
+            "zh": "山毛榉、枫树林",
+            "en": "Beech and maple woods",
+            "ja": "ブナやカエデの森"
+          },
+          "fauna": {
+            "zh": "鲑鱼回溯河流",
+            "en": "Salmon running upstream",
+            "ja": "川をさかのぼる鮭"
+          },
+          "history": {
+            "zh": "昭和新山是1943～45年在麦田里长出来的火山，邮局局长三松正夫亲手记录了全过程",
+            "en": "Showa-shinzan rose from a wheat field in 1943–45; postmaster Mimatsu Masao recorded it all by hand",
+            "ja": "昭和新山は1943〜45年に麦畑から生まれた火山。郵便局長の三松正夫が克明に記録"
+          },
+          "culture": {
+            "zh": "余市的威士忌酿酒厂（日本威士忌的起点之一）",
+            "en": "Yoichi's whisky distillery — one of the birthplaces of Japanese whisky",
+            "ja": "余市のウイスキー蒸溜所（日本のウイスキーの原点のひとつ）"
+          },
+          "food": {
+            "zh": "余市的苹果、葡萄、新米",
+            "en": "Yoichi apples and grapes, new-crop rice",
+            "ja": "余市のりんごやぶどう、新米"
+          }
+        },
+        {
+          "season": "winter",
+          "scenery": {
+            "zh": "二世古的粉雪和雾凇；小樽运河的雪夜",
+            "en": "Niseko powder and rime; snowy nights on the Otaru canal",
+            "ja": "ニセコのパウダーと樹氷、雪の小樽運河"
+          },
+          "flora": {
+            "zh": "雪覆盖的白桦林",
+            "en": "Snow-covered birch forests",
+            "ja": "雪をまとった白樺林"
+          },
+          "fauna": {
+            "zh": "虾夷红狐在雪原上跳着捕鼠",
+            "en": "Ezo red foxes pouncing on mice in the snow",
+            "ja": "雪原でネズミを狙ってジャンプするキタキツネ"
+          },
+          "history": {
+            "zh": "二世古因为澳大利亚滑雪客而国际化",
+            "en": "Niseko went international thanks to Australian skiers",
+            "ja": "オーストラリアのスキー客でニセコは国際リゾートに"
+          },
+          "culture": {
+            "zh": "小樽雪灯之路（2月）、登别地狱谷的雪中温泉",
+            "en": "Otaru Snow Light Path (Feb); snow-bound onsen at Noboribetsu",
+            "ja": "小樽雪あかりの路（2月）、登別の雪見温泉"
+          },
+          "food": {
+            "zh": "小樽的寿司和海鲜，二世古的乳制品",
+            "en": "Otaru sushi and seafood; Niseko dairy",
+            "ja": "小樽の寿司と海鮮、ニセコの乳製品"
+          }
+        }
+      ]
+    },
+    {
+      "id": "central",
+      "compass": "C",
+      "name": {
+        "zh": "中・道央（札幌・旭川・富良野美瑛・TOMAMU）",
+        "en": "Centre: Sapporo, Asahikawa, Furano/Biei, Tomamu",
+        "ja": "中・道央（札幌・旭川・富良野美瑛・トマム）"
+      },
+      "short": {
+        "zh": "道央",
+        "en": "Central",
+        "ja": "道央"
+      },
+      "summary": {
+        "zh": "北海道的中心。首府札幌有雪祭和美食，往北的旭川有动物园和大雪山，富良野美瑛是花田和丘陵，TOMAMU有云海和冰之村。",
+        "en": "The heart of Hokkaido: Sapporo with its Snow Festival and food; Asahikawa with the zoo and the Daisetsuzan range; Furano and Biei's flower fields and rolling hills; Tomamu's sea of clouds and Ice Village.",
+        "ja": "北海道の中心。雪まつりとグルメの札幌、動物園と大雪山の旭川、花畑と丘の富良野・美瑛、雲海とアイスヴィレッジのトマム。"
+      },
+      "routeIds": [
+        "sapporo-city-winter",
+        "sapporo-asahiyama-winter",
+        "furano-winter",
+        "tomamu-hoshino-winter",
+        "hokkaido-ski-resorts"
+      ],
+      "seasons": [
+        {
+          "season": "spring",
+          "scenery": {
+            "zh": "大雪山还是一片雪白，平地开始融雪",
+            "en": "Daisetsuzan still white while the plains thaw",
+            "ja": "大雪山はまだ白く、平地は雪解け"
+          },
+          "flora": {
+            "zh": "5月初札幌的樱花，5月下旬大通公园的丁香",
+            "en": "Cherry blossom in early May; lilacs in Odori Park late May",
+            "ja": "5月上旬の桜、5月下旬の大通公園のライラック"
+          },
+          "fauna": {
+            "zh": "旭山动物园重新开园，小动物出生",
+            "en": "Asahiyama Zoo reopens; spring babies",
+            "ja": "旭山動物園が再開園、赤ちゃん誕生"
+          },
+          "history": {
+            "zh": "札幌是1869年后按棋盘格规划的开拓城市；克拉克博士留下「少年们，要胸怀大志！」",
+            "en": "Sapporo was laid out on a grid after 1869; Dr. William Clark left the words 'Boys, be ambitious!'",
+            "ja": "札幌は1869年以降に碁盤の目で計画された開拓都市。クラーク博士の「少年よ、大志を抱け」"
+          },
+          "culture": {
+            "zh": "北海道大学的白杨大道、5月的花见烤肉",
+            "en": "Hokkaido University's poplar avenue; barbecue under the blossoms",
+            "ja": "北大のポプラ並木、花見ジンギスカン"
+          },
+          "food": {
+            "zh": "芦笋、成吉思汗烤羊肉",
+            "en": "Asparagus and Genghis Khan lamb barbecue",
+            "ja": "アスパラ、ジンギスカン"
+          }
+        },
+        {
+          "season": "summer",
+          "scenery": {
+            "zh": "美瑛的丘陵、青池，富良野的花田；最佳季节",
+            "en": "Biei's hills and Blue Pond, Furano's flower fields — the best season",
+            "ja": "美瑛の丘と青い池、富良野の花畑。ベストシーズン"
+          },
+          "flora": {
+            "zh": "7月富田农场的薰衣草，四季彩之丘的花毯",
+            "en": "Lavender at Farm Tomita in July; the flower carpets of Shikisai Hill",
+            "ja": "7月のファーム富田のラベンダー、四季彩の丘の花じゅうたん"
+          },
+          "fauna": {
+            "zh": "大雪山的鼠兔、北狐；TOMAMU的云海",
+            "en": "Pikas and foxes on Daisetsuzan; Tomamu's sea of clouds",
+            "ja": "大雪山のナキウサギやキタキツネ、トマムの雲海"
+          },
+          "history": {
+            "zh": "富良野的薰衣草曾一度要被淘汰，因一张铁路月历照片而重获新生",
+            "en": "Furano's lavender was nearly abandoned until a railway calendar photo made it famous",
+            "ja": "富良野のラベンダーは一時衰退、国鉄カレンダーの写真で一躍有名に"
+          },
+          "culture": {
+            "zh": "札幌的大通啤酒花园（7月下旬～8月中旬）",
+            "en": "Sapporo's Odori Beer Garden (late Jul – mid Aug)",
+            "ja": "さっぽろ大通ビアガーデン（7月下旬〜8月中旬）"
+          },
+          "food": {
+            "zh": "富良野哈密瓜、玉米、札幌啤酒",
+            "en": "Furano melon, sweetcorn, Sapporo beer",
+            "ja": "富良野メロン、とうもろこし、サッポロビール"
+          }
+        },
+        {
+          "season": "autumn",
+          "scenery": {
+            "zh": "大雪山旭岳9月中旬就开始红叶，是日本最早的红叶之一",
+            "en": "Daisetsuzan's Mt. Asahi starts turning in mid-September — among Japan's earliest autumn colour",
+            "ja": "大雪山旭岳は9月中旬から紅葉、日本で最も早い紅葉のひとつ"
+          },
+          "flora": {
+            "zh": "札幌北大的银杏大道、中岛公园的枫叶",
+            "en": "Ginkgo avenue at Hokkaido University; maples in Nakajima Park",
+            "ja": "北大のイチョウ並木、中島公園のカエデ"
+          },
+          "fauna": {
+            "zh": "鲑鱼回到丰平川",
+            "en": "Salmon return to the Toyohira River",
+            "ja": "豊平川に鮭が帰ってくる"
+          },
+          "history": {
+            "zh": "屯田兵一边守卫一边开垦这片土地",
+            "en": "Soldier-settlers (tondenhei) guarded and farmed this land",
+            "ja": "屯田兵が守りと開墾を担った"
+          },
+          "culture": {
+            "zh": "9月的「札幌秋季美食节」",
+            "en": "Sapporo Autumn Fest in September",
+            "ja": "9月のさっぽろオータムフェスト"
+          },
+          "food": {
+            "zh": "新米、马铃薯、玉米、秋鲑",
+            "en": "New rice, potatoes, corn, autumn salmon",
+            "ja": "新米、じゃがいも、とうもろこし、秋鮭"
+          }
+        },
+        {
+          "season": "winter",
+          "scenery": {
+            "zh": "2月札幌雪祭、旭川冬祭；TOMAMU的雾凇",
+            "en": "Snow festivals in Sapporo and Asahikawa in February; rime ice at Tomamu",
+            "ja": "2月のさっぽろ雪まつりと旭川冬まつり、トマムの霧氷"
+          },
+          "flora": {
+            "zh": "雪中的白桦、针叶林",
+            "en": "Birch and conifers in snow",
+            "ja": "雪の白樺と針葉樹"
+          },
+          "fauna": {
+            "zh": "旭山动物园的企鹅散步、街头的银喉长尾山雀（シマエナガ）",
+            "en": "Penguin walk at Asahiyama Zoo; the cotton-ball long-tailed tits (shima-enaga)",
+            "ja": "旭山動物園のペンギンの散歩、シマエナガ"
+          },
+          "history": {
+            "zh": "旭川在1902年测到−41.0℃，是日本官方最低气温纪录",
+            "en": "Asahikawa recorded −41.0 °C in 1902, Japan's official lowest temperature",
+            "ja": "旭川は1902年に−41.0℃、日本の公式最低気温"
+          },
+          "culture": {
+            "zh": "滑雪、雪地温泉",
+            "en": "Skiing and snow-view hot springs",
+            "ja": "スキーと雪見温泉"
+          },
+          "food": {
+            "zh": "札幌味噌拉面、旭川酱油拉面、汤咖喱",
+            "en": "Sapporo miso ramen, Asahikawa soy ramen, soup curry",
+            "ja": "札幌味噌ラーメン、旭川醤油ラーメン、スープカレー"
+          }
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "compass": "E",
+      "name": {
+        "zh": "东・道东（知床・网走・钏路・阿寒・十胜）",
+        "en": "East: Shiretoko, Abashiri, Kushiro, Akan, Tokachi",
+        "ja": "東・道東（知床・網走・釧路・阿寒・十勝）"
+      },
+      "short": {
+        "zh": "道东",
+        "en": "East",
+        "ja": "道東"
+      },
+      "summary": {
+        "zh": "北海道最原始的一面。世界遗产知床、日本最大的钏路湿原、火山湖阿寒摩周，冬天鄂霍次克海的流冰。十胜平原是日本的粮仓。",
+        "en": "Hokkaido at its wildest: World Heritage Shiretoko, Japan's largest wetland at Kushiro, the caldera lakes of Akan-Mashu and the winter drift ice of the Sea of Okhotsk. The Tokachi plain is Japan's breadbasket.",
+        "ja": "北海道の原始の顔。世界遺産・知床、日本最大の釧路湿原、阿寒摩周のカルデラ湖、冬のオホーツクの流氷。十勝平野は日本の食料庫。"
+      },
+      "routeIds": [
+        "eastern-hokkaido",
+        "drift-ice-okhotsk"
+      ],
+      "seasons": [
+        {
+          "season": "spring",
+          "scenery": {
+            "zh": "流冰离岸后的「开海」，知床五湖4月下旬开放",
+            "en": "The sea opens after the drift ice leaves; Shiretoko Five Lakes opens late April",
+            "ja": "流氷が去る「海明け」、知床五湖は4月下旬開園"
+          },
+          "flora": {
+            "zh": "水芭蕉、虾夷延胡索",
+            "en": "Skunk cabbage and Ezo corydalis",
+            "ja": "ミズバショウ、エゾエンゴサク"
+          },
+          "fauna": {
+            "zh": "棕熊冬眠醒来，最活跃（5～7月知床五湖需导游带）",
+            "en": "Bears wake from hibernation (guided walks only at Five Lakes May–Jul)",
+            "ja": "ヒグマが冬眠明け（5〜7月の知床五湖はガイド同行）"
+          },
+          "history": {
+            "zh": "阿伊努人认为万物都有神灵（kamuy），熊是从神的国度来的使者",
+            "en": "The Ainu see kamuy, spirits, in all things — the bear is a visitor from the gods' world",
+            "ja": "アイヌはあらゆるものにカムイが宿ると考え、熊は神の国からの使者"
+          },
+          "culture": {
+            "zh": "阿寒湖Ainu Kotan的工艺和舞蹈",
+            "en": "Crafts and dance at Akanko Ainu Kotan",
+            "ja": "阿寒湖アイヌコタンの工芸と舞踊"
+          },
+          "food": {
+            "zh": "网走的海明毛蟹、樱鳟",
+            "en": "Abashiri's spring hairy crab and cherry salmon",
+            "ja": "網走の海明け毛ガニ、サクラマス"
+          }
+        },
+        {
+          "season": "summer",
+          "scenery": {
+            "zh": "摩周湖的蓝和雾、知床半岛的断崖瀑布",
+            "en": "Lake Mashu's blue and fog; Shiretoko's cliffs and waterfalls",
+            "ja": "摩周湖の青と霧、知床半島の断崖と滝"
+          },
+          "flora": {
+            "zh": "小清水原生花园的玫瑰、萱草",
+            "en": "Wild roses and day-lilies at Koshimizu Natural Flower Garden",
+            "ja": "小清水原生花園のハマナスやエゾカンゾウ"
+          },
+          "fauna": {
+            "zh": "罗臼的虎鲸、抹香鲸观赏船",
+            "en": "Orca and sperm-whale watching from Rausu",
+            "ja": "羅臼のシャチ・マッコウクジラウォッチング"
+          },
+          "history": {
+            "zh": "知床「斯里埃托克」在阿伊努语里是「大地的尽头」",
+            "en": "'Shiretoko' comes from the Ainu for 'the end of the land'",
+            "ja": "「シレトク」はアイヌ語で「大地の果て」"
+          },
+          "culture": {
+            "zh": "十胜的「北海道花园街道」",
+            "en": "Tokachi's Hokkaido Garden Path",
+            "ja": "十勝の「北海道ガーデン街道」"
+          },
+          "food": {
+            "zh": "带广猪肉盖饭、十胜的甜点",
+            "en": "Obihiro pork bowls; Tokachi sweets",
+            "ja": "帯広の豚丼、十勝のスイーツ"
+          }
+        },
+        {
+          "season": "autumn",
+          "scenery": {
+            "zh": "阿寒、摩周、屈斜路的红叶，钏路湿原变成褐色",
+            "en": "Autumn colour at Akan, Mashu and Kussharo; the Kushiro marsh turns russet",
+            "ja": "阿寒・摩周・屈斜路の紅葉、釧路湿原は茶褐色に"
+          },
+          "flora": {
+            "zh": "落叶松变金黄",
+            "en": "Larches turn gold",
+            "ja": "カラマツが黄金色に"
+          },
+          "fauna": {
+            "zh": "鲑鱼洄游，棕熊在河里抓鱼",
+            "en": "Salmon run; bears fish in the rivers",
+            "ja": "鮭の遡上、川で鮭を獲るヒグマ"
+          },
+          "history": {
+            "zh": "阿寒湖的绿球藻（marimo）1952年成为特别天然纪念物，10月有「绿球藻节」",
+            "en": "Lake Akan's marimo became a Special Natural Monument in 1952; the Marimo Festival is in October",
+            "ja": "阿寒湖のマリモは1952年に特別天然記念物、10月にまりも祭り"
+          },
+          "culture": {
+            "zh": "十胜的收获季，路边直卖所",
+            "en": "Harvest time in Tokachi, roadside farm stands",
+            "ja": "十勝の収穫期、農産物直売所"
+          },
+          "food": {
+            "zh": "秋刀鱼、秋鲑、钏路炉端烧",
+            "en": "Pacific saury, autumn salmon, Kushiro robatayaki",
+            "ja": "サンマ、秋鮭、釧路の炉端焼き"
+          }
+        },
+        {
+          "season": "winter",
+          "scenery": {
+            "zh": "1月下旬～3月鄂霍次克海的流冰；冰封的阿寒湖",
+            "en": "Drift ice on the Sea of Okhotsk late Jan – Mar; frozen Lake Akan",
+            "ja": "1月下旬〜3月のオホーツクの流氷、凍った阿寒湖"
+          },
+          "flora": {
+            "zh": "湿原的雾凇和「毛霜」",
+            "en": "Rime and frost flowers on the marsh",
+            "ja": "湿原の霧氷やフロストフラワー"
+          },
+          "fauna": {
+            "zh": "丹顶鹤的求偶舞、虎头海雕和白尾海雕停在流冰上",
+            "en": "Cranes' courtship dances; Steller's and white-tailed sea eagles on the ice",
+            "ja": "タンチョウの求愛ダンス、流氷に乗るオオワシ・オジロワシ"
+          },
+          "history": {
+            "zh": "丹顶鹤一度被认为灭绝，靠鹤居村居民冬季喂食才恢复",
+            "en": "Cranes were once thought extinct; winter feeding by Tsurui villagers brought them back",
+            "ja": "一時は絶滅したと思われたタンチョウ、鶴居村の人々の給餌で回復"
+          },
+          "culture": {
+            "zh": "网走监狱博物馆讲述开拓道路的囚犯历史",
+            "en": "The Abashiri Prison Museum tells of convicts who built the region's roads",
+            "ja": "博物館網走監獄が伝える囚人の道路開削の歴史"
+          },
+          "food": {
+            "zh": "流冰季节的毛蟹、喜知次（大翅鲪鲉）",
+            "en": "Hairy crab and kinki rockfish in ice season",
+            "ja": "毛ガニ、キンキ"
+          }
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "compass": "S",
+      "name": {
+        "zh": "南・道南（函馆・大沼・松前・江差）",
+        "en": "South: Hakodate, Onuma, Matsumae, Esashi",
+        "ja": "南・道南（函館・大沼・松前・江差）"
+      },
+      "short": {
+        "zh": "道南",
+        "en": "South",
+        "ja": "道南"
+      },
+      "summary": {
+        "zh": "北海道最温暖、历史最悠久的地方。函馆是日本最早开放的港口之一，松前是北海道唯一的江户城下町，江差是鲱鱼和民谣的故乡。",
+        "en": "Hokkaido's mildest and oldest region: Hakodate was one of Japan's first open ports, Matsumae was Hokkaido's only Edo-period castle town, and Esashi is a home of herring wealth and folk song.",
+        "ja": "北海道で最も温暖で歴史の古い地域。日本最初期の開港地・函館、道内唯一の江戸時代の城下町・松前、ニシンと民謡の江差。"
+      },
+      "routeIds": [
+        "hakodate-four-seasons"
+      ],
+      "seasons": [
+        {
+          "season": "spring",
+          "scenery": {
+            "zh": "北海道最早的春天，驹之岳倒映在大沼",
+            "en": "Hokkaido's earliest spring; Mt. Komagatake mirrored in Onuma",
+            "ja": "道内でいちばん早い春、大沼に映る駒ヶ岳"
+          },
+          "flora": {
+            "zh": "松前公园约250种、1万棵樱花，五棱郭的星形樱花",
+            "en": "About 250 varieties and 10,000 cherry trees at Matsumae Park; the star-shaped blossom of Goryokaku",
+            "ja": "松前公園の約250種1万本の桜、五稜郭の星形の桜"
+          },
+          "fauna": {
+            "zh": "候鸟在大沼休息",
+            "en": "Migrating birds rest at Onuma",
+            "ja": "渡り鳥が大沼で羽を休める"
+          },
+          "history": {
+            "zh": "松前藩是江户时代唯一统治北海道的藩，与阿伊努人交易",
+            "en": "The Matsumae clan was the only Edo-period domain in Hokkaido, trading with the Ainu",
+            "ja": "松前藩は江戸時代に北海道を治めた唯一の藩、アイヌと交易"
+          },
+          "culture": {
+            "zh": "函馆元町的坡道与教堂",
+            "en": "Hakodate's Motomachi slopes and churches",
+            "ja": "函館元町の坂と教会"
+          },
+          "food": {
+            "zh": "春天的乌贼、北寄贝",
+            "en": "Squid and surf clams",
+            "ja": "イカ、ホッキ貝"
+          }
+        },
+        {
+          "season": "summer",
+          "scenery": {
+            "zh": "函馆山夜景，海峡对岸是本州",
+            "en": "Mt. Hakodate's night view, with Honshu across the strait",
+            "ja": "函館山の夜景、海峡の向こうは本州"
+          },
+          "flora": {
+            "zh": "大沼的莲花与新绿",
+            "en": "Lotus and fresh green at Onuma",
+            "ja": "大沼の睡蓮と新緑"
+          },
+          "fauna": {
+            "zh": "夏夜海上点点的渔火（钓乌贼船）",
+            "en": "Lights of squid boats dotting the sea at night",
+            "ja": "夏の夜の海にイカ釣り漁火"
+          },
+          "history": {
+            "zh": "1854年日美条约后函馆开港，1859年成为国际贸易港",
+            "en": "Hakodate opened under the 1854 US–Japan treaty and became an international trading port in 1859",
+            "ja": "1854年の日米和親条約で開港、1859年に国際貿易港"
+          },
+          "culture": {
+            "zh": "函馆港祭（8月初）、江差追分民谣全国大会（9月）",
+            "en": "Hakodate Port Festival in early August; the national Esashi Oiwake folk-song contest (Sep)",
+            "ja": "8月上旬の函館港まつり、9月の江差追分全国大会"
+          },
+          "food": {
+            "zh": "活乌贼生鱼片、盐味拉面",
+            "en": "Live squid sashimi and shio ramen",
+            "ja": "活イカ刺し、塩ラーメン"
+          }
+        },
+        {
+          "season": "autumn",
+          "scenery": {
+            "zh": "大沼的红叶倒影（10月中旬～11月上旬）",
+            "en": "Autumn reflections at Onuma (mid-Oct – early Nov)",
+            "ja": "大沼の紅葉の水鏡（10月中旬〜11月上旬）"
+          },
+          "flora": {
+            "zh": "香雪园的枫叶",
+            "en": "Maples at Kosetsu-en garden",
+            "ja": "香雪園のもみじ"
+          },
+          "fauna": {
+            "zh": "鲑鱼回溯",
+            "en": "Salmon running",
+            "ja": "鮭の遡上"
+          },
+          "history": {
+            "zh": "1869年箱馆战争结束于五棱郭，土方岁三战死",
+            "en": "The Battle of Hakodate ended at Goryokaku in 1869; Hijikata Toshizo fell",
+            "ja": "1869年、箱館戦争は五稜郭で終結、土方歳三戦死"
+          },
+          "culture": {
+            "zh": "江差的「鲱鱼御殿」与古街",
+            "en": "Esashi's herring mansions and old streets",
+            "ja": "江差のニシン御殿と古い町並み"
+          },
+          "food": {
+            "zh": "新米、栗子、乌贼",
+            "en": "New rice, chestnuts, squid",
+            "ja": "新米、栗、イカ"
+          }
+        },
+        {
+          "season": "winter",
+          "scenery": {
+            "zh": "雪中的教堂和坡道，比道东温和许多",
+            "en": "Churches and slopes in snow — much milder than the east",
+            "ja": "雪の教会と坂、道東よりずっと穏やか"
+          },
+          "flora": {
+            "zh": "八幡坂行道树点灯",
+            "en": "Illuminated trees on Hachiman-zaka",
+            "ja": "八幡坂の並木のライトアップ"
+          },
+          "fauna": {
+            "zh": "汤之川泡温泉的猴子，大沼冰上钓西太公鱼",
+            "en": "Monkeys in Yunokawa's hot spring; ice fishing on Onuma",
+            "ja": "湯の川のサル山温泉、大沼のワカサギ釣り"
+          },
+          "history": {
+            "zh": "东正教堂、天主教堂、圣公会教堂相邻，见证开港后的多元文化",
+            "en": "Orthodox, Catholic and Anglican churches side by side — legacies of the open port",
+            "ja": "ハリストス正教会・カトリック・聖公会が並び、開港の多文化を伝える"
+          },
+          "culture": {
+            "zh": "12月函馆圣诞幻想节",
+            "en": "Hakodate Christmas Fantasy in December",
+            "ja": "12月のはこだてクリスマスファンタジー"
+          },
+          "food": {
+            "zh": "冬季的鳕鱼、真鳕白子（鱈の白子）",
+            "en": "Cod and cod milt",
+            "ja": "タラ、タチ（白子）"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "北海道の概要（北海道庁）",
+      "url": "https://www.pref.hokkaido.lg.jp/ss/tkk/hokkaidogaisetsu.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "北海道の国立公園（環境省）",
+      "url": "https://www.env.go.jp/park/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "知床（世界遺産 知床）",
+      "url": "https://shiretoko-whc.com/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "HOKKAIDO LOVE! 北海道観光公式サイト",
+      "url": "https://www.visit-hokkaido.jp/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "松前公園の桜（松前町）",
+      "url": "https://www.town.matsumae.hokkaido.jp/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "気象庁 歴代全国ランキング",
+      "url": "https://www.data.jma.go.jp/stats/etrn/view/rankall.php",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "函館市公式観光情報 はこぶら",
+      "url": "https://www.hakobura.jp/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "礼文島観光協会",
+      "url": "https://www.rebun-island.jp/",
+      "checkedAt": "2026-12-10"
+    }
+  ]
+}

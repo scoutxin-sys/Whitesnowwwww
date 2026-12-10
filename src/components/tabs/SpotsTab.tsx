@@ -1,8 +1,11 @@
 import { useLang } from '../../i18n/LangContext';
+import { seasonLabel } from '../../i18n/ui';
 import type { Route, Spot } from '../../types/route';
 
+const seasonIcon = { spring: '🌸', summer: '🌿', autumn: '🍁', winter: '❄️' } as const;
+
 function SpotCard({ spot }: { spot: Spot }) {
-  const { l, t } = useLang();
+  const { lang, l, t } = useLang();
   return (
     <>
       <article className="card">
@@ -20,6 +23,21 @@ function SpotCard({ spot }: { spot: Spot }) {
           ))}
         </ul>
         {spot.note && <p className="note">{l(spot.note)}</p>}
+        {spot.fourSeasons && spot.fourSeasons.length > 0 && (
+          <>
+            <h4>{t('fourSeasons')}</h4>
+            <ul className="four-seasons">
+              {spot.fourSeasons.map((fs) => (
+                <li key={fs.season} className={`season-${fs.season}`}>
+                  <span className={`chip season-${fs.season}`}>
+                    {seasonIcon[fs.season]} {seasonLabel[fs.season][lang]}
+                  </span>
+                  <span>{l(fs.text)}</span>
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
       </article>
 
       {spot.stories && spot.stories.length > 0 && (

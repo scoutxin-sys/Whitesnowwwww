@@ -1,0 +1,1178 @@
+{
+  "id": "hakodate-four-seasons",
+  "title": {
+    "zh": "函馆四季两日游：百万夜景、坡道洋馆、五棱郭",
+    "en": "Hakodate in Any Season, 2 Days: Night View, Hillside Churches, Goryokaku",
+    "ja": "函館（四季）1泊2日：夜景・元町の坂と教会・五稜郭"
+  },
+  "region": {
+    "id": "dounan",
+    "name": {
+      "zh": "道南（函馆）",
+      "en": "Southern Hokkaido (Hakodate)",
+      "ja": "道南（函館）"
+    },
+    "order": 3
+  },
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "summary": {
+    "zh": "函馆是日本最早对外开放的港口之一，坡道上留着教堂和洋馆，星形的五棱郭是幕末最后一场内战的舞台。晚上从函馆山看两边都是海、中间细细一条的灯光夜景。春天五棱郭樱花、夏天凉爽、秋天大沼红叶、冬天海上的圣诞树和泡温泉的猴子，四季都好玩。",
+    "en": "Hakodate was one of Japan's first ports opened to the world: churches and Western houses line its hillsides, and the star-shaped Goryokaku was the stage of the last battle of the Boshin War. At night, Mt. Hakodate looks down on a narrow ribbon of lights between two seas. Cherry blossoms at Goryokaku in spring, cool summers, autumn colour at Onuma, and in winter a Christmas tree on the water and monkeys in a hot spring.",
+    "ja": "日本で最も早く開かれた港のひとつ・函館。坂の上には教会や洋館が残り、星形の五稜郭は戊辰戦争最後の戦いの舞台。夜は函館山から、両側を海に挟まれた街の灯りを一望。春は五稜郭の桜、夏は涼しく、秋は大沼の紅葉、冬は海上のクリスマスツリーと温泉に入るサル――四季それぞれに楽しめます。"
+  },
+  "duration": {
+    "zh": "两天一夜",
+    "en": "1 night, 2 days",
+    "ja": "1泊2日"
+  },
+  "emoji": "🌃",
+  "checkedAt": "2026-12-10",
+  "timeline": [
+    {
+      "day": 1,
+      "time": "08:00",
+      "title": {
+        "zh": "札幌坐JR特急「北斗」出发",
+        "en": "JR Hokuto limited express from Sapporo",
+        "ja": "札幌から特急北斗で出発"
+      },
+      "note": {
+        "zh": "到函馆约3小时45分～4小时，全车对号座。",
+        "en": "About 3 hr 45 min – 4 hr to Hakodate; all seats reserved.",
+        "ja": "函館まで約3時間45分〜4時間、全車指定席。"
+      }
+    },
+    {
+      "day": 1,
+      "time": "12:00",
+      "title": {
+        "zh": "到函馆，午饭吃盐味拉面",
+        "en": "Arrive; shio ramen for lunch",
+        "ja": "函館着、昼は塩ラーメン"
+      }
+    },
+    {
+      "day": 1,
+      "time": "13:00",
+      "title": {
+        "zh": "元町散步：八幡坂、函馆东正教堂",
+        "en": "Motomachi walk: Hachiman-zaka, the Orthodox Church",
+        "ja": "元町散策：八幡坂・函館ハリストス正教会"
+      },
+      "note": {
+        "zh": "坐市电到「末广町」站下车。",
+        "en": "Take the streetcar to Suehiro-cho.",
+        "ja": "市電「末広町」下車。"
+      }
+    },
+    {
+      "day": 1,
+      "time": "15:30",
+      "title": {
+        "zh": "金森红砖仓库（湾区）",
+        "en": "Kanemori Red Brick Warehouses (Bay Area)",
+        "ja": "金森赤レンガ倉庫（ベイエリア）"
+      },
+      "note": {
+        "zh": "12月1日～25日傍晚有海上的大圣诞树和烟花。",
+        "en": "1–25 Dec: a giant Christmas tree on the water and fireworks at dusk.",
+        "ja": "12月1日〜25日は海上の巨大ツリーと花火。"
+      }
+    },
+    {
+      "day": 1,
+      "time": "17:00",
+      "title": {
+        "zh": "坐缆车上函馆山看夜景",
+        "en": "Ropeway up Mt. Hakodate for the night view",
+        "ja": "ロープウェイで函館山の夜景"
+      },
+      "note": {
+        "zh": "日落前30分钟上去，可以看着天色变暗、灯一盏盏亮起来。冬天日落早，16点多就够暗。",
+        "en": "Go up 30 minutes before sunset to watch the lights come on. In winter it's dark soon after 16:00.",
+        "ja": "日没30分前に上ると、街の灯りがともっていく様子が見られます。冬は16時過ぎには暗くなります。"
+      }
+    },
+    {
+      "day": 1,
+      "time": "19:30",
+      "title": {
+        "zh": "晚餐，住汤之川温泉或函馆站附近",
+        "en": "Dinner; stay at Yunokawa Onsen or near the station",
+        "ja": "夕食、湯の川温泉か函館駅周辺泊"
+      }
+    },
+    {
+      "day": 2,
+      "time": "07:30",
+      "title": {
+        "zh": "函馆朝市吃海鲜丼",
+        "en": "Seafood bowl at the Hakodate Morning Market",
+        "ja": "函館朝市で海鮮丼"
+      },
+      "note": {
+        "zh": "就在函馆站旁边，有钓活乌贼当场做成生鱼片的店。",
+        "en": "Right next to the station — some stalls let you catch a live squid and eat it as sashimi.",
+        "ja": "函館駅のすぐ隣。生きたイカを釣ってその場で刺身にする店も。"
+      }
+    },
+    {
+      "day": 2,
+      "time": "09:30",
+      "title": {
+        "zh": "五棱郭塔 → 五棱郭公园",
+        "en": "Goryokaku Tower → Goryokaku Park",
+        "ja": "五稜郭タワー → 五稜郭公園"
+      },
+      "note": {
+        "zh": "从塔上看星形城郭；下来在城郭里散步，看箱馆奉行所。",
+        "en": "See the star from the tower, then walk inside the fort to the Hakodate Magistrate's Office.",
+        "ja": "タワーから星形を眺め、城郭内を散策して箱館奉行所へ。"
+      }
+    },
+    {
+      "day": 2,
+      "time": "12:00",
+      "title": {
+        "zh": "汤之川：热带植物园的「猴子温泉」（12月～5月黄金周）",
+        "en": "Yunokawa: the monkeys' hot spring at the Tropical Botanical Garden (Dec – early May)",
+        "ja": "湯の川：熱帯植物園の「サル山温泉」（12月〜GW）"
+      }
+    },
+    {
+      "day": 2,
+      "time": "14:30",
+      "title": {
+        "zh": "坐JR特急「北斗」回札幌",
+        "en": "JR Hokuto back to Sapporo",
+        "ja": "特急北斗で札幌へ"
+      }
+    }
+  ],
+  "transportOptions": [
+    {
+      "id": "jr-hokuto",
+      "icon": "🚄",
+      "name": {
+        "zh": "JR特急「北斗」（札幌↔函馆）",
+        "en": "JR Hokuto (Sapporo ↔ Hakodate)",
+        "ja": "特急北斗（札幌↔函館）"
+      },
+      "summary": {
+        "zh": "时间表用的走法。一天约11班，沿途经过登别、洞爷，可以顺路停留。",
+        "en": "The schedule's route. About 11 trains a day via Noboribetsu and Lake Toya — easy to break the journey.",
+        "ja": "スケジュールで使うルート。1日約11本、登別・洞爺を経由するので途中下車も。"
+      },
+      "totalTime": {
+        "zh": "单程约3小时45分～4小时（最快约3小时半）",
+        "en": "About 3 hr 45 min – 4 hr one way (fastest about 3.5 hr)",
+        "ja": "片道約3時間45分〜4時間（最速約3時間半）"
+      },
+      "totalFare": {
+        "zh": "以JR北海道官网为准（全车对号座）",
+        "en": "See JR Hokkaido (all seats reserved)",
+        "ja": "JR北海道で確認（全車指定席）"
+      },
+      "pros": [
+        {
+          "zh": "左手边常能看到内浦湾的海景",
+          "en": "Sea views over Uchiura Bay along the way",
+          "ja": "内浦湾の海を眺めながら"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "单程近4小时，一日来回太赶",
+          "en": "Nearly 4 hr each way — too much for a day trip",
+          "ja": "片道4時間近く、日帰りは忙しい"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "JR札幌站",
+            "en": "JR Sapporo Station",
+            "ja": "JR札幌駅"
+          },
+          "to": {
+            "zh": "JR函馆站",
+            "en": "JR Hakodate Station",
+            "ja": "JR函館駅"
+          },
+          "mode": {
+            "zh": "特急「北斗」",
+            "en": "Limited express Hokuto",
+            "ja": "特急北斗"
+          },
+          "duration": {
+            "zh": "约3小时45分～4小时",
+            "en": "About 3 hr 45 min – 4 hr",
+            "ja": "約3時間45分〜4時間"
+          },
+          "fare": {
+            "zh": "以JR北海道官网为准",
+            "en": "See JR Hokkaido",
+            "ja": "JR北海道で確認"
+          },
+          "boardingPoint": {
+            "zh": "JR札幌站",
+            "en": "JR Sapporo Station",
+            "ja": "JR札幌駅"
+          }
+        }
+      ],
+      "usedInTimeline": true
+    },
+    {
+      "id": "shinkansen",
+      "icon": "🚅",
+      "name": {
+        "zh": "从东京坐北海道新干线",
+        "en": "Hokkaido Shinkansen from Tokyo",
+        "ja": "東京から北海道新幹線"
+      },
+      "summary": {
+        "zh": "东京到新函馆北斗最快3小时57分，再换「函馆Liner」到函馆站。",
+        "en": "Tokyo to Shin-Hakodate-Hokuto in as little as 3 hr 57 min, then the Hakodate Liner into town.",
+        "ja": "東京〜新函館北斗は最速3時間57分、はこだてライナーで函館駅へ。"
+      },
+      "totalTime": {
+        "zh": "东京→新函馆北斗约4小时",
+        "en": "Tokyo → Shin-Hakodate-Hokuto about 4 hr",
+        "ja": "東京→新函館北斗約4時間"
+      },
+      "totalFare": {
+        "zh": "以JR官网为准",
+        "en": "See JR",
+        "ja": "JRで確認"
+      },
+      "pros": [
+        {
+          "zh": "从本州直接进北海道，函馆可以当第一站",
+          "en": "Straight in from Honshu — make Hakodate your first stop",
+          "ja": "本州から直接。函館を旅の起点に"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "新函馆北斗站不在市区，要再换车",
+          "en": "Shin-Hakodate-Hokuto is outside town — one more change",
+          "ja": "新函館北斗駅は市外、乗り換えが必要"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "JR东京站",
+            "en": "JR Tokyo Station",
+            "ja": "JR東京駅"
+          },
+          "to": {
+            "zh": "新函馆北斗站",
+            "en": "Shin-Hakodate-Hokuto",
+            "ja": "新函館北斗駅"
+          },
+          "mode": {
+            "zh": "东北・北海道新干线「隼」",
+            "en": "Tohoku-Hokkaido Shinkansen Hayabusa",
+            "ja": "東北・北海道新幹線はやぶさ"
+          },
+          "duration": {
+            "zh": "3小时57分～4小时27分",
+            "en": "3 hr 57 min – 4 hr 27 min",
+            "ja": "3時間57分〜4時間27分"
+          },
+          "fare": {
+            "zh": "以JR官网为准",
+            "en": "See JR",
+            "ja": "JRで確認"
+          },
+          "boardingPoint": {
+            "zh": "JR东京站",
+            "en": "JR Tokyo Station",
+            "ja": "JR東京駅"
+          }
+        },
+        {
+          "from": {
+            "zh": "新函馆北斗站",
+            "en": "Shin-Hakodate-Hokuto",
+            "ja": "新函館北斗駅"
+          },
+          "to": {
+            "zh": "JR函馆站",
+            "en": "JR Hakodate Station",
+            "ja": "JR函館駅"
+          },
+          "mode": {
+            "zh": "「函馆Liner」",
+            "en": "Hakodate Liner",
+            "ja": "はこだてライナー"
+          },
+          "duration": {
+            "zh": "约20分钟",
+            "en": "About 20 min",
+            "ja": "約20分"
+          },
+          "fare": {
+            "zh": "以JR官网为准",
+            "en": "See JR",
+            "ja": "JRで確認"
+          },
+          "boardingPoint": {
+            "zh": "新干线换乘",
+            "en": "Transfer from the Shinkansen",
+            "ja": "新幹線から乗り換え"
+          }
+        }
+      ]
+    },
+    {
+      "id": "in-town",
+      "icon": "🚋",
+      "name": {
+        "zh": "函馆市内：市电 + 巴士",
+        "en": "Getting around: streetcar + bus",
+        "ja": "市内移動：市電＋バス"
+      },
+      "summary": {
+        "zh": "函馆市区不大，市电串起函馆站、元町、五棱郭、汤之川，买一日券最划算。",
+        "en": "Hakodate is compact; the streetcar links the station, Motomachi, Goryokaku and Yunokawa — a day pass is best value.",
+        "ja": "市内はコンパクト。市電が函館駅・元町・五稜郭・湯の川を結び、1日券がお得。"
+      },
+      "totalTime": {
+        "zh": "各站之间约5～30分钟",
+        "en": "About 5–30 min between stops",
+        "ja": "各所5〜30分"
+      },
+      "totalFare": {
+        "zh": "一日券以官网为准",
+        "en": "See official site for day passes",
+        "ja": "1日乗車券は公式サイトで確認"
+      },
+      "pros": [
+        {
+          "zh": "复古的路面电车本身就很好拍",
+          "en": "The retro streetcars are photogenic",
+          "ja": "レトロな市電も絵になる"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "去函馆山缆车站要从「十字街」站走一段坡",
+          "en": "A walk uphill from Jujigai to the ropeway",
+          "ja": "ロープウェイ山麓駅へは「十字街」から坂を歩く"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "函馆站前",
+            "en": "Hakodate-ekimae",
+            "ja": "函館駅前"
+          },
+          "to": {
+            "zh": "末广町（元町）",
+            "en": "Suehiro-cho (Motomachi)",
+            "ja": "末広町（元町）"
+          },
+          "mode": {
+            "zh": "市电",
+            "en": "Streetcar",
+            "ja": "市電"
+          },
+          "duration": {
+            "zh": "约5分钟",
+            "en": "About 5 min",
+            "ja": "約5分"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "boardingPoint": {
+            "zh": "函馆站前电停",
+            "en": "Hakodate-ekimae stop",
+            "ja": "函館駅前電停"
+          }
+        },
+        {
+          "from": {
+            "zh": "函馆站前",
+            "en": "Hakodate-ekimae",
+            "ja": "函館駅前"
+          },
+          "to": {
+            "zh": "五棱郭公园前",
+            "en": "Goryokaku-koen-mae",
+            "ja": "五稜郭公園前"
+          },
+          "mode": {
+            "zh": "市电",
+            "en": "Streetcar",
+            "ja": "市電"
+          },
+          "duration": {
+            "zh": "约15分钟",
+            "en": "About 15 min",
+            "ja": "約15分"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "boardingPoint": {
+            "zh": "函馆站前电停",
+            "en": "Hakodate-ekimae stop",
+            "ja": "函館駅前電停"
+          }
+        },
+        {
+          "from": {
+            "zh": "五棱郭公园前",
+            "en": "Goryokaku-koen-mae",
+            "ja": "五稜郭公園前"
+          },
+          "to": {
+            "zh": "汤之川",
+            "en": "Yunokawa",
+            "ja": "湯の川"
+          },
+          "mode": {
+            "zh": "市电",
+            "en": "Streetcar",
+            "ja": "市電"
+          },
+          "duration": {
+            "zh": "约15分钟",
+            "en": "About 15 min",
+            "ja": "約15分"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "boardingPoint": {
+            "zh": "五棱郭公园前电停",
+            "en": "Goryokaku-koen-mae stop",
+            "ja": "五稜郭公園前電停"
+          },
+          "note": {
+            "zh": "热带植物园从「汤之川」站走约15分钟。",
+            "en": "The Tropical Botanical Garden is about 15 min on foot from Yunokawa.",
+            "ja": "熱帯植物園は「湯の川」から徒歩約15分。"
+          }
+        }
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "area": {
+        "zh": "元町・湾区",
+        "en": "Motomachi / Bay Area",
+        "ja": "元町・ベイエリア"
+      },
+      "name": {
+        "zh": "函馆山夜景（函馆山缆车）",
+        "en": "Mt. Hakodate night view (ropeway)",
+        "ja": "函館山の夜景（函館山ロープウェイ）"
+      },
+      "openingHours": {
+        "zh": "约10:00～22:00（10月～4月中旬约到21:00）；2026年10月20日～11月8日检修停运",
+        "en": "About 10:00–22:00 (to about 21:00 Oct – mid Apr); closed for maintenance 20 Oct – 8 Nov 2026",
+        "ja": "おおむね10:00〜22:00（10月〜4月中旬は21:00ごろまで）。2026年10月20日〜11月8日は点検運休"
+      },
+      "ticket": {
+        "zh": "往返成人 ¥1,800、儿童 ¥900",
+        "en": "Return: adult ¥1,800, child ¥900",
+        "ja": "往復 大人1,800円、小人900円"
+      },
+      "highlights": [
+        {
+          "zh": "城市被两边的海夹成细腰形状，灯光像扇子一样展开",
+          "en": "The city pinched to a narrow waist between two seas, its lights spreading like a fan",
+          "ja": "両側を海に挟まれてくびれた街に、扇のように灯りが広がる"
+        },
+        {
+          "zh": "日落前上去，可以看黄昏到夜晚的变化",
+          "en": "Go before sunset to watch dusk turn to night",
+          "ja": "日没前に上がると夕暮れから夜への変化が見られる"
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "夜里还冷，空气清澈",
+            "en": "Still chilly at night, with clear air",
+            "ja": "夜はまだ冷えるが空気が澄む"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "游客最多，偶尔会被海雾盖住",
+            "en": "Busiest season; sea fog sometimes rolls in",
+            "ja": "最も混む季節、海霧に包まれることも"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "空气透明度高，夜景最清楚",
+            "en": "Crisp air — the clearest views",
+            "ja": "空気が澄み、夜景がいちばんくっきり"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "雪地反光让城市更亮，但山顶风很冷",
+            "en": "Snow makes the city glow brighter — but it's freezing up top",
+            "ja": "雪明かりで街がより明るく、山頂は極寒"
+          }
+        }
+      ],
+      "note": {
+        "zh": "观光旺季缆车要排队，可以早点上去。",
+        "en": "Expect queues in peak season — go early.",
+        "ja": "繁忙期は行列になるので早めに。"
+      }
+    },
+    {
+      "area": {
+        "zh": "元町・湾区",
+        "en": "Motomachi / Bay Area",
+        "ja": "元町・ベイエリア"
+      },
+      "name": {
+        "zh": "元町：八幡坂与函馆东正教堂",
+        "en": "Motomachi: Hachiman-zaka and the Hakodate Orthodox Church",
+        "ja": "元町：八幡坂と函館ハリストス正教会"
+      },
+      "openingHours": {
+        "zh": "坡道随时可去；教堂开放时间以官网为准",
+        "en": "Slopes any time; see official site for church hours",
+        "ja": "坂は常時、教会の公開時間は公式サイトで確認"
+      },
+      "ticket": {
+        "zh": "坡道免费；教堂参观以现场为准",
+        "en": "Slopes free; church as posted",
+        "ja": "坂は無料、教会は現地で確認"
+      },
+      "highlights": [
+        {
+          "zh": "八幡坂笔直通向港口，是很多电影、广告的取景地",
+          "en": "Hachiman-zaka runs straight down to the harbour — a favourite of films and adverts",
+          "ja": "港へまっすぐ下る八幡坂は映画やCMの撮影地"
+        },
+        {
+          "zh": "白墙绿屋顶的东正教堂，1983年成为国家重要文化财",
+          "en": "The white-walled, green-roofed Orthodox Church, an Important Cultural Property since 1983",
+          "ja": "白壁と緑の屋根のハリストス正教会は1983年に国の重要文化財"
+        },
+        {
+          "zh": "元町末广町是国家重要传统建筑群保存地区",
+          "en": "Motomachi-Suehirocho is a protected historic district",
+          "ja": "元町末広町は国の重要伝統的建造物群保存地区"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "「当当寺」的钟声",
+            "en": "The bells of 'Gangan-dera'",
+            "ja": "「ガンガン寺」の鐘"
+          },
+          "body": {
+            "zh": "1859年函馆作为国际贸易港开港，各国领事馆、教会陆续建在坡上。东正教堂起源于1860年俄罗斯领事馆附属的礼拜堂，1861年传教士尼古拉来到这里，后来到东京把东正教传遍日本。现在的教堂是1916年重建的。它的钟声「当当」响，被当地人亲切地叫做「当当寺（ガンガン寺）」，也入选了「日本音风景百选」。",
+            "en": "In 1859 Hakodate opened as an international trading port, and consulates and churches rose on its slopes. The Orthodox Church began in 1860 as the Russian consulate's chapel; in 1861 the missionary Nikolai arrived here, later moving to Tokyo to spread Orthodoxy across Japan. Today's building dates from 1916. Its clanging bells earned it the local nickname 'Gangan-dera' — 'the clang-clang temple' — and they're listed among Japan's 100 Soundscapes.",
+            "ja": "1859年に国際貿易港として開港した函館。坂の上には各国の領事館や教会が建ちました。ハリストス正教会の始まりは1860年のロシア領事館付属聖堂。1861年に聖ニコライが着任し、のちに東京へ移って日本各地に正教を広めました。現在の聖堂は1916年の再建。鐘の音から「ガンガン寺」と親しまれ、「日本の音風景百選」にも選ばれています。"
+          }
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "坡道旁的樱花和新绿",
+            "en": "Blossom and fresh green along the slopes",
+            "ja": "坂沿いの桜と新緑"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "晴天的蓝色海港最上镜",
+            "en": "Blue harbour on clear days — most photogenic",
+            "ja": "晴れた日の青い港がいちばん映える"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "行道树变黄，洋馆配秋色",
+            "en": "Golden street trees and Western houses",
+            "ja": "色づく並木と洋館"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "八幡坂的行道树点灯，雪中的教堂",
+            "en": "Illuminated trees on Hachiman-zaka; churches in the snow",
+            "ja": "八幡坂の並木がライトアップ、雪の教会"
+          }
+        }
+      ]
+    },
+    {
+      "area": {
+        "zh": "元町・湾区",
+        "en": "Motomachi / Bay Area",
+        "ja": "元町・ベイエリア"
+      },
+      "name": {
+        "zh": "金森红砖仓库（湾区）",
+        "en": "Kanemori Red Brick Warehouses (Bay Area)",
+        "ja": "金森赤レンガ倉庫（ベイエリア）"
+      },
+      "openingHours": {
+        "zh": "各店不同",
+        "en": "Varies by shop",
+        "ja": "店舗により異なる"
+      },
+      "ticket": {
+        "zh": "免费",
+        "en": "Free",
+        "ja": "無料"
+      },
+      "highlights": [
+        {
+          "zh": "开港时期的红砖仓库改成的商店、餐厅",
+          "en": "Red-brick warehouses from the port's early days, now shops and restaurants",
+          "ja": "開港期の赤レンガ倉庫を活かした店やレストラン"
+        },
+        {
+          "zh": "12月有「函馆圣诞幻想节」",
+          "en": "The Hakodate Christmas Fantasy in December",
+          "ja": "12月は「はこだてクリスマスファンタジー」"
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "海边散步很舒服",
+            "en": "Pleasant harbourside strolls",
+            "ja": "海辺の散歩が気持ちいい"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "运河边坐下来吃冰淇淋",
+            "en": "Ice cream by the canal",
+            "ja": "運河沿いでソフトクリーム"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "傍晚红砖被夕阳照得很美",
+            "en": "Bricks glowing in the evening light",
+            "ja": "夕日に映える赤レンガ"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "海上约15万颗灯的大圣诞树，每晚18:00放烟花（12/1～12/25）",
+            "en": "A giant tree of about 150,000 lights on the water, fireworks nightly at 18:00 (1–25 Dec)",
+            "ja": "海上に約15万球の巨大ツリー、毎晩18時に花火（12/1〜12/25）"
+          }
+        }
+      ]
+    },
+    {
+      "area": {
+        "zh": "五棱郭・汤之川",
+        "en": "Goryokaku / Yunokawa",
+        "ja": "五稜郭・湯の川"
+      },
+      "name": {
+        "zh": "五棱郭塔与五棱郭公园",
+        "en": "Goryokaku Tower and Park",
+        "ja": "五稜郭タワーと五稜郭公園"
+      },
+      "openingHours": {
+        "zh": "塔：约9:00～18:00（4月下旬～10月下旬约8:00～19:00），以官网为准；公园随时可去",
+        "en": "Tower: about 9:00–18:00 (about 8:00–19:00 late Apr – late Oct) — see official site; park any time",
+        "ja": "タワー：おおむね9:00〜18:00（4月下旬〜10月下旬は8:00〜19:00）、公式サイトで確認。公園は常時"
+      },
+      "ticket": {
+        "zh": "塔：成人 ¥1,200、中高生 ¥900、小学生 ¥600；公园免费",
+        "en": "Tower: adult ¥1,200, junior/senior high ¥900, elementary ¥600; park free",
+        "ja": "タワー：大人1,200円、中高生900円、小学生600円。公園は無料"
+      },
+      "highlights": [
+        {
+          "zh": "107米高的塔，在约90米的展望台正上方看星形城郭",
+          "en": "From the deck about 90 m up the 107 m tower, look straight down on the star-shaped fort",
+          "ja": "高さ107mのタワーの展望台（約90m）から星形をほぼ真上から"
+        },
+        {
+          "zh": "塔里有新选组副长土方岁三的铜像和历史展示",
+          "en": "A bronze statue of Shinsengumi vice-commander Hijikata Toshizo and history exhibits",
+          "ja": "新選組副長・土方歳三のブロンズ像と歴史展示"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "星形城郭和最后的武士",
+            "en": "A star fort and the last samurai",
+            "ja": "星形の城と最後の侍"
+          },
+          "body": {
+            "zh": "五棱郭是江户幕府末期仿照西洋城堡设计的星形要塞，尖角可以让炮火没有死角。明治维新时，旧幕府军占据这里和新政府军作战，就是「箱馆战争」。新选组副长土方岁三在战斗中阵亡，1869年旧幕府军投降，长达一年多的戊辰战争到此结束。现在城郭里种满樱花，春天整颗星都变成粉红色。",
+            "en": "Goryokaku is a star fort built in the last years of the Tokugawa shogunate on a Western design — its points leave no blind spots for cannon fire. During the Meiji Restoration, former shogunate forces held it against the new government in the Battle of Hakodate. Shinsengumi vice-commander Hijikata Toshizo fell in the fighting, and in 1869 the shogunate forces surrendered, ending the Boshin War. Today the fort is planted with cherry trees, and in spring the whole star turns pink.",
+            "ja": "五稜郭は幕末に西洋の城塞にならって築かれた星形の要塞で、突き出た角で砲撃の死角をなくす工夫です。明治維新の際、旧幕府軍がここに立てこもり新政府軍と戦ったのが「箱館戦争」。新選組副長・土方歳三は戦いの中で戦死し、1869年に旧幕府軍は降伏、戊辰戦争は幕を閉じました。今は城郭内に桜が植えられ、春には星全体が淡いピンクに染まります。"
+          }
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "约1,500棵樱花把星形染成粉红色（约4月底～5月初）",
+            "en": "Cherry blossom turns the star pink (around late April – early May)",
+            "ja": "桜で星形がピンクに（4月末〜5月初めごろ）"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "护城河和草地一片新绿",
+            "en": "Green moats and lawns",
+            "ja": "堀と芝生が一面の緑"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "红叶沿着星形的边缘",
+            "en": "Autumn colour tracing the star's edges",
+            "ja": "星形の縁を紅葉が彩る"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "雪白的星形，冬季护城河边有点灯「五棱星之梦」",
+            "en": "A snow-white star, with winter illuminations around the moat",
+            "ja": "雪の星形、冬はお堀のイルミネーション"
+          }
+        }
+      ],
+      "note": {
+        "zh": "塔的营业时间各资料不一致，出发前看官网。",
+        "en": "Tower hours differ between sources — check the official site.",
+        "ja": "タワーの営業時間は情報源で異なるので公式サイトで確認を。"
+      }
+    },
+    {
+      "area": {
+        "zh": "五棱郭・汤之川",
+        "en": "Goryokaku / Yunokawa",
+        "ja": "五稜郭・湯の川"
+      },
+      "name": {
+        "zh": "函馆市热带植物园「猴子温泉」",
+        "en": "Hakodate Tropical Botanical Garden 'monkey hot spring'",
+        "ja": "函館市熱帯植物園「サル山温泉」"
+      },
+      "openingHours": {
+        "zh": "9:30～16:30（11～3月）、9:30～18:00（4～10月）；年末年始（12/29～1/1）休园；猴子泡温泉约12月～5月黄金周",
+        "en": "9:30–16:30 (Nov–Mar), 9:30–18:00 (Apr–Oct); closed 29 Dec – 1 Jan; monkeys bathe about Dec – early May",
+        "ja": "9:30〜16:30（11〜3月）、9:30〜18:00（4〜10月）、年末年始（12/29〜1/1）休園。サルの入浴は12月〜GWごろ"
+      },
+      "ticket": {
+        "zh": "成人 ¥300、中小学生 ¥100、学龄前免费；猴子饲料一袋 ¥100",
+        "en": "Adult ¥300, elementary/junior high ¥100, preschool free; monkey food ¥100 a bag",
+        "ja": "大人300円、小中学生100円、未就学児無料。エサ1袋100円"
+      },
+      "highlights": [
+        {
+          "zh": "约有几十只日本猕猴泡在温泉里，闭着眼睛很享受",
+          "en": "Dozens of Japanese macaques soaking blissfully, eyes closed",
+          "ja": "ニホンザルが気持ちよさそうに目を閉じて温泉に"
+        },
+        {
+          "zh": "就在汤之川温泉街，泡完自己也去泡汤",
+          "en": "Right in the Yunokawa hot-spring town — go soak yourself afterwards",
+          "ja": "湯の川温泉街にあるので、見たあとは自分も温泉へ"
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "到5月黄金周前后还泡温泉",
+            "en": "Still bathing until around Golden Week in May",
+            "ja": "5月の大型連休ごろまで入浴"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "不泡温泉，在猴山里玩",
+            "en": "No bathing — just playing on the rocks",
+            "ja": "温泉はお休み、サル山で遊ぶ姿を"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "不泡温泉，温室里的热带植物",
+            "en": "No bathing; tropical plants in the greenhouse",
+            "ja": "入浴はなし、温室の熱帯植物を"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "最有看头：雪中泡温泉的猴子",
+            "en": "The highlight: monkeys bathing in the snow",
+            "ja": "雪の中で温泉に入るサルがいちばんの見どころ"
+          }
+        }
+      ]
+    },
+    {
+      "area": {
+        "zh": "大沼",
+        "en": "Onuma",
+        "ja": "大沼"
+      },
+      "name": {
+        "zh": "大沼国定公园",
+        "en": "Onuma Quasi-National Park",
+        "ja": "大沼国定公園"
+      },
+      "openingHours": {
+        "zh": "随时可去；冰上钓西太公鱼约1月3日～3月21日（预定）",
+        "en": "Any time; ice fishing for wakasagi about 3 Jan – 21 Mar (planned)",
+        "ja": "常時。ワカサギ釣りは1月3日〜3月21日（予定）"
+      },
+      "ticket": {
+        "zh": "公园免费；游览船、钓鱼以现场为准",
+        "en": "Park free; boats and fishing as posted",
+        "ja": "公園は無料、遊覧船・釣りは現地で確認"
+      },
+      "highlights": [
+        {
+          "zh": "海拔1,131米的活火山驹之岳倒映在大沼、小沼里",
+          "en": "Mt. Komagatake, a 1,131 m active volcano, reflected in Onuma and Konuma",
+          "ja": "標高1,131mの活火山・駒ヶ岳が大沼・小沼に映る"
+        },
+        {
+          "zh": "从明治初期起就是皇族和外国贵宾喜欢的风景地",
+          "en": "A favourite of the imperial family and foreign dignitaries since early Meiji",
+          "ja": "明治初期から皇族や外国の要人に親しまれた景勝地"
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "新绿和湖面倒影",
+            "en": "Fresh green and mirror-like lakes",
+            "ja": "新緑と水鏡"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "划独木舟、骑自行车绕湖",
+            "en": "Canoeing and cycling round the lake",
+            "ja": "カヌーやサイクリング"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "10月中旬～11月上旬红叶，枫树、山毛榉、橡树",
+            "en": "Autumn colour mid-Oct – early Nov: maple, beech, oak",
+            "ja": "10月中旬〜11月上旬の紅葉（カエデ・ブナ・ナラ）"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "湖面结冰，在冰上钓西太公鱼，现钓现炸",
+            "en": "On the frozen lake, catch wakasagi through the ice and eat them freshly fried",
+            "ja": "結氷した湖でワカサギ釣り、釣りたてを唐揚げに"
+          }
+        }
+      ],
+      "note": {
+        "zh": "从函馆站坐JR普通列车到大沼公园站约50分钟，开车约45分钟。",
+        "en": "About 50 min by local train from Hakodate to Onuma-Koen, or 45 min by car.",
+        "ja": "函館駅からJR普通列車で大沼公園駅まで約50分、車で約45分。"
+      }
+    }
+  ],
+  "limitedEvents": [
+    {
+      "name": {
+        "zh": "2026函馆圣诞幻想节",
+        "en": "Hakodate Christmas Fantasy 2026",
+        "ja": "2026はこだてクリスマスファンタジー"
+      },
+      "period": {
+        "zh": "2026年12月1日～25日",
+        "en": "1–25 Dec 2026",
+        "ja": "2026年12月1日〜25日"
+      },
+      "description": {
+        "zh": "红砖仓库前海上的大圣诞树（约15万颗灯），每天18:00放烟花（看风况），有有名的汤品摊位。免费。",
+        "en": "A giant tree of about 150,000 lights on the water by the warehouses, fireworks daily at 18:00 (weather permitting) and a popular soup bar. Free.",
+        "ja": "赤レンガ倉庫前の海上に約15万球の巨大ツリー、毎日18時に花火（風次第）、人気のスープバーも。入場無料。"
+      }
+    },
+    {
+      "name": {
+        "zh": "猴子温泉",
+        "en": "Monkey hot spring",
+        "ja": "サル山温泉"
+      },
+      "period": {
+        "zh": "约12月～5月黄金周",
+        "en": "About Dec – early May",
+        "ja": "12月〜5月GWごろ"
+      },
+      "description": {
+        "zh": "热带植物园里的猴子泡温泉。",
+        "en": "Monkeys soaking at the Tropical Botanical Garden.",
+        "ja": "熱帯植物園のサルの温泉。"
+      }
+    },
+    {
+      "name": {
+        "zh": "大沼冰上钓鱼",
+        "en": "Onuma ice fishing",
+        "ja": "大沼のワカサギ釣り"
+      },
+      "period": {
+        "zh": "约1月3日～3月21日（预定）",
+        "en": "About 3 Jan – 21 Mar (planned)",
+        "ja": "1月3日〜3月21日ごろ（予定）"
+      },
+      "description": {
+        "zh": "可以租道具和防寒衣。",
+        "en": "Gear and warm clothing for hire.",
+        "ja": "道具や防寒着のレンタルあり。"
+      }
+    }
+  ],
+  "foodCulture": [
+    {
+      "kind": "food",
+      "name": {
+        "zh": "函馆朝市的海鲜丼和活乌贼",
+        "en": "Seafood bowls and live squid at the Morning Market",
+        "ja": "函館朝市の海鮮丼と活イカ"
+      },
+      "description": {
+        "zh": "函馆是乌贼之城。朝市有钓活乌贼的池子，钓上来马上切成透明的生鱼片。营业时间以官网为准，越早去越新鲜。",
+        "en": "Hakodate is a squid town: at the morning market you can fish a live squid from a tank and have it sliced into translucent sashimi on the spot. Go early; check hours on the official site.",
+        "ja": "函館はイカの街。朝市には活イカ釣りの生け簀があり、釣ってすぐ透きとおった刺身に。営業時間は公式サイトで確認、早い時間ほど新鮮。"
+      },
+      "where": {
+        "zh": "JR函馆站旁",
+        "en": "Next to JR Hakodate Station",
+        "ja": "JR函館駅隣"
+      }
+    },
+    {
+      "kind": "food",
+      "name": {
+        "zh": "函馆盐味拉面",
+        "en": "Hakodate shio ramen",
+        "ja": "函館塩ラーメン"
+      },
+      "description": {
+        "zh": "清澈的盐味汤头配直面，和札幌的味噌、旭川的酱油并称北海道三大拉面。",
+        "en": "A clear salt-based broth with straight noodles — alongside Sapporo's miso and Asahikawa's soy, one of Hokkaido's big three ramen styles.",
+        "ja": "澄んだ塩味のスープとストレート麺。札幌の味噌、旭川の醤油と並ぶ北海道三大ラーメン。"
+      }
+    },
+    {
+      "kind": "food",
+      "name": {
+        "zh": "小丑汉堡（Lucky Pierrot）",
+        "en": "Lucky Pierrot burgers",
+        "ja": "ラッキーピエロ"
+      },
+      "description": {
+        "zh": "只在函馆一带开店的本地汉堡连锁，招牌是中华风炸鸡汉堡，每家店的装潢都不一样。",
+        "en": "A burger chain found only around Hakodate, famous for its Chinese-style fried chicken burger — every branch has a different theme.",
+        "ja": "函館周辺にしかないご当地バーガーチェーン。看板はチャイニーズチキンバーガー、店ごとに内装が違います。"
+      }
+    },
+    {
+      "kind": "culture",
+      "name": {
+        "zh": "开港城市的异国情调",
+        "en": "A port city's foreign flavour",
+        "ja": "開港の街の異国情緒"
+      },
+      "description": {
+        "zh": "坡道上的教堂、领事馆、和洋折衷的房子（一楼日式、二楼洋式）都是开港时代留下的。",
+        "en": "Churches, consulates and half-Japanese, half-Western houses — Japanese below, Western above — are all legacies of the port's opening.",
+        "ja": "坂の教会や旧領事館、1階が和風・2階が洋風の「和洋折衷」の家は開港時代の名残。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "level": "warning",
+      "text": {
+        "zh": "函馆山缆车2026年10月20日～11月8日检修停运；冬季山顶风很大，要穿暖。",
+        "en": "The Mt. Hakodate ropeway is closed for maintenance 20 Oct – 8 Nov 2026; it's very windy at the top in winter.",
+        "ja": "函館山ロープウェイは2026年10月20日〜11月8日点検運休。冬の山頂は風が強いので防寒を。"
+      }
+    },
+    {
+      "level": "warning",
+      "text": {
+        "zh": "冬天元町的坡道结冰很滑，穿防滑鞋，下坡慢慢走。",
+        "en": "Motomachi's slopes are icy in winter — wear non-slip shoes and take the descents slowly.",
+        "ja": "冬の元町の坂は凍って滑るので、滑りにくい靴でゆっくりと。"
+      }
+    },
+    {
+      "level": "info",
+      "text": {
+        "zh": "市电一日券可以串起函馆站、元町、五棱郭、汤之川。",
+        "en": "A streetcar day pass covers the station, Motomachi, Goryokaku and Yunokawa.",
+        "ja": "市電の1日乗車券で函館駅・元町・五稜郭・湯の川を回れます。"
+      }
+    },
+    {
+      "level": "info",
+      "text": {
+        "zh": "春天五棱郭樱花季和夏天旅游旺季，住宿要早订。",
+        "en": "Book early for cherry-blossom season and summer.",
+        "ja": "五稜郭の桜の季節と夏は宿を早めに。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "函館山ロープウェイ 料金（ウォーカープラス）",
+      "url": "https://www.walkerplus.com/spot/ar0101s03866/price.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "函館山ロープウェイ（ぐうたび北海道）",
+      "url": "https://www.gutabi.jp/spot/detail/1732",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "函館山ロープウェイの基本情報（いこーよ）",
+      "url": "https://iko-yo.net/facilities/10138",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "五稜郭タワー 料金（ウォーカープラス）",
+      "url": "https://www.walkerplus.com/spot/ar0101s03865/price.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "五稜郭タワー（HOKKAIDO LOVE!）",
+      "url": "https://www.visit-hokkaido.jp/spot/detail_10035.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "五稜郭タワーの見どころ（アソビュー）",
+      "url": "https://www.asoview.com/note/1061/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "函館ハリストス正教会（観光庁 多言語解説）",
+      "url": "https://www.mlit.go.jp/tagengo-db/en/R1-00907.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "函館ハリストス正教会（旅行読売）",
+      "url": "https://tabi-mag.jp/ho0053/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "函館元町さんぽ（ことりっぷ）",
+      "url": "https://co-trip.jp/article/599162",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "2026はこだてクリスマスファンタジー（日本旅行）",
+      "url": "https://www.nta.co.jp/media/tripa/articles/fTCI7",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "函館市熱帯植物園 サル山温泉（旅行読売）",
+      "url": "https://tabi-mag.jp/snowmonkey/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "函館市熱帯植物園（ぐうたび北海道）",
+      "url": "https://www.gutabi.jp/spot/detail/887",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "大沼国定公園（北海道庁）",
+      "url": "https://www.pref.hokkaido.lg.jp/ks/skn/environ/parks/onuma-quasi-nationalpark.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "大沼国定公園 紅葉（るるぶ&more）",
+      "url": "https://rurubu.jp/andmore/spot/80001283/koyo",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "大沼 ワカサギ釣り（Honda）",
+      "url": "https://www.honda.co.jp/fishing/enjoy/travelogue/201802/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "特急北斗（駅探）",
+      "url": "https://ekitan.com/zh-cn/article/hokuto",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "札幌から函館への行き方（watabi）",
+      "url": "https://watabi.org/articles/sapporo-to-hakodate-transport",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "東京〜新函館北斗 新幹線（駅探）",
+      "url": "https://ekitan.com/transit/article/shinkansen/section/sf-85_st-2590",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "北海道新幹線（JR北海道 おトクなきっぷ）",
+      "url": "https://www.jrhokkaido.co.jp/otoku/",
+      "checkedAt": "2026-12-10"
+    }
+  ]
+}

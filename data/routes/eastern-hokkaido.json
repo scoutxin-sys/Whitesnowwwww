@@ -1,0 +1,1223 @@
+{
+  "id": "eastern-hokkaido",
+  "title": {
+    "zh": "道东四季自驾：钏路湿原、阿寒湖、摩周湖、知床",
+    "en": "Eastern Hokkaido by Car, All Seasons: Kushiro Marsh, Lake Akan, Lake Mashu, Shiretoko",
+    "ja": "道東ドライブ（四季）：釧路湿原・阿寒湖・摩周湖・知床"
+  },
+  "region": {
+    "id": "doto",
+    "name": {
+      "zh": "道东（网走・知床・钏路）",
+      "en": "Eastern Hokkaido (Abashiri, Shiretoko, Kushiro)",
+      "ja": "道東（網走・知床・釧路）"
+    },
+    "order": 7
+  },
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "summary": {
+    "zh": "日本最大的湿原、跳舞的丹顶鹤、湖底长着绿球「毬藻」的阿寒湖、透明度曾是世界第一的摩周湖，还有棕熊出没的世界自然遗产知床。道东地广人稀、大自然原汁原味，最适合租车慢慢开。四季风景完全不同：夏天湿原一片绿，秋天红叶，冬天有丹顶鹤和冰上烟花。",
+    "en": "Japan's largest wetland and dancing red-crowned cranes, Lake Akan with its green marimo balls, Lake Mashu — once the world's clearest — and World Heritage Shiretoko, home to brown bears. Eastern Hokkaido is vast, empty and wild: best explored slowly by car. Every season is different — green marsh in summer, autumn colour, and cranes and fireworks over the ice in winter.",
+    "ja": "日本最大の湿原と舞うタンチョウ、マリモの阿寒湖、かつて透明度世界一の摩周湖、ヒグマが暮らす世界自然遺産・知床。広くて人が少なく、ありのままの自然が残る道東はレンタカーでゆっくり巡るのがいちばん。夏は緑の湿原、秋は紅葉、冬はタンチョウと氷上の花火と、季節ごとにまったく違う顔を見せます。"
+  },
+  "duration": {
+    "zh": "两晚三天起",
+    "en": "2 nights / 3 days or more",
+    "ja": "2泊3日〜"
+  },
+  "emoji": "🦩",
+  "checkedAt": "2026-12-10",
+  "timeline": [
+    {
+      "day": 1,
+      "time": "10:00",
+      "title": {
+        "zh": "飞到钏路机场，取车",
+        "en": "Fly into Kushiro, pick up the car",
+        "ja": "たんちょう釧路空港でレンタカー"
+      }
+    },
+    {
+      "day": 1,
+      "time": "11:00",
+      "title": {
+        "zh": "细冈展望台：俯瞰蜿蜒的钏路川和整片湿原",
+        "en": "Hosooka Observatory: the winding Kushiro River and the whole marsh",
+        "ja": "細岡展望台で蛇行する釧路川と湿原を一望"
+      }
+    },
+    {
+      "day": 1,
+      "time": "13:30",
+      "title": {
+        "zh": "鹤居村看丹顶鹤（冬季）／湿原散步（其他季节）",
+        "en": "Cranes at Tsurui (winter) / marsh walk (other seasons)",
+        "ja": "鶴居村でタンチョウ（冬）／湿原散策（冬以外）"
+      },
+      "note": {
+        "zh": "冬天约11～3月，鹤见台、鹤居・伊藤丹顶鹤保护区会聚集上百只丹顶鹤。",
+        "en": "In winter (about Nov–Mar) hundreds of cranes gather at Tsurumidai and the Tsurui-Ito Tancho Sanctuary.",
+        "ja": "冬（11〜3月ごろ）は鶴見台や鶴居・伊藤タンチョウサンクチュアリに数百羽が集まります。"
+      }
+    },
+    {
+      "day": 1,
+      "time": "16:30",
+      "title": {
+        "zh": "到阿寒湖温泉住宿，晚上看阿伊努族古式舞蹈",
+        "en": "Stay at Lake Akan Onsen; Ainu dance in the evening",
+        "ja": "阿寒湖温泉泊、夜はアイヌ古式舞踊"
+      },
+      "note": {
+        "zh": "冬天约2月到3月中旬湖面结冰，晚上有冰上烟花。",
+        "en": "From about February to mid-March the lake freezes and there are fireworks over the ice.",
+        "ja": "2月〜3月中旬ごろは結氷した湖上で花火。"
+      }
+    },
+    {
+      "day": 2,
+      "time": "08:30",
+      "title": {
+        "zh": "阿寒湖散步，逛阿伊努村（Ainu Kotan）",
+        "en": "Lakeside walk and the Ainu Kotan",
+        "ja": "阿寒湖畔散策とアイヌコタン"
+      },
+      "note": {
+        "zh": "5～11月可以坐游览船到小岛看毬藻展示。",
+        "en": "May–Nov you can take the boat to see the marimo exhibit on the island.",
+        "ja": "5〜11月は遊覧船でマリモ展示観察センターへ。"
+      }
+    },
+    {
+      "day": 2,
+      "time": "11:00",
+      "title": {
+        "zh": "摩周湖第一展望台",
+        "en": "Lake Mashu Observatory No. 1",
+        "ja": "摩周湖第一展望台"
+      },
+      "note": {
+        "zh": "常常起雾，看到湛蓝湖面要靠运气。",
+        "en": "Often fogged in — a clear blue view takes luck.",
+        "ja": "霧が多く、青い湖面が見られるかは運次第。"
+      }
+    },
+    {
+      "day": 2,
+      "time": "12:30",
+      "title": {
+        "zh": "硫黄山 → 屈斜路湖砂汤",
+        "en": "Mt. Io → Sunayu at Lake Kussharo",
+        "ja": "硫黄山 → 屈斜路湖・砂湯"
+      },
+      "note": {
+        "zh": "挖开湖边的沙子会冒出温泉；冬天能看到来过冬的天鹅。",
+        "en": "Dig in the sand and hot water wells up; whooper swans winter here.",
+        "ja": "砂を掘ると温泉が湧き、冬は白鳥が越冬。"
+      }
+    },
+    {
+      "day": 2,
+      "time": "15:00",
+      "title": {
+        "zh": "开往知床宇登吕温泉（约2小时）",
+        "en": "Drive to Utoro Onsen, Shiretoko (about 2 hr)",
+        "ja": "知床ウトロ温泉へ（約2時間）"
+      }
+    },
+    {
+      "day": 3,
+      "time": "08:00",
+      "title": {
+        "zh": "知床五湖（4月下旬～11月上旬）／冬季改为流冰体验",
+        "en": "Shiretoko Five Lakes (late Apr – early Nov) / drift ice in winter",
+        "ja": "知床五湖（4月下旬〜11月上旬）／冬は流氷体験"
+      },
+      "note": {
+        "zh": "高架木道免费、随时能走；5月10日～7月31日的棕熊活动期，地面步道只能跟导游团。冬季五湖关闭，可以改参加流冰漫步，见「流冰合集」。",
+        "en": "The elevated boardwalk is free and always open; from 10 May to 31 Jul (bear season) the ground trails are guided-tour only. The lakes close in winter — try a drift ice walk instead (see the drift ice guide).",
+        "ja": "高架木道は無料でいつでも歩けます。5月10日〜7月31日のヒグマ活動期は地上遊歩道はガイドツアーのみ。冬は閉園なので流氷ウォークを（流氷まとめ参照）。"
+      }
+    },
+    {
+      "day": 3,
+      "time": "12:00",
+      "title": {
+        "zh": "开往女满别机场还车（约1小时半）",
+        "en": "Drive to Memanbetsu Airport and return the car (about 1.5 hr)",
+        "ja": "女満別空港へ、レンタカー返却（約1時間半）"
+      }
+    }
+  ],
+  "transportOptions": [
+    {
+      "id": "fly-drive",
+      "icon": "🚗",
+      "name": {
+        "zh": "钏路进、女满别出 + 自驾",
+        "en": "Fly into Kushiro, out of Memanbetsu + rental car",
+        "ja": "釧路IN・女満別OUT＋レンタカー"
+      },
+      "summary": {
+        "zh": "时间表用的走法。道东景点之间距离远、公共交通少，自驾最自由。异地还车要加费用。",
+        "en": "The schedule's route. Distances are long and public transport sparse, so driving is easiest. One-way rental incurs a drop fee.",
+        "ja": "スケジュールで使うルート。道東は距離が長く公共交通が少ないのでレンタカーが一番。乗り捨て料金がかかります。"
+      },
+      "totalTime": {
+        "zh": "开车总计约6～7小时（分三天）",
+        "en": "About 6–7 hr of driving over three days",
+        "ja": "運転は3日間で計6〜7時間ほど"
+      },
+      "totalFare": {
+        "zh": "租车费 + 异地还车费 + 油费",
+        "en": "Rental + drop fee + fuel",
+        "ja": "レンタル代＋乗り捨て料金＋燃料"
+      },
+      "pros": [
+        {
+          "zh": "想停就停，看到鹿、狐狸可以慢慢看",
+          "en": "Stop whenever you like — for deer, foxes, views",
+          "ja": "好きな所で止まれ、シカやキツネもゆっくり見られる"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "冬季路面结冰、风雪大，不熟悉雪路不建议",
+          "en": "Icy, snowy roads in winter — not for inexperienced snow drivers",
+          "ja": "冬は凍結路と吹雪。雪道に慣れていないならおすすめしません"
+        },
+        {
+          "zh": "路上常有虾夷鹿冲出来，傍晚要特别小心",
+          "en": "Ezo deer often dart onto roads — take care at dusk",
+          "ja": "エゾシカの飛び出しが多く、夕方は特に注意"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "钏路机场",
+            "en": "Kushiro Airport",
+            "ja": "たんちょう釧路空港"
+          },
+          "to": {
+            "zh": "阿寒湖温泉（经细冈、鹤居）",
+            "en": "Lake Akan Onsen (via Hosooka, Tsurui)",
+            "ja": "阿寒湖温泉（細岡・鶴居経由）"
+          },
+          "mode": {
+            "zh": "自驾",
+            "en": "Car",
+            "ja": "レンタカー"
+          },
+          "duration": {
+            "zh": "约2～3小时（含停留另计）",
+            "en": "About 2–3 hr driving",
+            "ja": "運転約2〜3時間"
+          },
+          "fare": {
+            "zh": "租车费",
+            "en": "Rental",
+            "ja": "レンタル代"
+          },
+          "boardingPoint": {
+            "zh": "机场租车柜台",
+            "en": "Airport rental counters",
+            "ja": "空港レンタカーカウンター"
+          }
+        },
+        {
+          "from": {
+            "zh": "阿寒湖温泉",
+            "en": "Lake Akan Onsen",
+            "ja": "阿寒湖温泉"
+          },
+          "to": {
+            "zh": "知床宇登吕（经摩周湖、屈斜路湖）",
+            "en": "Utoro (via Mashu, Kussharo)",
+            "ja": "ウトロ（摩周湖・屈斜路湖経由）"
+          },
+          "mode": {
+            "zh": "自驾",
+            "en": "Car",
+            "ja": "レンタカー"
+          },
+          "duration": {
+            "zh": "约3小时多",
+            "en": "A little over 3 hr",
+            "ja": "3時間強"
+          },
+          "fare": {
+            "zh": "油费",
+            "en": "Fuel",
+            "ja": "燃料代"
+          },
+          "boardingPoint": {
+            "zh": "酒店",
+            "en": "Hotel",
+            "ja": "ホテル"
+          }
+        },
+        {
+          "from": {
+            "zh": "知床宇登吕",
+            "en": "Utoro",
+            "ja": "ウトロ"
+          },
+          "to": {
+            "zh": "女满别机场",
+            "en": "Memanbetsu Airport",
+            "ja": "女満別空港"
+          },
+          "mode": {
+            "zh": "自驾",
+            "en": "Car",
+            "ja": "レンタカー"
+          },
+          "duration": {
+            "zh": "约1小时半",
+            "en": "About 1.5 hr",
+            "ja": "約1時間半"
+          },
+          "fare": {
+            "zh": "异地还车费",
+            "en": "Drop fee",
+            "ja": "乗り捨て料金"
+          },
+          "boardingPoint": {
+            "zh": "酒店",
+            "en": "Hotel",
+            "ja": "ホテル"
+          }
+        }
+      ],
+      "usedInTimeline": true
+    },
+    {
+      "id": "jr-ozora",
+      "icon": "🚄",
+      "name": {
+        "zh": "从札幌坐JR特急「大空」到钏路",
+        "en": "JR Ozora from Sapporo to Kushiro",
+        "ja": "札幌から特急おおぞらで釧路へ"
+      },
+      "summary": {
+        "zh": "不坐飞机的话，札幌到钏路的特急一天约6班来回，全车对号座。",
+        "en": "Without flying, about six Ozora round trips a day link Sapporo and Kushiro; all seats reserved.",
+        "ja": "飛行機を使わないなら札幌〜釧路の特急おおぞらが1日約6往復、全車指定席。"
+      },
+      "totalTime": {
+        "zh": "单程约4小时",
+        "en": "About 4 hr one way",
+        "ja": "片道約4時間"
+      },
+      "totalFare": {
+        "zh": "以JR北海道官网为准",
+        "en": "See JR Hokkaido",
+        "ja": "JR北海道で確認"
+      },
+      "pros": [
+        {
+          "zh": "途经TOMAMU，可以顺路",
+          "en": "Passes Tomamu — easy to combine",
+          "ja": "トマムを経由するので組み合わせやすい"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "到钏路后还是需要租车或参加巴士团",
+          "en": "You'll still need a car or tour from Kushiro",
+          "ja": "釧路からはレンタカーかツアーが必要"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "JR札幌站",
+            "en": "JR Sapporo Station",
+            "ja": "JR札幌駅"
+          },
+          "to": {
+            "zh": "JR钏路站",
+            "en": "JR Kushiro Station",
+            "ja": "JR釧路駅"
+          },
+          "mode": {
+            "zh": "特急「大空」",
+            "en": "Limited express Ozora",
+            "ja": "特急おおぞら"
+          },
+          "duration": {
+            "zh": "约4小时",
+            "en": "About 4 hr",
+            "ja": "約4時間"
+          },
+          "fare": {
+            "zh": "以JR北海道官网为准",
+            "en": "See JR Hokkaido",
+            "ja": "JR北海道で確認"
+          },
+          "boardingPoint": {
+            "zh": "JR札幌站",
+            "en": "JR Sapporo Station",
+            "ja": "JR札幌駅"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sl-train",
+      "icon": "🚂",
+      "name": {
+        "zh": "冬季「SL冬之湿原号」蒸汽火车",
+        "en": "Winter steam train 'SL Fuyu-no-Shitsugen'",
+        "ja": "SL冬の湿原号"
+      },
+      "summary": {
+        "zh": "冬天穿过钏路湿原的蒸汽火车，车窗外可能看到丹顶鹤和虾夷鹿。",
+        "en": "A winter steam train through the Kushiro Marsh — watch for cranes and deer from the window.",
+        "ja": "冬の釧路湿原を走るSL。車窓からタンチョウやエゾシカが見えることも。"
+      },
+      "totalTime": {
+        "zh": "钏路→标茶约1小时半",
+        "en": "Kushiro → Shibecha about 1.5 hr",
+        "ja": "釧路→標茶約1時間半"
+      },
+      "totalFare": {
+        "zh": "单程 ¥3,060（车票 ¥1,380 + 指定席 ¥1,680）",
+        "en": "One way ¥3,060 (fare ¥1,380 + reserved ¥1,680)",
+        "ja": "片道3,060円（乗車券1,380円＋指定席券1,680円）"
+      },
+      "pros": [
+        {
+          "zh": "暖炉车厢可以烤鱿鱼干",
+          "en": "Grill dried squid on the stove in the car",
+          "ja": "客車のだるまストーブでスルメ焼き"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "只在特定日子运行，要提前订",
+          "en": "Runs only on set days — book ahead",
+          "ja": "運転日限定、事前予約を"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "JR钏路站",
+            "en": "JR Kushiro Station",
+            "ja": "JR釧路駅"
+          },
+          "to": {
+            "zh": "JR标茶站",
+            "en": "JR Shibecha Station",
+            "ja": "JR標茶駅"
+          },
+          "mode": {
+            "zh": "SL冬之湿原号",
+            "en": "SL Fuyu-no-Shitsugen",
+            "ja": "SL冬の湿原号"
+          },
+          "duration": {
+            "zh": "11:05发 → 12:35到",
+            "en": "Dep 11:05 → arr 12:35",
+            "ja": "11:05発 → 12:35着"
+          },
+          "fare": {
+            "zh": "¥3,060",
+            "en": "¥3,060",
+            "ja": "3,060円"
+          },
+          "boardingPoint": {
+            "zh": "JR钏路站",
+            "en": "JR Kushiro Station",
+            "ja": "JR釧路駅"
+          },
+          "note": {
+            "zh": "2027年运行：1月16日起的周末等特定日子至3月14日（3月日期暂定）。回程标茶14:00发，钏路15:42到。",
+            "en": "2027 runs on set days (mostly weekends) from 16 Jan to 14 Mar (March provisional). Return: Shibecha 14:00 → Kushiro 15:42.",
+            "ja": "2027年は1月16日〜3月14日の運転日（主に週末、3月は暫定）。復路は標茶14:00発→釧路15:42着。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tour",
+      "icon": "🎫",
+      "name": {
+        "zh": "道东巴士团",
+        "en": "Eastern Hokkaido bus tours",
+        "ja": "道東バスツアー"
+      },
+      "summary": {
+        "zh": "不开车的话，从钏路、网走出发有观光巴士和旅行团，冬天尤其推荐。",
+        "en": "Not driving? Sightseeing buses and tours run from Kushiro and Abashiri — especially recommended in winter.",
+        "ja": "運転しないなら釧路・網走発の観光バスやツアーを。冬は特におすすめ。"
+      },
+      "totalTime": {
+        "zh": "一日～数日",
+        "en": "One day or more",
+        "ja": "1日〜"
+      },
+      "totalFare": {
+        "zh": "以各旅行社为准",
+        "en": "Varies",
+        "ja": "ツアーによる"
+      },
+      "pros": [
+        {
+          "zh": "不用开雪路",
+          "en": "No snow driving",
+          "ja": "雪道を運転しなくていい"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "行程固定",
+          "en": "Fixed itinerary",
+          "ja": "行程が決まっている"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "钏路 / 网走",
+            "en": "Kushiro / Abashiri",
+            "ja": "釧路・網走"
+          },
+          "to": {
+            "zh": "湿原、阿寒、摩周、知床",
+            "en": "Marsh, Akan, Mashu, Shiretoko",
+            "ja": "湿原・阿寒・摩周・知床"
+          },
+          "mode": {
+            "zh": "观光巴士",
+            "en": "Sightseeing bus",
+            "ja": "観光バス"
+          },
+          "duration": {
+            "zh": "一日～数日",
+            "en": "One day or more",
+            "ja": "1日〜"
+          },
+          "fare": {
+            "zh": "以各旅行社为准",
+            "en": "Varies",
+            "ja": "ツアーによる"
+          },
+          "boardingPoint": {
+            "zh": "以预约为准",
+            "en": "As booked",
+            "ja": "予約時の案内"
+          }
+        }
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "area": {
+        "zh": "钏路",
+        "en": "Kushiro",
+        "ja": "釧路"
+      },
+      "name": {
+        "zh": "钏路湿原（细冈展望台）",
+        "en": "Kushiro Marsh (Hosooka Observatory)",
+        "ja": "釧路湿原（細岡展望台）"
+      },
+      "openingHours": {
+        "zh": "展望台随时可去",
+        "en": "Observatory open any time",
+        "ja": "展望台は常時見学可"
+      },
+      "ticket": {
+        "zh": "免费",
+        "en": "Free",
+        "ja": "無料"
+      },
+      "highlights": [
+        {
+          "zh": "日本最大的湿原，约2万多公顷，1980年成为日本第一个拉姆萨尔公约登录湿地，1987年成为国立公园",
+          "en": "Japan's largest wetland (over 20,000 ha); Japan's first Ramsar site in 1980 and a national park since 1987",
+          "ja": "2万ha超の日本最大の湿原。1980年に日本初のラムサール条約登録湿地、1987年に国立公園に"
+        },
+        {
+          "zh": "细冈展望台能看到钏路川在湿原里蛇行，有时能看到丹顶鹤",
+          "en": "Hosooka shows the Kushiro River snaking across the marsh — sometimes with cranes",
+          "ja": "細岡展望台から蛇行する釧路川、タンチョウが見えることも"
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "雪融后湿原慢慢变绿，开出白色的碎米荠",
+            "en": "As the snow melts the marsh greens and white bittercress blooms",
+            "ja": "雪解けとともに湿原が緑づき、タネツケバナが咲く"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "一望无际的绿，开着花菖蒲；可以坐独木舟顺钏路川而下",
+            "en": "An endless green with irises in bloom; canoe down the Kushiro River",
+            "ja": "見渡す限りの緑、ハナショウブ。釧路川をカヌーで下るのも"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "芦苇和草变成金黄、红褐色，早晨常有雾",
+            "en": "Reeds turn gold and russet; misty mornings",
+            "ja": "ヨシや草が黄金色・赤褐色に、朝霧も"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "白色的雪原，冬季蒸汽火车穿过，丹顶鹤聚到喂食场",
+            "en": "A white plain crossed by the winter steam train; cranes gather at feeding grounds",
+            "ja": "白い雪原をSLが走り、タンチョウが給餌場へ"
+          }
+        }
+      ]
+    },
+    {
+      "area": {
+        "zh": "钏路",
+        "en": "Kushiro",
+        "ja": "釧路"
+      },
+      "name": {
+        "zh": "鹤居村的丹顶鹤（鹤见台・伊藤丹顶鹤保护区）",
+        "en": "Red-crowned cranes at Tsurui (Tsurumidai, Ito Sanctuary)",
+        "ja": "鶴居村のタンチョウ（鶴見台・伊藤タンチョウサンクチュアリ）"
+      },
+      "openingHours": {
+        "zh": "冬季喂食期约11月～3月（1～3月最多）",
+        "en": "Winter feeding about Nov–Mar (most birds Jan–Mar)",
+        "ja": "冬の給餌期は11月〜3月ごろ（1〜3月が最多）"
+      },
+      "ticket": {
+        "zh": "以各设施为准",
+        "en": "See each facility",
+        "ja": "各施設で確認"
+      },
+      "highlights": [
+        {
+          "zh": "雪地上几百只丹顶鹤，求偶时会张开翅膀跳舞、鸣叫",
+          "en": "Hundreds of cranes on the snow, dancing and calling in courtship",
+          "ja": "雪原に数百羽、求愛のダンスと鳴き交わし"
+        },
+        {
+          "zh": "伊藤保护区约12公顷，冬天约300只飞来",
+          "en": "The Ito Sanctuary covers about 12 ha, with about 300 birds in winter",
+          "ja": "伊藤サンクチュアリは約12ha、冬に約300羽が飛来"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "曾被认为已经灭绝的鸟",
+            "en": "A bird once thought extinct",
+            "ja": "絶滅したと思われた鳥"
+          },
+          "body": {
+            "zh": "江户时代丹顶鹤在北海道各地繁殖，冬天还会飞到东北、关东。明治以后因为滥捕和湿地开发急速减少，一度被认为在日本已经灭绝。1924年在钏路湿原重新确认到少数个体，之后靠当地人冬季喂食等保护行动慢慢恢复，现在日本国内约1,650只（2018年度调查），繁殖地也在向北海道其他地方扩大。",
+            "en": "In the Edo period cranes bred all over Hokkaido and wintered as far south as Tohoku and Kanto. Hunting and the draining of wetlands after the Meiji era made them crash, and they were once thought extinct in Japan. In 1924 a few were found again in the Kushiro Marsh; protection including winter feeding by local people slowly brought them back, to about 1,650 in Japan (2018 survey), with breeding spreading across Hokkaido.",
+            "ja": "江戸時代までは北海道全域で繁殖し、冬は東北や関東へも渡っていたタンチョウ。明治以降の乱獲や湿原開発で急減し、一時は国内で絶滅したと考えられていました。1924年に釧路湿原でわずかな生存が確認され、地元の人々の冬の給餌などの保護で少しずつ回復。現在は国内約1,650羽（2018年度調査）、繁殖地も道内各地へ広がっています。"
+          }
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "在湿原里筑巢，开始育雏",
+            "en": "Nesting in the marsh as chicks hatch",
+            "ja": "湿原で営巣し子育てが始まる"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "在湿原深处带着小鹤生活，不容易看到",
+            "en": "With chicks deep in the marsh — hard to spot",
+            "ja": "湿原の奥でヒナと暮らし、見つけにくい"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "一家人一起出现在农田边",
+            "en": "Families appear at field edges",
+            "ja": "家族で畑の近くに姿を見せる"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "聚集在喂食场，是最容易看到、也最美的季节",
+            "en": "Gather at feeding grounds — the easiest and most beautiful time",
+            "ja": "給餌場に集まり、最も見やすく美しい季節"
+          }
+        }
+      ],
+      "note": {
+        "zh": "请遵守观察规则，不要靠近、不要喂食，也不要踏进农田。",
+        "en": "Follow the viewing rules: keep your distance, don't feed them or walk into fields.",
+        "ja": "観察マナーを守り、近づかない・餌をやらない・畑に入らない。"
+      }
+    },
+    {
+      "area": {
+        "zh": "阿寒・摩周",
+        "en": "Akan / Mashu",
+        "ja": "阿寒・摩周"
+      },
+      "name": {
+        "zh": "阿寒湖与阿伊努村（Akanko Ainu Kotan）",
+        "en": "Lake Akan and the Ainu Kotan",
+        "ja": "阿寒湖と阿寒湖アイヌコタン"
+      },
+      "openingHours": {
+        "zh": "湖畔随时可去；游览船约5～11月；毬藻展示观察中心约4月下旬～11月下旬",
+        "en": "Lakeside any time; boats about May–Nov; Marimo Center about late Apr – late Nov",
+        "ja": "湖畔は常時。遊覧船は5〜11月ごろ、マリモ展示観察センターは4月下旬〜11月下旬"
+      },
+      "ticket": {
+        "zh": "游览船成人约 ¥2,400（含毬藻展示中心）；阿伊努古式舞蹈以官网为准",
+        "en": "Boat about ¥2,400 adult (incl. Marimo Center); see official site for Ainu dance",
+        "ja": "遊覧船大人約2,400円（マリモ展示観察センター込み）。アイヌ古式舞踊は公式サイトで確認"
+      },
+      "highlights": [
+        {
+          "zh": "湖里的绿色球状藻类「毬藻」，1952年被指定为特别天然纪念物，不能采也不能摸",
+          "en": "Marimo, the green algae balls, designated a Special Natural Monument in 1952 — no taking or touching",
+          "ja": "1952年に特別天然記念物に指定されたマリモ。採取はもちろん触るのも禁止"
+        },
+        {
+          "zh": "阿伊努村有木雕、刺绣小店，剧场「Ikor」上演阿伊努古式舞蹈",
+          "en": "The Ainu Kotan has woodcarving and embroidery shops; the Ikor theatre stages traditional Ainu dance",
+          "ja": "アイヌコタンには木彫りや刺繍の店、シアター「イコロ」でアイヌ古式舞踊"
+        },
+        {
+          "zh": "冬天湖面结冰，有冰上烟花（2027年预定2月1日～3月15日）",
+          "en": "In winter the frozen lake hosts fireworks (planned 1 Feb – 15 Mar 2027)",
+          "ja": "冬は結氷した湖上で花火（2027年は2月1日〜3月15日予定）"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "阿伊努人的「神」",
+            "en": "The kamuy of the Ainu",
+            "ja": "アイヌのカムイ"
+          },
+          "body": {
+            "zh": "阿伊努族是北海道的原住民族。他们相信动物、植物、火、水、山这些身边的一切都有「神（カムイ）」，熊、猫头鹰都是从神的世界来到人间的客人。在阿伊努村可以听到这些故事，看古式舞蹈，买手工木雕和刺绣，感受和日本本州完全不同的文化。",
+            "en": "The Ainu are Hokkaido's Indigenous people. They believe kamuy — spirits — dwell in everything around them: animals, plants, fire, water, mountains; bears and owls are guests visiting from the world of the kamuy. At the Kotan you can hear these stories, watch traditional dance and buy hand-carved wood and embroidery — a culture quite unlike mainland Japan's.",
+            "ja": "アイヌ民族は北海道の先住民族。動物や植物、火や水、山など身の回りのすべてにカムイ（神）が宿ると考え、クマやシマフクロウはカムイの世界から人間の世界を訪れる客人とされます。アイヌコタンではそうした物語や古式舞踊にふれ、手仕事の木彫りや刺繍を手に取ることができます。"
+          }
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "湖冰融化，游览船开航",
+            "en": "The ice melts and the boats start running",
+            "ja": "氷が解け、遊覧船が運航開始"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "凉爽的避暑地，坐船看毬藻和雄阿寒岳",
+            "en": "A cool summer retreat — boat out to the marimo beneath Mt. O-Akan",
+            "ja": "涼しい避暑地。遊覧船でマリモと雄阿寒岳を"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "湖畔红叶，10月有「毬藻节」",
+            "en": "Autumn colour around the lake; the Marimo Festival in October",
+            "ja": "湖畔の紅葉、10月はまりも祭り"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "湖面结冰，冰上烟花和冰上活动",
+            "en": "Frozen lake, fireworks and fun on the ice",
+            "ja": "結氷した湖で花火や氷上アクティビティ"
+          }
+        }
+      ]
+    },
+    {
+      "area": {
+        "zh": "阿寒・摩周",
+        "en": "Akan / Mashu",
+        "ja": "阿寒・摩周"
+      },
+      "name": {
+        "zh": "摩周湖",
+        "en": "Lake Mashu",
+        "ja": "摩周湖"
+      },
+      "openingHours": {
+        "zh": "第一展望台全年可去（冬季部分展望台和道路关闭）",
+        "en": "Observatory No. 1 year-round (some viewpoints/roads close in winter)",
+        "ja": "第一展望台は通年（冬は一部展望台・道路が閉鎖）"
+      },
+      "ticket": {
+        "zh": "免费（停车场收费，以现场为准）",
+        "en": "Free (parking fee on site)",
+        "ja": "無料（駐車場は有料、現地で確認）"
+      },
+      "highlights": [
+        {
+          "zh": "1931年测到透明度41.6米、当时世界第一，湖水的蓝被称为「摩周蓝」",
+          "en": "In 1931 its clarity measured 41.6 m, then the world's best — the colour is called 'Mashu blue'",
+          "ja": "1931年に透明度41.6mの世界記録。その青は「摩周ブルー」"
+        },
+        {
+          "zh": "没有河流流进流出的火山口湖，湖中间有小岛「Kamuishu岛」",
+          "en": "A caldera lake with no rivers in or out, and little Kamuishu Island in the middle",
+          "ja": "流入・流出河川のないカルデラ湖、中央にカムイシュ島"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "「雾之摩周湖」",
+            "en": "'Misty Lake Mashu'",
+            "ja": "「霧の摩周湖」"
+          },
+          "body": {
+            "zh": "7、8月据说约一半的日子湖面被雾盖住，所以被叫做「雾之摩周湖」，1966年同名歌曲大红后更出名了。当地有说法：第一次去就看到湖面的人「会晚婚」、看不到的人「会早婚」——看不到也别失望。",
+            "en": "In July and August the lake is said to be fogged in about half the time — hence 'Misty Lake Mashu', made famous by a 1966 hit song of that name. Locals joke that if you see the lake on your first visit you'll marry late, and if you don't, you'll marry early — so don't be disappointed.",
+            "ja": "7・8月は約半分が霧に覆われるといわれ、「霧の摩周湖」と呼ばれます。1966年の同名ヒット曲でさらに有名に。「初めて行って湖面が見えた人は婚期が遅れる、見えない人は早く結婚できる」なんて言い伝えも。見えなくてもがっかりしないで。"
+          }
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "残雪和湛蓝湖水",
+            "en": "Lingering snow and deep blue water",
+            "ja": "残雪と深い青の湖面"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "早晨常有云海从太平洋涌进来，也最常起雾",
+            "en": "Morning seas of cloud roll in from the Pacific — and the most fog",
+            "ja": "朝は太平洋から雲海が流れ込み、霧も最も多い"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "火山口周围的红叶衬着摩周蓝",
+            "en": "Autumn colour around the rim against Mashu blue",
+            "ja": "カルデラ壁の紅葉と摩周ブルー"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "雪白的火山口壁，湖面有时冻结",
+            "en": "Snow-white walls; the lake sometimes freezes",
+            "ja": "雪の外輪山、年によって湖面が結氷"
+          }
+        }
+      ]
+    },
+    {
+      "area": {
+        "zh": "阿寒・摩周",
+        "en": "Akan / Mashu",
+        "ja": "阿寒・摩周"
+      },
+      "name": {
+        "zh": "屈斜路湖（砂汤）・硫黄山・川汤温泉",
+        "en": "Lake Kussharo (Sunayu), Mt. Io, Kawayu Onsen",
+        "ja": "屈斜路湖（砂湯）・硫黄山・川湯温泉"
+      },
+      "openingHours": {
+        "zh": "随时可去",
+        "en": "Any time",
+        "ja": "常時"
+      },
+      "ticket": {
+        "zh": "免费（停车场以现场为准）",
+        "en": "Free (parking as posted)",
+        "ja": "無料（駐車場は現地で確認）"
+      },
+      "highlights": [
+        {
+          "zh": "日本最大的火山口湖",
+          "en": "Japan's largest caldera lake",
+          "ja": "日本最大のカルデラ湖"
+        },
+        {
+          "zh": "砂汤：挖开湖边的沙会冒出温泉",
+          "en": "Sunayu: dig in the beach and hot water wells up",
+          "ja": "砂湯：砂を掘ると温泉が湧く"
+        },
+        {
+          "zh": "硫黄山喷着白烟、满是硫磺味，6～7月上旬山脚开满白色的杜香花",
+          "en": "Mt. Io steams and smells of sulphur; white Labrador tea blooms at its foot in June–early July",
+          "ja": "硫黄山は噴気と硫黄の香り。6〜7月上旬は麓がエゾイソツツジの白い花で覆われる"
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "硫黄山周围开始冒新绿",
+            "en": "New green around Mt. Io",
+            "ja": "硫黄山周辺に新緑"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "砂汤挖温泉、玩水；硫黄山下白花盛开",
+            "en": "Dig hot springs at Sunayu; white blooms below Mt. Io",
+            "ja": "砂湯で温泉掘りと水遊び、硫黄山麓の白い花"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "湖畔森林红叶",
+            "en": "Autumn woods around the lake",
+            "ja": "湖畔の森の紅葉"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "来过冬的大天鹅在温泉流入、不结冰的湖边休息",
+            "en": "Whooper swans rest where hot springs keep the shore ice-free",
+            "ja": "温泉で凍らない湖岸にオオハクチョウが越冬"
+          }
+        }
+      ]
+    },
+    {
+      "area": {
+        "zh": "知床",
+        "en": "Shiretoko",
+        "ja": "知床"
+      },
+      "name": {
+        "zh": "知床五湖",
+        "en": "Shiretoko Five Lakes",
+        "ja": "知床五湖"
+      },
+      "openingHours": {
+        "zh": "约4月下旬～11月上旬（2026年度4月20日～11月8日，依道路开通而定）；冬季关闭",
+        "en": "About late Apr – early Nov (2026: 20 Apr – 8 Nov, depending on road opening); closed in winter",
+        "ja": "4月下旬〜11月上旬ごろ（2026年度は4月20日〜11月8日、道路開通次第）。冬は閉園"
+      },
+      "ticket": {
+        "zh": "高架木道免费；地面步道：植被保护期需听讲解（约 ¥450），棕熊活动期（5/10～7/31）只能参加付费导游团",
+        "en": "Elevated boardwalk free; ground trails: a short lecture (about ¥450) in the vegetation season, paid guided tours only in bear season (10 May – 31 Jul)",
+        "ja": "高架木道は無料。地上遊歩道は植生保護期はレクチャー受講（約450円）、ヒグマ活動期（5/10〜7/31）は有料ガイドツアーのみ"
+      },
+      "highlights": [
+        {
+          "zh": "五个湖倒映着知床连山和原始森林",
+          "en": "Five lakes mirroring the Shiretoko range and virgin forest",
+          "ja": "知床連山と原生林を映す5つの湖"
+        },
+        {
+          "zh": "高架木道上有电围栏防熊，不用担心",
+          "en": "An electric fence on the elevated boardwalk keeps bears off",
+          "ja": "高架木道は電気柵でヒグマ対策"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "「大地的尽头」知床",
+            "en": "Shiretoko, 'the end of the earth'",
+            "ja": "「地の果て」知床"
+          },
+          "body": {
+            "zh": "「知床」来自阿伊努语「Sir-etok」，意思是「大地突出的地方」。这里是棕熊高密度生活的地方，流冰带来的养分滋养海洋，鲑鱼溯河而上又被熊、海雕吃掉，营养从海回到森林。这种海和陆连在一起的生态系统，让知床在2005年登录世界自然遗产。",
+            "en": "'Shiretoko' comes from the Ainu 'sir-etok', 'where the land juts out'. Brown bears live here in high density. Nutrients from the drift ice feed the sea; salmon run upriver and are eaten by bears and eagles, carrying the sea's bounty into the forest. That link between sea and land made Shiretoko a World Natural Heritage site in 2005.",
+            "ja": "「知床」はアイヌ語の「シリエトク（大地の突端）」から。ヒグマが高い密度で暮らし、流氷がもたらす養分が海を育み、川を上るサケをヒグマやワシが食べて海の恵みが森へ戻る。この海と陸がつながる生態系が評価され、知床は2005年に世界自然遺産に登録されました。"
+          }
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "4月下旬开园时还是冬天的景色，残雪和新芽",
+            "en": "Still wintry at the late-April opening — lingering snow and new buds",
+            "ja": "4月下旬の開園時はまだ冬景色、残雪と芽吹き"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "棕熊活动期，地面步道只能跟导游；高架木道看连山最舒服",
+            "en": "Bear season — ground trails by guided tour only; the boardwalk gives the best views",
+            "ja": "ヒグマ活動期は地上はガイドツアーのみ、高架木道から連山を"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "10月红叶，连山开始积雪",
+            "en": "October colour, first snow on the peaks",
+            "ja": "10月の紅葉、連山に初冠雪"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "关闭。冬天的知床看流冰，见「流冰合集」",
+            "en": "Closed — in winter Shiretoko is about the drift ice (see the drift ice guide)",
+            "ja": "閉園。冬の知床は流氷へ（流氷まとめ参照）"
+          }
+        }
+      ],
+      "note": {
+        "zh": "遇到棕熊不要跑、不要靠近，听从工作人员指示。",
+        "en": "If you meet a bear, don't run or approach it; follow staff instructions.",
+        "ja": "ヒグマに出会ったら走らず近づかず、スタッフの指示に従って。"
+      }
+    }
+  ],
+  "limitedEvents": [
+    {
+      "name": {
+        "zh": "SL冬之湿原号",
+        "en": "SL Fuyu-no-Shitsugen steam train",
+        "ja": "SL冬の湿原号"
+      },
+      "period": {
+        "zh": "2027年1月16日～3月14日的特定日子",
+        "en": "Set days 16 Jan – 14 Mar 2027",
+        "ja": "2027年1月16日〜3月14日の運転日"
+      },
+      "description": {
+        "zh": "钏路～标茶，全车对号座。",
+        "en": "Kushiro–Shibecha, all seats reserved.",
+        "ja": "釧路〜標茶、全車指定席。"
+      }
+    },
+    {
+      "name": {
+        "zh": "阿寒湖冰上节（冰上烟花）",
+        "en": "Lake Akan Ice Festival (fireworks on the ice)",
+        "ja": "阿寒湖氷上フェスティバル（氷上花火）"
+      },
+      "period": {
+        "zh": "2027年2月1日～3月15日（预定）",
+        "en": "1 Feb – 15 Mar 2027 (planned)",
+        "ja": "2027年2月1日〜3月15日（予定）"
+      },
+      "description": {
+        "zh": "零下20℃的冰面上放约330发烟花，20:30开始。",
+        "en": "About 330 fireworks over the −20 °C ice from 20:30.",
+        "ja": "−20℃の氷上で約330発の花火、20:30から。"
+      }
+    },
+    {
+      "name": {
+        "zh": "丹顶鹤冬季喂食",
+        "en": "Winter crane feeding",
+        "ja": "タンチョウの冬の給餌"
+      },
+      "period": {
+        "zh": "约11月～3月",
+        "en": "About Nov–Mar",
+        "ja": "11月〜3月ごろ"
+      },
+      "description": {
+        "zh": "鹤居村、钏路周边的喂食场。",
+        "en": "Feeding grounds in Tsurui and around Kushiro.",
+        "ja": "鶴居村や釧路周辺の給餌場。"
+      }
+    }
+  ],
+  "foodCulture": [
+    {
+      "kind": "food",
+      "name": {
+        "zh": "和商市场「胜手丼」",
+        "en": "Kattedon at Washo Market",
+        "ja": "和商市場の勝手丼"
+      },
+      "description": {
+        "zh": "钏路站附近的和商市场，先买一碗白饭，再在各摊位挑自己喜欢的生鱼片放上去，做成独一无二的海鲜丼。",
+        "en": "At Washo Market near Kushiro Station, buy a bowl of rice, then pick your own sashimi from the stalls to build your own seafood bowl.",
+        "ja": "釧路駅近くの和商市場で、まずご飯を買い、各店で好きな刺身をのせて自分だけの海鮮丼に。"
+      },
+      "where": {
+        "zh": "钏路 和商市场",
+        "en": "Washo Market, Kushiro",
+        "ja": "釧路 和商市場"
+      }
+    },
+    {
+      "kind": "food",
+      "name": {
+        "zh": "炉端烧",
+        "en": "Robatayaki",
+        "ja": "炉端焼き"
+      },
+      "description": {
+        "zh": "围着炭火炉烤海鲜和蔬菜，钏路是有名的发祥地之一。",
+        "en": "Seafood and vegetables grilled over charcoal around a hearth — Kushiro is known as one of its birthplaces.",
+        "ja": "炭火を囲んで魚介や野菜を焼く炉端焼き。釧路は発祥の地のひとつとして知られます。"
+      },
+      "where": {
+        "zh": "钏路市区",
+        "en": "Central Kushiro",
+        "ja": "釧路市内"
+      }
+    },
+    {
+      "kind": "culture",
+      "name": {
+        "zh": "阿伊努文化",
+        "en": "Ainu culture",
+        "ja": "アイヌ文化"
+      },
+      "description": {
+        "zh": "北海道很多地名都来自阿伊努语，例如「知床」「札幌」。阿寒湖阿伊努村是认识这份文化的好地方。",
+        "en": "Many Hokkaido place names — Shiretoko, Sapporo — come from the Ainu language. The Akan Ainu Kotan is a great place to learn more.",
+        "ja": "「知床」「札幌」など北海道の多くの地名はアイヌ語から。阿寒湖アイヌコタンは文化にふれる好機です。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "level": "warning",
+      "text": {
+        "zh": "知床、阿寒一带有棕熊。不要在步道外走动，不要留下食物，遇到熊不要跑。",
+        "en": "Brown bears live around Shiretoko and Akan. Stay on trails, never leave food, and don't run if you meet one.",
+        "ja": "知床・阿寒にはヒグマがいます。遊歩道を外れず、食べ物を残さず、出会っても走らないこと。"
+      }
+    },
+    {
+      "level": "warning",
+      "text": {
+        "zh": "道路上常有虾夷鹿冲出来，傍晚和夜间开车要放慢速度。冬季不熟悉雪路的话改坐巴士团。",
+        "en": "Ezo deer often dart onto roads — slow down at dusk and night. In winter, take a tour if you're not used to snow driving.",
+        "ja": "エゾシカの飛び出しが多いので夕方・夜は減速を。冬に雪道に不慣れならツアーで。"
+      }
+    },
+    {
+      "level": "info",
+      "text": {
+        "zh": "景点之间动辄1～2小时车程，加油站间隔也远，油箱过半就加油。",
+        "en": "Sights are often 1–2 hours apart and petrol stations are far between — refuel at half a tank.",
+        "ja": "スポット間は1〜2時間かかることも多く、ガソリンスタンドも少ないので半分で給油を。"
+      }
+    },
+    {
+      "level": "info",
+      "text": {
+        "zh": "摩周湖常起雾，看不到就隔天早上再试一次。",
+        "en": "Mashu is often fogged in — try again the next morning.",
+        "ja": "摩周湖は霧が多いので、見えなければ翌朝に再挑戦。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "釧路湿原（ラムサール条約湿地 環境省）",
+      "url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/9_Kushiro-shitsugen.pdf",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "釧路湿原国立公園（環境省 プレスキット）",
+      "url": "https://www.env.go.jp/nature/mankitsu-project/pdf/presskit/JP/presskit_04kushiroshitsugen_JP.pdf",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "タンチョウ（環境省）",
+      "url": "https://www.env.go.jp/nature/kisho/hogozoushoku/tancho.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "タンチョウの給餌場（政府広報）",
+      "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202001/202001_07_jp.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "SL冬の湿原号（JR北海道）",
+      "url": "https://www.jrhokkaido.co.jp/travel/sl/guid.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "特急おおぞら（駅探）",
+      "url": "https://ekitan.com/zh-cn/article/ozora",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "阿寒湖温泉の観光（日本旅行）",
+      "url": "https://www.nta.co.jp/media/tripa/articles/utWU7",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "阿寒湖 マリモ・遊覧船（VELTRA）",
+      "url": "https://www.veltra.com/jp/yokka/article/lake-akan/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "阿寒湖氷上フェスティバル（阪急交通社）",
+      "url": "https://www.hankyu-travel.com/t/osa-d/hkd-winter/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "阿寒湖ICE・愛す・阿寒「冬華美」（HOKKAIDO LOVE!）",
+      "url": "https://www.visit-hokkaido.jp/event/detail_11028.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "阿寒摩周国立公園の見どころ（環境省）",
+      "url": "https://www.env.go.jp/nature/nationalparks/list/akan-mashu/spot/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "摩周湖・屈斜路湖ドライブ（るるぶ&more）",
+      "url": "https://rurubu.jp/andmore/article/20616",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "摩周湖完全ガイド（アクティビティジャパン）",
+      "url": "https://activityjapan.com/feature/mashuko/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "知床五湖ガイド（watabi）",
+      "url": "https://watabi.org/articles/shiretoko-goko-guide",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "知床五湖 利用調整地区 資料（環境省）",
+      "url": "https://shiretokodata-center.env.go.jp/data/meeting/goko_kyougi/r06/goko_R0646_shiryo4.pdf",
+      "checkedAt": "2026-12-10"
+    }
+  ]
+}

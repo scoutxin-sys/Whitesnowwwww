@@ -12,7 +12,7 @@
       "en": "Asahikawa",
       "ja": "旭川"
     },
-    "order": 5
+    "order": 6
   },
   "seasons": [
     "winter"
@@ -471,6 +471,40 @@
             "zh": "离西门步行约1分钟。虾夷鹿是北海道特有的梅花鹿亚种，体型比本州的鹿大一圈，冬天披着厚厚的冬毛站在雪里，非常有北海道的味道。",
             "en": "About a minute's walk from the West Gate. The Ezo sika deer is Hokkaido's own subspecies, noticeably bigger than deer elsewhere in Japan, and standing in the snow in its thick winter coat it looks every bit the Hokkaido native.",
             "ja": "西門から徒歩約1分。エゾシカは北海道に生息するニホンジカの亜種で、本州のシカよりひと回り大きく、冬毛をまとって雪の中に立つ姿はいかにも北海道らしい風景です。"
+          }
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "冬季闭园后约4月底重新开园，刚出生的小动物开始露面",
+            "en": "Reopens around late April after a short break; spring babies start to appear",
+            "ja": "冬期終了後、4月末ごろに再開園。春生まれの赤ちゃんが見られることも"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "夏季营业时间最长，北极熊在水里跳水、企鹅在水道里飞一样游",
+            "en": "Longest opening hours; polar bears dive and penguins 'fly' through the water tunnel",
+            "ja": "開園時間が最も長い季節。ホッキョクグマの飛び込みや、水中を飛ぶように泳ぐペンギン"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "园内树木变红变黄；10月下旬～11月上旬有短暂闭园，以官网为准",
+            "en": "Trees turn red and gold; brief closure late Oct – early Nov (see official site)",
+            "ja": "園内の木々が色づく。10月下旬〜11月上旬は休園期間あり（公式サイトで確認）"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "雪地里的「企鹅散步」是冬季限定，雪豹、北极熊也最有精神",
+            "en": "The penguin walk in the snow is winter-only; snow leopards and polar bears are at their liveliest",
+            "ja": "雪の中の「ペンギンの散歩」は冬限定。ユキヒョウやホッキョクグマも元気"
           }
         }
       ]
