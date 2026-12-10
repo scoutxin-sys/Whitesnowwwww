@@ -1,0 +1,84 @@
+// 校验 data/routes/*.json：必填字段、三语是否齐全、日期格式
+import { readdir, readFile } from 'node:fs/promises';
+
+const dir = new URL('../data/routes/', import.meta.url);
+const LANGS = ['zh', 'en', 'ja'];
+const SEASONS = ['spring', 'summer', 'autumn', 'winter'];
+const DATE = /^\d{4}-\d{2}-\d{2}$/;
+const errors = [];
+
+const isLText = (v) => v && typeof v === 'object' && LANGS.every((k) => typeof v[k] === 'string');
+
+function lt(file, path, v, optional = false) {
+  if (v === undefined && optional) return;
+  if (!isLText(v)) return errors.push(`${file}: ${path} 必须是 {zh,en,ja} 三语文本`);
+  for (const k of LANGS) if (!v[k].trim()) errors.push(`${file}: ${path}.${k} 为空`);
+}
+
+function arr(file, path, v, each) {
+  if (!Array.isArray(v)) return errors.push(`${file}: ${path} 必须是数组`);
+  v.forEach((item, i) => each(item, `${path}[${i}]`));
+}
+
+const files = (await readdir(dir)).filter((f) => f.endsWith('.json'));
+const ids = new Set();
+
+for (const file of files) {
+  let r;
+  try {
+    r = JSON.parse(await readFile(new URL(file, dir), 'utf8'));
+  } catch (e) {
+    errors.push(`${file}: JSON 格式错误 — ${e.message}`);
+    continue;
+  }
+  if (typeof r.id !== 'string' || !/^[a-z0-9-]+$/.test(r.id)) errors.push(`${file}: id 只能用小写字母、数字和连字符`);
+  if (ids.has(r.id)) errors.push(`${file}: id "${r.id}" 重复`);
+  ids.add(r.id);
+  lt(file, 'title', r.title);
+  lt(file, 'summary', r.summary);
+  lt(file, 'duration', r.duration);
+  if (!Array.isArray(r.seasons) || !r.seasons.length || r.seasons.some((s) => !SEASONS.includes(s)))
+    errors.push(`${file}: seasons 只能包含 ${SEASONS.join('/')}`);
+  if (!DATE.test(r.checkedAt ?? '')) errors.push(`${file}: checkedAt 必须是 YYYY-MM-DD`);
+
+  arr(file, 'timeline', r.timeline, (x, p) => {
+    if (!/^\d{2}:\d{2}$/.test(x.time ?? '')) errors.push(`${file}: ${p}.time 必须是 HH:MM`);
+    lt(file, `${p}.title`, x.title);
+    lt(file, `${p}.note`, x.note, true);
+  });
+  arr(file, 'transport', r.transport, (x, p) => {
+    for (const k of ['from', 'to', 'mode', 'duration', 'fare', 'boardingPoint']) lt(file, `${p}.${k}`, x[k]);
+    lt(file, `${p}.note`, x.note, true);
+  });
+  arr(file, 'spots', r.spots, (x, p) => {
+    for (const k of ['name', 'openingHours', 'ticket']) lt(file, `${p}.${k}`, x[k]);
+    arr(file, `${p}.highlights`, x.highlights, (h, hp) => lt(file, hp, h));
+    lt(file, `${p}.note`, x.note, true);
+  });
+  arr(file, 'limitedEvents', r.limitedEvents, (x, p) => {
+    for (const k of ['name', 'period', 'description']) lt(file, `${p}.${k}`, x[k]);
+    lt(file, `${p}.note`, x.note, true);
+  });
+  arr(file, 'foodCulture', r.foodCulture, (x, p) => {
+    if (!['food', 'culture'].includes(x.kind)) errors.push(`${file}: ${p}.kind 必须是 food 或 culture`);
+    lt(file, `${p}.name`, x.name);
+    lt(file, `${p}.description`, x.description);
+    lt(file, `${p}.where`, x.where, true);
+    lt(file, `${p}.price`, x.price, true);
+  });
+  arr(file, 'tips', r.tips, (x, p) => {
+    if (!['info', 'warning'].includes(x.level)) errors.push(`${file}: ${p}.level 必须是 info 或 warning`);
+    lt(file, `${p}.text`, x.text);
+  });
+  arr(file, 'sources', r.sources, (x, p) => {
+    if (!x.title) errors.push(`${file}: ${p}.title 为空`);
+    if (!/^https?:\/\//.test(x.url ?? '')) errors.push(`${file}: ${p}.url 不是有效链接`);
+    if (!DATE.test(x.checkedAt ?? '')) errors.push(`${file}: ${p}.checkedAt 必须是 YYYY-MM-DD`);
+  });
+}
+
+if (errors.length) {
+  console.error(`数据校验失败（${errors.length} 处）：\n` + errors.map((e) => '  - ' + e).join('\n'));
+  process.exit(1);
+}
+console.log(`数据校验通过：${files.length} 条行程`);

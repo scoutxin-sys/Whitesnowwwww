@@ -1,0 +1,655 @@
+{
+  "id": "sapporo-asahiyama-winter",
+  "title": {
+    "zh": "札幌→旭山动物园 冬季一日游",
+    "en": "Sapporo → Asahiyama Zoo: Winter Day Trip",
+    "ja": "札幌発 旭山動物園 冬の日帰り旅"
+  },
+  "seasons": [
+    "winter"
+  ],
+  "summary": {
+    "zh": "坐JR特急到旭川，看企鹅在雪地上散步，回程吃一碗旭川酱油拉面。",
+    "en": "Take the express train to Asahikawa, watch penguins waddle through the snow, and finish with a bowl of Asahikawa shoyu ramen.",
+    "ja": "特急で旭川へ。雪の上を歩くペンギンを見て、帰りは旭川醤油ラーメンで締めくくり。"
+  },
+  "duration": {
+    "zh": "一日游",
+    "en": "Day trip",
+    "ja": "日帰り"
+  },
+  "emoji": "🐧",
+  "checkedAt": "2026-12-10",
+  "timeline": [
+    {
+      "time": "08:00",
+      "title": {
+        "zh": "JR札幌站出发（特急 Lilac / Kamui）",
+        "en": "Leave JR Sapporo Station (Lilac / Kamui limited express)",
+        "ja": "JR札幌駅を出発（特急ライラック／カムイ）"
+      },
+      "note": {
+        "zh": "全车对号座，最好前一天在 eki-net 订好座位。",
+        "en": "All seats are reserved. Book on Eki-net the day before if you can.",
+        "ja": "全車指定席。前日までにえきねっとで予約しておくと安心です。"
+      }
+    },
+    {
+      "time": "09:25",
+      "title": {
+        "zh": "到达JR旭川站",
+        "en": "Arrive at JR Asahikawa Station",
+        "ja": "JR旭川駅に到着"
+      },
+      "note": {
+        "zh": "出站后去站前巴士 6 号站台。",
+        "en": "Head to bus stop No. 6 in front of the station.",
+        "ja": "駅前の6番のりばへ向かいます。"
+      }
+    },
+    {
+      "time": "09:40",
+      "title": {
+        "zh": "坐旭山动物园线巴士（41 / 47 路）",
+        "en": "Bus to the zoo (Route 41 / 47)",
+        "ja": "旭山動物園線バス（41番・47番）に乗車"
+      },
+      "note": {
+        "zh": "车程约40～50分钟，大约每30分钟一班，具体班次以当天时刻表为准。",
+        "en": "About 40–50 minutes. Buses run roughly every 30 minutes; check the day's timetable.",
+        "ja": "所要約40〜50分、おおむね30分間隔。当日の時刻表をご確認ください。"
+      }
+    },
+    {
+      "time": "10:30",
+      "title": {
+        "zh": "旭山动物园开园，入园",
+        "en": "Zoo opens",
+        "ja": "旭山動物園 開園・入園"
+      },
+      "note": {
+        "zh": "先去企鹅馆和海豹馆，11点前到企鹅散步路线边占位置。",
+        "en": "Start with the penguin and seal houses, then grab a spot along the penguin walk route before 11:00.",
+        "ja": "まずはぺんぎん館・あざらし館へ。11時前に散歩コース沿いで場所を確保しましょう。"
+      }
+    },
+    {
+      "time": "11:00",
+      "title": {
+        "zh": "企鹅散步（上午场）",
+        "en": "Penguin Walk (morning)",
+        "ja": "ペンギンの散歩（午前の部）"
+      },
+      "note": {
+        "zh": "约30分钟，全程约500米。积雪不足或天气不好时会暂停。",
+        "en": "About 30 minutes over roughly 500 m. Cancelled when there isn't enough snow or the weather is bad.",
+        "ja": "約500mを30分ほどかけて歩きます。積雪や天候によっては中止になります。"
+      }
+    },
+    {
+      "time": "12:00",
+      "title": {
+        "zh": "园内午餐、取暖",
+        "en": "Lunch and warm up inside the zoo",
+        "ja": "園内で昼食・休憩"
+      },
+      "note": {
+        "zh": "园内有室内休息处，可以趁这时给手机充电、暖暖手脚。",
+        "en": "There are indoor rest areas — a good chance to warm up and charge your phone.",
+        "ja": "屋内休憩所があるので、ここで体を温めておきましょう。"
+      }
+    },
+    {
+      "time": "13:00",
+      "title": {
+        "zh": "北极熊馆、狼之森、小熊猫吊桥",
+        "en": "Polar bears, wolves and the red panda bridge",
+        "ja": "ほっきょくぐま館・オオカミの森・レッサーパンダの吊り橋"
+      },
+      "note": {
+        "zh": "留意各馆门口贴出的喂食时间（もぐもぐタイム）。",
+        "en": "Look out for the feeding-time ('Mogu-mogu Time') boards outside each exhibit.",
+        "ja": "各施設前に掲示される「もぐもぐタイム」の時間をチェック。"
+      }
+    },
+    {
+      "time": "14:30",
+      "title": {
+        "zh": "企鹅散步（下午场，可选）",
+        "en": "Penguin Walk (afternoon, optional)",
+        "ja": "ペンギンの散歩（午後の部・お好みで）"
+      },
+      "note": {
+        "zh": "3月一般只有上午场。",
+        "en": "In March there is usually only the morning walk.",
+        "ja": "3月は午前のみの予定です。"
+      }
+    },
+    {
+      "time": "15:00",
+      "title": {
+        "zh": "坐巴士回旭川站",
+        "en": "Bus back to Asahikawa Station",
+        "ja": "バスで旭川駅へ戻る"
+      },
+      "note": {
+        "zh": "15:30闭园前后回程巴士最挤，提早一班走会轻松很多。",
+        "en": "Buses are most crowded around the 15:30 closing time — leaving a bit early helps.",
+        "ja": "閉園（15:30）前後は混み合うので、一本早めのバスがおすすめ。"
+      }
+    },
+    {
+      "time": "16:00",
+      "title": {
+        "zh": "逛平和通买物公园",
+        "en": "Stroll Heiwa-dori Kaimono Koen",
+        "ja": "平和通買物公園を散策"
+      },
+      "note": {
+        "zh": "出站即到的步行街。冬祭期间这里也是会场之一。",
+        "en": "The pedestrian street right outside the station; it's also a venue during the Winter Festival.",
+        "ja": "駅前すぐの歩行者天国。冬まつり期間は会場のひとつになります。"
+      }
+    },
+    {
+      "time": "17:00",
+      "title": {
+        "zh": "晚餐：旭川酱油拉面",
+        "en": "Dinner: Asahikawa shoyu ramen",
+        "ja": "夕食：旭川醤油ラーメン"
+      },
+      "note": {
+        "zh": "梅光轩本店下午休息，17点重新开门。",
+        "en": "Baikohken's main shop takes an afternoon break and reopens at 17:00.",
+        "ja": "梅光軒本店は中休みがあり、17時から夜の営業です。"
+      }
+    },
+    {
+      "time": "18:00",
+      "title": {
+        "zh": "JR特急回札幌（约19:25到）",
+        "en": "Express train back to Sapporo (arrive ~19:25)",
+        "ja": "特急で札幌へ（19:25ごろ着）"
+      }
+    }
+  ],
+  "transport": [
+    {
+      "from": {
+        "zh": "JR札幌站",
+        "en": "JR Sapporo Station",
+        "ja": "JR札幌駅"
+      },
+      "to": {
+        "zh": "JR旭川站",
+        "en": "JR Asahikawa Station",
+        "ja": "JR旭川駅"
+      },
+      "mode": {
+        "zh": "JR特急「Lilac」或「Kamui」",
+        "en": "JR limited express Lilac or Kamui",
+        "ja": "JR特急「ライラック」「カムイ」"
+      },
+      "duration": {
+        "zh": "约1小时25分钟",
+        "en": "About 1 hr 25 min",
+        "ja": "約1時間25分"
+      },
+      "fare": {
+        "zh": "单程 ¥5,440（车票 ¥3,080 + 对号座特急券 ¥2,360）；eki-net「特急トクだ値1」¥2,440～4,340",
+        "en": "¥5,440 one way (fare ¥3,080 + reserved express ticket ¥2,360). Eki-net 'Tokudane 1' discount: ¥2,440–4,340",
+        "ja": "片道 5,440円（乗車券3,080円＋指定席特急券2,360円）。えきねっと「特急トクだ値1」なら2,440〜4,340円"
+      },
+      "boardingPoint": {
+        "zh": "JR札幌站，站台号以检票口电子屏为准",
+        "en": "JR Sapporo Station — check the departure board for the platform",
+        "ja": "JR札幌駅（ホームは改札の発車案内でご確認ください）"
+      },
+      "note": {
+        "zh": "每小时1～2班，全车对号座（无自由席）。优惠票数量有限，越早订越便宜。",
+        "en": "1–2 trains an hour, all seats reserved (no non-reserved cars). Discount tickets are limited, so book early.",
+        "ja": "1時間に1〜2本、全車指定席（自由席なし）。割引きっぷは数に限りがあるので早めの予約がおすすめ。"
+      }
+    },
+    {
+      "from": {
+        "zh": "旭川站前",
+        "en": "Asahikawa Station",
+        "ja": "旭川駅前"
+      },
+      "to": {
+        "zh": "旭山动物园",
+        "en": "Asahiyama Zoo",
+        "ja": "旭山動物園"
+      },
+      "mode": {
+        "zh": "旭川电气轨道 路线巴士 41 / 47 路（旭山动物园线）",
+        "en": "Asahikawa Denkikidou bus, Route 41 / 47 (Asahiyama Zoo Line)",
+        "ja": "旭川電気軌道 路線バス 41番・47番（旭山動物園線）"
+      },
+      "duration": {
+        "zh": "约40～50分钟",
+        "en": "About 40–50 min",
+        "ja": "約40〜50分"
+      },
+      "fare": {
+        "zh": "单程成人 ¥670（2026年9月1日起）",
+        "en": "¥670 one way for adults (from 1 Sep 2026)",
+        "ja": "片道 大人670円（2026年9月1日改定）"
+      },
+      "boardingPoint": {
+        "zh": "旭川站前 6 号巴士站台",
+        "en": "Bus stop No. 6 in front of Asahikawa Station",
+        "ja": "旭川駅前 6番のりば"
+      },
+      "note": {
+        "zh": "约每30分钟一班。冬季运行期间为2026年11月11日～2027年4月7日。末班车时间请在当天确认。",
+        "en": "Roughly every 30 minutes. The winter schedule runs 11 Nov 2026 – 7 Apr 2027. Check the last bus time on the day.",
+        "ja": "おおむね30分間隔。冬期ダイヤは2026年11月11日〜2027年4月7日。最終便の時刻は当日ご確認ください。"
+      }
+    },
+    {
+      "from": {
+        "zh": "旭山动物园",
+        "en": "Asahiyama Zoo",
+        "ja": "旭山動物園"
+      },
+      "to": {
+        "zh": "旭川站前",
+        "en": "Asahikawa Station",
+        "ja": "旭川駅前"
+      },
+      "mode": {
+        "zh": "旭川电气轨道 路线巴士 41 / 47 路",
+        "en": "Asahikawa Denkikidou bus, Route 41 / 47",
+        "ja": "旭川電気軌道 路線バス 41番・47番"
+      },
+      "duration": {
+        "zh": "约40～50分钟",
+        "en": "About 40–50 min",
+        "ja": "約40〜50分"
+      },
+      "fare": {
+        "zh": "单程成人 ¥670",
+        "en": "¥670 one way for adults",
+        "ja": "片道 大人670円"
+      },
+      "boardingPoint": {
+        "zh": "动物园正门前巴士站",
+        "en": "Bus stop at the zoo's main gate",
+        "ja": "動物園正門前のバス停"
+      },
+      "note": {
+        "zh": "闭园时段和休园日，部分班次只开到「旭山公园入口」，上车前看清终点站。",
+        "en": "When the zoo is closed, some buses only go as far as 'Asahiyama Koen Iriguchi' — check the destination before boarding.",
+        "ja": "閉園時間帯・休園日は「旭山公園入口」発着になる便があります。行き先をよく確認してください。"
+      }
+    },
+    {
+      "from": {
+        "zh": "JR旭川站",
+        "en": "JR Asahikawa Station",
+        "ja": "JR旭川駅"
+      },
+      "to": {
+        "zh": "JR札幌站",
+        "en": "JR Sapporo Station",
+        "ja": "JR札幌駅"
+      },
+      "mode": {
+        "zh": "JR特急「Lilac」或「Kamui」",
+        "en": "JR limited express Lilac or Kamui",
+        "ja": "JR特急「ライラック」「カムイ」"
+      },
+      "duration": {
+        "zh": "约1小时25分钟",
+        "en": "About 1 hr 25 min",
+        "ja": "約1時間25分"
+      },
+      "fare": {
+        "zh": "单程 ¥5,440（优惠票 ¥2,440～4,340）",
+        "en": "¥5,440 one way (discount tickets ¥2,440–4,340)",
+        "ja": "片道 5,440円（割引きっぷ 2,440〜4,340円）"
+      },
+      "boardingPoint": {
+        "zh": "JR旭川站，站台号以检票口电子屏为准",
+        "en": "JR Asahikawa Station — check the departure board for the platform",
+        "ja": "JR旭川駅（ホームは改札の発車案内でご確認ください）"
+      },
+      "note": {
+        "zh": "想省钱可以改坐高速巴士「高速旭川号」：约2小时5分钟，¥2,500起，在旭川站前上车。",
+        "en": "Budget option: the 'Kosoku Asahikawa' highway bus — about 2 hr 5 min, from ¥2,500, boarding in front of Asahikawa Station.",
+        "ja": "節約するなら高速バス「高速あさひかわ号」も。約2時間5分、2,500円〜、旭川駅前から乗車。"
+      }
+    }
+  ],
+  "spots": [
+    {
+      "name": {
+        "zh": "旭山动物园",
+        "en": "Asahiyama Zoo",
+        "ja": "旭川市旭山動物園"
+      },
+      "openingHours": {
+        "zh": "冬季：2026年11月11日～2027年4月7日，10:30～15:30（15:00停止入园）；12月30日～1月1日休园",
+        "en": "Winter: 11 Nov 2026 – 7 Apr 2027, 10:30–15:30 (last entry 15:00). Closed 30 Dec – 1 Jan",
+        "ja": "冬期：2026年11月11日〜2027年4月7日 10:30〜15:30（最終入園15:00）。12月30日〜1月1日は休園"
+      },
+      "ticket": {
+        "zh": "成人（高中生以上）¥1,000，初中生及以下免费",
+        "en": "Adults (high-school age and up) ¥1,000; junior-high age and younger free",
+        "ja": "大人（高校生以上）1,000円、中学生以下無料"
+      },
+      "highlights": [
+        {
+          "zh": "企鹅散步：国王企鹅排队走过雪地，是冬天才有的名场面",
+          "en": "Penguin Walk: king penguins parade across the snow — the zoo's signature winter sight",
+          "ja": "ペンギンの散歩：キングペンギンが雪の上を行進する、冬ならではの名物"
+        },
+        {
+          "zh": "企鹅馆水中隧道：头顶就是企鹅「飞」过的水下世界",
+          "en": "Penguin house underwater tunnel: watch penguins 'fly' through the water overhead",
+          "ja": "ぺんぎん館の水中トンネル：頭上を飛ぶように泳ぐペンギン"
+        },
+        {
+          "zh": "海豹馆圆柱水槽：海豹从你眼前的透明圆柱里上下穿梭",
+          "en": "Seal house: seals glide up and down a clear cylindrical tank right in front of you",
+          "ja": "あざらし館の円柱水槽：目の前をアザラシが上下に行き来します"
+        },
+        {
+          "zh": "北极熊馆：冬天的北极熊格外有精神，跳水的瞬间很震撼",
+          "en": "Polar bear house: polar bears are at their liveliest in winter, and the dives are spectacular",
+          "ja": "ほっきょくぐま館：冬のホッキョクグマは元気いっぱい、ダイブは迫力満点"
+        },
+        {
+          "zh": "狼之森、小熊猫吊桥：雪景里的动物格外上镜",
+          "en": "Wolf Forest and the red panda bridge: animals look their best against the snow",
+          "ja": "オオカミの森・レッサーパンダの吊り橋：雪景色に映える動物たち"
+        }
+      ],
+      "note": {
+        "zh": "2027年4月起入园费可能调整，冬季期间的价格以官网为准。",
+        "en": "Admission may change from April 2027; confirm current prices on the official site.",
+        "ja": "2027年4月に料金改定が予定されているとの情報があります。最新料金は公式サイトでご確認ください。"
+      }
+    }
+  ],
+  "limitedEvents": [
+    {
+      "name": {
+        "zh": "企鹅散步",
+        "en": "Penguin Walk",
+        "ja": "ペンギンの散歩"
+      },
+      "period": {
+        "zh": "积雪期：约12月下旬～3月中旬，每天 11:00、14:30 两场（3月只有11:00）",
+        "en": "Snow season, roughly late Dec – mid Mar; daily at 11:00 and 14:30 (11:00 only in March)",
+        "ja": "積雪期（例年12月下旬〜3月中旬）、毎日11:00・14:30（3月は11:00のみ）"
+      },
+      "description": {
+        "zh": "原本是为了让企鹅冬天多运动而开始的，企鹅是自愿出来散步的，路线约500米，走完约30分钟。",
+        "en": "It started as a way to keep the penguins active in winter. They join of their own accord and walk about 500 m in roughly 30 minutes.",
+        "ja": "冬の運動不足解消のために始まった取り組みで、参加はペンギンの自由。約500mを30分ほどかけて歩きます。"
+      },
+      "note": {
+        "zh": "开始日期取决于积雪，官网会公布。企鹅不出门就会取消。",
+        "en": "The start date depends on snowfall and is announced on the official site. If the penguins don't come out, it's off.",
+        "ja": "開始日は積雪次第で、公式サイトで告知されます。ペンギンが出てこない日は中止になります。"
+      }
+    },
+    {
+      "name": {
+        "zh": "雪灯动物园（雪あかりの動物園）",
+        "en": "Snow Light Zoo (Yuki-akari no Dobutsuen)",
+        "ja": "雪あかりの動物園"
+      },
+      "period": {
+        "zh": "每年2月上旬，配合旭川冬祭举办（2026年为2月7～9日），2027年日期待公布",
+        "en": "Early February, timed with the Asahikawa Winter Festival (7–9 Feb in 2026); 2027 dates not yet announced",
+        "ja": "毎年2月上旬、旭川冬まつりに合わせて開催（2026年は2月7〜9日）。2027年の日程は未発表"
+      },
+      "description": {
+        "zh": "延长开园到夜间，园内点满冰蜡烛，还能体验亲手做冰蜡烛。",
+        "en": "The zoo stays open into the evening, lit by ice candles, and you can try making your own.",
+        "ja": "夜まで開園時間を延長し、園内をアイスキャンドルが彩ります。アイスキャンドル作り体験も。"
+      },
+      "note": {
+        "zh": "期间巴士也会延长运营，具体看当年公告。",
+        "en": "Buses run later during the event; check that year's notice.",
+        "ja": "期間中はバスの運行時間も延長されます。詳細はその年の告知をご確認ください。"
+      }
+    },
+    {
+      "name": {
+        "zh": "旭川冬祭（第68届）",
+        "en": "68th Asahikawa Winter Festival",
+        "ja": "第68回 旭川冬まつり"
+      },
+      "period": {
+        "zh": "2027年2月6日（六）～2月11日（四・节假日）",
+        "en": "Sat 6 – Thu 11 Feb 2027 (11 Feb is a public holiday)",
+        "ja": "2027年2月6日（土）〜2月11日（木・祝）"
+      },
+      "description": {
+        "zh": "北海道代表性的冬季祭典，有大型雪雕和冰雕。买物公园会场离旭川站步行1分钟，免费参观。",
+        "en": "One of Hokkaido's big winter festivals, with huge snow and ice sculptures. The Kaimono Koen venue is a 1-minute walk from the station. Free.",
+        "ja": "大雪像や氷彫刻が並ぶ北海道を代表する冬のまつり。買物公園会場は旭川駅から徒歩1分、入場無料。"
+      },
+      "note": {
+        "zh": "旭桥河畔会场坐接驳巴士约30分钟。",
+        "en": "The Asahibashi riverside venue is about 30 minutes by shuttle bus.",
+        "ja": "旭橋河畔会場へはシャトルバスで約30分。"
+      }
+    }
+  ],
+  "foodCulture": [
+    {
+      "kind": "food",
+      "name": {
+        "zh": "旭川拉面",
+        "en": "Asahikawa ramen",
+        "ja": "旭川ラーメン"
+      },
+      "description": {
+        "zh": "以酱油口味为主，猪骨鸡骨加海鲜熬成的双汤底，表面一层猪油保温，在寒冷的旭川吃到最后都是热的。",
+        "en": "Mostly shoyu-based, with a 'double soup' of pork/chicken and seafood stock. A layer of lard keeps it piping hot to the last sip — perfect for Asahikawa's cold.",
+        "ja": "醤油味が主流。豚骨・鶏ガラと魚介のWスープに、ラードの膜でスープが冷めにくいのが特徴。寒い旭川にぴったりの一杯です。"
+      }
+    },
+    {
+      "kind": "food",
+      "name": {
+        "zh": "梅光轩 旭川本店",
+        "en": "Baikohken (main shop)",
+        "ja": "梅光軒 旭川本店"
+      },
+      "description": {
+        "zh": "1969年创业的老店，曾获旭川市民评选「旭川拉面大赏」首届最优秀店。招牌是酱油拉面。营业时间：11:00～15:30、17:00～21:00，周一休息（以店铺最新信息为准）",
+        "en": "Founded in 1969 and the first-ever top winner of the locally voted Asahikawa Ramen Awards. Go for the shoyu ramen. Open 11:00–15:30 and 17:00–21:00, closed Mondays (check before you go)",
+        "ja": "1969年創業。旭川市民が選ぶ「旭川ラーメン大賞」初代最優秀店。看板は醤油ラーメン。営業時間：11:00〜15:30・17:00〜21:00、月曜定休（最新情報をご確認ください）"
+      },
+      "where": {
+        "zh": "旭川站步行约5分钟",
+        "en": "About 5 min walk from Asahikawa Station",
+        "ja": "旭川駅から徒歩約5分"
+      }
+    },
+    {
+      "kind": "food",
+      "name": {
+        "zh": "蜂屋 五条创业店",
+        "en": "Hachiya (Gojo original shop)",
+        "ja": "蜂屋 五条創業店"
+      },
+      "description": {
+        "zh": "1947年创业，以带焦香的鱼介风味酱油汤著称，是旭川拉面的老字号之一。",
+        "en": "Around since 1947, known for its smoky, seafood-forward shoyu broth — one of Asahikawa's oldest ramen shops.",
+        "ja": "昭和22年創業。焦がしラードの香ばしい魚介醤油スープで知られる老舗。"
+      },
+      "where": {
+        "zh": "旭川站步行约10分钟",
+        "en": "About 10 min walk from Asahikawa Station",
+        "ja": "旭川駅から徒歩約10分"
+      }
+    },
+    {
+      "kind": "culture",
+      "name": {
+        "zh": "平和通买物公园",
+        "en": "Heiwa-dori Kaimono Koen",
+        "ja": "平和通買物公園"
+      },
+      "description": {
+        "zh": "从旭川站一直延伸出去的步行街，被称为日本第一条常设步行街，沿途有雕塑和商店，冬祭时摆满冰雕。",
+        "en": "A pedestrian street running straight out from Asahikawa Station, said to be Japan's first permanent pedestrian mall. Lined with sculptures and shops, and full of ice sculptures during the Winter Festival.",
+        "ja": "旭川駅から延びる、日本初の恒久的歩行者天国といわれる通り。彫刻やお店が並び、冬まつりの時期は氷彫刻でにぎわいます。"
+      },
+      "where": {
+        "zh": "旭川站正前方",
+        "en": "Directly in front of Asahikawa Station",
+        "ja": "旭川駅のすぐ前"
+      }
+    },
+    {
+      "kind": "culture",
+      "name": {
+        "zh": "旭山动物园的「行动展示」",
+        "en": "Asahiyama Zoo's 'behavioral exhibits'",
+        "ja": "旭山動物園の「行動展示」"
+      },
+      "description": {
+        "zh": "这里不只是让你看动物，而是设计场馆让动物展现本来的习性——企鹅在水中「飞」、海豹在圆柱里游、北极熊跳水，都是这个理念的成果。",
+        "en": "Rather than just displaying animals, the exhibits are designed to bring out natural behavior — penguins 'flying' underwater, seals in the tube, diving polar bears all come from this idea.",
+        "ja": "動物を「見せる」だけでなく、本来の能力や習性を引き出す展示。水中を飛ぶペンギン、円柱を泳ぐアザラシ、ダイブするホッキョクグマはその代表例です。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "level": "warning",
+      "text": {
+        "zh": "旭川冬天可能低到零下20℃以下。帽子、手套、围巾、暖宝宝都要带，鞋子选防水防滑的雪地靴。",
+        "en": "Asahikawa can drop below −20°C in winter. Bring a hat, gloves, scarf and heat packs, and wear waterproof, non-slip snow boots.",
+        "ja": "旭川の冬はマイナス20℃以下になることも。帽子・手袋・マフラー・カイロは必須。靴は防水・滑り止め付きのスノーブーツを。"
+      }
+    },
+    {
+      "level": "warning",
+      "text": {
+        "zh": "12月30日～1月1日动物园休园，15:00后不能入园。",
+        "en": "The zoo is closed 30 Dec – 1 Jan, and no entry after 15:00.",
+        "ja": "12月30日〜1月1日は休園。最終入園は15時です。"
+      }
+    },
+    {
+      "level": "warning",
+      "text": {
+        "zh": "企鹅散步受积雪和天气影响，可能暂停或改路线。出发当天先看官网「本日のスケジュール」。",
+        "en": "The penguin walk depends on snow and weather and may be cancelled or rerouted. Check the official 'Today's Schedule' on the day.",
+        "ja": "ペンギンの散歩は積雪・天候により中止やコース変更があります。当日は公式サイトの「本日のスケジュール」を確認しましょう。"
+      }
+    },
+    {
+      "level": "warning",
+      "text": {
+        "zh": "到动物园后先拍下回程巴士时刻表，尤其要记住末班车时间。",
+        "en": "When you arrive, take a photo of the return bus timetable — especially the last bus.",
+        "ja": "到着したら帰りのバス時刻表（特に最終便）を写真に撮っておくと安心です。"
+      }
+    },
+    {
+      "level": "info",
+      "text": {
+        "zh": "低温下手机电量掉得很快，带好充电宝，并贴身放着保暖。",
+        "en": "Phone batteries drain fast in the cold. Carry a power bank and keep your phone in an inside pocket.",
+        "ja": "寒さでスマホの電池が減りやすいので、モバイルバッテリーを持ち、内ポケットで温めておきましょう。"
+      }
+    },
+    {
+      "level": "info",
+      "text": {
+        "zh": "企鹅散步开始前15～20分钟就会有人排在路线两侧，想拍前排要早点去。",
+        "en": "People line the route 15–20 minutes before the penguin walk; arrive early for a front-row view.",
+        "ja": "散歩の15〜20分前にはコース沿いに人が集まり始めます。前列で見たいなら早めに。"
+      }
+    },
+    {
+      "level": "info",
+      "text": {
+        "zh": "园内设施分布在坡道上，雪天路滑，走路慢一点。",
+        "en": "The zoo is built on a slope and paths get slippery in snow — take it slow.",
+        "ja": "園内は坂道が多く、雪で滑りやすいのでゆっくり歩きましょう。"
+      }
+    },
+    {
+      "level": "info",
+      "text": {
+        "zh": "JR特急全车对号座。用 eki-net 提前订票有折扣，票价和余票以订票时为准。",
+        "en": "All JR express seats are reserved. Booking early on Eki-net gets you a discount; prices and availability vary.",
+        "ja": "JR特急は全車指定席。えきねっとで早めに予約すると割引あり。価格・空席は予約時点のものになります。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "旭川市 旭山動物園 令和8年度冬期開園について",
+      "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d082799.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "旭川市 旭山動物園 FAQ（よくあるお問合せ）",
+      "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d075901.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "旭川電気軌道 旭川駅～旭山動物園線時刻表",
+      "url": "https://www.asahikawa-denkikidou.jp/schedule/zoo-airport-timetable/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "旭川電気軌道 普通旅客運賃表（令和8年9月1日改定）",
+      "url": "https://www.asahikawa-denkikidou.jp/manage/wp-content/uploads/2026/07/un42_2026.09.pdf",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "JR北海道 えきねっと（特急トクだ値）",
+      "url": "https://www.jrhokkaido.co.jp/ekinet_jrticket/page.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "特急「カムイ」「ライラック」の料金と割引きっぷ",
+      "url": "https://jr-group.jp/kamui-ryokin/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "高速あさひかわ号 札幌→旭川（バス比較なび）",
+      "url": "https://www.bushikaku.net/bus/1782786/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "北海道新聞：27年の旭川冬まつり 2月6~11日開催",
+      "url": "https://www.hokkaido-np.co.jp/article/1317317/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "HOKKAIDO LOVE! 旭川冬まつり",
+      "url": "https://www.visit-hokkaido.jp/event/detail_11013.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "旭山動物園の冬の見どころ・イベント（るるぶKids）",
+      "url": "https://kids.rurubu.jp/article/116811/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "梅光軒 旭川本店（るるぶ&more）",
+      "url": "https://rurubu.jp/andmore/spot/80000722",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "旭川でラーメンを堪能！駅近くで行きやすいラーメン店（食べログまとめ）",
+      "url": "https://tabelog.com/matome/14088/",
+      "checkedAt": "2026-12-10"
+    }
+  ]
+}
