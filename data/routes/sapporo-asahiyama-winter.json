@@ -29,9 +29,9 @@
         "ja": "JR札幌駅を出発（特急ライラック／カムイ）"
       },
       "note": {
-        "zh": "全车对号座，最好前一天在 eki-net 订好座位。",
-        "en": "All seats are reserved. Book on Eki-net the day before if you can.",
-        "ja": "全車指定席。前日までにえきねっとで予約しておくと安心です。"
+        "zh": "全车对号座，最好前一天在 eki-net 订好座位。想省钱或不想换乘？交通页还有高速巴士、观光巴士、自驾等其他方案。",
+        "en": "All seats are reserved — book on Eki-net the day before if you can. Want to save money or skip transfers? The Getting There tab has highway bus, bus tour and driving options too.",
+        "ja": "全車指定席。前日までにえきねっとで予約しておくと安心です。節約したい・乗り換えたくない方は、「交通」タブで高速バス・観光バス・レンタカーなどの方法もご覧ください。"
       }
     },
     {
@@ -173,156 +173,6 @@
       }
     }
   ],
-  "transport": [
-    {
-      "from": {
-        "zh": "JR札幌站",
-        "en": "JR Sapporo Station",
-        "ja": "JR札幌駅"
-      },
-      "to": {
-        "zh": "JR旭川站",
-        "en": "JR Asahikawa Station",
-        "ja": "JR旭川駅"
-      },
-      "mode": {
-        "zh": "JR特急「Lilac」或「Kamui」",
-        "en": "JR limited express Lilac or Kamui",
-        "ja": "JR特急「ライラック」「カムイ」"
-      },
-      "duration": {
-        "zh": "约1小时25分钟",
-        "en": "About 1 hr 25 min",
-        "ja": "約1時間25分"
-      },
-      "fare": {
-        "zh": "单程 ¥5,440（车票 ¥3,080 + 对号座特急券 ¥2,360）；eki-net「特急トクだ値1」¥2,440～4,340",
-        "en": "¥5,440 one way (fare ¥3,080 + reserved express ticket ¥2,360). Eki-net 'Tokudane 1' discount: ¥2,440–4,340",
-        "ja": "片道 5,440円（乗車券3,080円＋指定席特急券2,360円）。えきねっと「特急トクだ値1」なら2,440〜4,340円"
-      },
-      "boardingPoint": {
-        "zh": "JR札幌站，站台号以检票口电子屏为准",
-        "en": "JR Sapporo Station — check the departure board for the platform",
-        "ja": "JR札幌駅（ホームは改札の発車案内でご確認ください）"
-      },
-      "note": {
-        "zh": "每小时1～2班，全车对号座（无自由席）。优惠票数量有限，越早订越便宜。",
-        "en": "1–2 trains an hour, all seats reserved (no non-reserved cars). Discount tickets are limited, so book early.",
-        "ja": "1時間に1〜2本、全車指定席（自由席なし）。割引きっぷは数に限りがあるので早めの予約がおすすめ。"
-      }
-    },
-    {
-      "from": {
-        "zh": "旭川站前",
-        "en": "Asahikawa Station",
-        "ja": "旭川駅前"
-      },
-      "to": {
-        "zh": "旭山动物园",
-        "en": "Asahiyama Zoo",
-        "ja": "旭山動物園"
-      },
-      "mode": {
-        "zh": "旭川电气轨道 路线巴士 41 / 47 路（旭山动物园线）",
-        "en": "Asahikawa Denkikidou bus, Route 41 / 47 (Asahiyama Zoo Line)",
-        "ja": "旭川電気軌道 路線バス 41番・47番（旭山動物園線）"
-      },
-      "duration": {
-        "zh": "约40～50分钟",
-        "en": "About 40–50 min",
-        "ja": "約40〜50分"
-      },
-      "fare": {
-        "zh": "单程成人 ¥670（2026年9月1日起）",
-        "en": "¥670 one way for adults (from 1 Sep 2026)",
-        "ja": "片道 大人670円（2026年9月1日改定）"
-      },
-      "boardingPoint": {
-        "zh": "旭川站前 6 号巴士站台",
-        "en": "Bus stop No. 6 in front of Asahikawa Station",
-        "ja": "旭川駅前 6番のりば"
-      },
-      "note": {
-        "zh": "约每30分钟一班。冬季运行期间为2026年11月11日～2027年4月7日。末班车时间请在当天确认。",
-        "en": "Roughly every 30 minutes. The winter schedule runs 11 Nov 2026 – 7 Apr 2027. Check the last bus time on the day.",
-        "ja": "おおむね30分間隔。冬期ダイヤは2026年11月11日〜2027年4月7日。最終便の時刻は当日ご確認ください。"
-      }
-    },
-    {
-      "from": {
-        "zh": "旭山动物园",
-        "en": "Asahiyama Zoo",
-        "ja": "旭山動物園"
-      },
-      "to": {
-        "zh": "旭川站前",
-        "en": "Asahikawa Station",
-        "ja": "旭川駅前"
-      },
-      "mode": {
-        "zh": "旭川电气轨道 路线巴士 41 / 47 路",
-        "en": "Asahikawa Denkikidou bus, Route 41 / 47",
-        "ja": "旭川電気軌道 路線バス 41番・47番"
-      },
-      "duration": {
-        "zh": "约40～50分钟",
-        "en": "About 40–50 min",
-        "ja": "約40〜50分"
-      },
-      "fare": {
-        "zh": "单程成人 ¥670",
-        "en": "¥670 one way for adults",
-        "ja": "片道 大人670円"
-      },
-      "boardingPoint": {
-        "zh": "动物园正门前巴士站",
-        "en": "Bus stop at the zoo's main gate",
-        "ja": "動物園正門前のバス停"
-      },
-      "note": {
-        "zh": "闭园时段和休园日，部分班次只开到「旭山公园入口」，上车前看清终点站。",
-        "en": "When the zoo is closed, some buses only go as far as 'Asahiyama Koen Iriguchi' — check the destination before boarding.",
-        "ja": "閉園時間帯・休園日は「旭山公園入口」発着になる便があります。行き先をよく確認してください。"
-      }
-    },
-    {
-      "from": {
-        "zh": "JR旭川站",
-        "en": "JR Asahikawa Station",
-        "ja": "JR旭川駅"
-      },
-      "to": {
-        "zh": "JR札幌站",
-        "en": "JR Sapporo Station",
-        "ja": "JR札幌駅"
-      },
-      "mode": {
-        "zh": "JR特急「Lilac」或「Kamui」",
-        "en": "JR limited express Lilac or Kamui",
-        "ja": "JR特急「ライラック」「カムイ」"
-      },
-      "duration": {
-        "zh": "约1小时25分钟",
-        "en": "About 1 hr 25 min",
-        "ja": "約1時間25分"
-      },
-      "fare": {
-        "zh": "单程 ¥5,440（优惠票 ¥2,440～4,340）",
-        "en": "¥5,440 one way (discount tickets ¥2,440–4,340)",
-        "ja": "片道 5,440円（割引きっぷ 2,440〜4,340円）"
-      },
-      "boardingPoint": {
-        "zh": "JR旭川站，站台号以检票口电子屏为准",
-        "en": "JR Asahikawa Station — check the departure board for the platform",
-        "ja": "JR旭川駅（ホームは改札の発車案内でご確認ください）"
-      },
-      "note": {
-        "zh": "想省钱可以改坐高速巴士「高速旭川号」：约2小时5分钟，¥2,500起，在旭川站前上车。",
-        "en": "Budget option: the 'Kosoku Asahikawa' highway bus — about 2 hr 5 min, from ¥2,500, boarding in front of Asahikawa Station.",
-        "ja": "節約するなら高速バス「高速あさひかわ号」も。約2時間5分、2,500円〜、旭川駅前から乗車。"
-      }
-    }
-  ],
   "spots": [
     {
       "name": {
@@ -342,36 +192,279 @@
       },
       "highlights": [
         {
-          "zh": "企鹅散步：国王企鹅排队走过雪地，是冬天才有的名场面",
-          "en": "Penguin Walk: king penguins parade across the snow — the zoo's signature winter sight",
-          "ja": "ペンギンの散歩：キングペンギンが雪の上を行進する、冬ならではの名物"
+          "zh": "企鹅散步：冬天才有的名场面，国王企鹅排队走过雪地",
+          "en": "Penguin Walk: the winter-only parade of king penguins across the snow",
+          "ja": "ペンギンの散歩：キングペンギンが雪の上を行進する冬だけの名物"
         },
         {
-          "zh": "企鹅馆水中隧道：头顶就是企鹅「飞」过的水下世界",
-          "en": "Penguin house underwater tunnel: watch penguins 'fly' through the water overhead",
-          "ja": "ぺんぎん館の水中トンネル：頭上を飛ぶように泳ぐペンギン"
+          "zh": "「行动展示」：不只是看动物，而是看它们本来的本领",
+          "en": "'Behavioral exhibition': see what animals can do, not just what they look like",
+          "ja": "「行動展示」：動物の姿だけでなく、本来の能力が見られる"
         },
         {
-          "zh": "海豹馆圆柱水槽：海豹从你眼前的透明圆柱里上下穿梭",
-          "en": "Seal house: seals glide up and down a clear cylindrical tank right in front of you",
-          "ja": "あざらし館の円柱水槽：目の前をアザラシが上下に行き来します"
+          "zh": "企鹅、海豹、北极熊三大馆都在一片区域，适合冬天集中参观",
+          "en": "The penguin, seal and polar bear houses sit close together — ideal for a winter visit",
+          "ja": "ぺんぎん館・あざらし館・ほっきょくぐま館が近く、冬でも効率よく回れる"
         },
         {
-          "zh": "北极熊馆：冬天的北极熊格外有精神，跳水的瞬间很震撼",
-          "en": "Polar bear house: polar bears are at their liveliest in winter, and the dives are spectacular",
-          "ja": "ほっきょくぐま館：冬のホッキョクグマは元気いっぱい、ダイブは迫力満点"
-        },
-        {
-          "zh": "狼之森、小熊猫吊桥：雪景里的动物格外上镜",
-          "en": "Wolf Forest and the red panda bridge: animals look their best against the snow",
-          "ja": "オオカミの森・レッサーパンダの吊り橋：雪景色に映える動物たち"
+          "zh": "园内有室内休息处，冷了可以进去暖和一下",
+          "en": "Indoor rest areas around the zoo for warming up",
+          "ja": "園内に屋内休憩所があり、寒いときは暖を取れる"
         }
       ],
       "note": {
         "zh": "2027年4月起入园费可能调整，冬季期间的价格以官网为准。",
         "en": "Admission may change from April 2027; confirm current prices on the official site.",
         "ja": "2027年4月に料金改定が予定されているとの情報があります。最新料金は公式サイトでご確認ください。"
-      }
+      },
+      "stories": [
+        {
+          "title": {
+            "zh": "差点关门的动物园",
+            "en": "The zoo that almost closed",
+            "ja": "閉園寸前だった動物園"
+          },
+          "body": {
+            "zh": "旭山动物园的游客在1983年前后达到高峰，之后一年比一年少，市议会里甚至有人说「动物园没必要留着」。1994年更是雪上加霜：一只野生北狐溜进园里，把寄生虫「多房棘球绦虫」带了进来，园里的大猩猩和环尾狐猴因此相继死亡。动物园不得不暂时关闭，第二年重新开园后游客更少了，几乎走到了尽头。",
+            "en": "Visitor numbers peaked around 1983 and then fell year after year, until some city councillors openly asked whether Asahikawa needed a zoo at all. Then, in 1994, a wild fox slipped in carrying the Echinococcus tapeworm, and a gorilla and ring-tailed lemurs died of the infection. The zoo had to close for a while, and when it reopened the next year even fewer people came. It was very nearly the end.",
+            "ja": "旭山動物園の入園者数は1983年ごろをピークに減り続け、市議会では「動物園は不要」という声まで上がりました。追い打ちをかけたのが1994年。園内に入り込んだ野生のキタキツネが寄生虫エキノコックスを持ち込み、ゴリラやワオキツネザルが感染して死亡します。動物園は一時閉園に追い込まれ、翌年再開しても客足はさらに遠のきました。"
+          }
+        },
+        {
+          "title": {
+            "zh": "饲养员画的14张草图",
+            "en": "Fourteen sketches by the keepers",
+            "ja": "飼育員が描いた14枚のスケッチ"
+          },
+          "body": {
+            "zh": "转机来自饲养员自己。早在1988年，他们就常常聚在一起聊「动物真正的样子应该怎么展示」，把想法画成了14张草图。新园长把这些草图收集起来，作为改造的蓝本。1997年，第一座按照这个思路建成的「鸟之村」开放，之后几乎每年都有新馆落成——企鹅馆、海豹馆、北极熊馆……全都来自那叠草图。这种不只让人「看动物」、而是让动物展现本来能力的做法，就是如今很多动物园学习的「行动展示」。",
+            "en": "The turnaround came from the keepers themselves. Back in 1988 they had been getting together to talk about how animals ought to be shown, and drew their ideas up as 14 sketches. A new director gathered those sketches and made them the blueprint. In 1997 the first new facility built on the idea — a huge walk-through aviary — opened, and almost every year after that another followed: the penguin house, the seal house, the polar bear house… all from that stack of drawings. Showing what animals can actually do, not just what they look like, became known as 'behavioral exhibition', an approach zoos across Japan have since copied.",
+            "ja": "復活のきっかけは飼育員たちでした。1988年ごろから「動物本来の姿をどう見せるか」を語り合い、その構想を14枚のスケッチにまとめていたのです。新園長はこのスケッチを集めて改革の設計図にしました。1997年に巨大な鳥舎「ととりの村」が完成すると、その後ほぼ毎年のように新施設がオープン。ぺんぎん館、あざらし館、ほっきょくぐま館…どれもあのスケッチから生まれたものです。動物の形ではなく能力や行動を見せるこの手法は「行動展示」と呼ばれ、全国の動物園に広がりました。"
+          }
+        },
+        {
+          "title": {
+            "zh": "北国小城的逆袭",
+            "en": "A small northern city's comeback",
+            "ja": "北の街の大逆転"
+          },
+          "body": {
+            "zh": "从1997年起，游客一路回升。2004年夏天，这座位于日本最北端的市立动物园，单月游客数竟然超过了东京的上野动物园，一时成为全国话题。2009年，累计入园人数突破3,000万人。一个曾被认为「没必要留着」的动物园，靠饲养员的点子重新活了过来。",
+            "en": "From 1997 visitor numbers climbed steadily. In summer 2004 this city-run zoo in Japan's far north beat Tokyo's Ueno Zoo in monthly visitors, making national headlines. By 2009 it had welcomed 30 million visitors in total. A zoo once called unnecessary had been brought back to life by its keepers' ideas.",
+            "ja": "1997年以降、入園者は右肩上がり。2004年の夏には、日本最北の市立動物園が月間入園者数で東京の上野動物園を上回り、全国的な話題になりました。2009年には累計入園者数が3,000万人を突破。「不要」とまで言われた動物園は、飼育員のアイデアで見事によみがえったのです。"
+          }
+        }
+      ],
+      "exhibits": [
+        {
+          "icon": "🐧",
+          "name": {
+            "zh": "企鹅馆",
+            "en": "Penguin House",
+            "ja": "ぺんぎん館"
+          },
+          "description": {
+            "zh": "这里养着四种企鹅。最有名的是水下隧道：你站在透明通道里，企鹅从头顶和身边飞快地游过，看起来就像在水里「飞」。在陆地上摇摇摆摆的企鹅，一下水就变成了另一种动物。",
+            "en": "Four penguin species live here. The star is the underwater tunnel: stand inside the clear tube and penguins zip past overhead and all around you, looking for all the world as if they're flying. The birds that waddle so clumsily on land become something else entirely in the water.",
+            "ja": "4種類のペンギンが暮らす施設。名物は水中トンネルで、透明な通路の頭上や横をペンギンが猛スピードで泳ぎ抜け、まるで空を飛んでいるように見えます。陸ではよちよち歩きのペンギンが、水中ではまるで別の生き物です。"
+          },
+          "story": {
+            "title": {
+              "zh": "企鹅散步其实是为了减肥",
+              "en": "The penguin walk began as a fitness plan",
+              "ja": "ペンギンの散歩は運動不足解消から"
+            },
+            "body": {
+              "zh": "1999年，园里第一次迎来两只国王企鹅，饲养员带着它们在园里走了走，这就是企鹅散步的起点。国王企鹅在野外本来会走很远的路去觅食，可冬天它们游泳少了，很容易运动不足。于是从2002年起，散步成了冬季的固定活动。最初是在闭园后进行，后来才改到开园时间。散步完全是自愿参加的，企鹅不想出门，那天就取消——这不是表演，是它们的日常锻炼。",
+              "en": "In 1999 the zoo got its first two king penguins, and the keepers took them for a stroll around the grounds — the origin of the penguin walk. In the wild, king penguins walk long distances to reach their feeding grounds, but in winter they swim less and get out of shape. So from 2002 the walk became a regular winter event. At first it was done after closing time, and only later moved into opening hours. The penguins join of their own free will; if they don't feel like it, the walk is off. It's not a show — it's their daily workout.",
+              "ja": "1999年、初めてやってきた2羽のキングペンギンを園内で連れて歩いたのが散歩の原点です。キングペンギンは本来、餌場まで長い距離を歩く鳥。ところが冬は泳ぐ量が減って運動不足になりがちでした。そこで2002年から冬の恒例行事に。最初は閉園後にこっそり行い、のちに開園時間に移したそうです。参加はペンギンの自由で、出てこなければその日は中止。ショーではなく、彼らの日課なのです。"
+            }
+          },
+          "tip": {
+            "zh": "散步前15～20分钟到路线两侧占位置；隧道在散步结束后人会少很多。",
+            "en": "Line up along the route 15–20 minutes before the walk. The tunnel gets much quieter once the walk is over.",
+            "ja": "散歩の15〜20分前にはコース沿いへ。水中トンネルは散歩が終わった後のほうが空いています。"
+          }
+        },
+        {
+          "icon": "🦭",
+          "name": {
+            "zh": "海豹馆",
+            "en": "Seal House",
+            "ja": "あざらし館"
+          },
+          "description": {
+            "zh": "主角是斑海豹和一根直径1.5米、高3米的透明圆柱水槽「Marine Way」。圆柱和大水池在地下相连，海豹会一次次从柱子里上下穿梭，你可以从360度绕着看，近到能看清它们的胡须。",
+            "en": "The stars are spotted seals and 'Marine Way', a clear cylindrical tank 1.5 m wide and 3 m tall. It connects underground to the main pool, so seals keep shooting up and down through the tube. You can walk all the way around it and get close enough to count their whiskers.",
+            "ja": "主役はゴマフアザラシと、直径1.5m・高さ3mの円柱水槽「マリンウェイ」。大水槽と地下でつながっていて、アザラシが何度も円柱の中を上下に行き来します。360度ぐるりと回って、ヒゲが見えるほどの距離で観察できます。"
+          },
+          "story": {
+            "title": {
+              "zh": "为什么是一根竖着的柱子？",
+              "en": "Why a vertical tube?",
+              "ja": "なぜ「縦」の水槽なのか"
+            },
+            "body": {
+              "zh": "海豹在野外不只是平着游，也会在海里垂直上下移动。设计者想让大家看到这种在普通水池里看不到的游法，于是干脆把通道做成竖的。海豹一游进柱子，就等于把它们的「本领」直接摆在你眼前——这正是「行动展示」的典型例子。",
+              "en": "In the wild, seals don't just swim horizontally — they move up and down through the water column too. The designers wanted visitors to see that, which an ordinary pool never shows, so they simply stood the passage on end. Every time a seal shoots through the tube it's demonstrating a natural skill right in front of you: behavioral exhibition at its clearest.",
+              "ja": "アザラシは野生では水平だけでなく、縦方向にも泳ぎ回ります。普通のプールでは見られないその泳ぎを見せるため、通り道をあえて縦にしたのがマリンウェイ。円柱を通るたびに、アザラシ本来の能力が目の前で披露される――まさに「行動展示」の代表例です。"
+            }
+          },
+          "tip": {
+            "zh": "参观动线是从1楼进、2楼出，先在1楼圆柱边多待一会儿。",
+            "en": "The route goes in on the ground floor and out on the first floor, so linger at the cylinder downstairs first.",
+            "ja": "あざらし館は1階から入って2階から出る造り。まずは1階の円柱の前でじっくり。"
+          }
+        },
+        {
+          "icon": "🐻‍❄️",
+          "name": {
+            "zh": "北极熊馆",
+            "en": "Polar Bear House",
+            "ja": "ほっきょくぐま館"
+          },
+          "description": {
+            "zh": "这里有两个活动场，其中一个有巨大的水池，可以看到北极熊纵身跳进水里的瞬间。冬天的北极熊格外有精神，常常在雪里打滚玩耍。",
+            "en": "There are two enclosures, one with a huge pool where you can catch polar bears leaping into the water. They're at their liveliest in winter, often rolling around and playing in the snow.",
+            "ja": "放飼場は2つあり、そのうち一方の巨大プールではホッキョクグマのダイナミックな飛び込みが見られます。冬のホッキョクグマは元気いっぱいで、雪の中で転げ回って遊ぶ姿も。"
+          },
+          "story": {
+            "title": {
+              "zh": "在北极熊眼里，你就是一只海豹",
+              "en": "To a polar bear, you look like a seal",
+              "ja": "ホッキョクグマから見れば、あなたはアザラシ"
+            },
+            "body": {
+              "zh": "馆里有个透明的半球形观察舱「Seal's Eye」，从地面冒出来，位置模仿的是海豹从冰洞里探出头来的样子。北极熊在野外以海豹为食，看到会动的东西就想扑过去，所以经常会走过来盯着舱里的人看。水池那边也一样：玻璃外人影一晃，北极熊就可能把它当成海豹，「扑通」一声跳下来——那著名的跳水，其实是狩猎本能。",
+              "en": "The house has a clear dome called 'Seal's Eye' that pokes up out of the ground, placed to mimic a seal popping its head out of a hole in the ice. Polar bears hunt seals and lunge at anything that moves, so they often wander over to stare at whoever is inside. The same goes for the pool: a shadow moving behind the glass can look like a seal, and in goes the bear with a huge splash. That famous dive is really hunting instinct.",
+              "ja": "館内には地面から突き出た透明なカプセル「シールズアイ」があり、氷の穴から顔を出したアザラシの目線を再現しています。ホッキョクグマはアザラシを捕食し、動くものに飛びつく習性があるため、カプセルをのぞき込みに来ることも。プールも同じで、ガラス越しの人影をアザラシと勘違いして飛び込んでくることがあります。あの名物ダイブは、実は狩りの本能なのです。"
+            }
+          },
+          "tip": {
+            "zh": "观察舱也有儿童用的；留意门口贴出的喂食时间（もぐもぐタイム），那时跳水最常见，但人也最多，要提早到。",
+            "en": "There's a child-size capsule too. Check the feeding-time board ('Mogu-mogu Time') at the entrance — that's when dives are most likely, but it's crowded, so arrive early.",
+            "ja": "カプセルは子ども用もあります。入口の「もぐもぐタイム」の時間は飛び込みが見られやすい一方で混み合うので、早めに行きましょう。"
+          }
+        },
+        {
+          "icon": "🦧",
+          "name": {
+            "zh": "红毛猩猩馆",
+            "en": "Orangutans",
+            "ja": "オランウータン"
+          },
+          "description": {
+            "zh": "夏天，婆罗洲红毛猩猩会在离地17米的绳索上「空中散步」。它们怕冷，所以冬天改在室内展示，但室内也有7米高，到处挂着绳子和吊床，照样能看到它们在高处灵活移动。",
+            "en": "In summer, Bornean orangutans take 'sky walks' along ropes 17 m above the ground. They don't like the cold, so in winter they're shown indoors — but the indoor space is still 7 m high and strung with ropes and hammocks, so you can still watch them move around up high.",
+            "ja": "夏はボルネオオランウータンが地上17mのロープを渡る「空中散歩」が見られます。寒さに弱いので冬は屋内展示ですが、屋内も高さ7mあり、ロープやハンモックを使って高い所を移動する姿を楽しめます。"
+          },
+          "story": {
+            "title": {
+              "zh": "让旭山红遍全国的「莉安」",
+              "en": "Lian, the orangutan who made the zoo famous",
+              "ja": "旭山を全国区にした「リアン」"
+            },
+            "body": {
+              "zh": "2001年，17米高的绳索「空中散步」一公开，一只叫「莉安」的红毛猩猩在高空中悠然走过的样子，让无数人第一次知道了旭山动物园。她被称为把旭山推向全国的功臣。2019年莉安离世时，北海道新闻还专门做了报道。如今冬天去看的室内展区，延续的正是让红毛猩猩「待在高处」这个想法——它们本来就是在树上生活的动物。",
+              "en": "When the 17-metre rope walk opened in 2001, footage of an orangutan named Lian strolling calmly through the sky introduced the zoo to people all over Japan; Lian is remembered as the one who made Asahiyama a household name. When Lian died in 2019, it made the Hokkaido news. The indoor winter space carries on the same idea of letting orangutans live up high — they are, after all, tree dwellers.",
+              "ja": "2001年に公開された高さ17mのロープを渡る「空中散歩」。悠々と空を歩くオランウータン「リアン」の姿は、多くの人が旭山動物園を知るきっかけになり、動物園を全国区に押し上げた立役者と言われています。2019年にリアンが亡くなった際は北海道新聞でも報じられました。冬の屋内展示も「高い所で暮らす」という考え方はそのまま。もともと樹上で暮らす動物なのです。"
+            }
+          }
+        },
+        {
+          "icon": "🐆",
+          "name": {
+            "zh": "猛兽馆",
+            "en": "Big Cat House",
+            "ja": "もうじゅう館"
+          },
+          "description": {
+            "zh": "猫科猛兽大多在白天睡觉。这里特意把它们喜欢的休息处设在游客头顶，让你从下往上看——睡着的大猫，肚皮和肉垫都看得清清楚楚。",
+            "en": "Big cats spend much of the day asleep, so here their favourite resting spots are placed above the visitors' heads. Look up and you'll see the sleeping cats from below — bellies, paw pads and all.",
+            "ja": "ネコ科の猛獣は昼間は寝ていることが多いもの。そこで休憩場所をお客さんの頭上に設け、下から見上げられるようにしています。寝ている姿でも、お腹や肉球までよく見えます。"
+          },
+          "story": {
+            "title": {
+              "zh": "「睡觉」也值得看",
+              "en": "Even naps are worth watching",
+              "ja": "「寝ている姿」も見せる工夫"
+            },
+            "body": {
+              "zh": "很多人去动物园看到猛兽在睡觉会觉得扫兴。旭山的思路反过来：既然它们白天本来就爱在高处休息，那就让游客换个角度，从下面看它们最放松的样子。让动物放松、展现本来的习性，再想办法让人看得到——这就是「行动展示」的核心。",
+              "en": "Most people are disappointed to find the big cats asleep. Asahiyama flipped that around: since these cats like to rest somewhere high during the day anyway, let visitors see them at their most relaxed from a new angle — from underneath. Let the animals relax and behave naturally, then find a way for people to see it: that's the heart of behavioral exhibition.",
+              "ja": "猛獣が寝ているとがっかりしがちですが、旭山の発想は逆。昼間は高い所で休むのが本来の姿なら、いちばんリラックスした姿を下から見てもらおう、というわけです。動物をリラックスさせて本来の行動を引き出し、それを見せる工夫をする――これが「行動展示」の核心です。"
+            }
+          },
+          "tip": {
+            "zh": "进馆后记得抬头，睡着的猛兽可能就在你正上方。",
+            "en": "Remember to look up once you're inside — a sleeping cat may be right above you.",
+            "ja": "館内では上を見上げてみて。寝ている猛獣が真上にいるかもしれません。"
+          }
+        },
+        {
+          "icon": "🐾",
+          "name": {
+            "zh": "小熊猫吊桥",
+            "en": "Red Panda Bridge",
+            "ja": "レッサーパンダの吊り橋"
+          },
+          "description": {
+            "zh": "一座约3.5米高的吊桥横跨在游客通道上方，小熊猫会慢悠悠地从你头顶走过。冬天它们照常展示，雪地里那条蓬松的大尾巴特别显眼。",
+            "en": "A rope bridge about 3.5 m up spans the visitor path, and red pandas amble across right over your head. They're on show all winter, and their big fluffy tails stand out beautifully against the snow.",
+            "ja": "高さ約3.5mの吊り橋が通路の上に架かり、レッサーパンダがのんびり頭上を渡っていきます。冬も展示されていて、雪景色にふさふさのしっぽがよく映えます。"
+          },
+          "story": {
+            "title": {
+              "zh": "冬天是恋爱季节",
+              "en": "Winter is love season",
+              "ja": "冬は恋の季節"
+            },
+            "body": {
+              "zh": "冬天正好是小熊猫的繁殖期。运气好的话，你能在近处听到它们求偶时发出的叫声——平时安安静静的小熊猫，这时会特别「话多」。",
+              "en": "Winter is red panda breeding season. If you're lucky you'll hear their courtship calls up close — normally quiet animals that suddenly get rather chatty.",
+              "ja": "冬はレッサーパンダの繁殖期。運がよければ、近くで恋のさえずりが聞けるかもしれません。ふだんは静かなレッサーパンダが、この時期はちょっとおしゃべりに。"
+            }
+          }
+        },
+        {
+          "icon": "🐺",
+          "name": {
+            "zh": "狼之森",
+            "en": "Wolf Forest",
+            "ja": "オオカミの森"
+          },
+          "description": {
+            "zh": "在模拟森林的场地里饲养着狼群。北海道原本的虾夷狼早在明治时期就已灭绝，在这里可以想象它们曾经在北海道森林里生活的样子。",
+            "en": "A wooded enclosure home to a wolf pack. Hokkaido's own Ezo wolf died out back in the Meiji era, so this is a chance to picture how wolves once lived in the island's forests.",
+            "ja": "森を再現した放飼場でオオカミの群れが暮らしています。北海道にいたエゾオオカミは明治時代に絶滅しており、かつての北海道の森の姿に思いをはせることができます。"
+          },
+          "story": {
+            "title": {
+              "zh": "下午3点的大合唱",
+              "en": "The 3 o'clock chorus",
+              "ja": "午後3時の大合唱"
+            },
+            "body": {
+              "zh": "大约下午3点前后，狼群常常会一起仰头长嚎。在安静的雪地里听到这声音，会让人起鸡皮疙瘩。按时间表回程的话，可以把狼之森排在最后一站。",
+              "en": "Around 3 p.m. the pack often throws back their heads and howls together. Hearing it echo across the silent snow gives you goosebumps. If you're following the schedule, make the Wolf Forest your last stop.",
+              "ja": "午後3時ごろになると、オオカミたちが一斉に遠吠えをすることがあります。静かな雪の中に響く声は鳥肌もの。スケジュール通りに帰るなら、オオカミの森を最後に回るのがおすすめです。"
+            }
+          }
+        },
+        {
+          "icon": "🦌",
+          "name": {
+            "zh": "虾夷鹿之森",
+            "en": "Ezo Deer Forest",
+            "ja": "エゾシカの森"
+          },
+          "description": {
+            "zh": "离西门步行约1分钟。虾夷鹿是北海道特有的梅花鹿亚种，体型比本州的鹿大一圈，冬天披着厚厚的冬毛站在雪里，非常有北海道的味道。",
+            "en": "About a minute's walk from the West Gate. The Ezo sika deer is Hokkaido's own subspecies, noticeably bigger than deer elsewhere in Japan, and standing in the snow in its thick winter coat it looks every bit the Hokkaido native.",
+            "ja": "西門から徒歩約1分。エゾシカは北海道に生息するニホンジカの亜種で、本州のシカよりひと回り大きく、冬毛をまとって雪の中に立つ姿はいかにも北海道らしい風景です。"
+          }
+        }
+      ]
     }
   ],
   "limitedEvents": [
@@ -509,19 +602,6 @@
         "en": "Directly in front of Asahikawa Station",
         "ja": "旭川駅のすぐ前"
       }
-    },
-    {
-      "kind": "culture",
-      "name": {
-        "zh": "旭山动物园的「行动展示」",
-        "en": "Asahiyama Zoo's 'behavioral exhibits'",
-        "ja": "旭山動物園の「行動展示」"
-      },
-      "description": {
-        "zh": "这里不只是让你看动物，而是设计场馆让动物展现本来的习性——企鹅在水中「飞」、海豹在圆柱里游、北极熊跳水，都是这个理念的成果。",
-        "en": "Rather than just displaying animals, the exhibits are designed to bring out natural behavior — penguins 'flying' underwater, seals in the tube, diving polar bears all come from this idea.",
-        "ja": "動物を「見せる」だけでなく、本来の能力や習性を引き出す展示。水中を飛ぶペンギン、円柱を泳ぐアザラシ、ダイブするホッキョクグマはその代表例です。"
-      }
     }
   ],
   "tips": [
@@ -650,6 +730,843 @@
       "title": "旭川でラーメンを堪能！駅近くで行きやすいラーメン店（食べログまとめ）",
       "url": "https://tabelog.com/matome/14088/",
       "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "旭川市旭山動物園（Wikipedia）",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%AD%E5%B7%9D%E5%B8%82%E6%97%AD%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "旭山動物園はなぜ人気？閉園危機からの復活劇（PINTO TIMES）",
+      "url": "https://pintotimes.jp/trivia/0482/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "旭山動物園はなぜ成功したのか？「行動展示」への動物園改革（All About）",
+      "url": "https://allabout.co.jp/gm/gc/313415/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "旭山動物園 入園者数の推移（旭川市）",
+      "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/2200top/d052450_d/fil/S42-R7.pdf",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "旭川市 旭山動物園 「健康のために始めたペンギンの散歩」",
+      "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/blog/genchannikki/d0552704.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "北海道新聞 旭川：ペンギン散歩＊早足、雪山滑り…種類で個性",
+      "url": "https://asahikawa.hokkaido-np.co.jp/2023/11/20/%E3%83%9A%E3%83%B3%E3%82%AE%E3%83%B3%E6%95%A3%E6%AD%A9%EF%BC%8A%E6%97%A9%E8%B6%B3%E3%80%81%E9%9B%AA%E5%B1%B1%E6%BB%91%E3%82%8A%E7%A8%AE%E9%A1%9E%E3%81%A7%E5%80%8B%E6%80%A7/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "旭川市 旭山動物園 ほっきょくぐま館",
+      "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/facilityinformation/p008551.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "旭川市 旭山動物園 あざらし館",
+      "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/facilityinformation/d055081.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "北海道新聞：さよなら 空中散歩の人気者 旭山のオランウータン「リアン」死ぬ",
+      "url": "https://www.hokkaido-np.co.jp/movies/detail/6011422465001/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "「あさひやま行動展示」見学記（HugKum）",
+      "url": "https://hugkum.sho.jp/511/2",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "旭山動物園の冬の魅力とは？（ソラハピ）",
+      "url": "https://www.sorahapi.jp/column/post-3560/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "冬の旭山動物園・入園場所別の駐車場と巡り方（sasaru）",
+      "url": "https://sasaru.media/article/weather/20231220_001/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "旭川市 旭山動物園 アクセス",
+      "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d053767.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "北海道中央バス 定期観光バス C 旭山動物園日帰りコース",
+      "url": "https://uu-hokkaido.jp/corporate/chuobus/bustour/course-c.shtml",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "札幌発 旭山動物園 日帰りバスツアー（VELTRA）",
+      "url": "https://www.veltra.com/jp/japan/hokkaido/sapporo/a/178108",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "旭川電気軌道 78番 旭川空港・旭山動物園線 運賃表（令和8年9月1日改定）",
+      "url": "https://www.asahikawa-denkikidou.jp/manage/wp-content/uploads/2026/07/un78_2026.09.pdf",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "札幌駅南口広場→旭山動物園 自動車ルート（NAVITIME）",
+      "url": "https://www.navitime.co.jp/route/comparison?orvName=%E6%9C%AD%E5%B9%8C&dnvName=%E6%97%AD%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92&orvNodeCode=00002928&dnvNodeCode=00510084",
+      "checkedAt": "2026-12-10"
+    }
+  ],
+  "transportOptions": [
+    {
+      "id": "jr-bus",
+      "icon": "🚄",
+      "name": {
+        "zh": "JR特急 + 路线巴士",
+        "en": "JR express + local bus",
+        "ja": "JR特急＋路線バス"
+      },
+      "summary": {
+        "zh": "最常见的玩法：坐特急到旭川，再换巴士上山。快、班次多，自由度高。",
+        "en": "The classic: express train to Asahikawa, then a bus up to the zoo. Fast, frequent and flexible.",
+        "ja": "いちばん定番。特急で旭川まで行き、バスに乗り換えて動物園へ。速くて本数も多く、自由がききます。"
+      },
+      "totalTime": {
+        "zh": "单程约2小时30分（含换乘）",
+        "en": "One way: about 2 hr 30 min incl. transfer",
+        "ja": "片道約2時間30分（乗り換え込み）"
+      },
+      "totalFare": {
+        "zh": "单程约 ¥6,110（用优惠票约 ¥3,110 起）",
+        "en": "One way: about ¥6,110 (from about ¥3,110 with a discount ticket)",
+        "ja": "片道約6,110円（割引きっぷなら約3,110円〜）"
+      },
+      "pros": [
+        {
+          "zh": "最快，每小时1～2班，想几点走都行",
+          "en": "Fastest, with 1–2 trains an hour — leave whenever you like",
+          "ja": "最速で1時間に1〜2本。好きな時間に動ける"
+        },
+        {
+          "zh": "雪天也比较准点",
+          "en": "Fairly reliable even in snow",
+          "ja": "雪の日でも比較的時間が読める"
+        },
+        {
+          "zh": "回程可以顺便在旭川吃拉面、逛街",
+          "en": "Easy to add ramen and a stroll in Asahikawa on the way back",
+          "ja": "帰りに旭川でラーメンや街歩きを組み込みやすい"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "不用优惠票的话最贵",
+          "en": "Most expensive without a discount ticket",
+          "ja": "割引なしだと一番高い"
+        },
+        {
+          "zh": "旭川站要换乘巴士，闭园时段巴士很挤",
+          "en": "You have to change to the bus at Asahikawa, and buses are packed around closing time",
+          "ja": "旭川駅でバスに乗り換えが必要。閉園前後はバスが混む"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "JR札幌站",
+            "en": "JR Sapporo Station",
+            "ja": "JR札幌駅"
+          },
+          "to": {
+            "zh": "JR旭川站",
+            "en": "JR Asahikawa Station",
+            "ja": "JR旭川駅"
+          },
+          "mode": {
+            "zh": "JR特急「Lilac」或「Kamui」",
+            "en": "JR limited express Lilac or Kamui",
+            "ja": "JR特急「ライラック」「カムイ」"
+          },
+          "duration": {
+            "zh": "约1小时25分钟",
+            "en": "About 1 hr 25 min",
+            "ja": "約1時間25分"
+          },
+          "fare": {
+            "zh": "单程 ¥5,440（车票 ¥3,080 + 对号座特急券 ¥2,360）；eki-net「特急トクだ値1」¥2,440～4,340",
+            "en": "¥5,440 one way (fare ¥3,080 + reserved express ticket ¥2,360). Eki-net 'Tokudane 1' discount: ¥2,440–4,340",
+            "ja": "片道 5,440円（乗車券3,080円＋指定席特急券2,360円）。えきねっと「特急トクだ値1」なら2,440〜4,340円"
+          },
+          "boardingPoint": {
+            "zh": "JR札幌站，站台号以检票口电子屏为准",
+            "en": "JR Sapporo Station — check the departure board for the platform",
+            "ja": "JR札幌駅（ホームは改札の発車案内でご確認ください）"
+          },
+          "note": {
+            "zh": "每小时1～2班，全车对号座（无自由席）。优惠票数量有限，越早订越便宜。",
+            "en": "1–2 trains an hour, all seats reserved (no non-reserved cars). Discount tickets are limited, so book early.",
+            "ja": "1時間に1〜2本、全車指定席（自由席なし）。割引きっぷは数に限りがあるので早めの予約がおすすめ。"
+          }
+        },
+        {
+          "from": {
+            "zh": "旭川站前",
+            "en": "Asahikawa Station",
+            "ja": "旭川駅前"
+          },
+          "to": {
+            "zh": "旭山动物园",
+            "en": "Asahiyama Zoo",
+            "ja": "旭山動物園"
+          },
+          "mode": {
+            "zh": "旭川电气轨道 路线巴士 41 / 47 路（旭山动物园线）",
+            "en": "Asahikawa Denkikidou bus, Route 41 / 47 (Asahiyama Zoo Line)",
+            "ja": "旭川電気軌道 路線バス 41番・47番（旭山動物園線）"
+          },
+          "duration": {
+            "zh": "约40～50分钟",
+            "en": "About 40–50 min",
+            "ja": "約40〜50分"
+          },
+          "fare": {
+            "zh": "单程成人 ¥670（2026年9月1日起）",
+            "en": "¥670 one way for adults (from 1 Sep 2026)",
+            "ja": "片道 大人670円（2026年9月1日改定）"
+          },
+          "boardingPoint": {
+            "zh": "旭川站前 6 号巴士站台",
+            "en": "Bus stop No. 6 in front of Asahikawa Station",
+            "ja": "旭川駅前 6番のりば"
+          },
+          "note": {
+            "zh": "约每30分钟一班。冬季运行期间为2026年11月11日～2027年4月7日。末班车时间请在当天确认。",
+            "en": "Roughly every 30 minutes. The winter schedule runs 11 Nov 2026 – 7 Apr 2027. Check the last bus time on the day.",
+            "ja": "おおむね30分間隔。冬期ダイヤは2026年11月11日〜2027年4月7日。最終便の時刻は当日ご確認ください。"
+          }
+        },
+        {
+          "from": {
+            "zh": "旭山动物园",
+            "en": "Asahiyama Zoo",
+            "ja": "旭山動物園"
+          },
+          "to": {
+            "zh": "旭川站前",
+            "en": "Asahikawa Station",
+            "ja": "旭川駅前"
+          },
+          "mode": {
+            "zh": "旭川电气轨道 路线巴士 41 / 47 路",
+            "en": "Asahikawa Denkikidou bus, Route 41 / 47",
+            "ja": "旭川電気軌道 路線バス 41番・47番"
+          },
+          "duration": {
+            "zh": "约40～50分钟",
+            "en": "About 40–50 min",
+            "ja": "約40〜50分"
+          },
+          "fare": {
+            "zh": "单程成人 ¥670",
+            "en": "¥670 one way for adults",
+            "ja": "片道 大人670円"
+          },
+          "boardingPoint": {
+            "zh": "动物园正门前巴士站",
+            "en": "Bus stop at the zoo's main gate",
+            "ja": "動物園正門前のバス停"
+          },
+          "note": {
+            "zh": "闭园时段和休园日，部分班次只开到「旭山公园入口」，上车前看清终点站。",
+            "en": "When the zoo is closed, some buses only go as far as 'Asahiyama Koen Iriguchi' — check the destination before boarding.",
+            "ja": "閉園時間帯・休園日は「旭山公園入口」発着になる便があります。行き先をよく確認してください。"
+          }
+        },
+        {
+          "from": {
+            "zh": "JR旭川站",
+            "en": "JR Asahikawa Station",
+            "ja": "JR旭川駅"
+          },
+          "to": {
+            "zh": "JR札幌站",
+            "en": "JR Sapporo Station",
+            "ja": "JR札幌駅"
+          },
+          "mode": {
+            "zh": "JR特急「Lilac」或「Kamui」",
+            "en": "JR limited express Lilac or Kamui",
+            "ja": "JR特急「ライラック」「カムイ」"
+          },
+          "duration": {
+            "zh": "约1小时25分钟",
+            "en": "About 1 hr 25 min",
+            "ja": "約1時間25分"
+          },
+          "fare": {
+            "zh": "单程 ¥5,440（优惠票 ¥2,440～4,340）",
+            "en": "¥5,440 one way (discount tickets ¥2,440–4,340)",
+            "ja": "片道 5,440円（割引きっぷ 2,440〜4,340円）"
+          },
+          "boardingPoint": {
+            "zh": "JR旭川站，站台号以检票口电子屏为准",
+            "en": "JR Asahikawa Station — check the departure board for the platform",
+            "ja": "JR旭川駅（ホームは改札の発車案内でご確認ください）"
+          }
+        }
+      ],
+      "usedInTimeline": true
+    },
+    {
+      "id": "highway-bus",
+      "icon": "🚌",
+      "name": {
+        "zh": "高速巴士 + 路线巴士",
+        "en": "Highway bus + local bus",
+        "ja": "高速バス＋路線バス"
+      },
+      "summary": {
+        "zh": "预算有限就选它：坐高速巴士到旭川，再换路线巴士。比JR便宜一半左右。",
+        "en": "The budget pick: highway bus to Asahikawa, then the local bus. Roughly half the price of the train.",
+        "ja": "予算重視ならこれ。高速バスで旭川まで行き、路線バスに乗り換え。JRの半額程度で行けます。"
+      },
+      "totalTime": {
+        "zh": "单程约3小时（含换乘）",
+        "en": "One way: about 3 hr incl. transfer",
+        "ja": "片道約3時間（乗り換え込み）"
+      },
+      "totalFare": {
+        "zh": "单程约 ¥3,200～4,000",
+        "en": "One way: about ¥3,200–4,000",
+        "ja": "片道約3,200〜4,000円"
+      },
+      "pros": [
+        {
+          "zh": "最便宜的公共交通方式",
+          "en": "The cheapest public transport option",
+          "ja": "公共交通でいちばん安い"
+        },
+        {
+          "zh": "一般有座位，可以在车上补觉",
+          "en": "You usually get a seat and can nap on the way",
+          "ja": "基本的に座れるので車内でひと眠りできる"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "比JR慢约40分钟，雪天高速路可能堵车或延误",
+          "en": "About 40 min slower than the train, and snow can cause delays on the expressway",
+          "ja": "JRより約40分遅く、雪で高速道路が渋滞・遅延することも"
+        },
+        {
+          "zh": "票价随日期和座位类型变动",
+          "en": "Fares vary by date and seat type",
+          "ja": "運賃は日付や座席タイプで変わる"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "札幌站前",
+            "en": "Sapporo Station",
+            "ja": "札幌駅前"
+          },
+          "to": {
+            "zh": "旭川站前",
+            "en": "Asahikawa Station",
+            "ja": "旭川駅前"
+          },
+          "mode": {
+            "zh": "高速巴士「高速旭川号」（中央巴士等共同运营）",
+            "en": "Highway bus 'Kosoku Asahikawa' (Chuo Bus and partners)",
+            "ja": "高速バス「高速あさひかわ号」（北海道中央バスほか共同運行）"
+          },
+          "duration": {
+            "zh": "约2小时5分钟",
+            "en": "About 2 hr 5 min",
+            "ja": "約2時間5分"
+          },
+          "fare": {
+            "zh": "约 ¥2,500～3,350（视日期和座位而定）",
+            "en": "About ¥2,500–3,350 depending on date and seat",
+            "ja": "約2,500〜3,350円（日付・座席により変動）"
+          },
+          "boardingPoint": {
+            "zh": "札幌站前巴士总站 2～4 号站台",
+            "en": "Sapporo Station bus terminal, stops 2–4",
+            "ja": "札幌駅前 2〜4番のりば"
+          },
+          "note": {
+            "zh": "班次多，途中停靠砂川、泷川等地。",
+            "en": "Frequent departures, with stops including Sunagawa and Takikawa.",
+            "ja": "本数が多く、途中で砂川・滝川などに停車します。"
+          }
+        },
+        {
+          "from": {
+            "zh": "旭川站前",
+            "en": "Asahikawa Station",
+            "ja": "旭川駅前"
+          },
+          "to": {
+            "zh": "旭山动物园",
+            "en": "Asahiyama Zoo",
+            "ja": "旭山動物園"
+          },
+          "mode": {
+            "zh": "路线巴士 41 / 47 路",
+            "en": "Route bus 41 / 47",
+            "ja": "路線バス 41番・47番"
+          },
+          "duration": {
+            "zh": "约40～50分钟",
+            "en": "About 40–50 min",
+            "ja": "約40〜50分"
+          },
+          "fare": {
+            "zh": "¥670",
+            "en": "¥670",
+            "ja": "670円"
+          },
+          "boardingPoint": {
+            "zh": "旭川站前 6 号站台",
+            "en": "Stop No. 6, Asahikawa Station",
+            "ja": "旭川駅前 6番のりば"
+          }
+        }
+      ],
+      "note": {
+        "zh": "回程同样先坐路线巴士回旭川站前，再坐高速巴士回札幌。",
+        "en": "On the way back, take the local bus to Asahikawa Station first, then the highway bus to Sapporo.",
+        "ja": "帰りも路線バスで旭川駅前に戻ってから、高速バスで札幌へ。"
+      }
+    },
+    {
+      "id": "tour-bus",
+      "icon": "🎫",
+      "name": {
+        "zh": "定期观光巴士（含门票）",
+        "en": "Sightseeing bus tour (admission included)",
+        "ja": "定期観光バス（入園券付き）"
+      },
+      "summary": {
+        "zh": "北海道中央巴士的「C 旭山动物园一日游」：札幌站直达动物园，门票已含在车费里，一个人也能报名。",
+        "en": "Hokkaido Chuo Bus's 'Course C Asahiyama Zoo Day Trip': straight from Sapporo Station to the zoo, admission included, and solo travellers welcome.",
+        "ja": "北海道中央バスの「C 旭山動物園日帰りコース」。札幌駅から動物園まで直行、入園券込みで1名から参加できます。"
+      },
+      "totalTime": {
+        "zh": "去程约3小时25分（9:00发，约12:25到）",
+        "en": "About 3 hr 25 min out (9:00 → around 12:25)",
+        "ja": "行き約3時間25分（9:00発→12:25ごろ着）"
+      },
+      "totalFare": {
+        "zh": "往返 ¥6,900（含入园券）",
+        "en": "¥6,900 return, admission included",
+        "ja": "往復6,900円（入園券込み）"
+      },
+      "pros": [
+        {
+          "zh": "不用换乘，上车睡一觉就到",
+          "en": "No transfers — just get on and doze",
+          "ja": "乗り換えなし。乗ったら寝ていても着く"
+        },
+        {
+          "zh": "门票已包含，雪天不用自己找车站",
+          "en": "Admission included, and no hunting for bus stops in the snow",
+          "ja": "入園券込みで、雪の中バス停を探す必要もない"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "冬天在园时间只有约3小时，赶不上上午11点的企鹅散步",
+          "en": "Only about 3 hours at the zoo in winter, and you'll miss the 11:00 penguin walk",
+          "ja": "冬の滞在は約3時間で、11時のペンギンの散歩には間に合わない"
+        },
+        {
+          "zh": "时间固定，不能在旭川吃晚饭",
+          "en": "Fixed timetable, so no dinner stop in Asahikawa",
+          "ja": "時間が決まっていて、旭川で夕食をとる余裕はない"
+        },
+        {
+          "zh": "必须前一天之前预约",
+          "en": "Must be booked by the day before",
+          "ja": "前日までの予約制"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "札幌站北口",
+            "en": "Sapporo Station North Exit",
+            "ja": "札幌駅北口"
+          },
+          "to": {
+            "zh": "旭山动物园",
+            "en": "Asahiyama Zoo",
+            "ja": "旭山動物園"
+          },
+          "mode": {
+            "zh": "北海道中央巴士 定期观光巴士 C路线",
+            "en": "Hokkaido Chuo Bus sightseeing tour, Course C",
+            "ja": "北海道中央バス 定期観光バス Cコース"
+          },
+          "duration": {
+            "zh": "约3小时25分",
+            "en": "About 3 hr 25 min",
+            "ja": "約3時間25分"
+          },
+          "fare": {
+            "zh": "往返 ¥6,900（大人，含入园券）；初中生 ¥5,900（不含门票）；儿童 ¥3,000",
+            "en": "¥6,900 return for adults incl. admission; junior-high ¥5,900 (no admission needed); children ¥3,000",
+            "ja": "大人6,900円（入園券込み）・中学生5,900円（入園券なし）・小人3,000円"
+          },
+          "boardingPoint": {
+            "zh": "札幌站北口 定期观光巴士乘车处（出发前15分钟到窗口取票）",
+            "en": "Sightseeing bus stop at Sapporo Station North Exit — collect tickets at the counter 15 min before departure",
+            "ja": "札幌駅北口 定期観光バス乗り場（出発15分前までに窓口へ）"
+          },
+          "note": {
+            "zh": "冬季运行 2026年11月11日～2027年3月31日（12月30日～1月1日停运）。回到札幌站的时间各网站写法不一（17:46或18:56），以预约时为准。可在「発車オ～ライネット」或电话 0570-200-600 预约。",
+            "en": "Winter season runs 11 Nov 2026 – 31 Mar 2027 (no service 30 Dec – 1 Jan). Sites disagree on the return time to Sapporo (17:46 or 18:56), so confirm when booking. Book via 'Hassha Orai Net' or by phone on 0570-200-600.",
+            "ja": "冬期運行は2026年11月11日〜2027年3月31日（12月30日〜1月1日は運休）。札幌駅の帰着時刻はサイトにより17:46／18:56と異なるため予約時にご確認ください。予約は発車オ～ライネットまたは電話0570-200-600。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "car",
+      "icon": "🚗",
+      "name": {
+        "zh": "自驾（租车）",
+        "en": "Self-drive (rental car)",
+        "ja": "レンタカー"
+      },
+      "summary": {
+        "zh": "走道央自动车道，从札幌开到动物园约2小时多。几个人一起分摊的话很划算，但冬季雪路驾驶难度高。",
+        "en": "Take the Do-o Expressway — a little over 2 hours from Sapporo to the zoo. Good value split between a group, but winter roads are demanding.",
+        "ja": "道央自動車道を使えば札幌から約2時間強。人数で割ればお得ですが、冬道の運転は難易度が高めです。"
+      },
+      "totalTime": {
+        "zh": "单程约2小时～2小时30分",
+        "en": "One way: about 2–2.5 hr",
+        "ja": "片道約2時間〜2時間30分"
+      },
+      "totalFare": {
+        "zh": "单程高速费约 ¥3,500 + 租车费和油费",
+        "en": "One way: about ¥3,500 in tolls + rental and fuel",
+        "ja": "片道高速料金 約3,500円＋レンタカー代・ガソリン代"
+      },
+      "pros": [
+        {
+          "zh": "3～4人同行时人均最便宜",
+          "en": "Cheapest per head for 3–4 people",
+          "ja": "3〜4人なら1人あたり最安"
+        },
+        {
+          "zh": "时间自由，可以顺路去美瑛、旭川市区",
+          "en": "Total freedom — easy to add Biei or central Asahikawa",
+          "ja": "時間が自由で、美瑛や旭川市内にも寄りやすい"
+        },
+        {
+          "zh": "动物园停车场免费",
+          "en": "Free parking at the zoo",
+          "ja": "動物園の駐車場は無料"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "冰雪路面、地吹雪（暴风雪导致看不清路）很危险，不习惯雪路的人不建议",
+          "en": "Icy roads and ground blizzards that kill visibility are dangerous — not recommended if you're not used to snow driving",
+          "ja": "凍結路面や地吹雪は危険。雪道に慣れていない人にはおすすめしません"
+        },
+        {
+          "zh": "冬天下午4点多天就黑了，回程是夜路",
+          "en": "It's dark by a little after 4 p.m. in winter, so the drive back is at night",
+          "ja": "冬は16時過ぎには暗くなり、帰りは夜道になる"
+        },
+        {
+          "zh": "开车的人不能喝酒",
+          "en": "The driver can't drink",
+          "ja": "運転する人はお酒が飲めない"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "札幌",
+            "en": "Sapporo",
+            "ja": "札幌"
+          },
+          "to": {
+            "zh": "旭川鹰栖IC / 旭川北IC",
+            "en": "Asahikawa-Takasu IC / Asahikawa-Kita IC",
+            "ja": "旭川鷹栖IC／旭川北IC"
+          },
+          "mode": {
+            "zh": "道央自动车道",
+            "en": "Do-o Expressway",
+            "ja": "道央自動車道"
+          },
+          "duration": {
+            "zh": "约1小时30分",
+            "en": "About 1 hr 30 min",
+            "ja": "約1時間30分"
+          },
+          "fare": {
+            "zh": "约 ¥3,500（视出入口和时段而定）",
+            "en": "About ¥3,500 depending on interchanges and time",
+            "ja": "約3,500円（IC・時間帯により変動）"
+          },
+          "boardingPoint": {
+            "zh": "札幌市内的租车门店",
+            "en": "Rental car shop in Sapporo",
+            "ja": "札幌市内のレンタカー店"
+          },
+          "note": {
+            "zh": "必须确认租的车装了冬季防滑轮胎（冬天租车一般标配）。出发前查看 NEXCO 东日本的道路信息。",
+            "en": "Make sure the car has winter tires (standard on winter rentals). Check NEXCO East road information before setting off.",
+            "ja": "スタッドレスタイヤ装着を確認（冬のレンタカーは通常標準装備）。出発前にNEXCO東日本の道路情報をチェック。"
+          }
+        },
+        {
+          "from": {
+            "zh": "旭川鹰栖IC",
+            "en": "Asahikawa-Takasu IC",
+            "ja": "旭川鷹栖IC"
+          },
+          "to": {
+            "zh": "旭山动物园",
+            "en": "Asahiyama Zoo",
+            "ja": "旭山動物園"
+          },
+          "mode": {
+            "zh": "一般道路",
+            "en": "Local roads",
+            "ja": "一般道"
+          },
+          "duration": {
+            "zh": "约30分钟（约17.9公里）",
+            "en": "About 30 min (approx. 17.9 km)",
+            "ja": "約30分（約17.9km）"
+          },
+          "fare": {
+            "zh": "免费",
+            "en": "Free",
+            "ja": "無料"
+          },
+          "boardingPoint": {
+            "zh": "—",
+            "en": "—",
+            "ja": "—"
+          },
+          "note": {
+            "zh": "园方正门、东门停车场全年免费，冬季西门停车场也免费。",
+            "en": "The zoo's Main Gate and East Gate car parks are free all year, and the West Gate car park is free in winter.",
+            "ja": "正門・東門の駐車場は通年無料、冬は西門駐車場も無料です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jr-taxi",
+      "icon": "🚕",
+      "name": {
+        "zh": "JR特急 + 出租车",
+        "en": "JR express + taxi",
+        "ja": "JR特急＋タクシー"
+      },
+      "summary": {
+        "zh": "和第一种一样坐JR到旭川，最后一段改坐出租车。3～4人分摊的话，比巴士贵不了多少，还不用排队等车。",
+        "en": "Same train to Asahikawa as option one, then a taxi for the last stretch. Split between 3–4 people it costs little more than the bus, and there's no queueing.",
+        "ja": "旭川まではJR、最後だけタクシー。3〜4人で割ればバスとそれほど変わらず、バス待ちの行列もありません。"
+      },
+      "totalTime": {
+        "zh": "单程约2小时（含换乘）",
+        "en": "One way: about 2 hr incl. transfer",
+        "ja": "片道約2時間（乗り換え込み）"
+      },
+      "totalFare": {
+        "zh": "单程 JR ¥5,440 + 出租车约 ¥4,800（每车）",
+        "en": "One way: JR ¥5,440 + taxi about ¥4,800 per car",
+        "ja": "片道 JR 5,440円＋タクシー約4,800円（1台）"
+      },
+      "pros": [
+        {
+          "zh": "最快、最省力，带老人小孩时很方便",
+          "en": "Fastest and least effort — great with kids or older travellers",
+          "ja": "最速でラク。子どもや高齢の方連れに便利"
+        },
+        {
+          "zh": "回程不用和闭园人潮挤巴士",
+          "en": "No squeezing onto packed buses at closing time",
+          "ja": "閉園時の混んだバスに乗らなくていい"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "1～2人的话很贵",
+          "en": "Pricey for 1–2 people",
+          "ja": "1〜2人だと割高"
+        },
+        {
+          "zh": "回程要在动物园叫车，旺季可能要等",
+          "en": "You need to call a cab for the return, and may have to wait at busy times",
+          "ja": "帰りは園でタクシーを呼ぶ必要があり、混雑期は待つことも"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "JR札幌站",
+            "en": "JR Sapporo Station",
+            "ja": "JR札幌駅"
+          },
+          "to": {
+            "zh": "JR旭川站",
+            "en": "JR Asahikawa Station",
+            "ja": "JR旭川駅"
+          },
+          "mode": {
+            "zh": "JR特急「Lilac」或「Kamui」",
+            "en": "JR limited express Lilac or Kamui",
+            "ja": "JR特急「ライラック」「カムイ」"
+          },
+          "duration": {
+            "zh": "约1小时25分钟",
+            "en": "About 1 hr 25 min",
+            "ja": "約1時間25分"
+          },
+          "fare": {
+            "zh": "单程 ¥5,440（车票 ¥3,080 + 对号座特急券 ¥2,360）；eki-net「特急トクだ値1」¥2,440～4,340",
+            "en": "¥5,440 one way (fare ¥3,080 + reserved express ticket ¥2,360). Eki-net 'Tokudane 1' discount: ¥2,440–4,340",
+            "ja": "片道 5,440円（乗車券3,080円＋指定席特急券2,360円）。えきねっと「特急トクだ値1」なら2,440〜4,340円"
+          },
+          "boardingPoint": {
+            "zh": "JR札幌站，站台号以检票口电子屏为准",
+            "en": "JR Sapporo Station — check the departure board for the platform",
+            "ja": "JR札幌駅（ホームは改札の発車案内でご確認ください）"
+          },
+          "note": {
+            "zh": "每小时1～2班，全车对号座（无自由席）。优惠票数量有限，越早订越便宜。",
+            "en": "1–2 trains an hour, all seats reserved (no non-reserved cars). Discount tickets are limited, so book early.",
+            "ja": "1時間に1〜2本、全車指定席（自由席なし）。割引きっぷは数に限りがあるので早めの予約がおすすめ。"
+          }
+        },
+        {
+          "from": {
+            "zh": "JR旭川站",
+            "en": "JR Asahikawa Station",
+            "ja": "JR旭川駅"
+          },
+          "to": {
+            "zh": "旭山动物园",
+            "en": "Asahiyama Zoo",
+            "ja": "旭山動物園"
+          },
+          "mode": {
+            "zh": "出租车",
+            "en": "Taxi",
+            "ja": "タクシー"
+          },
+          "duration": {
+            "zh": "约30分钟",
+            "en": "About 30 min",
+            "ja": "約30分"
+          },
+          "fare": {
+            "zh": "约 ¥4,800（每车）",
+            "en": "About ¥4,800 per car",
+            "ja": "約4,800円（1台）"
+          },
+          "boardingPoint": {
+            "zh": "旭川站前出租车乘车处",
+            "en": "Taxi rank at Asahikawa Station",
+            "ja": "旭川駅前のタクシー乗り場"
+          },
+          "note": {
+            "zh": "雪天车速慢，费用可能更高。",
+            "en": "Snowy roads are slower, so the fare may be higher.",
+            "ja": "雪道では時間がかかり、料金が上がることも。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "airport-bus",
+      "icon": "✈️",
+      "name": {
+        "zh": "从旭川机场直达",
+        "en": "Straight from Asahikawa Airport",
+        "ja": "旭川空港から直行"
+      },
+      "summary": {
+        "zh": "如果是坐飞机到旭川机场（不经过札幌），有直达动物园的巴士，下飞机就能去。",
+        "en": "If you're flying into Asahikawa Airport rather than going via Sapporo, there's a direct bus to the zoo.",
+        "ja": "札幌を経由せず旭川空港に飛行機で着く場合は、動物園への直行バスがあります。"
+      },
+      "totalTime": {
+        "zh": "以时刻表为准",
+        "en": "See timetable",
+        "ja": "時刻表をご確認ください"
+      },
+      "totalFare": {
+        "zh": "单程 ¥840",
+        "en": "One way: ¥840",
+        "ja": "片道840円"
+      },
+      "pros": [
+        {
+          "zh": "不用进市区，直接到动物园",
+          "en": "Skip the city and go straight to the zoo",
+          "ja": "市内を通らず動物園へ直行"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "一天只有2班，必须配合航班时间",
+          "en": "Only two buses a day, so it has to fit your flight",
+          "ja": "1日2便のみで、便に合わせる必要がある"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "旭川机场",
+            "en": "Asahikawa Airport",
+            "ja": "旭川空港"
+          },
+          "to": {
+            "zh": "旭山动物园",
+            "en": "Asahiyama Zoo",
+            "ja": "旭山動物園"
+          },
+          "mode": {
+            "zh": "旭川电气轨道 78 路（旭川机场・旭山动物园线）",
+            "en": "Asahikawa Denkikidou Route 78 (Airport – Asahiyama Zoo Line)",
+            "ja": "旭川電気軌道 78番（旭川空港・旭山動物園線）"
+          },
+          "duration": {
+            "zh": "以时刻表为准",
+            "en": "See timetable",
+            "ja": "時刻表をご確認ください"
+          },
+          "fare": {
+            "zh": "¥840（2026年9月1日起）",
+            "en": "¥840 (from 1 Sep 2026)",
+            "ja": "840円（2026年9月1日改定）"
+          },
+          "boardingPoint": {
+            "zh": "旭川机场航站楼前巴士站",
+            "en": "Bus stop outside the Asahikawa Airport terminal",
+            "ja": "旭川空港ターミナル前のバス乗り場"
+          },
+          "note": {
+            "zh": "班次时间请在旭川电气轨道官网确认。",
+            "en": "Check departure times on the Asahikawa Denkikidou website.",
+            "ja": "時刻は旭川電気軌道の公式サイトでご確認ください。"
+          }
+        }
+      ]
     }
   ]
 }
