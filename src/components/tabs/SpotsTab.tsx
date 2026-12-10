@@ -74,9 +74,16 @@ export default function SpotsTab({ route }: { route: Route }) {
   const { l, t } = useLang();
   return (
     <div className="stack">
-      {route.spots.map((spot, i) => (
-        <SpotCard key={i} spot={spot} />
-      ))}
+      {route.spots.map((spot, i) => {
+        const prev = route.spots[i - 1];
+        const newArea = spot.area && (!prev?.area || l(prev.area) !== l(spot.area));
+        return (
+          <div key={i} className="stack">
+            {newArea && <h2 className="area-title">📍 {l(spot.area!)}</h2>}
+            <SpotCard spot={spot} />
+          </div>
+        );
+      })}
 
       {route.limitedEvents.length > 0 && (
         <>

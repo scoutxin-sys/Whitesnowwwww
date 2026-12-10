@@ -809,3 +809,11 @@ h4 {
   color: #5c3d00;
   font-size: 0.9rem;
 }
+
+/* 合集里按区域分组的小标题 */
+.area-title {
+  font-size: 1.15rem;
+  margin: 14px 0 0;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--primary);
+}

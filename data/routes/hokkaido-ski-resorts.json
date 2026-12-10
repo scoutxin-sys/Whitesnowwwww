@@ -1,0 +1,1296 @@
+{
+  "id": "hokkaido-ski-resorts",
+  "title": {
+    "zh": "北海道滑雪场合集（2026-27雪季）",
+    "en": "Hokkaido Ski Resorts Guide (2026-27 season)",
+    "ja": "北海道スキー場まとめ（2026-27シーズン）"
+  },
+  "region": {
+    "id": "ski",
+    "name": {
+      "zh": "全北海道・滑雪场",
+      "en": "All Hokkaido · Ski resorts",
+      "ja": "北海道全域・スキー場"
+    },
+    "order": 6
+  },
+  "seasons": [
+    "winter"
+  ],
+  "summary": {
+    "zh": "按区域整理北海道主要的8个滑雪场：从札幌坐巴士1小时就到的手稻、札幌国际，还有离市区最近、晚上也能滑的藤野Fu's，到粉雪出名的喜乐乐、二世古、留寿都，再到可以连着住的TOMAMU和富良野。每个雪场都写了雪季、缆车票价、怎么去和小故事。",
+    "en": "Eight of Hokkaido's main ski areas, grouped by region: Teine and Sapporo Kokusai an hour's bus ride from the city, Fu's in Fujino for cheap night skiing close to town, powder favourites Kiroro, Niseko and Rusutsu, and resort stays at Tomamu and Furano — with seasons, lift prices, access and a story for each.",
+    "ja": "北海道の主なスキー場8か所をエリア別に。札幌からバスで1時間ほどのテイネ・札幌国際、市内から近くナイターも楽しめる藤野のフッズ、パウダーで知られるキロロ・ニセコ・ルスツ、泊まりで楽しむトマム・富良野まで、シーズン・リフト料金・アクセス・エピソードをまとめました。"
+  },
+  "duration": {
+    "zh": "一日～数日",
+    "en": "Day trip to several days",
+    "ja": "日帰り〜数日"
+  },
+  "emoji": "⛷️",
+  "checkedAt": "2026-12-10",
+  "timeline": [
+    {
+      "time": "07:30",
+      "title": {
+        "zh": "从札幌市中心坐滑雪巴士出发",
+        "en": "Ski bus from central Sapporo",
+        "ja": "札幌中心部からスキーバスで出発"
+      },
+      "note": {
+        "zh": "以「札幌滑雪接驳车」去手稻或札幌国际为例，各班次时间以预约网站为准，要提前订。",
+        "en": "Example: the Sapporo Ski Shuttle to Teine or Sapporo Kokusai. Times vary — book ahead on the reservation site.",
+        "ja": "例：サッポロスキーシャトルでテイネ・札幌国際へ。時刻は予約サイトで確認、事前予約を。"
+      }
+    },
+    {
+      "time": "08:45",
+      "title": {
+        "zh": "到雪场，租雪具、买缆车票",
+        "en": "Arrive, rent gear and buy lift tickets",
+        "ja": "到着、レンタルとリフト券購入"
+      },
+      "note": {
+        "zh": "租雪具的柜台早上最挤，网上先预约会快很多。",
+        "en": "Rental counters are busiest first thing — booking online saves time.",
+        "ja": "レンタルカウンターは朝が混むのでネット予約が早い。"
+      }
+    },
+    {
+      "time": "09:30",
+      "title": {
+        "zh": "开滑",
+        "en": "First runs",
+        "ja": "滑り始め"
+      },
+      "note": {
+        "zh": "早上的雪最好，新手可以先上一节初级课。",
+        "en": "Snow is best in the morning; beginners can start with a lesson.",
+        "ja": "朝の雪がいちばん。初心者はまずスクールで。"
+      }
+    },
+    {
+      "time": "11:30",
+      "title": {
+        "zh": "提早吃午饭",
+        "en": "Early lunch",
+        "ja": "早めの昼食"
+      },
+      "note": {
+        "zh": "12点到13点雪场餐厅最挤，错开时间吃。",
+        "en": "Slope-side restaurants are packed 12:00–13:00 — eat early.",
+        "ja": "12〜13時はゲレンデ食堂が混むので時間をずらして。"
+      }
+    },
+    {
+      "time": "12:30",
+      "title": {
+        "zh": "下午继续滑",
+        "en": "Afternoon runs",
+        "ja": "午後も滑る"
+      }
+    },
+    {
+      "time": "15:30",
+      "title": {
+        "zh": "最后几趟，还雪具",
+        "en": "Last runs, return rentals",
+        "ja": "ラストラン、レンタル返却"
+      },
+      "note": {
+        "zh": "北海道冬天16点多就天黑，下午很快变冷。",
+        "en": "It's dark soon after 16:00 in a Hokkaido winter, and it gets cold fast.",
+        "ja": "北海道の冬は16時過ぎには暗くなり、一気に冷えます。"
+      }
+    },
+    {
+      "time": "16:00",
+      "title": {
+        "zh": "坐巴士回札幌",
+        "en": "Bus back to Sapporo",
+        "ja": "バスで札幌へ"
+      },
+      "note": {
+        "zh": "约17:30回到市中心。札幌国际回程可以顺路去定山溪温泉泡汤（有专门巴士，以官网为准）。",
+        "en": "Back in town around 17:30. From Sapporo Kokusai you can stop at Jozankei Onsen on the way (dedicated bus — see official site).",
+        "ja": "17時半ごろ市内着。札幌国際の帰りは定山渓温泉に寄るのも（専用バスあり、公式サイトで確認）。"
+      }
+    }
+  ],
+  "transportOptions": [
+    {
+      "id": "sapporo-ski-shuttle",
+      "icon": "🚌",
+      "name": {
+        "zh": "札幌滑雪接驳车（Sapporo Ski Shuttle）",
+        "en": "Sapporo Ski Shuttle",
+        "ja": "サッポロスキーシャトル"
+      },
+      "summary": {
+        "zh": "札幌市今年冬天试运行的直达巴士，从市中心直达手稻、札幌国际等6个雪场，全部要预约。",
+        "en": "A direct bus trial run by the City of Sapporo this winter, linking the city centre with six ski areas including Teine and Sapporo Kokusai. Reservations required.",
+        "ja": "札幌市が今冬に実証運行する直行バス。市中心部からテイネ・札幌国際など6スキー場へ。全便予約制。"
+      },
+      "totalTime": {
+        "zh": "单程约1小时（依雪场而定）",
+        "en": "About 1 hr one way, depending on the resort",
+        "ja": "片道約1時間（スキー場による）"
+      },
+      "totalFare": {
+        "zh": "单程 ¥2,000～4,000（只含巴士）",
+        "en": "One way ¥2,000–4,000 (bus only)",
+        "ja": "片道2,000〜4,000円（バスのみ）"
+      },
+      "pros": [
+        {
+          "zh": "市中心直达，不用换车",
+          "en": "Straight from the city, no changes",
+          "ja": "市内から直行、乗り換えなし"
+        },
+        {
+          "zh": "有含缆车票的套票",
+          "en": "Bundles with lift tickets available",
+          "ja": "リフト券とのセット券あり"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "只在 2026/12/19～2027/2/28 运行",
+          "en": "Runs only 19 Dec 2026 – 28 Feb 2027",
+          "ja": "運行は2026/12/19〜2027/2/28のみ"
+        },
+        {
+          "zh": "要预约，乘车地点以官网为准",
+          "en": "Booking required; check the official site for stops",
+          "ja": "予約制、乗り場は公式サイトで確認"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "札幌市中心",
+            "en": "Central Sapporo",
+            "ja": "札幌中心部"
+          },
+          "to": {
+            "zh": "手稻 / 札幌国际",
+            "en": "Teine / Sapporo Kokusai",
+            "ja": "テイネ／札幌国際"
+          },
+          "mode": {
+            "zh": "札幌滑雪接驳车",
+            "en": "Sapporo Ski Shuttle",
+            "ja": "サッポロスキーシャトル"
+          },
+          "duration": {
+            "zh": "约1小时",
+            "en": "About 1 hr",
+            "ja": "約1時間"
+          },
+          "fare": {
+            "zh": "单程 ¥4,000",
+            "en": "One way ¥4,000",
+            "ja": "片道4,000円"
+          },
+          "boardingPoint": {
+            "zh": "以预约网站为准",
+            "en": "See the booking site",
+            "ja": "予約サイトで確認"
+          }
+        },
+        {
+          "from": {
+            "zh": "札幌市中心",
+            "en": "Central Sapporo",
+            "ja": "札幌中心部"
+          },
+          "to": {
+            "zh": "盘溪、藻岩山、泷野、Fu's",
+            "en": "Bankei, Mt. Moiwa, Takino, Fu's",
+            "ja": "ばんけい・藻岩山・滝野・Fu's"
+          },
+          "mode": {
+            "zh": "札幌滑雪接驳车",
+            "en": "Sapporo Ski Shuttle",
+            "ja": "サッポロスキーシャトル"
+          },
+          "duration": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "fare": {
+            "zh": "单程 ¥2,000",
+            "en": "One way ¥2,000",
+            "ja": "片道2,000円"
+          },
+          "boardingPoint": {
+            "zh": "以预约网站为准",
+            "en": "See the booking site",
+            "ja": "予約サイトで確認"
+          },
+          "note": {
+            "zh": "盘溪、藻岩山、泷野线从12月26日开始运行。",
+            "en": "The Bankei, Moiwa and Takino lines start on 26 Dec.",
+            "ja": "ばんけい・藻岩山・滝野行きは12月26日から。"
+          }
+        }
+      ],
+      "usedInTimeline": true
+    },
+    {
+      "id": "kiroro",
+      "icon": "🏔️",
+      "name": {
+        "zh": "去喜乐乐：滑雪巴士套票或JR+巴士",
+        "en": "To Kiroro: ski-bus package or JR + bus",
+        "ja": "キロロへ：スキーバスパック／JR＋バス"
+      },
+      "summary": {
+        "zh": "喜乐乐在札幌和小樽之间的山里，开车约1小时。冬季有从札幌出发的滑雪巴士。",
+        "en": "Kiroro sits in the hills between Sapporo and Otaru, about an hour by car, with ski buses from Sapporo in winter.",
+        "ja": "キロロは札幌と小樽の間の山中、車で約1時間。冬は札幌発のスキーバスあり。"
+      },
+      "totalTime": {
+        "zh": "单程约1小时～1小时半",
+        "en": "About 1–1.5 hr one way",
+        "ja": "片道約1〜1.5時間"
+      },
+      "totalFare": {
+        "zh": "巴士+6小时缆车票套票 ¥9,800",
+        "en": "Bus + 6-hr lift package ¥9,800",
+        "ja": "バス＋6時間券パック9,800円"
+      },
+      "pros": [
+        {
+          "zh": "套票含往返巴士和缆车票，很划算",
+          "en": "The package covers bus and lifts — good value",
+          "ja": "往復バスとリフト券込みでお得"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "套票只在 2026/12/19～2027/2/28",
+          "en": "Package only 19 Dec 2026 – 28 Feb 2027",
+          "ja": "パックは2026/12/19〜2027/2/28のみ"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "札幌市内（2个乘车点可选）",
+            "en": "Sapporo (two pickup points)",
+            "ja": "札幌市内（2か所から選択）"
+          },
+          "to": {
+            "zh": "喜乐乐",
+            "en": "Kiroro",
+            "ja": "キロロ"
+          },
+          "mode": {
+            "zh": "滑雪巴士「喜乐乐粉雪快线」",
+            "en": "Ski bus 'Kiroro Powder Express'",
+            "ja": "スキーバス キロロパウダーエクスプレス"
+          },
+          "duration": {
+            "zh": "约1小时多",
+            "en": "A little over 1 hr",
+            "ja": "1時間強"
+          },
+          "fare": {
+            "zh": "往返巴士+6小时缆车票 ¥9,800（6岁以上同价）",
+            "en": "Return bus + 6-hr lift ticket ¥9,800 (age 6+)",
+            "ja": "往復バス＋リフト6時間券9,800円（6歳以上共通）"
+          },
+          "boardingPoint": {
+            "zh": "以预约确认为准",
+            "en": "As per booking",
+            "ja": "予約時の案内に従う"
+          },
+          "note": {
+            "zh": "回程现地15:30出发。",
+            "en": "Return bus leaves at 15:30.",
+            "ja": "帰りは現地15:30発。"
+          }
+        },
+        {
+          "from": {
+            "zh": "JR小樽筑港站",
+            "en": "JR Otaru-Chikko Station",
+            "ja": "JR小樽築港駅"
+          },
+          "to": {
+            "zh": "喜乐乐",
+            "en": "Kiroro",
+            "ja": "キロロ"
+          },
+          "mode": {
+            "zh": "路线巴士",
+            "en": "Local bus",
+            "ja": "路線バス"
+          },
+          "duration": {
+            "zh": "约40分钟",
+            "en": "About 40 min",
+            "ja": "約40分"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "boardingPoint": {
+            "zh": "小樽筑港站前",
+            "en": "Otaru-Chikko Station",
+            "ja": "小樽築港駅前"
+          }
+        }
+      ]
+    },
+    {
+      "id": "niseko-rusutsu",
+      "icon": "✈️",
+      "name": {
+        "zh": "去二世古・留寿都：机场直达巴士",
+        "en": "To Niseko / Rusutsu: airport buses",
+        "ja": "ニセコ・ルスツへ：空港直行バス"
+      },
+      "summary": {
+        "zh": "离札幌较远，一般会住几天。从新千岁机场有几家公司的直达巴士，全部要预约，旺季很快满座。",
+        "en": "Further out — usually a multi-day stay. Several companies run reservation-only buses from New Chitose Airport that fill up fast in peak season.",
+        "ja": "札幌から遠いので泊まりが基本。新千歳空港から複数社の直行バスがあり、全便予約制で繁忙期はすぐ満席に。"
+      },
+      "totalTime": {
+        "zh": "机场→二世古约3小时～3小时半；机场→留寿都约2小时",
+        "en": "Airport → Niseko about 3–3.5 hr; → Rusutsu about 2 hr",
+        "ja": "空港→ニセコ約3〜3.5時間、→ルスツ約2時間"
+      },
+      "totalFare": {
+        "zh": "依巴士公司而定",
+        "en": "Varies by company",
+        "ja": "バス会社による"
+      },
+      "pros": [
+        {
+          "zh": "下飞机直接到雪场，不用经过札幌",
+          "en": "Straight from the plane to the slopes",
+          "ja": "飛行機からそのままゲレンデへ"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "要提前订，旺季容易满",
+          "en": "Book early — peak season sells out",
+          "ja": "早めの予約が必要、繁忙期は満席に"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "新千岁机场",
+            "en": "New Chitose Airport",
+            "ja": "新千歳空港"
+          },
+          "to": {
+            "zh": "二世古（比罗夫等）",
+            "en": "Niseko (Hirafu etc.)",
+            "ja": "ニセコ（ひらふ等）"
+          },
+          "mode": {
+            "zh": "直达巴士（各公司）",
+            "en": "Direct bus (various companies)",
+            "ja": "直行バス（各社）"
+          },
+          "duration": {
+            "zh": "约3小时～3小时半",
+            "en": "About 3–3.5 hr",
+            "ja": "約3〜3.5時間"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "boardingPoint": {
+            "zh": "新千岁机场巴士站",
+            "en": "New Chitose Airport bus stops",
+            "ja": "新千歳空港バス乗り場"
+          }
+        },
+        {
+          "from": {
+            "zh": "新千岁机场",
+            "en": "New Chitose Airport",
+            "ja": "新千歳空港"
+          },
+          "to": {
+            "zh": "留寿都 → 二世古",
+            "en": "Rusutsu → Niseko",
+            "ja": "ルスツ → ニセコ"
+          },
+          "mode": {
+            "zh": "经留寿都的接送巴士（2026/12/1～2027/3/31）",
+            "en": "Shuttle via Rusutsu (1 Dec 2026 – 31 Mar 2027)",
+            "ja": "ルスツ経由の送迎バス（2026/12/1〜2027/3/31）"
+          },
+          "duration": {
+            "zh": "直达比罗夫约2小时30分",
+            "en": "About 2 hr 30 min direct to Hirafu",
+            "ja": "ひらふまで直行約2時間30分"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "boardingPoint": {
+            "zh": "新千岁机场",
+            "en": "New Chitose Airport",
+            "ja": "新千歳空港"
+          }
+        },
+        {
+          "from": {
+            "zh": "JR俱知安站",
+            "en": "JR Kutchan Station",
+            "ja": "JR倶知安駅"
+          },
+          "to": {
+            "zh": "留寿都度假村",
+            "en": "Rusutsu Resort",
+            "ja": "ルスツリゾート"
+          },
+          "mode": {
+            "zh": "道南巴士",
+            "en": "Donan Bus",
+            "ja": "道南バス"
+          },
+          "duration": {
+            "zh": "约1小时",
+            "en": "About 1 hr",
+            "ja": "約1時間"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "boardingPoint": {
+            "zh": "俱知安站前",
+            "en": "Kutchan Station",
+            "ja": "倶知安駅前"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tomamu-furano",
+      "icon": "🚄",
+      "name": {
+        "zh": "去TOMAMU・富良野",
+        "en": "To Tomamu / Furano",
+        "ja": "トマム・富良野へ"
+      },
+      "summary": {
+        "zh": "这两个都有单独的行程页，交通细节在那边。",
+        "en": "Both have their own trip pages with full transport details.",
+        "ja": "どちらも個別の旅程ページに詳しい交通情報があります。"
+      },
+      "totalTime": {
+        "zh": "TOMAMU约2小时 / 富良野约2小时40分",
+        "en": "Tomamu about 2 hr / Furano about 2 hr 40 min",
+        "ja": "トマム約2時間／富良野約2時間40分"
+      },
+      "totalFare": {
+        "zh": "TOMAMU ¥5,880 / 富良野约 ¥2,700（单程）",
+        "en": "Tomamu ¥5,880 / Furano about ¥2,700 (one way)",
+        "ja": "トマム5,880円／富良野約2,700円（片道）"
+      },
+      "pros": [
+        {
+          "zh": "住在雪场旁边，早上第一班缆车就能上",
+          "en": "Stay on the slopes and catch the first lift",
+          "ja": "ゲレンデ近くに泊まれば朝イチから滑れる"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "一日来回太赶，适合住一晚以上",
+          "en": "Too far for a day trip — stay at least one night",
+          "ja": "日帰りは忙しいので1泊以上がおすすめ"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "JR札幌站",
+            "en": "JR Sapporo Station",
+            "ja": "JR札幌駅"
+          },
+          "to": {
+            "zh": "JR TOMAMU站 → 免费接驳车",
+            "en": "JR Tomamu → free shuttle",
+            "ja": "JRトマム駅 → 無料送迎バス"
+          },
+          "mode": {
+            "zh": "JR特急「大空」「十胜」",
+            "en": "JR Ozora / Tokachi",
+            "ja": "JR特急おおぞら・とかち"
+          },
+          "duration": {
+            "zh": "约1小时30分～45分",
+            "en": "About 1 hr 30–45 min",
+            "ja": "約1時間30〜45分"
+          },
+          "fare": {
+            "zh": "对号座 ¥5,880",
+            "en": "Reserved ¥5,880",
+            "ja": "指定席5,880円"
+          },
+          "boardingPoint": {
+            "zh": "JR札幌站",
+            "en": "JR Sapporo Station",
+            "ja": "JR札幌駅"
+          }
+        },
+        {
+          "from": {
+            "zh": "札幌站前",
+            "en": "Sapporo Station",
+            "ja": "札幌駅前"
+          },
+          "to": {
+            "zh": "富良野站前",
+            "en": "Furano Station",
+            "ja": "富良野駅前"
+          },
+          "mode": {
+            "zh": "高速巴士「高速富良野号」",
+            "en": "Highway bus 'Furano-go'",
+            "ja": "高速ふらの号"
+          },
+          "duration": {
+            "zh": "约2小时40分",
+            "en": "About 2 hr 40 min",
+            "ja": "約2時間40分"
+          },
+          "fare": {
+            "zh": "约 ¥2,700",
+            "en": "About ¥2,700",
+            "ja": "約2,700円"
+          },
+          "boardingPoint": {
+            "zh": "札幌站前巴士总站",
+            "en": "Sapporo Station bus terminal",
+            "ja": "札幌駅前バスターミナル"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rental-car",
+      "icon": "🚗",
+      "name": {
+        "zh": "自驾",
+        "en": "Rental car",
+        "ja": "レンタカー"
+      },
+      "summary": {
+        "zh": "想一次跑好几个雪场最自由，但要会开雪路。",
+        "en": "Most flexible for hopping between resorts — if you can drive on snow.",
+        "ja": "複数のスキー場を回るなら一番自由。ただし雪道運転に慣れている人向け。"
+      },
+      "totalTime": {
+        "zh": "札幌→札幌国际约60分钟；→喜乐乐约1小时",
+        "en": "Sapporo → Kokusai about 60 min; → Kiroro about 1 hr",
+        "ja": "札幌→札幌国際約60分、→キロロ約1時間"
+      },
+      "totalFare": {
+        "zh": "租车费+油费+高速费",
+        "en": "Rental + fuel + tolls",
+        "ja": "レンタル代＋燃料＋高速代"
+      },
+      "pros": [
+        {
+          "zh": "雪具随车放，时间自由",
+          "en": "Gear stays in the car, your own schedule",
+          "ja": "道具を積んだまま、時間も自由"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "冬天山路结冰、视线差，雪场停车场早上会满",
+          "en": "Icy mountain roads and whiteouts; car parks fill in the morning",
+          "ja": "山道は凍結・視界不良、駐車場は朝に満車も"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "札幌",
+            "en": "Sapporo",
+            "ja": "札幌"
+          },
+          "to": {
+            "zh": "喜乐乐",
+            "en": "Kiroro",
+            "ja": "キロロ"
+          },
+          "mode": {
+            "zh": "札樽自动车道 → 朝里IC",
+            "en": "Sasson Expressway → Asari IC",
+            "ja": "札樽自動車道 → 朝里IC"
+          },
+          "duration": {
+            "zh": "约1小时（朝里IC起约30分钟）",
+            "en": "About 1 hr (30 min from Asari IC)",
+            "ja": "約1時間（朝里ICから約30分）"
+          },
+          "fare": {
+            "zh": "高速费另计",
+            "en": "Tolls extra",
+            "ja": "高速料金別"
+          },
+          "boardingPoint": {
+            "zh": "租车公司",
+            "en": "Rental office",
+            "ja": "レンタカー店"
+          }
+        }
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "area": {
+        "zh": "札幌近郊",
+        "en": "Around Sapporo",
+        "ja": "札幌近郊"
+      },
+      "name": {
+        "zh": "札幌手稻（Sapporo Teine）",
+        "en": "Sapporo Teine",
+        "ja": "サッポロテイネ"
+      },
+      "openingHours": {
+        "zh": "2026-27雪季日期以官网为准",
+        "en": "See official site for 2026-27 dates",
+        "ja": "2026-27シーズンの営業期間は公式サイトで確認"
+      },
+      "ticket": {
+        "zh": "2026-27票价以官网为准（上季一日券成人 ¥9,400）",
+        "en": "2026-27 prices on the official site (last season adult 1-day ¥9,400)",
+        "ja": "2026-27料金は公式サイトで確認（前季の大人1日券9,400円）"
+      },
+      "highlights": [
+        {
+          "zh": "1972年札幌冬奥会的高山滑雪场地，山腰还留着当年的圣火台",
+          "en": "Alpine venue of the 1972 Sapporo Winter Olympics — the original Olympic cauldron still stands on the slope",
+          "ja": "1972年札幌冬季五輪のアルペン会場。当時の聖火台が今もゲレンデに"
+        },
+        {
+          "zh": "山脚的「奥林匹亚区」适合新手和家庭，山顶的「高原区」坡更陡",
+          "en": "The lower Olympia Zone suits beginners and families; the Highland Zone up top is steeper",
+          "ja": "麓のオリンピアゾーンは初心者・ファミリー向け、山頂のハイランドゾーンは急斜面"
+        },
+        {
+          "zh": "天晴时可以从雪道上看到石狩湾",
+          "en": "On clear days you can see Ishikari Bay from the runs",
+          "ja": "晴れた日はゲレンデから石狩湾が見える"
+        }
+      ],
+      "note": {
+        "zh": "JR手稻站坐巴士约16分钟；冬季也有札幌滑雪接驳车直达。",
+        "en": "About 16 min by bus from JR Teine Station; the Sapporo Ski Shuttle also runs direct in winter.",
+        "ja": "JR手稲駅からバスで約16分。冬はサッポロスキーシャトルも直行。"
+      },
+      "stories": [
+        {
+          "title": {
+            "zh": "滑过奥运选手的赛道",
+            "en": "Ski an Olympic course",
+            "ja": "五輪選手が滑ったコースを"
+          },
+          "body": {
+            "zh": "1972年札幌冬奥会时，手稻山举办了高山滑雪的大回转和回转比赛，还有雪车、雪橇。现在雪场还保留着当年用过的约2公里「女子大回转赛道」和约700米的「男女回转赛道」，标高约450米处还立着一座约5米高的混凝土圣火台，甚至有从圣火台旁边出发的雪道。雪车、雪橇的赛道因为很少使用，后来几乎都拆掉了。",
+            "en": "At the 1972 Sapporo Winter Olympics, Mt. Teine hosted the giant slalom and slalom, plus bobsleigh and luge. You can still ski the roughly 2 km women's giant slalom course and the 700 m men's and women's slalom course, and a concrete Olympic cauldron about 5 m tall still stands at around 450 m — there's even a run starting right beside it. The bobsleigh and luge tracks saw little use afterwards and were mostly dismantled.",
+            "ja": "1972年の札幌冬季五輪で、手稲山では大回転・回転のアルペン競技とボブスレー、リュージュが行われました。今も約2kmの「女子大回転コース」と約700mの「男女回転コース」を滑ることができ、標高約450m地点には高さ約5mのコンクリート製の聖火台が残っています。聖火台からスタートするコースも。そり競技のコースは利用が少なく、その後ほとんど解体されました。"
+          }
+        }
+      ]
+    },
+    {
+      "area": {
+        "zh": "札幌近郊",
+        "en": "Around Sapporo",
+        "ja": "札幌近郊"
+      },
+      "name": {
+        "zh": "札幌国际滑雪场",
+        "en": "Sapporo Kokusai Ski Resort",
+        "ja": "札幌国際スキー場"
+      },
+      "openingHours": {
+        "zh": "2026年11月20日～2027年5月5日（预定）",
+        "en": "20 Nov 2026 – 5 May 2027 (planned)",
+        "ja": "2026年11月20日〜2027年5月5日（予定）"
+      },
+      "ticket": {
+        "zh": "一日券约 ¥7,000（据报道今季涨价，上季 ¥6,000），以官网为准",
+        "en": "1-day about ¥7,000 (reported increase; last season ¥6,000) — see official site",
+        "ja": "1日券約7,000円（今季値上げと報道、前季6,000円）。公式サイトで確認"
+      },
+      "highlights": [
+        {
+          "zh": "离札幌近，雪季长，能一直滑到5月黄金周",
+          "en": "Close to Sapporo with a long season — open until Golden Week in May",
+          "ja": "札幌から近く、5月の大型連休まで滑れるロングシーズン"
+        },
+        {
+          "zh": "回程可以顺路去定山溪温泉",
+          "en": "Stop at Jozankei Onsen on the way back",
+          "ja": "帰りに定山渓温泉へ寄れる"
+        }
+      ],
+      "note": {
+        "zh": "札幌开车约60分钟；冬季有札幌滑雪接驳车和直达滑雪巴士。",
+        "en": "About 60 min by car from Sapporo; ski shuttles and buses run in winter.",
+        "ja": "札幌から車で約60分。冬はスキーシャトルや直行スキーバスあり。"
+      }
+    },
+    {
+      "area": {
+        "zh": "札幌近郊",
+        "en": "Around Sapporo",
+        "ja": "札幌近郊"
+      },
+      "name": {
+        "zh": "Fu's 滑雪场（藤野）",
+        "en": "Fu's Snow Area (Fujino)",
+        "ja": "フッズスノーエリア（藤野）"
+      },
+      "openingHours": {
+        "zh": "2026-27雪季日期以官网为准（上季 12月17日～3月29日）；约9:00～21:00，16:00后是夜滑",
+        "en": "2026-27 dates on the official site (last season 17 Dec – 29 Mar); roughly 9:00–21:00 with night skiing from 16:00",
+        "ja": "2026-27の営業期間は公式サイトで確認（前季12月17日〜3月29日）。おおむね9:00〜21:00、16時以降はナイター"
+      },
+      "ticket": {
+        "zh": "今季票价以官网为准（上季一日券成人 ¥3,300、夜滑券约 ¥1,700）；IC卡押金 ¥500",
+        "en": "This season's prices on the official site (last season adult 1-day ¥3,300, night ticket about ¥1,700); ¥500 IC card deposit",
+        "ja": "今季料金は公式サイトで確認（前季大人1日券3,300円、ナイター券約1,700円）。ICカード保証金500円"
+      },
+      "highlights": [
+        {
+          "zh": "在札幌市南区藤野，离市中心近，票价是这几个雪场里最便宜的",
+          "en": "In Fujino, Minami-ku, close to the city — the cheapest lift tickets in this list",
+          "ja": "札幌市南区藤野にあり市内から近く、このまとめで一番リフト料金が手ごろ"
+        },
+        {
+          "zh": "每天夜滑到21:00，白天观光、晚上去滑也可以",
+          "en": "Night skiing until 21:00 — sightsee by day, ski by night",
+          "ja": "ナイターは21時まで。昼は観光、夜にひと滑りも"
+        },
+        {
+          "zh": "坡度平缓，适合第一次滑雪和带小孩的家庭",
+          "en": "Gentle slopes suit first-timers and families with kids",
+          "ja": "緩やかな斜面が多く、初めての人や子ども連れに"
+        }
+      ],
+      "note": {
+        "zh": "冬季札幌滑雪接驳车有直达（和札幌国际同一条线，单程 ¥2,000）。也可以坐地铁南北线到真驹内站，再转定铁巴士（下车站以官网为准）。",
+        "en": "The Sapporo Ski Shuttle runs direct in winter (same line as Sapporo Kokusai, ¥2,000 one way). Or take the Namboku subway to Makomanai and change to a Jotetsu bus (check the stop on the official site).",
+        "ja": "冬はサッポロスキーシャトルが直行（札幌国際と同じ路線、片道2,000円）。地下鉄南北線真駒内駅からじょうてつバスでも（降車停留所は公式サイトで確認）。"
+      }
+    },
+    {
+      "area": {
+        "zh": "小樽・赤井川",
+        "en": "Otaru / Akaigawa",
+        "ja": "小樽・赤井川"
+      },
+      "name": {
+        "zh": "喜乐乐度假村（Kiroro）",
+        "en": "Kiroro Resort",
+        "ja": "キロロリゾート"
+      },
+      "openingHours": {
+        "zh": "旺季 2026年12月12日～2027年4月11日；春季到2027年5月5日；夜滑在旺季开到19:00（只开中央快线）",
+        "en": "High season 12 Dec 2026 – 11 Apr 2027; spring skiing to 5 May 2027; night skiing to 19:00 in high season (Center Express only)",
+        "ja": "ハイシーズン2026年12月12日〜2027年4月11日、春スキー〜2027年5月5日。ナイターはハイシーズン19:00まで（センターEXPのみ）"
+      },
+      "ticket": {
+        "zh": "旺季一日券成人 ¥9,200、春季 ¥5,800；另收缆车卡押金 ¥500（归还时退）",
+        "en": "High-season adult 1-day ¥9,200, spring ¥5,800; plus ¥500 card deposit (refunded)",
+        "ja": "ハイシーズン大人1日券9,200円、春スキー5,800円。別途リフトカード保証金500円（返却時返金）"
+      },
+      "highlights": [
+        {
+          "zh": "雪多、粉雪好是招牌",
+          "en": "Famous for heavy snowfall and great powder",
+          "ja": "降雪量と雪質の良さが自慢"
+        },
+        {
+          "zh": "全长3,300米的喜乐乐缆车直上朝里岳和长峰山",
+          "en": "The 3,300 m Kiroro Gondola runs up Mt. Asari and Mt. Nagamine",
+          "ja": "全長3,300mのキロロゴンドラで朝里岳・長峰山の山頂へ"
+        },
+        {
+          "zh": "约23条雪道，新手到高手都能玩",
+          "en": "About 23 runs for every level",
+          "ja": "全23コース、初心者から上級者まで"
+        }
+      ]
+    },
+    {
+      "area": {
+        "zh": "二世古・留寿都",
+        "en": "Niseko / Rusutsu",
+        "ja": "ニセコ・ルスツ"
+      },
+      "name": {
+        "zh": "二世古联合（Grand HIRAFU 等）",
+        "en": "Niseko United (Grand Hirafu etc.)",
+        "ja": "ニセコユナイテッド（グラン・ヒラフ等）"
+      },
+      "openingHours": {
+        "zh": "Grand HIRAFU：2026年11月28日～2027年5月5日（依积雪调整）",
+        "en": "Grand Hirafu: 28 Nov 2026 – 5 May 2027 (snow permitting)",
+        "ja": "グラン・ヒラフ：2026年11月28日〜2027年5月5日（積雪により変動）"
+      },
+      "ticket": {
+        "zh": "四山通用一日券以官网为准（有资料写旺季约 ¥13,500，上季 ¥12,000）",
+        "en": "All-mountain 1-day pass — see official site (one source cites about ¥13,500 peak; last season ¥12,000)",
+        "ja": "全山共通1日券は公式サイトで確認（ピーク約13,500円とする情報あり、前季12,000円）"
+      },
+      "highlights": [
+        {
+          "zh": "世界知名的粉雪胜地，四个雪场连在一座山上，可以买通用票",
+          "en": "World-famous powder — four resorts on one mountain with a shared pass",
+          "ja": "世界的に有名なパウダーエリア。1つの山に4スキー場、全山共通券あり"
+        },
+        {
+          "zh": "晴天时对面就是被称为「虾夷富士」的羊蹄山",
+          "en": "On clear days Mt. Yotei, 'Ezo Fuji', fills the view",
+          "ja": "晴れれば目の前に「蝦夷富士」羊蹄山"
+        },
+        {
+          "zh": "比罗夫一带的餐厅、酒吧很多，很有国际感",
+          "en": "Hirafu village is full of restaurants and bars with an international feel",
+          "ja": "ひらふ周辺は飲食店やバーが多く国際色豊か"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "澳洲人带红的粉雪",
+            "en": "The powder Australians made famous",
+            "ja": "オーストラリア人が広めたパウダー"
+          },
+          "body": {
+            "zh": "二世古一开始只是日本国内的滑雪场。大约2000年前后，澳大利亚滑雪客为了这里又轻又干的粉雪、不太挤的雪道开始过来，回国后口耳相传，滑雪俱乐部和旅行社也开始推出行程。有人在这里开滑雪学校、租店、导游和住宿，二世古慢慢变成国际级的滑雪胜地，也让「JAPOW（日本粉雪）」这个词在海外流行起来。",
+            "en": "Niseko was once a domestic ski area. From around 2000, Australian skiers began coming for its light, dry powder and uncrowded runs. Word of mouth back home led ski clubs and travel agents to sell trips, and newcomers set up ski schools, rental shops, guiding and lodging — turning Niseko into an international resort and helping popularise 'JAPOW' abroad.",
+            "ja": "ニセコはもともと国内向けのスキー場でした。2000年前後から、軽く乾いたパウダーと混雑の少なさを求めてオーストラリア人スキーヤーが訪れるようになり、帰国後の口コミでスキークラブや旅行会社がツアーを商品化。スキースクールやレンタル、ガイド、宿を始める人も現れ、ニセコは国際的なリゾートへ。海外で「JAPOW」という言葉が広まるきっかけにもなりました。"
+          }
+        }
+      ],
+      "note": {
+        "zh": "树林和雪道外的区域只能从规定的「门」进出，请遵守二世古的安全规则（Niseko Rules）。",
+        "en": "Off-piste areas may only be entered through designated gates — follow the Niseko Rules.",
+        "ja": "コース外へは指定のゲートからのみ。ニセコルールを守りましょう。"
+      }
+    },
+    {
+      "area": {
+        "zh": "二世古・留寿都",
+        "en": "Niseko / Rusutsu",
+        "ja": "ニセコ・ルスツ"
+      },
+      "name": {
+        "zh": "留寿都度假村",
+        "en": "Rusutsu Resort",
+        "ja": "ルスツリゾート"
+      },
+      "openingHours": {
+        "zh": "常规期间 2026年12月19日～2027年3月14日（前后期间以官网为准）",
+        "en": "Regular season 19 Dec 2026 – 14 Mar 2027 (see official site for early/late season)",
+        "ja": "レギュラー期間2026年12月19日〜2027年3月14日（前後の期間は公式サイトで確認）"
+      },
+      "ticket": {
+        "zh": "一日券成人 ¥16,700（窗口价，比上季涨 ¥500）",
+        "en": "Adult 1-day ¥16,700 at the window (up ¥500 on last season)",
+        "ja": "大人1日券16,700円（窓口価格、前季比500円増）"
+      },
+      "highlights": [
+        {
+          "zh": "West、East、Isola 三座山用缆车连在一起，共37条雪道，总长约42公里",
+          "en": "West, East and Isola mountains linked by gondolas — 37 runs, about 42 km in total",
+          "ja": "ウエスト・イースト・イゾラの3山がゴンドラでつながり、全37コース・総滑走距離約42km"
+        },
+        {
+          "zh": "光 Isola 一座山就有大型雪场的规模，三座山要玩两三天",
+          "en": "Isola alone is the size of a big resort; plan 2–3 days for all three",
+          "ja": "イゾラだけで大規模スキー場並み。3山制覇には2〜3日"
+        },
+        {
+          "zh": "夏天是有名的游乐园，家庭客很多",
+          "en": "A well-known amusement park in summer — popular with families",
+          "ja": "夏は遊園地で有名、ファミリーにも人気"
+        }
+      ],
+      "note": {
+        "zh": "票价是北海道最高水准之一，可以留意预售票和住宿套票。",
+        "en": "Lift prices are among Hokkaido's highest — look for advance tickets and stay packages.",
+        "ja": "リフト料金は国内最高水準。前売券や宿泊パックをチェック。"
+      }
+    },
+    {
+      "area": {
+        "zh": "占冠・TOMAMU",
+        "en": "Shimukappu / Tomamu",
+        "ja": "占冠・トマム"
+      },
+      "name": {
+        "zh": "星野 TOMAMU 滑雪场",
+        "en": "Hoshino Resorts TOMAMU Ski Area",
+        "ja": "星野リゾート トマム スキー場"
+      },
+      "openingHours": {
+        "zh": "2026-27雪季日期以官网为准（上季 12月1日～4月5日，8:45～18:00）",
+        "en": "2026-27 dates on the official site (last season 1 Dec – 5 Apr, 8:45–18:00)",
+        "ja": "2026-27の営業期間は公式サイトで確認（前季12月1日〜4月5日、8:45〜18:00）"
+      },
+      "ticket": {
+        "zh": "2026-27票价以官网为准（上季一日券成人 ¥8,000）",
+        "en": "2026-27 prices on the official site (last season adult 1-day ¥8,000)",
+        "ja": "2026-27料金は公式サイトで確認（前季大人1日券8,000円）"
+      },
+      "highlights": [
+        {
+          "zh": "新手到高手都适合，住在度假村里很方便",
+          "en": "Good for all levels, and easy when you stay at the resort",
+          "ja": "初級者から上級者まで。リゾート泊なら便利"
+        },
+        {
+          "zh": "滑完晚上还能逛冰之村",
+          "en": "Ski by day, Ice Village by night",
+          "ja": "昼はスキー、夜はアイスヴィレッジ"
+        }
+      ],
+      "note": {
+        "zh": "详细行程见「星野 TOMAMU 冬季两日游」。",
+        "en": "See the 'Hoshino Resorts TOMAMU Winter Overnight' trip for details.",
+        "ja": "詳しくは「星野リゾート トマム 冬の1泊2日」へ。"
+      }
+    },
+    {
+      "area": {
+        "zh": "富良野",
+        "en": "Furano",
+        "ja": "富良野"
+      },
+      "name": {
+        "zh": "富良野滑雪场",
+        "en": "Furano Ski Resort",
+        "ja": "富良野スキー場"
+      },
+      "openingHours": {
+        "zh": "2026年11月28日～2027年5月5日，8:30～16:00或日落",
+        "en": "28 Nov 2026 – 5 May 2027, 8:30–16:00 or sunset",
+        "ja": "2026年11月28日〜2027年5月5日、8:30〜16:00または日没"
+      },
+      "ticket": {
+        "zh": "缆车票价以官网为准",
+        "en": "See official site for lift prices",
+        "ja": "リフト料金は公式サイトで確認"
+      },
+      "highlights": [
+        {
+          "zh": "北海道中部的干粉雪，有富良野区和北之峰区",
+          "en": "Dry central-Hokkaido powder across the Furano and Kitanomine zones",
+          "ja": "北海道中央部のパウダー、富良野ゾーンと北の峰ゾーン"
+        },
+        {
+          "zh": "滑完可以逛宁格尔小屋",
+          "en": "Finish the day at Ningle Terrace",
+          "ja": "滑った後はニングルテラスへ"
+        }
+      ],
+      "note": {
+        "zh": "详细行程见「札幌→富良野・美瑛 冬季两日游」。",
+        "en": "See the 'Sapporo → Furano & Biei Winter Overnight' trip for details.",
+        "ja": "詳しくは「札幌発 冬の富良野・美瑛1泊2日」へ。"
+      }
+    }
+  ],
+  "limitedEvents": [
+    {
+      "name": {
+        "zh": "札幌滑雪接驳车试运行",
+        "en": "Sapporo Ski Shuttle trial",
+        "ja": "サッポロスキーシャトル実証運行"
+      },
+      "period": {
+        "zh": "2026年12月19日～2027年2月28日",
+        "en": "19 Dec 2026 – 28 Feb 2027",
+        "ja": "2026年12月19日〜2027年2月28日"
+      },
+      "description": {
+        "zh": "市中心直达6个雪场的巴士，盘溪、藻岩山、泷野线12月26日开始。全部预约制。",
+        "en": "Direct buses from the city to six ski areas; the Bankei, Moiwa and Takino lines start 26 Dec. Reservations required.",
+        "ja": "市中心部から6スキー場への直行バス。ばんけい・藻岩山・滝野行きは12月26日から。全便予約制。"
+      }
+    },
+    {
+      "name": {
+        "zh": "喜乐乐 巴士+缆车票套票",
+        "en": "Kiroro bus + lift package",
+        "ja": "キロロ バス＋リフト券パック"
+      },
+      "period": {
+        "zh": "2026年12月19日～2027年2月28日",
+        "en": "19 Dec 2026 – 28 Feb 2027",
+        "ja": "2026年12月19日〜2027年2月28日"
+      },
+      "description": {
+        "zh": "札幌往返巴士加6小时缆车票 ¥9,800。",
+        "en": "Return bus from Sapporo plus a 6-hour lift ticket for ¥9,800.",
+        "ja": "札幌往復バス＋リフト6時間券で9,800円。"
+      }
+    }
+  ],
+  "foodCulture": [
+    {
+      "kind": "culture",
+      "name": {
+        "zh": "为什么北海道的雪这么「粉」？",
+        "en": "Why is Hokkaido snow so powdery?",
+        "ja": "北海道の雪はなぜパウダー？"
+      },
+      "description": {
+        "zh": "冬天从西伯利亚吹来的冷空气经过日本海，吸了水汽之后在北海道的山上下成雪。因为气温很低，雪花又轻又干，含水少，踩上去沙沙响，摔倒也比较软，所以被叫做「粉雪」。",
+        "en": "In winter, cold Siberian air picks up moisture over the Sea of Japan and drops it as snow on Hokkaido's mountains. Because it's so cold, the flakes are light and dry with little water in them — they squeak underfoot and make for soft landings. That's 'powder'.",
+        "ja": "冬にシベリアから吹く冷たい空気が日本海で水蒸気を含み、北海道の山に雪を降らせます。気温がとても低いので雪は軽く乾いていて水分が少なく、踏むとキュッと鳴り、転んでもやわらか。これが「パウダースノー」です。"
+      }
+    },
+    {
+      "kind": "food",
+      "name": {
+        "zh": "雪场餐厅（ゲレ食）",
+        "en": "Slope-side food",
+        "ja": "ゲレ食"
+      },
+      "description": {
+        "zh": "雪场里的咖喱饭、拉面、汤咖喱是滑雪的固定搭配。12点到13点最挤，提早或晚一点吃。",
+        "en": "Curry, ramen and soup curry are ski-day staples. Restaurants are packed 12:00–13:00 — eat earlier or later.",
+        "ja": "カレー、ラーメン、スープカレーはゲレンデの定番。12〜13時は混むので時間をずらして。"
+      }
+    },
+    {
+      "kind": "culture",
+      "name": {
+        "zh": "滑完去泡温泉",
+        "en": "Onsen after skiing",
+        "ja": "スキーの後は温泉"
+      },
+      "description": {
+        "zh": "札幌国际回程可以去定山溪温泉；很多雪场的度假村里也有温泉。",
+        "en": "From Sapporo Kokusai, stop at Jozankei Onsen; many resorts have their own baths too.",
+        "ja": "札幌国際の帰りは定山渓温泉へ。リゾート内に温泉があるスキー場も多い。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "level": "warning",
+      "text": {
+        "zh": "今年很多雪场的缆车票都涨价了，表里写的是一日券的大概价格，买票前一定看官网。",
+        "en": "Many resorts raised lift prices this season. The figures here are approximate 1-day prices — always check the official site.",
+        "ja": "今季は値上げしたスキー場が多いです。ここの料金は1日券の目安なので、購入前に必ず公式サイトで確認を。"
+      }
+    },
+    {
+      "level": "warning",
+      "text": {
+        "zh": "滑雪巴士、机场直达巴士基本都要预约，旺季（年末年初、2月）很快满。",
+        "en": "Ski buses and airport buses mostly need booking and fill up fast at New Year and in February.",
+        "ja": "スキーバスや空港直行バスはほぼ予約制。年末年始や2月はすぐ満席に。"
+      }
+    },
+    {
+      "level": "warning",
+      "text": {
+        "zh": "不要擅自滑出雪道范围，二世古等地只能从规定的门进入树林区域。",
+        "en": "Don't leave the marked runs; in Niseko and elsewhere, off-piste areas are entered only through designated gates.",
+        "ja": "コース外に勝手に出ないこと。ニセコなどでは指定のゲートからのみ。"
+      }
+    },
+    {
+      "level": "info",
+      "text": {
+        "zh": "雪场山上比市区冷很多，护目镜、手套、脖套都要带；租雪具可以先在网上预约。",
+        "en": "It's far colder on the mountain than in town — bring goggles, gloves and a neck warmer, and book rentals online.",
+        "ja": "山の上は街よりずっと寒いのでゴーグル・手袋・ネックウォーマーを。レンタルはネット予約がおすすめ。"
+      }
+    },
+    {
+      "level": "info",
+      "text": {
+        "zh": "喜乐乐等雪场的缆车卡要押金，滑完记得还卡拿回押金。",
+        "en": "Some resorts like Kiroro charge a deposit for the lift card — return it to get your money back.",
+        "ja": "キロロなどはリフトカードに保証金あり。返却を忘れずに。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "サッポロスキーシャトルの運行について（札幌観光協会）",
+      "url": "https://www.sapporo.travel/?p=125235",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "サッポロテイネ（札幌観光協会）",
+      "url": "https://www.sapporo.travel/spot/facility/sapporo_teine/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "サッポロテイネ（ぐうたび北海道）",
+      "url": "https://www.gutabi.jp/event/detail/1494",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "Sapporo Teine（Wikipedia）",
+      "url": "https://en.wikipedia.org/wiki/Sapporo_Teine",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "Sapporo 1972: Olympic venues overview（IOC）",
+      "url": "https://www.olympics.com/ioc/news/sapporo-1972-olympic-venues-overview",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "札幌五輪の聖火台（北海道新聞）",
+      "url": "https://www.hokkaido-np.co.jp/movies/detail/5558524991001/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "札幌国際スキー場 2026-2027シーズン券（札幌観光協会）",
+      "url": "https://www.sapporo.travel/?p=123261",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "Fu's Snow Area（札幌観光協会）",
+      "url": "https://www.sapporo.travel/find/sports/fus_snow_area/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "フッズスノーエリア（ぐうたび北海道）",
+      "url": "https://www.gutabi.jp/event/detail/3389",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "フッズスノーエリア（ウェザーニュース）",
+      "url": "https://weathernews.jp/ski/spot/31412/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "Fu's Snow Area（WAmazing Snow）",
+      "url": "https://www.wamazing.com/snow/resorts/fus",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "藤野野外スポーツ交流施設 ウィンター【公式】",
+      "url": "https://www.fujino-yagai-sports.jp/winter",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "スキー場リフト券 2026-27 値上げまとめ（たびりす）",
+      "url": "https://tabiris.com/archives/skilift2027/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "定山渓温泉↔札幌国際スキー場 バス（札幌観光協会）",
+      "url": "https://www.sapporo.travel/news/jozankei-skibus/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "キロロ リフト券（JTB）",
+      "url": "https://www.jtb.co.jp/leisure/m/pE1027301/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "札幌発着スキーバス＋キロロ リフト6時間券（VELTRA）",
+      "url": "https://www.veltra.com/jp/japan/a/182330",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "キロロスノーワールド（HOKKAIDO LOVE!）",
+      "url": "https://www.visit-hokkaido.jp/spot/detail_10349.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "キロロスノーワールド（LIVE JAPAN）",
+      "url": "https://livejapan.com/ja/in-hokkaido/in-pref-hokkaido/in-sapporo_chitose/article-a1000334/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "スキーバス 2026-2027（札幌プリンスホテル）",
+      "url": "https://www.princehotels.co.jp/sapporo/files/skibus2026-2027.pdf",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "Niseko lift ticket guide（cotaru）",
+      "url": "https://www.cotaru.co/post/niseko-lift-ticket-guide",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "リフト券、ルスツは1万6200円 ニセコ地域で値上げ（北海道新聞）",
+      "url": "https://www.hokkaido-np.co.jp/article/1245677/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "ニセコ グラン・ヒラフ（ウェザーニュース）",
+      "url": "https://weathernews.jp/ski/spot/31605/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "Why Did Australians Fall in Love with Niseko?（kangaeroo）",
+      "url": "https://kangaeroo.com/2026/01/06/50in50-niseko-1/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "インバウンド特集レポート（やまとごころ）",
+      "url": "https://yamatogokoro.jp/report/21324/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "新千歳空港からニセコへのバス（トラベリスト）",
+      "url": "https://travelist.jp/airport_CTS/guide/posts/p209",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "ルスツ・ニセコ スキーバス（ANA）",
+      "url": "https://www.ana.co.jp/domestic/theme/promo_ski/pdf/260917/ski-bus_rusutsu-niseko.pdf",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "ルスツリゾート 2026-27 リフト券（たびりす）",
+      "url": "https://tabiris.com/archives/rusutsu2027/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "ルスツリゾートスキー場（HOKKAIDO LOVE!）",
+      "url": "https://www.visit-hokkaido.jp/spot/detail_10331.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "星野リゾート トマム スキー場（ウォーカープラス）",
+      "url": "https://www.walkerplus.com/spot/ar0101s34578/data.html",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "富良野スキー場【公式】ウィンター",
+      "url": "https://www.princehotels.co.jp/ski/furano/winter/",
+      "checkedAt": "2026-12-10"
+    }
+  ]
+}
