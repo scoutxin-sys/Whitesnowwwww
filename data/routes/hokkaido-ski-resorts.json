@@ -18,9 +18,9 @@
     "winter"
   ],
   "summary": {
-    "zh": "按区域整理北海道主要的7个滑雪场：从札幌坐巴士1小时就到的手稻、札幌国际，到粉雪出名的喜乐乐、二世古、留寿都，再到可以连着住的TOMAMU和富良野。每个雪场都写了雪季、缆车票价、怎么去和小故事。",
-    "en": "Seven of Hokkaido's main ski areas, grouped by region: Teine and Sapporo Kokusai an hour's bus ride from the city, powder favourites Kiroro, Niseko and Rusutsu, and resort stays at Tomamu and Furano — with seasons, lift prices, access and a story for each.",
-    "ja": "北海道の主なスキー場7か所をエリア別に。札幌からバスで1時間ほどのテイネ・札幌国際、パウダーで知られるキロロ・ニセコ・ルスツ、泊まりで楽しむトマム・富良野まで、シーズン・リフト料金・アクセス・エピソードをまとめました。"
+    "zh": "按区域整理北海道主要的8个滑雪场：从札幌坐巴士1小时就到的手稻、札幌国际，还有离市区最近、晚上也能滑的藤野Fu's，到粉雪出名的喜乐乐、二世古、留寿都，再到可以连着住的TOMAMU和富良野。每个雪场都写了雪季、缆车票价、怎么去和小故事。",
+    "en": "Eight of Hokkaido's main ski areas, grouped by region: Teine and Sapporo Kokusai an hour's bus ride from the city, Fu's in Fujino for cheap night skiing close to town, powder favourites Kiroro, Niseko and Rusutsu, and resort stays at Tomamu and Furano — with seasons, lift prices, access and a story for each.",
+    "ja": "北海道の主なスキー場8か所をエリア別に。札幌からバスで1時間ほどのテイネ・札幌国際、市内から近くナイターも楽しめる藤野のフッズ、パウダーで知られるキロロ・ニセコ・ルスツ、泊まりで楽しむトマム・富良野まで、シーズン・リフト料金・アクセス・エピソードをまとめました。"
   },
   "duration": {
     "zh": "一日～数日",
@@ -760,6 +760,50 @@
     },
     {
       "area": {
+        "zh": "札幌近郊",
+        "en": "Around Sapporo",
+        "ja": "札幌近郊"
+      },
+      "name": {
+        "zh": "Fu's 滑雪场（藤野）",
+        "en": "Fu's Snow Area (Fujino)",
+        "ja": "フッズスノーエリア（藤野）"
+      },
+      "openingHours": {
+        "zh": "2026-27雪季日期以官网为准（上季 12月17日～3月29日）；约9:00～21:00，16:00后是夜滑",
+        "en": "2026-27 dates on the official site (last season 17 Dec – 29 Mar); roughly 9:00–21:00 with night skiing from 16:00",
+        "ja": "2026-27の営業期間は公式サイトで確認（前季12月17日〜3月29日）。おおむね9:00〜21:00、16時以降はナイター"
+      },
+      "ticket": {
+        "zh": "今季票价以官网为准（上季一日券成人 ¥3,300、夜滑券约 ¥1,700）；IC卡押金 ¥500",
+        "en": "This season's prices on the official site (last season adult 1-day ¥3,300, night ticket about ¥1,700); ¥500 IC card deposit",
+        "ja": "今季料金は公式サイトで確認（前季大人1日券3,300円、ナイター券約1,700円）。ICカード保証金500円"
+      },
+      "highlights": [
+        {
+          "zh": "在札幌市南区藤野，离市中心近，票价是这几个雪场里最便宜的",
+          "en": "In Fujino, Minami-ku, close to the city — the cheapest lift tickets in this list",
+          "ja": "札幌市南区藤野にあり市内から近く、このまとめで一番リフト料金が手ごろ"
+        },
+        {
+          "zh": "每天夜滑到21:00，白天观光、晚上去滑也可以",
+          "en": "Night skiing until 21:00 — sightsee by day, ski by night",
+          "ja": "ナイターは21時まで。昼は観光、夜にひと滑りも"
+        },
+        {
+          "zh": "坡度平缓，适合第一次滑雪和带小孩的家庭",
+          "en": "Gentle slopes suit first-timers and families with kids",
+          "ja": "緩やかな斜面が多く、初めての人や子ども連れに"
+        }
+      ],
+      "note": {
+        "zh": "冬季札幌滑雪接驳车有直达（和札幌国际同一条线，单程 ¥2,000）。也可以坐地铁南北线到真驹内站，再转定铁巴士（下车站以官网为准）。",
+        "en": "The Sapporo Ski Shuttle runs direct in winter (same line as Sapporo Kokusai, ¥2,000 one way). Or take the Namboku subway to Makomanai and change to a Jotetsu bus (check the stop on the official site).",
+        "ja": "冬はサッポロスキーシャトルが直行（札幌国際と同じ路線、片道2,000円）。地下鉄南北線真駒内駅からじょうてつバスでも（降車停留所は公式サイトで確認）。"
+      }
+    },
+    {
+      "area": {
         "zh": "小樽・赤井川",
         "en": "Otaru / Akaigawa",
         "ja": "小樽・赤井川"
@@ -1131,6 +1175,31 @@
     {
       "title": "札幌国際スキー場 2026-2027シーズン券（札幌観光協会）",
       "url": "https://www.sapporo.travel/?p=123261",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "Fu's Snow Area（札幌観光協会）",
+      "url": "https://www.sapporo.travel/find/sports/fus_snow_area/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "フッズスノーエリア（ぐうたび北海道）",
+      "url": "https://www.gutabi.jp/event/detail/3389",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "フッズスノーエリア（ウェザーニュース）",
+      "url": "https://weathernews.jp/ski/spot/31412/",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "Fu's Snow Area（WAmazing Snow）",
+      "url": "https://www.wamazing.com/snow/resorts/fus",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "title": "藤野野外スポーツ交流施設 ウィンター【公式】",
+      "url": "https://www.fujino-yagai-sports.jp/winter",
       "checkedAt": "2026-12-10"
     },
     {
