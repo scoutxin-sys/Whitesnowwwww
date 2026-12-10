@@ -2,8 +2,9 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
-// GitHub Pages 地址为 https://<用户名>.github.io/Hokkaido_trip/
-const base = '/Hokkaido_trip/';
+// GitHub Pages 地址为 https://<用户名>.github.io/<仓库名>/
+// 部署时由工作流传入 BASE_PATH（按仓库名自动生成），本地开发用 '/'
+const base = process.env.BASE_PATH || '/';
 
 export default defineConfig({
   base,
