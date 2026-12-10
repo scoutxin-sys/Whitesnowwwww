@@ -6,7 +6,15 @@ export type LText = Record<Lang, string>;
 
 export type Season = 'spring' | 'summer' | 'autumn' | 'winter';
 
+/** 区域：首页按区域分组，如 札幌 / 小樽 / 旭川 */
+export interface Region {
+  id: string; // 如 "sapporo"
+  name: LText;
+  order: number; // 首页显示顺序，越小越靠前
+}
+
 export interface TimelineItem {
+  day?: number; // 多日行程：第几天（从 1 开始），一日游可省略
   time: string; // "08:00"
   title: LText;
   note?: LText;
@@ -91,6 +99,7 @@ export interface Source {
 export interface Route {
   id: string;
   title: LText;
+  region: Region;
   seasons: Season[];
   summary: LText;
   duration: LText; // 如 "一日游"

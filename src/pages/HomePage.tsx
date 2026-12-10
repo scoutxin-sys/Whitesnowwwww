@@ -2,23 +2,43 @@ import { useState } from 'react';
 import { routes } from '../data/loadRoutes';
 import { useLang } from '../i18n/LangContext';
 import { seasonLabel } from '../i18n/ui';
-import type { Season } from '../types/route';
+import type { Region, Season } from '../types/route';
 import RouteCard from '../components/RouteCard';
 import LangSwitcher from '../components/LangSwitcher';
 
 const seasons: Season[] = ['spring', 'summer', 'autumn', 'winter'];
-const FILTER_KEY = 'hokkaido-trip-season';
+const SEASON_KEY = 'hokkaido-trip-season';
+const REGION_KEY = 'hokkaido-trip-region';
+
+// 从数据里收集所有区域，按 order 排序
+const regions: Region[] = [...new Map(routes.map((r) => [r.region.id, r.region])).values()].sort(
+  (a, b) => a.order - b.order,
+);
 
 export default function HomePage() {
-  const { lang, t } = useLang();
-  const [filter, setFilter] = useState<Season | 'all'>(
-    () => (sessionStorage.getItem(FILTER_KEY) as Season | null) ?? 'all',
+  const { lang, l, t } = useLang();
+  const [season, setSeason] = useState<Season | 'all'>(
+    () => (sessionStorage.getItem(SEASON_KEY) as Season | null) ?? 'all',
   );
-  const choose = (s: Season | 'all') => {
-    sessionStorage.setItem(FILTER_KEY, s);
-    setFilter(s);
+  const [region, setRegion] = useState<string>(() => {
+    const saved = sessionStorage.getItem(REGION_KEY);
+    return saved && regions.some((r) => r.id === saved) ? saved : 'all';
+  });
+  const chooseSeason = (s: Season | 'all') => {
+    sessionStorage.setItem(SEASON_KEY, s);
+    setSeason(s);
   };
-  const shown = filter === 'all' ? routes : routes.filter((r) => r.seasons.includes(filter));
+  const chooseRegion = (id: string) => {
+    sessionStorage.setItem(REGION_KEY, id);
+    setRegion(id);
+  };
+
+  const shown = routes.filter(
+    (r) => (season === 'all' || r.seasons.includes(season)) && (region === 'all' || r.region.id === region),
+  );
+  const groups = regions
+    .map((reg) => ({ reg, items: shown.filter((r) => r.region.id === reg.id) }))
+    .filter((g) => g.items.length > 0);
 
   return (
     <div className="page">
@@ -30,26 +50,55 @@ export default function HomePage() {
           </div>
           <LangSwitcher />
         </div>
-        <div className="season-filter" role="tablist">
+        <div className="season-filter" role="tablist" aria-label={t('allRegions')}>
+          {[{ id: 'all', label: t('allRegions') }, ...regions.map((r) => ({ id: r.id, label: `📍 ${l(r.name)}` }))].map(
+            (opt) => (
+              <button
+                key={opt.id}
+                type="button"
+                role="tab"
+                aria-selected={region === opt.id}
+                className={region === opt.id ? 'active' : ''}
+                onClick={() => chooseRegion(opt.id)}
+              >
+                {opt.label}
+              </button>
+            ),
+          )}
+        </div>
+        <div className="season-filter season-filter-sm" role="tablist" aria-label={t('allSeasons')}>
           {(['all', ...seasons] as const).map((s) => (
             <button
               key={s}
               type="button"
               role="tab"
-              aria-selected={filter === s}
-              className={filter === s ? 'active' : ''}
-              onClick={() => choose(s)}
+              aria-selected={season === s}
+              className={season === s ? 'active' : ''}
+              onClick={() => chooseSeason(s)}
             >
-              {s === 'all' ? t('all') : seasonLabel[s][lang]}
+              {s === 'all' ? t('allSeasons') : seasonLabel[s][lang]}
             </button>
           ))}
         </div>
       </header>
       <main className="content">
-        {shown.length === 0 ? (
+        {groups.length === 0 ? (
           <p className="empty">{t('noRoutes')}</p>
         ) : (
-          shown.map((r) => <RouteCard key={r.id} route={r} />)
+          groups.map(({ reg, items }) => (
+            <section key={reg.id} className="region-group">
+              <h2 className="region-title">
+                📍 {l(reg.name)}
+                <span className="muted">
+                  {' '}
+                  · {items.length} {t('tripsCount')}
+                </span>
+              </h2>
+              {items.map((r) => (
+                <RouteCard key={r.id} route={r} />
+              ))}
+            </section>
+          ))
         )}
       </main>
     </div>

@@ -1,0 +1,547 @@
+{
+  "id": "otaru-omo5-winter",
+  "title": {
+    "zh": "小樽 冬季两日游（住 OMO5 小樽）",
+    "en": "Otaru Winter Overnight (staying at OMO5 Otaru)",
+    "ja": "冬の小樽 1泊2日（OMO5小樽に泊まる）"
+  },
+  "region": { "id": "otaru", "name": { "zh": "小樽", "en": "Otaru", "ja": "小樽" }, "order": 2 },
+  "seasons": ["winter"],
+  "summary": {
+    "zh": "住进1933年的老商工会议所大楼，沿着运河和堺町通逛北一硝子、小樽音乐盒堂，傍晚看运河边的煤气灯亮起。",
+    "en": "Stay in a 1933 former Chamber of Commerce building, wander the canal and Sakaimachi-dori to Kitaichi Glass and the Music Box Museum, and watch the canal's gas lamps flicker on at dusk.",
+    "ja": "1933年築の旧商工会議所に泊まり、運河と堺町通りを歩いて北一硝子・小樽オルゴール堂へ。夕暮れにはガス灯がともる運河を眺めて。"
+  },
+  "duration": { "zh": "两天一夜", "en": "1 night, 2 days", "ja": "1泊2日" },
+  "emoji": "🏮",
+  "checkedAt": "2026-12-10",
+  "timeline": [
+    {
+      "day": 1,
+      "time": "10:00",
+      "title": { "zh": "JR札幌站出发", "en": "Leave JR Sapporo Station", "ja": "JR札幌駅を出発" },
+      "note": {
+        "zh": "坐「快速 Airport」约32～36分钟到小樽，单程¥800。",
+        "en": "The Rapid Airport train takes about 32–36 minutes to Otaru, ¥800 one way.",
+        "ja": "快速エアポートで小樽まで約32〜36分、片道800円。"
+      }
+    },
+    {
+      "day": 1,
+      "time": "10:40",
+      "title": {
+        "zh": "到小樽站，步行去 OMO5 小樽寄存行李",
+        "en": "Arrive in Otaru, walk to OMO5 Otaru and drop your bags",
+        "ja": "小樽駅に到着、OMO5小樽へ歩いて荷物を預ける"
+      },
+      "note": {
+        "zh": "步行约9～10分钟。前台在新建的北馆，不在老楼南馆。",
+        "en": "About a 9–10 minute walk. Reception is in the new North Wing, not the historic South Wing.",
+        "ja": "徒歩約9〜10分。フロントは歴史的建造物の南館ではなく、新しい北館にあります。"
+      }
+    },
+    {
+      "day": 1,
+      "time": "11:00",
+      "title": {
+        "zh": "小樽运河、北方华尔街散步",
+        "en": "Otaru Canal and the 'Wall Street of the North'",
+        "ja": "小樽運河と「北のウォール街」を散策"
+      },
+      "note": {
+        "zh": "酒店离运河步行约4分钟。周边的日本银行旧小樽分行等老建筑值得一看。",
+        "en": "The canal is about 4 minutes from the hotel. The old Bank of Japan Otaru Branch and other historic buildings are close by.",
+        "ja": "ホテルから運河までは徒歩約4分。日本銀行旧小樽支店などのクラシックな建物も近くにあります。"
+      }
+    },
+    {
+      "day": 1,
+      "time": "12:30",
+      "title": {
+        "zh": "午餐：小樽寿司或炸半鸡",
+        "en": "Lunch: Otaru sushi or fried half chicken",
+        "ja": "昼食：小樽の寿司か若鶏の半身揚げ"
+      }
+    },
+    {
+      "day": 1,
+      "time": "14:00",
+      "title": {
+        "zh": "北一硝子三号馆",
+        "en": "Kitaichi Glass Building No. 3",
+        "ja": "北一硝子 三号館"
+      },
+      "note": {
+        "zh": "1891年建的鲱鱼仓库改造的店。到「北一Hall」看167盏煤油灯，可以在灯下喝杯咖啡。",
+        "en": "A shop in an 1891 herring warehouse. Don't miss Kitaichi Hall, lit by 167 oil lamps — you can have a coffee beneath them.",
+        "ja": "1891年築のニシン倉庫を利用したお店。167個の石油ランプが灯る「北一ホール」でひと休み。"
+      }
+    },
+    {
+      "day": 1,
+      "time": "15:00",
+      "title": {
+        "zh": "沿堺町通边走边吃",
+        "en": "Snack your way along Sakaimachi-dori",
+        "ja": "堺町通りで食べ歩き"
+      },
+      "note": {
+        "zh": "LeTAO 的双层芝士蛋糕是小樽招牌甜点。",
+        "en": "LeTAO's Double Fromage cheesecake is Otaru's signature sweet.",
+        "ja": "ルタオの「ドゥーブルフロマージュ」は小樽を代表するスイーツ。"
+      }
+    },
+    {
+      "day": 1,
+      "time": "16:00",
+      "title": {
+        "zh": "小樽音乐盒堂本馆、蒸汽钟",
+        "en": "Otaru Music Box Museum and the steam clock",
+        "ja": "小樽オルゴール堂 本館と蒸気時計"
+      },
+      "note": {
+        "zh": "营业到18:00（2、3楼17:45关）。门口的蒸汽钟每15分钟会冒着蒸汽奏一段旋律。",
+        "en": "Open until 18:00 (2nd and 3rd floors close at 17:45). The steam clock out front plays a tune in a puff of steam every 15 minutes.",
+        "ja": "18:00まで（2・3階は17:45まで）。正面の蒸気時計は15分ごとに蒸気を上げてメロディーを奏でます。"
+      }
+    },
+    {
+      "day": 1,
+      "time": "17:00",
+      "title": {
+        "zh": "回运河看煤气灯夜景",
+        "en": "Back to the canal for the gas-lit evening view",
+        "ja": "ガス灯がともる夜の運河へ"
+      },
+      "note": {
+        "zh": "冬天16点左右就天黑，运河边63盏煤气灯亮起后最有气氛。",
+        "en": "It's dark by around 4 p.m. in winter, and the canal is at its most atmospheric once its 63 gas lamps are lit.",
+        "ja": "冬は16時ごろには暗くなります。63基のガス灯がともった運河がいちばん雰囲気のある時間です。"
+      }
+    },
+    {
+      "day": 1,
+      "time": "18:00",
+      "title": {
+        "zh": "回 OMO5 小樽办理入住、晚餐",
+        "en": "Check in at OMO5 Otaru and dinner",
+        "ja": "OMO5小樽にチェックイン・夕食"
+      },
+      "note": {
+        "zh": "入住15:00起。老楼南馆顶层原本是大会议室，现在是餐厅。",
+        "en": "Check-in from 15:00. The top floor of the historic South Wing, once the main assembly hall, is now the restaurant.",
+        "ja": "チェックインは15:00から。南館最上階の元大会議室は、いまはレストランになっています。"
+      }
+    },
+    {
+      "day": 2,
+      "time": "09:00",
+      "title": {
+        "zh": "早上的运河与老街",
+        "en": "A quiet morning at the canal and old streets",
+        "ja": "朝の運河と街並み"
+      },
+      "note": {
+        "zh": "早上游客少，适合拍照。可以问前台有没有附近街区的导览活动。",
+        "en": "Fewer people in the morning — great for photos. Ask the front desk whether any neighbourhood walks are running.",
+        "ja": "朝は人が少なく写真にぴったり。ご近所を案内するツアーがあるかフロントで聞いてみましょう。"
+      }
+    },
+    {
+      "day": 2,
+      "time": "11:00",
+      "title": { "zh": "退房", "en": "Check out", "ja": "チェックアウト" }
+    },
+    {
+      "day": 2,
+      "time": "11:30",
+      "title": {
+        "zh": "坐JR回札幌（约12:20到）",
+        "en": "Train back to Sapporo (arrive ~12:20)",
+        "ja": "JRで札幌へ（12:20ごろ着）"
+      }
+    }
+  ],
+  "transportOptions": [
+    {
+      "id": "jr",
+      "icon": "🚃",
+      "name": { "zh": "JR（快速 Airport）", "en": "JR (Rapid Airport)", "ja": "JR（快速エアポート）" },
+      "summary": {
+        "zh": "最快最方便：札幌站直达小樽站，下车后步行到酒店。",
+        "en": "Fastest and easiest: Sapporo Station straight to Otaru Station, then walk to the hotel.",
+        "ja": "最速で便利。札幌駅から小樽駅まで直通、あとはホテルまで歩くだけ。"
+      },
+      "totalTime": { "zh": "单程约45分钟（含步行）", "en": "One way: about 45 min incl. walking", "ja": "片道約45分（徒歩込み）" },
+      "totalFare": { "zh": "单程 ¥800", "en": "One way: ¥800", "ja": "片道800円" },
+      "pros": [
+        { "zh": "最快，班次多", "en": "Fastest, with frequent trains", "ja": "最速で本数も多い" },
+        { "zh": "雪天也比较准点", "en": "Fairly punctual even in snow", "ja": "雪の日でも比較的時間どおり" }
+      ],
+      "cons": [
+        { "zh": "比高速巴士贵一点", "en": "A little pricier than the highway bus", "ja": "高速バスより少し高い" },
+        { "zh": "周末和旺季车厢很挤，拖着行李不好找位子", "en": "Crowded at weekends and peak times — hard to find a seat with luggage", "ja": "週末や繁忙期は混雑し、荷物があると座りにくい" }
+      ],
+      "legs": [
+        {
+          "from": { "zh": "JR札幌站", "en": "JR Sapporo Station", "ja": "JR札幌駅" },
+          "to": { "zh": "JR小樽站", "en": "JR Otaru Station", "ja": "JR小樽駅" },
+          "mode": { "zh": "JR函馆本线 快速「Airport」或普通列车", "en": "JR Hakodate Line, Rapid Airport or local train", "ja": "JR函館本線 快速エアポート・普通列車" },
+          "duration": { "zh": "快速约32～36分钟（普通列车更久）", "en": "About 32–36 min on the rapid (longer on locals)", "ja": "快速で約32〜36分（普通列車はもう少しかかる）" },
+          "fare": { "zh": "¥800（2025年4月调价后）", "en": "¥800 (after the April 2025 fare change)", "ja": "800円（2025年4月改定後）" },
+          "boardingPoint": { "zh": "JR札幌站，站台以检票口电子屏为准", "en": "JR Sapporo Station — check the departure board for the platform", "ja": "JR札幌駅（ホームは改札の発車案内でご確認ください）" },
+          "note": { "zh": "可以用 Kitaca 等交通IC卡直接刷卡进站。", "en": "You can tap in with an IC card such as Kitaca.", "ja": "Kitacaなどの交通系ICカードで乗車できます。" }
+        },
+        {
+          "from": { "zh": "JR小樽站", "en": "JR Otaru Station", "ja": "JR小樽駅" },
+          "to": { "zh": "OMO5 小樽", "en": "OMO5 Otaru", "ja": "OMO5小樽" },
+          "mode": { "zh": "步行", "en": "On foot", "ja": "徒歩" },
+          "duration": { "zh": "约9～10分钟", "en": "About 9–10 min", "ja": "約9〜10分" },
+          "fare": { "zh": "免费", "en": "Free", "ja": "無料" },
+          "boardingPoint": { "zh": "小樽站正门出站，往运河方向下坡", "en": "Leave by the main exit and head downhill towards the canal", "ja": "小樽駅の正面口から運河方面へ坂を下る" },
+          "note": { "zh": "下坡路积雪结冰时很滑，拖行李要小心。", "en": "The downhill street gets icy in winter — take care with luggage.", "ja": "下り坂は冬に凍結しやすいので、荷物を引くときは注意。" }
+        }
+      ],
+      "usedInTimeline": true
+    },
+    {
+      "id": "highway-bus",
+      "icon": "🚌",
+      "name": { "zh": "高速巴士「高速小樽号」", "en": "Highway bus 'Kosoku Otaru'", "ja": "高速バス「高速おたる号」" },
+      "summary": {
+        "zh": "比JR便宜一点，一般能坐着。时间宽裕、想省钱时可以选。",
+        "en": "A bit cheaper than the train and you usually get a seat. Good if you have time and want to save.",
+        "ja": "JRより少し安く、基本的に座れます。時間に余裕があって節約したいときに。"
+      },
+      "totalTime": { "zh": "单程约1小时～1小时20分", "en": "One way: about 1 hr – 1 hr 20 min", "ja": "片道約1時間〜1時間20分" },
+      "totalFare": { "zh": "单程约 ¥730", "en": "One way: about ¥730", "ja": "片道約730円" },
+      "pros": [
+        { "zh": "比JR便宜", "en": "Cheaper than JR", "ja": "JRより安い" },
+        { "zh": "一般有座位，行李可以放在脚边", "en": "Usually a seat, with room for luggage at your feet", "ja": "座れることが多く、荷物も足元に置ける" }
+      ],
+      "cons": [
+        { "zh": "雪天高速路可能堵车，时间不好估计", "en": "Snow can slow traffic on the expressway, so timing is less predictable", "ja": "雪で高速道路が渋滞することがあり、時間が読みにくい" }
+      ],
+      "legs": [
+        {
+          "from": { "zh": "札幌站前", "en": "Sapporo Station", "ja": "札幌駅前" },
+          "to": { "zh": "小樽站前", "en": "Otaru Station", "ja": "小樽駅前" },
+          "mode": { "zh": "北海道中央巴士「高速小樽号」", "en": "Hokkaido Chuo Bus 'Kosoku Otaru'", "ja": "北海道中央バス「高速おたる号」" },
+          "duration": { "zh": "约61～69分钟", "en": "About 61–69 min", "ja": "約61〜69分" },
+          "fare": { "zh": "约 ¥730（旧资料写¥680，以现场为准）", "en": "About ¥730 (older sources say ¥680 — check on the day)", "ja": "約730円（古い情報では680円。当日ご確認ください）" },
+          "boardingPoint": { "zh": "札幌站前巴士总站（站台以现场指示为准）", "en": "Sapporo Station bus terminal (check signs for the stop)", "ja": "札幌駅前バスターミナル（のりばは現地の案内でご確認ください）" }
+        },
+        {
+          "from": { "zh": "小樽站前", "en": "Otaru Station", "ja": "小樽駅前" },
+          "to": { "zh": "OMO5 小樽", "en": "OMO5 Otaru", "ja": "OMO5小樽" },
+          "mode": { "zh": "步行", "en": "On foot", "ja": "徒歩" },
+          "duration": { "zh": "约9～10分钟", "en": "About 9–10 min", "ja": "約9〜10分" },
+          "fare": { "zh": "免费", "en": "Free", "ja": "無料" },
+          "boardingPoint": { "zh": "往运河方向下坡", "en": "Head downhill towards the canal", "ja": "運河方面へ坂を下る" }
+        }
+      ]
+    },
+    {
+      "id": "walk-in-otaru",
+      "icon": "🚶",
+      "name": { "zh": "小樽市内：全程步行", "en": "Getting around Otaru: on foot", "ja": "小樽市内：歩いて回る" },
+      "summary": {
+        "zh": "运河、北一硝子、堺町通、音乐盒堂都在一条线上，走着逛最舒服。",
+        "en": "The canal, Kitaichi Glass, Sakaimachi-dori and the Music Box Museum all lie along one route — walking is the best way to see them.",
+        "ja": "運河・北一硝子・堺町通り・オルゴール堂はほぼ一本道。歩いて回るのがいちばんです。"
+      },
+      "totalTime": { "zh": "边走边逛，半天左右", "en": "About half a day with stops", "ja": "寄り道しながら半日ほど" },
+      "totalFare": { "zh": "免费", "en": "Free", "ja": "無料" },
+      "pros": [
+        { "zh": "不用等车，走到哪逛到哪", "en": "No waiting — stop wherever you like", "ja": "待ち時間なし、気になったお店にすぐ寄れる" },
+        { "zh": "堺町通是一路的老建筑和小店", "en": "Sakaimachi-dori is lined with old buildings and small shops", "ja": "堺町通りは歴史的な建物とお店が続く" }
+      ],
+      "cons": [
+        { "zh": "雪天路滑，鞋子一定要防滑", "en": "Slippery in snow — non-slip shoes are a must", "ja": "雪道は滑りやすいので滑りにくい靴が必須" }
+      ],
+      "legs": [
+        {
+          "from": { "zh": "OMO5 小樽", "en": "OMO5 Otaru", "ja": "OMO5小樽" },
+          "to": { "zh": "小樽运河", "en": "Otaru Canal", "ja": "小樽運河" },
+          "mode": { "zh": "步行", "en": "On foot", "ja": "徒歩" },
+          "duration": { "zh": "约4分钟", "en": "About 4 min", "ja": "約4分" },
+          "fare": { "zh": "免费", "en": "Free", "ja": "無料" },
+          "boardingPoint": { "zh": "酒店门口", "en": "Hotel entrance", "ja": "ホテル前" }
+        },
+        {
+          "from": { "zh": "小樽运河", "en": "Otaru Canal", "ja": "小樽運河" },
+          "to": { "zh": "北一硝子 → 堺町通 → 小樽音乐盒堂", "en": "Kitaichi Glass → Sakaimachi-dori → Music Box Museum", "ja": "北一硝子 → 堺町通り → 小樽オルゴール堂" },
+          "mode": { "zh": "步行", "en": "On foot", "ja": "徒歩" },
+          "duration": { "zh": "边逛边走，2～3小时", "en": "2–3 hours with browsing", "ja": "見ながら2〜3時間" },
+          "fare": { "zh": "免费", "en": "Free", "ja": "無料" },
+          "boardingPoint": { "zh": "沿堺町通一直走，音乐盒堂在路尽头的「童话十字路口」", "en": "Follow Sakaimachi-dori to the end; the museum stands at the 'Märchen Crossing'", "ja": "堺町通りを進んだ先、「メルヘン交差点」の角にオルゴール堂" }
+        }
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "name": { "zh": "OMO5 小樽 by 星野集团", "en": "OMO5 Otaru by Hoshino Resorts", "ja": "OMO5小樽 by 星野リゾート" },
+      "openingHours": {
+        "zh": "入住 15:00，退房 11:00；前台在北馆",
+        "en": "Check-in 15:00, check-out 11:00; reception in the North Wing",
+        "ja": "チェックイン15:00・チェックアウト11:00、フロントは北館"
+      },
+      "ticket": { "zh": "住宿费以预订为准", "en": "Room rates as booked", "ja": "宿泊料金は予約時にご確認ください" },
+      "highlights": [
+        { "zh": "南馆是1933年建成的旧小樽商工会议所，小樽市指定历史建筑", "en": "The South Wing is the former Otaru Chamber of Commerce (1933), a city-designated historic building", "ja": "南館は1933年築の旧小樽商工会議所で、小樽市指定歴史的建造物" },
+        { "zh": "保留了老楼当年气派的楼梯，顶层旧大会议室变成了餐厅", "en": "The grand original staircase survives, and the old top-floor assembly hall is now the restaurant", "ja": "当時の立派な階段が残り、最上階の元大会議室はレストランに" },
+        { "zh": "步行约4分钟到运河，住在这里早晚都能看运河", "en": "About 4 minutes' walk to the canal, so you can see it morning and night", "ja": "運河まで徒歩約4分。朝も夜も運河を楽しめる" }
+      ],
+      "stories": [
+        {
+          "title": { "zh": "在商人议事的地方睡一晚", "en": "Sleeping where merchants once met", "ja": "商人たちが集った場所に泊まる" },
+          "body": {
+            "zh": "小樽曾是北海道的经济中心，银行和商社的分行在这里排成一条街。1933年落成的钢筋混凝土商工会议所，就是当时商人们开会议事的地方，一直用到2009年商工会议所搬去新办公楼为止。之后老楼经过翻修，成了星野集团的 OMO5 小樽。走进南馆入口，右手边那道复古楼梯还是当年的样子。",
+            "en": "Otaru was once Hokkaido's business capital, with banks and trading houses lined up along its streets. This reinforced-concrete Chamber of Commerce, finished in 1933, was where the town's merchants met — and it stayed in use until the Chamber moved to a modern office in 2009. The building was then renovated into Hoshino Resorts' OMO5 Otaru. Step into the South Wing and the handsome period staircase on your right is just as it was.",
+            "ja": "かつて北海道経済の中心だった小樽には、銀行や商社の支店が軒を連ねていました。1933年に建てられた鉄筋コンクリート造の商工会議所は、そんな商人たちが集う場所。2009年に商工会議所が新しい事務所へ移るまで使われ、その後改修されて星野リゾートの「OMO5小樽」に生まれ変わりました。南館の入口を入ってすぐ右には、当時のままのレトロな階段が残っています。"
+          }
+        }
+      ]
+    },
+    {
+      "name": { "zh": "小樽运河", "en": "Otaru Canal", "ja": "小樽運河" },
+      "openingHours": { "zh": "全天开放；煤气灯傍晚亮起", "en": "Open all day; gas lamps light up at dusk", "ja": "散策自由。ガス灯は夕暮れに点灯" },
+      "ticket": { "zh": "免费", "en": "Free", "ja": "無料" },
+      "highlights": [
+        { "zh": "全长约1,140米，微微弯曲的运河两岸是石砌仓库", "en": "About 1,140 m long, gently curving and lined with stone warehouses", "ja": "全長約1,140m、ゆるやかに曲がる運河沿いに石造倉庫が並ぶ" },
+        { "zh": "散步道上有63盏煤气灯，雪夜里特别有味道", "en": "63 gas lamps along the promenade — magical on a snowy night", "ja": "散策路には63基のガス灯。雪の夜は格別" }
+      ],
+      "stories": [
+        {
+          "title": { "zh": "一条差点被填平的运河", "en": "The canal that was almost filled in", "ja": "埋め立てられかけた運河" },
+          "body": {
+            "zh": "运河1923年完工，是日本唯一一条在海岸外填海造出来的运河，所以形状是弯的。战后港口衰落，市里计划把运河填平修路。1973年市民成立「守护小樽运河之会」，围绕存废争了十多年，被称为「小樽运河战争」。最后在1986年折中：一半填成道路，另一半保留下来修成散步道——就是你今天看到的样子。",
+            "en": "Finished in 1923, this is the only canal in Japan built by reclaiming land offshore, which is why it curves. After the war the port declined and the city planned to fill the canal in for a road. In 1973 residents formed a society to save it, and the fight that followed lasted more than a decade — locals call it the 'Otaru Canal War'. The compromise in 1986: half became road, and the other half was kept and turned into the promenade you walk today.",
+            "ja": "1923年に完成した小樽運河は、海岸の沖合いを埋め立てて造った国内唯一の運河で、そのためゆるやかに曲がっています。戦後、港が衰退すると、運河を埋め立てて道路にする計画が持ち上がりました。1973年に市民が「小樽運河を守る会」を結成し、論争は10年以上に及んで「小樽運河戦争」とも呼ばれます。1986年、運河の半分を道路にし、残りを散策路として整備する形で決着。それが今の姿です。"
+          }
+        },
+        {
+          "title": { "zh": "「北方华尔街」", "en": "The 'Wall Street of the North'", "ja": "「北のウォール街」" },
+          "body": {
+            "zh": "从明治到昭和初期，小樽聚集了大量商社和银行分行，被称为「北方华尔街」。运河附近的日本银行旧小樽分行是国家重要文化财，据说建造费用在日本银行各分行里排第三，仅次于东京总行和大阪分行。现在作为金融资料馆对外开放（开放时间和门票以官网为准）。",
+            "en": "From the Meiji era to the early Showa years, so many trading houses and bank branches crowded into Otaru that it was nicknamed the 'Wall Street of the North'. Near the canal, the former Bank of Japan Otaru Branch — an Important Cultural Property — is said to have been the bank's third most expensive building after its Tokyo head office and Osaka branch. It's now open as a museum of finance (check the official site for hours and admission).",
+            "ja": "明治から昭和初期にかけて、小樽には商社や大手銀行の支店が集まり「北のウォール街」と呼ばれました。運河近くの日本銀行旧小樽支店は国の重要文化財。日銀の東京本店、大阪支店に次いで3番目に多額の費用をかけて建てられたといわれ、現在は金融資料館として公開されています（開館時間・料金は公式サイトでご確認ください）。"
+          }
+        }
+      ]
+    },
+    {
+      "name": { "zh": "北一硝子 三号馆", "en": "Kitaichi Glass Building No. 3", "ja": "北一硝子 三号館" },
+      "openingHours": { "zh": "以官网为准", "en": "See the official website", "ja": "公式サイトでご確認ください" },
+      "ticket": { "zh": "免费入场", "en": "Free to enter", "ja": "入場無料" },
+      "highlights": [
+        { "zh": "1891年建的仓库，小樽市指定历史建筑", "en": "An 1891 warehouse and city-designated historic building", "ja": "1891年築の倉庫で、小樽市指定歴史的建造物" },
+        { "zh": "「北一Hall」只用167盏煤油灯照明", "en": "Kitaichi Hall is lit only by 167 oil lamps", "ja": "「北一ホール」は167個の石油ランプだけで照らされる" },
+        { "zh": "玻璃餐具、灯具、小摆件，适合挑伴手礼", "en": "Glass tableware, lamps and ornaments — great for gifts", "ja": "ガラスの食器・ランプ・小物などおみやげ選びに" }
+      ],
+      "stories": [
+        {
+          "title": { "zh": "从煤油灯和渔网浮球起家", "en": "It all began with oil lamps and fishing floats", "ja": "石油ランプと浮き玉から始まった" },
+          "body": {
+            "zh": "北一硝子的前身「浅原硝子」创立于1901年，最早做的是煤油灯——那时北海道还没普及电灯。1910年开始生产渔业用的玻璃浮球，正赶上小樽鲱鱼渔业的鼎盛期。1971年改名为北一硝子。电灯普及后，煤油灯成了怀旧的东西，北一硝子却把它变成了小樽的招牌：三号馆里那167盏灯，就是对这段历史的致敬。",
+            "en": "Kitaichi Glass started life in 1901 as Asahara Glass, making oil lamps for a Hokkaido that didn't yet have electric light. In 1910 it began producing glass fishing floats, right in the heyday of Otaru's herring fishery. It took the name Kitaichi Glass in 1971. Once electricity arrived, oil lamps became nostalgic curiosities — and Kitaichi turned them into Otaru's trademark. The 167 lamps in Building No. 3 are a nod to those beginnings.",
+            "ja": "北一硝子の前身「浅原硝子」は1901年創業。まだ電灯が普及していなかった北海道で、石油ランプの製造から始めました。1910年にはニシン漁が最盛期の小樽で漁業用の浮き玉づくりを開始し、1971年に「北一硝子」へ社名変更。電灯の普及でランプは懐かしいものになりましたが、北一硝子はそれを小樽の顔に変えました。三号館に灯る167個のランプは、その歴史へのオマージュです。"
+          }
+        },
+        {
+          "title": { "zh": "曾经装满鲱鱼的仓库", "en": "A warehouse once full of herring", "ja": "ニシンが詰まっていた倉庫" },
+          "body": {
+            "zh": "三号馆的建筑建于1891年，最初是存放鲱鱼干等水产加工品的仓库。北一硝子后来接手这座仓库并开业。站在 Hall 里抬头看木梁，可以想象当年鲱鱼堆满仓库的样子。",
+            "en": "Building No. 3 dates from 1891 and first stored processed fish such as dried herring. Kitaichi later took it over and opened it as a shop. Look up at the timber beams in the hall and picture it stacked high with herring.",
+            "ja": "三号館の建物は1891年築で、当初は身欠きニシンなど魚の加工品を納める倉庫でした。のちに北一硝子が譲り受けて開業。ホールで木の梁を見上げれば、ニシンが積まれていた頃の姿が目に浮かぶようです。"
+          }
+        }
+      ],
+      "note": {
+        "zh": "1978年和1983年两种说法都有（北一硝子接手三号馆的年份），以官方介绍为准。",
+        "en": "Sources give different years for when Kitaichi took over Building No. 3 — check the official history.",
+        "ja": "三号館を譲り受けた年は資料によって異なります。公式の沿革でご確認ください。"
+      }
+    },
+    {
+      "name": { "zh": "小樽音乐盒堂 本馆", "en": "Otaru Music Box Museum (Main Building)", "ja": "小樽オルゴール堂 本館" },
+      "openingHours": {
+        "zh": "9:00～18:00（2、3楼17:45关），全年无休",
+        "en": "9:00–18:00 (2nd and 3rd floors close 17:45), open every day",
+        "ja": "9:00〜18:00（2・3階は17:45まで）、定休日なし"
+      },
+      "ticket": { "zh": "免费入场", "en": "Free to enter", "ja": "入場無料" },
+      "highlights": [
+        { "zh": "红砖老建筑里摆满各式音乐盒，一进门就是满屋叮叮咚咚", "en": "A red-brick building packed with music boxes — the whole place tinkles as you walk in", "ja": "レンガ造りの建物いっぱいにオルゴールが並び、入った瞬間から音色に包まれる" },
+        { "zh": "门口的蒸汽钟每15分钟用蒸汽奏一段旋律，整点报时", "en": "The steam clock out front plays a tune every 15 minutes and chimes the hour", "ja": "正面の蒸気時計は15分ごとにメロディー、毎正時に時を告げる" },
+        { "zh": "位于堺町通尽头的「童话十字路口」", "en": "Stands at the 'Märchen Crossing' at the end of Sakaimachi-dori", "ja": "堺町通りの先「メルヘン交差点」の角" }
+      ],
+      "stories": [
+        {
+          "title": { "zh": "会冒蒸汽唱歌的钟", "en": "A clock that sings in steam", "ja": "蒸気で歌う時計" },
+          "body": {
+            "zh": "音乐盒堂门口那座高高的蒸汽钟，靠锅炉产生蒸汽来驱动：每15分钟，汽笛般的声音奏出一段旋律，每到整点再报时。冬天冷空气里蒸汽特别白、特别浓，算好时间站在钟前等，是小樽最有名的打卡瞬间之一。",
+            "en": "The tall steam clock outside the museum is driven by a boiler: every 15 minutes it whistles out a tune in clouds of steam, and on the hour it tolls the time. In the cold winter air the steam billows thick and white — time it right and wait in front of the clock for one of Otaru's classic photo moments.",
+            "ja": "オルゴール堂の前に立つ蒸気時計は、ボイラーで発生させた蒸気で動きます。15分ごとに汽笛のような音でメロディーを奏で、1時間ごとに時刻を告げます。冬の冷たい空気の中では蒸気がいっそう白く立ちのぼり、時間を合わせて待つのが小樽の定番の楽しみ方です。"
+          }
+        },
+        {
+          "title": { "zh": "百年红砖老楼", "en": "A century-old brick building", "ja": "100年以上前のレンガ建築" },
+          "body": {
+            "zh": "本馆所在的红砖建筑是小樽市指定的历史建筑，原本是米谷商的仓库。建造年份有1912年和1915年两种说法。木结构的室内保留着当年的梁柱，和音乐盒的复古气质很搭。",
+            "en": "The red-brick main building, originally a rice merchant's warehouse, is a city-designated historic building; sources date it to either 1912 or 1915. The original timber framework inside suits the music boxes' old-world charm perfectly.",
+            "ja": "本館のレンガ造りの建物は、もとは米穀商の倉庫だった小樽市指定歴史的建造物。建築年は1912年とする説と1915年とする説があります。当時の梁や柱が残る館内は、オルゴールのレトロな雰囲気とよく合います。"
+          }
+        }
+      ],
+      "note": {
+        "zh": "每年3月会在本馆特设会场举办「小樽创作音乐盒展」。",
+        "en": "Each March the main building hosts the Otaru Original Music Box Exhibition.",
+        "ja": "毎年3月には本館特設会場で「小樽創作オルゴール展」が開かれます。"
+      }
+    }
+  ],
+  "limitedEvents": [
+    {
+      "name": { "zh": "第29届 小樽雪灯之路", "en": "29th Otaru Snow Light Path", "ja": "第29回 小樽雪あかりの路" },
+      "period": {
+        "zh": "2027年2月6日（六）～13日（六），2026年为17:00～21:00点灯",
+        "en": "Sat 6 – Sat 13 Feb 2027 (lit 17:00–21:00 in 2026)",
+        "ja": "2027年2月6日（土）〜13日（土）（2026年は17:00〜21:00点灯）"
+      },
+      "description": {
+        "zh": "小樽冬季最浪漫的活动：运河等会场摆满雪做的烛台，运河水面上漂着发光的玻璃浮球。2027年新增「小樽港广场」会场，共4个主会场。免费参观。",
+        "en": "Otaru's most romantic winter event: the canal and other venues fill with snow lanterns, and glowing glass floats bob on the water. A fourth main venue, Otaru Port Square, joins in 2027. Free.",
+        "ja": "小樽の冬いちばんロマンチックなイベント。運河などの会場に雪のキャンドルが並び、運河には光る浮き玉が浮かびます。2027年は「おたるポートスクエア」が加わりメイン会場は4か所に。入場無料。"
+      },
+      "note": {
+        "zh": "运河上浮球的灯光2027年起从蜡烛改为电灯。2027年点灯时间待公布。",
+        "en": "From 2027 the floats on the canal will be lit by electric lights instead of candles. 2027 lighting hours not yet announced.",
+        "ja": "運河の浮き玉の明かりは2027年からロウソクから電灯に変更予定。2027年の点灯時間は未発表。"
+      }
+    }
+  ],
+  "foodCulture": [
+    {
+      "kind": "food",
+      "name": { "zh": "小樽寿司", "en": "Otaru sushi", "ja": "小樽の寿司" },
+      "description": {
+        "zh": "港町小樽以寿司出名，小樽站往运河方向有一条寿司店聚集的「寿司屋通」。午餐套餐比晚上实惠。",
+        "en": "Otaru is a port town famous for sushi, with a whole 'Sushiya-dori' of sushi bars between the station and the canal. Lunch sets are better value than dinner.",
+        "ja": "港町・小樽といえば寿司。駅から運河方面には寿司店が集まる「寿司屋通り」も。ランチセットは夜よりお得です。"
+      },
+      "where": { "zh": "小樽站～运河之间", "en": "Between the station and the canal", "ja": "小樽駅〜運河周辺" }
+    },
+    {
+      "kind": "food",
+      "name": { "zh": "炸半鸡（若鶏の半身揚げ）", "en": "Fried half chicken (wakadori hanmiage)", "ja": "若鶏の半身揚げ" },
+      "description": {
+        "zh": "把半只鸡整个下锅炸，外皮酥脆、肉汁丰富，是小樽人的灵魂美食，「若鶏時代なると」是代表性的老店。",
+        "en": "Half a chicken fried whole — crisp skin, juicy meat — and a true Otaru soul food. Wakadori Jidai Naruto is the best-known place for it.",
+        "ja": "鶏の半身を丸ごと揚げた、皮パリッと身はジューシーな小樽のソウルフード。「若鶏時代なると」が代表的なお店です。"
+      },
+      "price": { "zh": "约 ¥1,000 起", "en": "From about ¥1,000", "ja": "1,000円前後〜" }
+    },
+    {
+      "kind": "food",
+      "name": { "zh": "LeTAO 双层芝士蛋糕", "en": "LeTAO Double Fromage", "ja": "ルタオ ドゥーブルフロマージュ" },
+      "description": {
+        "zh": "上层是入口即化的生芝士，下层是烤芝士蛋糕，是小樽最有名的甜点。堺町通上有多家 LeTAO 店铺，可以边走边吃。",
+        "en": "A layer of melt-in-the-mouth fresh cheese over baked cheesecake — Otaru's most famous dessert. LeTAO has several shops along Sakaimachi-dori.",
+        "ja": "とろけるレアチーズとベイクドチーズの二層仕立て。小樽を代表するスイーツで、堺町通りにはルタオのお店が複数あります。"
+      },
+      "where": { "zh": "堺町通", "en": "Sakaimachi-dori", "ja": "堺町通り" }
+    },
+    {
+      "kind": "culture",
+      "name": { "zh": "堺町通商店街", "en": "Sakaimachi-dori shopping street", "ja": "堺町通り商店街" },
+      "description": {
+        "zh": "明治时期小樽作为港町繁荣时的中心商店街。如今老建筑里开着玻璃店、音乐盒店和甜品店，从北一硝子一直延续到音乐盒堂。",
+        "en": "The main shopping street of Otaru's Meiji-era boom as a port. Today its old buildings house glass shops, music box stores and sweet shops, running from Kitaichi Glass all the way to the Music Box Museum.",
+        "ja": "明治時代、港町として栄えた小樽の中心商店街。歴史ある建物にガラス店やオルゴール店、スイーツ店が入り、北一硝子からオルゴール堂まで続きます。"
+      },
+      "where": { "zh": "运河南侧", "en": "South of the canal", "ja": "運河の南側" }
+    },
+    {
+      "kind": "culture",
+      "name": { "zh": "小樽玻璃", "en": "Otaru glass", "ja": "小樽ガラス" },
+      "description": {
+        "zh": "从煤油灯、渔网浮球这些生活用品起步，如今成了小樽的代名词。很多工坊可以体验吹玻璃或做玻璃小物，适合下雪天在室内玩。",
+        "en": "What began with everyday oil lamps and fishing floats has become Otaru's calling card. Many workshops offer glass-blowing or craft sessions — perfect indoors on a snowy day.",
+        "ja": "石油ランプや浮き玉といった生活の道具から始まり、いまや小樽の代名詞に。吹きガラスやガラス小物づくりを体験できる工房も多く、雪の日の室内の楽しみにぴったりです。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "level": "warning",
+      "text": {
+        "zh": "小樽是坡道城市，冬天路面结冰很滑。一定穿防滑雪地靴，下坡时步子放小。",
+        "en": "Otaru is a hilly town and the streets get icy in winter. Wear non-slip snow boots and take small steps downhill.",
+        "ja": "小樽は坂の街で、冬は路面が凍結します。滑りにくいスノーブーツを履き、下り坂は小股でゆっくり。"
+      }
+    },
+    {
+      "level": "warning",
+      "text": {
+        "zh": "堺町通的店大多傍晚6点左右关门，想买东西的话下午早点逛。",
+        "en": "Most shops on Sakaimachi-dori close around 6 p.m., so do your shopping in the afternoon.",
+        "ja": "堺町通りのお店は18時ごろに閉まるところが多いので、買い物は午後早めに。"
+      }
+    },
+    {
+      "level": "info",
+      "text": {
+        "zh": "冬天16点左右天就黑了。运河最好看的时候是天刚黑、煤气灯亮起的那一阵。",
+        "en": "It's dark by around 4 p.m. in winter. The canal looks best just after dusk, when the gas lamps come on.",
+        "ja": "冬は16時ごろに暗くなります。運河がいちばん美しいのは、日が暮れてガス灯がともる頃。"
+      }
+    },
+    {
+      "level": "info",
+      "text": {
+        "zh": "到小樽后先去 OMO5 寄存行李再逛，前台在北馆。",
+        "en": "Drop your bags at OMO5 first (reception is in the North Wing), then explore.",
+        "ja": "まずOMO5に荷物を預けてから観光へ。フロントは北館です。"
+      }
+    },
+    {
+      "level": "info",
+      "text": {
+        "zh": "音乐盒和玻璃制品很易碎，买的话请店家包好，或者直接寄回国内/酒店。",
+        "en": "Music boxes and glass are fragile — have them well wrapped, or ask about shipping.",
+        "ja": "オルゴールやガラス製品は割れやすいので、しっかり梱包してもらうか配送を相談しましょう。"
+      }
+    },
+    {
+      "level": "info",
+      "text": {
+        "zh": "想看小樽雪灯之路就选2027年2月6～13日入住，记得早点订房。",
+        "en": "To catch the Snow Light Path, stay between 6 and 13 Feb 2027 — and book early.",
+        "ja": "雪あかりの路を見るなら2027年2月6〜13日の宿泊を。予約はお早めに。"
+      }
+    }
+  ],
+  "sources": [
+    { "title": "OMO5小樽 by 星野リゾート（小樽堺町通り商店街）", "url": "https://otaru-sakaimachi.com/shop/omo/", "checkedAt": "2026-12-10" },
+    { "title": "2022年1月7日オープン「OMO5小樽 by 星野リゾート」（るるぶ&more）", "url": "https://rurubu.jp/andmore/article/15378", "checkedAt": "2026-12-10" },
+    { "title": "OMO5小樽（北海道Labo）", "url": "https://hokkaido-labo.com/area/otaru/omo5otaru", "checkedAt": "2026-12-10" },
+    { "title": "旧小樽商工会議所（観光庁 多言語解説文データベース）", "url": "https://www.mlit.go.jp/tagengo-db/R5-00036.html", "checkedAt": "2026-12-10" },
+    { "title": "小樽運河（観光庁 多言語解説文データベース）", "url": "https://www.mlit.go.jp/tagengo-db/R5-00044.html", "checkedAt": "2026-12-10" },
+    { "title": "小樽運河（Wikipedia）", "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3", "checkedAt": "2026-12-10" },
+    { "title": "市民が護った小樽運河（旅恋）", "url": "https://www.tabikoi.com/sekiya16/", "checkedAt": "2026-12-10" },
+    { "title": "北一硝子 企業プロフィール", "url": "https://kitaichiglass.co.jp/profile/", "checkedAt": "2026-12-10" },
+    { "title": "小樽の有名観光地「北一硝子」の歴史と魅力（北海道ファンマガジン）", "url": "https://hokkaidofan.com/kitaichi-glass/", "checkedAt": "2026-12-10" },
+    { "title": "167個の石油ランプが幻想的！北一硝子（北海道Likers）", "url": "https://hokkaidolikers.com/archives/40448", "checkedAt": "2026-12-10" },
+    { "title": "オルゴール堂 店舗一覧", "url": "https://www.otaru-orgel.co.jp/shop", "checkedAt": "2026-12-10" },
+    { "title": "小樽オルゴール堂 本館（るるぶ&more）", "url": "https://rurubu.jp/andmore/spot/80000629", "checkedAt": "2026-12-10" },
+    { "title": "小樽オルゴール堂（HOKKAIDO LOVE!）", "url": "https://www.visit-hokkaido.jp/spot/detail_10110.html", "checkedAt": "2026-12-10" },
+    { "title": "第26回小樽創作オルゴール展（小樽観光協会）", "url": "https://otaru.gr.jp/tourist/26otarusousakuorugolten20263", "checkedAt": "2026-12-10" },
+    { "title": "第29回小樽雪あかりの路 2月6日～13日（小樽ジャーナル）", "url": "https://www.otaru-journal.com/2026/11/post-128274", "checkedAt": "2026-12-10" },
+    { "title": "第29回小樽雪あかりの路 メイン会場4箇所に（小樽日記）", "url": "https://koume-taro.cocolog-nifty.com/otaru/2026/12/post-f01454.html", "checkedAt": "2026-12-10" },
+    { "title": "札幌から小樽は最速32分800円（cotaru）", "url": "https://www.cotaru.co/post/a1-sapporo-otaru-access", "checkedAt": "2026-12-10" },
+    { "title": "札幌駅から小樽駅へのアクセス（Trip.com）", "url": "https://jp.trip.com/transport/station/sapporo-station-to-otaru-station.html", "checkedAt": "2026-12-10" },
+    { "title": "小樽はグルメの宝庫！（食べログまとめ）", "url": "https://tabelog.com/matome/14564/", "checkedAt": "2026-12-10" }
+  ]
+}

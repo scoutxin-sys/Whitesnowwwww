@@ -737,3 +737,56 @@ h4 {
   padding: 0 12px 10px;
   margin: 0 !important;
 }
+
+/* ---------- 区域分组 & 多日时间表 ---------- */
+.season-filter-sm {
+  margin-top: 8px;
+}
+
+.season-filter-sm button {
+  min-height: 34px;
+  padding: 0 14px;
+  font-size: 0.85rem;
+}
+
+.region-group + .region-group {
+  margin-top: 22px;
+}
+
+.region-title {
+  font-size: 1.05rem;
+  margin: 0 0 10px;
+}
+
+.region-title .muted {
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+
+.timeline li.timeline-day {
+  display: block;
+  padding: 14px 0 6px;
+  font-weight: 700;
+  color: var(--primary);
+  font-size: 1.05rem;
+}
+
+.timeline li.timeline-day::before {
+  left: 51px;
+  top: 18px;
+  width: 16px;
+  height: 16px;
+  background: var(--accent);
+}
+
+.timeline li.timeline-day:first-child {
+  padding-top: 0;
+}
+
+.timeline li.timeline-day:first-child::before {
+  top: 4px;
+}
+
+.timeline li.timeline-day {
+  padding-left: 80px;
+}

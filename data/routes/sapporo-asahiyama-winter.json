@@ -5,6 +5,15 @@
     "en": "Sapporo → Asahiyama Zoo: Winter Day Trip",
     "ja": "札幌発 旭山動物園 冬の日帰り旅"
   },
+  "region": {
+    "id": "asahikawa",
+    "name": {
+      "zh": "旭川",
+      "en": "Asahikawa",
+      "ja": "旭川"
+    },
+    "order": 3
+  },
   "seasons": [
     "winter"
   ],

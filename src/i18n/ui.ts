@@ -8,6 +8,9 @@ const ui = {
     ja: 'オフラインでも見られる旅程',
   },
   all: { zh: '全部', en: 'All', ja: 'すべて' },
+  allRegions: { zh: '全部区域', en: 'All areas', ja: 'すべてのエリア' },
+  allSeasons: { zh: '全部季节', en: 'All seasons', ja: 'すべての季節' },
+  tripsCount: { zh: '条行程', en: 'trips', ja: '件' },
   noRoutes: { zh: '这个季节暂时还没有行程', en: 'No trips for this season yet', ja: 'この季節の旅程はまだありません' },
   back: { zh: '返回', en: 'Back', ja: '戻る' },
   notFound: { zh: '找不到这条行程', en: 'Trip not found', ja: '旅程が見つかりません' },
@@ -80,6 +83,10 @@ export const seasonLabel: Record<Season, Record<Lang, string>> = {
 };
 
 export const langNames: Record<Lang, string> = { zh: '中文', en: 'EN', ja: '日本語' };
+
+export function dayLabel(lang: Lang, day: number): string {
+  return lang === 'zh' ? `第${day}天` : lang === 'ja' ? `${day}日目` : `Day ${day}`;
+}
 
 export function translate(lang: Lang, key: UiKey): string {
   return ui[key][lang];
