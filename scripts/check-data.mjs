@@ -35,6 +35,9 @@ for (const file of files) {
   if (ids.has(r.id)) errors.push(`${file}: id "${r.id}" 重复`);
   ids.add(r.id);
   lt(file, 'title', r.title);
+  if (!r.region || !/^[a-z0-9-]+$/.test(r.region.id ?? '') || typeof r.region.order !== 'number')
+    errors.push(`${file}: region 需要 id（小写字母）、order（数字）和 name`);
+  else lt(file, 'region.name', r.region.name);
   lt(file, 'summary', r.summary);
   lt(file, 'duration', r.duration);
   if (!Array.isArray(r.seasons) || !r.seasons.length || r.seasons.some((s) => !SEASONS.includes(s)))
@@ -43,6 +46,7 @@ for (const file of files) {
 
   arr(file, 'timeline', r.timeline, (x, p) => {
     if (!/^\d{2}:\d{2}$/.test(x.time ?? '')) errors.push(`${file}: ${p}.time 必须是 HH:MM`);
+    if (x.day !== undefined && !(Number.isInteger(x.day) && x.day >= 1)) errors.push(`${file}: ${p}.day 必须是从 1 开始的整数`);
     lt(file, `${p}.title`, x.title);
     lt(file, `${p}.note`, x.note, true);
   });
