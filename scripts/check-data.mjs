@@ -46,14 +46,38 @@ for (const file of files) {
     lt(file, `${p}.title`, x.title);
     lt(file, `${p}.note`, x.note, true);
   });
-  arr(file, 'transport', r.transport, (x, p) => {
-    for (const k of ['from', 'to', 'mode', 'duration', 'fare', 'boardingPoint']) lt(file, `${p}.${k}`, x[k]);
-    lt(file, `${p}.note`, x.note, true);
+  const optIds = new Set();
+  arr(file, 'transportOptions', r.transportOptions, (o, op) => {
+    if (typeof o.id !== 'string' || !o.id) errors.push(`${file}: ${op}.id 不能为空`);
+    if (optIds.has(o.id)) errors.push(`${file}: ${op}.id "${o.id}" 重复`);
+    optIds.add(o.id);
+    for (const k of ['name', 'summary', 'totalTime', 'totalFare']) lt(file, `${op}.${k}`, o[k]);
+    lt(file, `${op}.note`, o.note, true);
+    arr(file, `${op}.pros`, o.pros, (x, p) => lt(file, p, x));
+    arr(file, `${op}.cons`, o.cons, (x, p) => lt(file, p, x));
+    arr(file, `${op}.legs`, o.legs, (x, p) => {
+      for (const k of ['from', 'to', 'mode', 'duration', 'fare', 'boardingPoint']) lt(file, `${p}.${k}`, x[k]);
+      lt(file, `${p}.note`, x.note, true);
+    });
   });
+  if (Array.isArray(r.transportOptions) && r.transportOptions.filter((o) => o.usedInTimeline).length > 1)
+    errors.push(`${file}: 只能有一种交通方案标记 usedInTimeline`);
   arr(file, 'spots', r.spots, (x, p) => {
     for (const k of ['name', 'openingHours', 'ticket']) lt(file, `${p}.${k}`, x[k]);
     arr(file, `${p}.highlights`, x.highlights, (h, hp) => lt(file, hp, h));
     lt(file, `${p}.note`, x.note, true);
+    const story = (st, sp) => {
+      lt(file, `${sp}.title`, st.title);
+      lt(file, `${sp}.body`, st.body);
+    };
+    if (x.stories !== undefined) arr(file, `${p}.stories`, x.stories, story);
+    if (x.exhibits !== undefined)
+      arr(file, `${p}.exhibits`, x.exhibits, (e, ep) => {
+        lt(file, `${ep}.name`, e.name);
+        lt(file, `${ep}.description`, e.description);
+        lt(file, `${ep}.tip`, e.tip, true);
+        if (e.story !== undefined) story(e.story, `${ep}.story`);
+      });
   });
   arr(file, 'limitedEvents', r.limitedEvents, (x, p) => {
     for (const k of ['name', 'period', 'description']) lt(file, `${p}.${k}`, x[k]);

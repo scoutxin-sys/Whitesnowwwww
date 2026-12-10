@@ -5,9 +5,12 @@ export default function SourceList({ route }: { route: Route }) {
   const { t } = useLang();
   return (
     <section className="sources">
-      <h3>{t('sources')}</h3>
       <p className="muted">{t('sourcesNote')}</p>
-      <ul>
+      <details>
+        <summary>
+          {t('sources')}（{route.sources.length}）
+        </summary>
+        <ul>
         {route.sources.map((s) => (
           <li key={s.url}>
             <a href={s.url} target="_blank" rel="noopener noreferrer">
@@ -19,7 +22,8 @@ export default function SourceList({ route }: { route: Route }) {
             </span>
           </li>
         ))}
-      </ul>
+        </ul>
+      </details>
       <p className="muted">
         {t('checkedAt')}: {route.checkedAt}
       </p>

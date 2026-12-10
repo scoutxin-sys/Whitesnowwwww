@@ -503,9 +503,13 @@ h4 {
   font-size: 0.85rem;
 }
 
-.sources h3 {
+.sources summary {
+  cursor: pointer;
+  font-weight: 600;
   font-size: 0.95rem;
-  margin-bottom: 4px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
 }
 
 .sources ul {
@@ -571,4 +575,165 @@ h4 {
   color: #fff;
   border-radius: 8px;
   padding: 0 12px;
+}
+
+/* ---------- 交通方案 ---------- */
+.intro {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.option > summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+.option > summary::-webkit-details-marker {
+  display: none;
+}
+
+.option-toggle {
+  display: block;
+  margin-top: 10px;
+  text-align: center;
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.option-toggle .chev {
+  display: inline-block;
+  transition: transform 0.2s;
+}
+
+.option[open] .option-toggle .chev {
+  transform: rotate(180deg);
+}
+
+.option-head {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.option-head h3 {
+  margin: 0 0 4px;
+}
+
+.option-icon {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--primary-soft);
+  display: grid;
+  place-items: center;
+  font-size: 1.5rem;
+}
+
+.chip-accent {
+  background: #ffe9c7;
+  color: #8a4b00;
+}
+
+@media (prefers-color-scheme: dark) {
+  .chip-accent {
+    background: #4a3413;
+    color: #ffd08a;
+  }
+}
+
+.option-summary {
+  margin: 10px 0 !important;
+  font-size: 0.92rem;
+}
+
+.option-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.option-stats > div {
+  background: var(--bg);
+  border-radius: 10px;
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.option-stats small {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.option-stats strong {
+  font-size: 0.92rem;
+}
+
+.option-body {
+  margin-top: 12px;
+  border-top: 1px dashed var(--border);
+  padding-top: 12px;
+}
+
+.proscons {
+  display: grid;
+  gap: 4px;
+}
+
+.proscons h4 {
+  margin: 4px 0;
+  color: var(--text);
+}
+
+.leg {
+  border-left: 3px solid var(--primary-soft);
+  padding: 4px 0 4px 12px;
+  margin: 10px 0 14px;
+}
+
+.leg h4 {
+  font-size: 0.98rem;
+  color: var(--text);
+  margin: 0 0 8px;
+}
+
+/* ---------- 展馆与故事 ---------- */
+.prose {
+  line-height: 1.75;
+}
+
+.story-card {
+  border-left: 4px solid var(--primary);
+}
+
+.exhibit h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.exhibit-icon {
+  font-size: 1.4rem;
+}
+
+.story {
+  margin-top: 6px;
+  border-radius: 10px;
+  background: var(--event-bg);
+  border: 1px solid var(--event-border);
+}
+
+.story > summary {
+  cursor: pointer;
+  padding: 10px 12px;
+  font-weight: 600;
+  min-height: 44px;
+}
+
+.story > p {
+  padding: 0 12px 10px;
+  margin: 0 !important;
 }

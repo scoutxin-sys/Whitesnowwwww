@@ -18,8 +18,8 @@
 | `title` / `summary` / `duration` | 标题、简介、时长（三语） |
 | `seasons` | `spring` / `summer` / `autumn` / `winter`，可多选 |
 | `timeline` | 时间表：`time`（HH:MM）、`title`、`note` |
-| `transport` | 交通分段：`from`、`to`、`mode`（方式）、`duration`（时长）、`fare`（费用）、`boardingPoint`（上车地点）、`note` |
-| `spots` | 景点：`name`、`openingHours`、`ticket`、`highlights`（看点列表）、`note` |
+| `transportOptions` | 多种去法：`name`、`summary`、`totalTime`、`totalFare`、`pros`、`cons`、`usedInTimeline`（时间表采用的方案）、`legs`（交通分段：`from`、`to`、`mode` 方式、`duration` 时长、`fare` 费用、`boardingPoint` 上车地点、`note`） |
+| `spots` | 景点：`name`、`openingHours`、`ticket`、`highlights`（看点列表）、`note`、`stories`（背后的故事）、`exhibits`（展馆解说：`icon`、`name`、`description`、`story` 小故事、`tip` 观看小贴士） |
 | `limitedEvents` | 限定活动：`name`、`period`、`description`、`note` |
 | `foodCulture` | 美食人文：`kind`（`food`/`culture`）、`name`、`description`、`where`、`price` |
 | `tips` | 注意事项：`level`（`warning`/`info`）、`text` |

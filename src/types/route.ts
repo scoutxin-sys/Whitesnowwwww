@@ -12,6 +12,21 @@ export interface TimelineItem {
   note?: LText;
 }
 
+/** 一种完整的去法（如 JR+巴士、高速巴士、观光巴士、自驾） */
+export interface TransportOption {
+  id: string;
+  icon?: string;
+  name: LText;
+  summary: LText;
+  totalTime: LText; // 单程总时长
+  totalFare: LText; // 单程总费用
+  pros: LText[];
+  cons: LText[];
+  legs: TransportLeg[];
+  note?: LText;
+  usedInTimeline?: boolean; // 时间表采用的就是这种去法
+}
+
 export interface TransportLeg {
   from: LText;
   to: LText;
@@ -22,12 +37,29 @@ export interface TransportLeg {
   note?: LText;
 }
 
+/** 小故事：标题 + 正文 */
+export interface Story {
+  title: LText;
+  body: LText;
+}
+
+/** 景点内的展馆 / 区域解说 */
+export interface Exhibit {
+  icon?: string; // 一个 emoji
+  name: LText;
+  description: LText; // 解说
+  story?: Story; // 相关小故事
+  tip?: LText; // 观看小贴士
+}
+
 export interface Spot {
   name: LText;
   openingHours: LText;
   ticket: LText;
   highlights: LText[];
   note?: LText;
+  stories?: Story[]; // 景点整体的背景故事
+  exhibits?: Exhibit[]; // 分馆解说
 }
 
 export interface LimitedEvent {
@@ -65,7 +97,7 @@ export interface Route {
   emoji?: string;
   checkedAt: string; // 整条行程的核对日期
   timeline: TimelineItem[];
-  transport: TransportLeg[];
+  transportOptions: TransportOption[];
   spots: Spot[];
   limitedEvents: LimitedEvent[];
   foodCulture: FoodCultureItem[];
