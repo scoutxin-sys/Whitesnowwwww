@@ -96,6 +96,14 @@ const ui = {
   compassE: { zh: '东', en: 'E', ja: '東' },
   compassW: { zh: '西', en: 'W', ja: '西' },
   compassC: { zh: '中', en: 'C', ja: '中' },
+  keyPlaces: { zh: '重点景点（点开看详情）', en: 'Key places (tap for details)', ja: '主な見どころ（タップで詳細）' },
+  bestSeason: { zh: '最佳季节', en: 'Best time', ja: 'ベストシーズン' },
+  localFood: { zh: '乡土美食', en: 'Local food', ja: '郷土グルメ' },
+  foodStory: { zh: '由来与小故事', en: 'How it began', ja: '由来とこぼれ話' },
+  accessFromSapporo: { zh: '怎么去（多从札幌出发）', en: 'Getting there (mostly from Sapporo)', ja: 'アクセス（主に札幌から）' },
+  accessTime: { zh: '时间', en: 'Time', ja: '所要時間' },
+  accessFare: { zh: '费用', en: 'Fare', ja: '料金' },
+  backToOverview: { zh: '北海道总览', en: 'Hokkaido at a glance', ja: '北海道ガイド' },
 } satisfies Record<string, Record<Lang, string>>;
 
 export type UiKey = keyof typeof ui;

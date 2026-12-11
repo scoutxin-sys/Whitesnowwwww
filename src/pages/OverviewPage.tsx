@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { overview } from '../data/loadOverview';
 import { getRoute } from '../data/loadRoutes';
+import { places } from '../data/loadPlaces';
 import { useLang } from '../i18n/LangContext';
 import { seasonLabel, type UiKey } from '../i18n/ui';
 import type { OverviewCategory, Season } from '../types/route';
@@ -159,6 +160,24 @@ export default function OverviewPage() {
               ))}
             </dl>
           )}
+          <h4>📌 {t('keyPlaces')}</h4>
+          <ul className="place-list">
+            {places
+              .filter((p) => p.region === region.id)
+              .map((p) => (
+                <li key={p.id}>
+                  <Link to={`/place/${p.id}`} className="place-link">
+                    <span className="place-emoji" aria-hidden>
+                      {p.emoji}
+                    </span>
+                    <span>
+                      <b>{l(p.name)} ›</b>
+                      <small>{l(p.bestSeason)}</small>
+                    </span>
+                  </Link>
+                </li>
+              ))}
+          </ul>
           <h4>🗺️ {t('relatedTrips')}</h4>
           {region.routeIds.length === 0 ? (
             <p className="muted">{t('noTripsYet')}</p>

@@ -150,3 +150,38 @@ export interface Overview {
   regions: OverviewRegion[];
   sources: Source[];
 }
+
+/** 重点景点（data/places.json）：总览页「东南西北中」下可点开的景点 */
+export interface PlaceFood {
+  name: LText;
+  description: LText;
+  story: LText; // 发展与小故事
+}
+
+export interface PlaceAccess {
+  icon: string;
+  name: LText; // 交通方式（多从札幌出发）
+  time: LText;
+  fare: LText;
+  note?: LText;
+}
+
+export interface Place {
+  id: string;
+  region: OverviewRegion['id'];
+  emoji: string;
+  name: LText;
+  summary: LText;
+  bestSeason: LText;
+  highlights: LText[];
+  stories: { title: LText; body: LText }[];
+  foods: PlaceFood[];
+  access: PlaceAccess[];
+  routeIds: string[];
+  sources: Source[];
+}
+
+export interface PlacesData {
+  checkedAt: string;
+  places: Place[];
+}

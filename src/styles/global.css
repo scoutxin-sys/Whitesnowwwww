@@ -889,3 +889,44 @@ h4 {
 @media (min-width: 640px) {
   .season-grid { grid-template-columns: 1fr 1fr; }
 }
+
+/* 重点景点 */
+.place-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.place-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  min-height: 48px;
+}
+.place-link:active { transform: scale(0.99); }
+.place-link b { display: block; color: var(--primary); }
+.place-link small { color: var(--muted); font-size: 0.8rem; }
+.place-emoji {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--primary-soft);
+  display: grid;
+  place-items: center;
+  font-size: 1.4rem;
+}
+.food-story {
+  margin-top: 8px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--event-bg);
+  border: 1px solid var(--event-border);
+}
+.food-story p { margin: 4px 0 0; }
+.access-card h3 { font-size: 1rem; }
+.related-trips.card { padding-left: 2em; }
+@media (min-width: 640px) {
+  .place-list { grid-template-columns: 1fr 1fr; }
+}
