@@ -2152,6 +2152,338 @@
       ]
     },
     {
+      "id": "hokkaido-university",
+      "region": "central",
+      "emoji": "🎓",
+      "name": {
+        "zh": "北海道大学",
+        "en": "Hokkaido University",
+        "ja": "北海道大学"
+      },
+      "summary": {
+        "zh": "前身是1876年开校的札幌农学校，克拉克博士「Boys, be ambitious」的故乡。离札幌站步行约10分钟，银杏大道、白杨林荫道和红砖历史建筑都免费开放，2026年正好迎来建校150周年。",
+        "en": "Founded in 1876 as Sapporo Agricultural College, the home of Dr Clark's 'Boys, be ambitious'. About a 10-minute walk from Sapporo Station, its ginkgo avenue, poplar avenue and historic buildings are free to visit — and 2026 marks its 150th anniversary.",
+        "ja": "前身は1876年開校の札幌農学校。クラーク博士の「Boys, be ambitious」で知られます。札幌駅から徒歩約10分、イチョウ並木やポプラ並木、歴史的建物を無料で散策でき、2026年は開学150周年です。"
+      },
+      "bestSeason": {
+        "zh": "全年（银杏10月下旬～11月上旬）",
+        "en": "Year-round (ginkgo late Oct–early Nov)",
+        "ja": "通年（イチョウは10月下旬〜11月上旬）"
+      },
+      "highlights": [
+        {
+          "zh": "北13条门的银杏大道：约70棵、长约380米，秋天一片金黄",
+          "en": "The ginkgo avenue from the North 13 Gate: about 70 trees over roughly 380 m, pure gold in autumn",
+          "ja": "北13条門のイチョウ並木：約70本・約380m、秋は一面の黄金色"
+        },
+        {
+          "zh": "白杨林荫道和克拉克博士胸像",
+          "en": "The poplar avenue and Dr Clark's bust",
+          "ja": "ポプラ並木とクラーク博士胸像"
+        },
+        {
+          "zh": "札幌农学校第2农场（模范畜舍，国家重要文化财）",
+          "en": "Sapporo Agricultural College Farm No. 2 (the Model Barn, an Important Cultural Property)",
+          "ja": "札幌農学校第2農場（モデルバーン、国の重要文化財）"
+        },
+        {
+          "zh": "北海道大学综合博物馆（免费，有铃木章诺贝尔奖展示）",
+          "en": "Hokkaido University Museum (free, with a Nobel exhibit on Akira Suzuki)",
+          "ja": "北海道大学総合博物館（入館無料、鈴木章氏のノーベル賞展示）"
+        }
+      ],
+      "history": [
+        {
+          "period": {
+            "zh": "1876年",
+            "en": "1876",
+            "ja": "1876年"
+          },
+          "text": {
+            "zh": "札幌农学校开校，美国马萨诸塞农科大学校长克拉克博士受聘担任教头（实际上的校长）。",
+            "en": "Sapporo Agricultural College opened, with Dr William S. Clark, president of Massachusetts Agricultural College, as its head teacher (in practice, the principal).",
+            "ja": "札幌農学校が開校。マサチューセッツ農科大学学長のクラーク博士が教頭（事実上の校長）に。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1877年",
+            "en": "1877",
+            "ja": "1877年"
+          },
+          "text": {
+            "zh": "克拉克在任约8个月后离开札幌，留下「Boys, be ambitious」。同年，模范畜舍（Model Barn）建成。",
+            "en": "Clark left Sapporo after about eight months, leaving 'Boys, be ambitious'. The same year the Model Barn was built.",
+            "ja": "クラークは約8か月で札幌を去り「Boys, be ambitious」を残す。同年モデルバーンが建つ。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1918年",
+            "en": "1918",
+            "ja": "1918年"
+          },
+          "text": {
+            "zh": "升格为北海道帝国大学。",
+            "en": "Became Hokkaido Imperial University.",
+            "ja": "北海道帝国大学となる。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1947年",
+            "en": "1947",
+            "ja": "1947年"
+          },
+          "text": {
+            "zh": "改名为北海道大学。",
+            "en": "Renamed Hokkaido University.",
+            "ja": "北海道大学に改称。"
+          }
+        },
+        {
+          "period": {
+            "zh": "2004年",
+            "en": "2004",
+            "ja": "2004年"
+          },
+          "text": {
+            "zh": "18号台风吹倒近一半白杨树，此后在各地支援下重新扶起、补种。",
+            "en": "Typhoon No. 18 toppled nearly half the poplars; with support from across Japan they were replanted and propped back up.",
+            "ja": "台風18号でポプラ並木の半数近くが倒れ、全国からの支援で立て直しと植樹が行われる。"
+          }
+        },
+        {
+          "period": {
+            "zh": "2010年",
+            "en": "2010",
+            "ja": "2010年"
+          },
+          "text": {
+            "zh": "名誉教授铃木章获诺贝尔化学奖。",
+            "en": "Professor Emeritus Akira Suzuki won the Nobel Prize in Chemistry.",
+            "ja": "鈴木章名誉教授がノーベル化学賞を受賞。"
+          }
+        },
+        {
+          "period": {
+            "zh": "2026年",
+            "en": "2026",
+            "ja": "2026年"
+          },
+          "text": {
+            "zh": "迎来建校150周年。",
+            "en": "The university's 150th anniversary.",
+            "ja": "開学150周年。"
+          }
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "「Boys, be ambitious」不在这里说的？",
+            "en": "'Boys, be ambitious' — not said on campus?",
+            "ja": "「Boys, be ambitious」はここで言われた？"
+          },
+          "body": {
+            "zh": "克拉克博士1877年离开札幌时，学生们一直送他到郊外的岛松，他在马上回头说了这句话——所以说出这句名言的地方其实不在校园里。另外，很多人拍照的那座手指远方的全身像在羊之丘展望台；北大校园里的是一座胸像。",
+            "en": "When Dr Clark left Sapporo in 1877, his students rode with him as far as Shimamatsu outside the city, where he turned in the saddle and spoke these words — so the famous line wasn't actually said on campus. Also, the full-length statue pointing into the distance that everyone photographs stands at Hitsujigaoka Observation Hill; on campus there's a bust.",
+            "ja": "1877年にクラーク博士が札幌を去るとき、学生たちは郊外の島松まで見送り、博士は馬上から振り返ってこの言葉を残したと伝えられます。名言の場所はキャンパスではないのです。また、遠くを指さす全身像は羊ヶ丘展望台にあり、北大構内にあるのは胸像です。"
+          }
+        },
+        {
+          "title": {
+            "zh": "模范畜舍：日本最古老的西式农业建筑",
+            "en": "The Model Barn: Japan's oldest Western-style farm building",
+            "ja": "モデルバーン：日本最古の洋式農業建築"
+          },
+          "body": {
+            "zh": "第2农场的模范畜舍是第二任教头惠勒参照马萨诸塞农科大学的畜舍设计的：一楼养牲畜，二楼放干草，内部没有柱子。北海道的西式酪农就是从这里起步的，1969年被指定为国家重要文化财。外观全年可看，室内冬季休馆，以官网为准。",
+            "en": "The Model Barn at Farm No. 2 was designed by the second head teacher, William Wheeler, after the barns of Massachusetts Agricultural College: livestock below, hay above, and no pillars inside. Western-style dairy farming in Hokkaido started here; it became an Important Cultural Property in 1969. The exterior is viewable year-round; the interior closes in winter — check the official site.",
+            "ja": "第2農場のモデルバーンは、第2代教頭ホイーラーがマサチューセッツ農科大学の家畜舎を参考に設計。1階が家畜房、2階が干草置き場で、内部に柱がありません。北海道の洋式酪農はここから始まり、1969年に重要文化財に。外観は通年、屋内は冬期休止があるので公式サイトで確認を。"
+          }
+        }
+      ],
+      "people": [
+        {
+          "name": {
+            "zh": "克拉克博士（William S. Clark）",
+            "en": "Dr William S. Clark",
+            "ja": "クラーク博士"
+          },
+          "body": {
+            "zh": "美国的化学家、教育家，只在札幌待了约8个月，却给学生留下了深远影响：他上课重视实地观察，还让第一期学生签署了「信仰耶稣者之约」。他的精神通过学生传给了下一代。",
+            "en": "An American chemist and educator who spent only about eight months in Sapporo yet shaped his students deeply: he stressed field observation, and had the first class sign a 'Covenant of Believers in Jesus'. His spirit passed through them to the next generation.",
+            "ja": "アメリカの化学者・教育者。札幌滞在は約8か月でしたが、実地観察を重んじる授業や、1期生が署名した「イエスを信ずる者の契約」を通じて大きな影響を残し、その精神は後輩へ受け継がれました。"
+          }
+        },
+        {
+          "name": {
+            "zh": "新渡户稻造、内村鉴三与宫部金吾",
+            "en": "Nitobe Inazo, Uchimura Kanzo and Miyabe Kingo",
+            "ja": "新渡戸稲造・内村鑑三・宮部金吾"
+          },
+          "body": {
+            "zh": "三人都是札幌农学校第2期生，克拉克离开后才入学，却深受他留下的校风影响，成为一生的好友。新渡户稻造用英文写了《武士道》，后来担任国际联盟副事务长，曾印在5000日元纸币上；内村鉴三成为著名的基督教思想家；宫部金吾留在母校研究植物，为北大植物园的发展做出了贡献。",
+            "en": "All three were second-year entrants to Sapporo Agricultural College, arriving after Clark had left yet shaped by the culture he left behind — and lifelong friends. Nitobe wrote 'Bushido' in English, later became Under-Secretary General of the League of Nations, and appeared on the 5,000-yen note; Uchimura became a noted Christian thinker; Miyabe stayed on as a botanist and helped build the university's botanic garden.",
+            "ja": "3人とも札幌農学校2期生で、クラーク離任後の入学ながらその校風に強く影響を受け、生涯の親友となりました。新渡戸は英文で『武士道』を著し国際連盟事務次長となり、五千円札の肖像にも。内村は著名なキリスト教思想家に。宮部は母校で植物学を究め、北大植物園の発展に尽くしました。"
+          }
+        },
+        {
+          "name": {
+            "zh": "铃木章",
+            "en": "Akira Suzuki",
+            "ja": "鈴木章"
+          },
+          "body": {
+            "zh": "北海道大学名誉教授，以「铃木偶联反应」获得2010年诺贝尔化学奖。这种反应被广泛用于制造药品和液晶材料。综合博物馆一楼有他的纪念展示。",
+            "en": "Professor Emeritus at Hokkaido University who won the 2010 Nobel Prize in Chemistry for the Suzuki coupling reaction, now widely used to make medicines and LCD materials. There's a memorial exhibit on the museum's first floor.",
+            "ja": "北海道大学名誉教授。「鈴木カップリング」で2010年ノーベル化学賞を受賞。医薬品や液晶材料の製造に広く使われています。総合博物館1階に記念展示があります。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "Jinpa（校园成吉思汗烤肉会）",
+            "en": "'Jinpa' — campus Genghis Khan barbecues",
+            "ja": "ジンパ（ジンギスカンパーティー）"
+          },
+          "body": {
+            "zh": "北大生的传统：春天到初夏，同学、研究室的人在校园草地上围着铁锅烤羊肉。这个习惯据说已有几十年，曾因垃圾和噪音问题被禁止，2014年学生和学校商量出新规则后才恢复。现在要在指定地点、按规则进行，游客不能随意参加。",
+            "en": "A Hokudai student tradition: from spring into early summer, classmates and lab groups grill lamb on iron pans on the campus lawns. It goes back decades; banned for a while over litter and noise, it returned in 2014 after students agreed new rules with the university. Today it takes place in designated spots under those rules — not something visitors can just join.",
+            "ja": "北大生の伝統で、春から初夏にかけて仲間や研究室でキャンパスの芝生に鉄鍋を囲みます。数十年の伝統がありながらマナー問題で禁止された時期もあり、2014年に学生と大学が新ルールを作って再開。今は指定場所でルールに沿って行われ、観光客が気軽に参加するものではありません。"
+          }
+        },
+        {
+          "name": {
+            "zh": "北大祭与宿舍歌《都ぞ弥生》",
+            "en": "The Hokudai Festival and the dorm song 'Miyako zo Yayoi'",
+            "ja": "北大祭と寮歌「都ぞ弥生」"
+          },
+          "body": {
+            "zh": "北大祭一般在6月上旬举办，有学生摊位和各种表演，对外开放。学生宿舍「惠迪寮」1912年的宿舍歌《都ぞ弥生》描写北国的春天，是日本最有名的旧制学校宿舍歌之一，至今仍在各种场合被传唱。日期以北大祭官网为准。",
+            "en": "The Hokudai Festival is usually held in early June, open to the public with student stalls and performances. The Keiteki dormitory's 1912 song 'Miyako zo Yayoi', about spring in the north, is among Japan's best-known old-school dorm songs and is still sung today. Check the festival site for dates.",
+            "ja": "北大祭は例年6月上旬ごろに開かれ、模擬店やステージで一般にも公開。恵迪寮の1912年の寮歌「都ぞ弥生」は北国の春を歌う、日本で最も知られた寮歌の一つで、今も歌い継がれています。日程は北大祭の公式情報で確認を。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "「札幌农学校」牛奶饼干",
+            "en": "'Sapporo Nogakko' milk cookies",
+            "ja": "「札幌農学校」ミルククッキー"
+          },
+          "description": {
+            "zh": "札幌甜点店「きのとや」以北海道大学认证的名义推出的牛奶饼干，用北海道牛奶和小麦，经常在机场和车站卖。",
+            "en": "Milk cookies sold by Sapporo patisserie Kinotoya under Hokkaido University certification, made with Hokkaido milk and wheat — common at airports and stations.",
+            "ja": "札幌の洋菓子店きのとやが北海道大学認定の名で販売するミルククッキー。北海道産の牛乳と小麦を使い、空港や駅でよく見かけます。"
+          },
+          "story": {
+            "zh": "饼干名字来自北大的前身，包装也采用了札幌农学校的形象。克拉克时代引进的西式酪农和农业，就这样变成了今天最常见的北海道伴手礼之一。",
+            "en": "The name comes from the university's predecessor, and the packaging uses the old college's imagery — the Western dairy farming of Clark's day turned into one of today's commonest Hokkaido souvenirs.",
+            "ja": "名前は北大の前身から取られ、パッケージにも札幌農学校のイメージが使われています。クラークの時代に始まった洋式酪農が、今の定番おみやげにつながっています。"
+          }
+        },
+        {
+          "name": {
+            "zh": "学生食堂",
+            "en": "Student cafeterias",
+            "ja": "学生食堂"
+          },
+          "description": {
+            "zh": "北大生协的食堂一般也接待校外人士，价格实惠，可以体验日本大学生的日常。",
+            "en": "The university co-op cafeterias generally welcome outside visitors — cheap, and a taste of everyday Japanese student life.",
+            "ja": "北大生協の食堂は一般の人も利用できることが多く、手頃な値段で日本の大学生の日常を体験できます。"
+          },
+          "story": {
+            "zh": "银杏季和北大祭期间人很多，最好避开中午12点前后的学生用餐高峰。营业时间和是否对外开放以北大生协官网为准。",
+            "en": "It gets busy in ginkgo season and during the festival; avoid the student lunch rush around noon. Check the co-op website for hours and whether visitors are welcome.",
+            "ja": "イチョウの季節や北大祭は混み合います。昼12時前後の学生の混雑時間は避けましょう。営業時間や一般利用の可否は北大生協の公式情報で確認を。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚶",
+          "name": {
+            "zh": "札幌站北口 → 正门（步行）",
+            "en": "Sapporo Station North Exit → Main Gate (walk)",
+            "ja": "札幌駅北口→正門（徒歩）"
+          },
+          "time": {
+            "zh": "约10分钟",
+            "en": "About 10 min",
+            "ja": "約10分"
+          },
+          "fare": {
+            "zh": "免费",
+            "en": "Free",
+            "ja": "無料"
+          },
+          "note": {
+            "zh": "校园很大，从正门走到北13条门的银杏大道约20分钟。参观时请不要进入教学楼、不要妨碍上课。",
+            "en": "The campus is big — about 20 minutes from the Main Gate to the ginkgo avenue at the North 13 Gate. Please don't enter lecture buildings or disturb classes.",
+            "ja": "キャンパスは広く、正門から北13条門のイチョウ並木まで約20分。講義棟には入らず、授業の妨げにならないように。"
+          }
+        },
+        {
+          "icon": "🚇",
+          "name": {
+            "zh": "地铁南北线「北12条」或「北18条」站",
+            "en": "Subway Namboku Line, Kita-12-jo or Kita-18-jo",
+            "ja": "地下鉄南北線「北12条」「北18条」駅"
+          },
+          "time": {
+            "zh": "从札幌站1～2站，步行约5～10分钟",
+            "en": "1–2 stops from Sapporo, then a 5–10 min walk",
+            "ja": "札幌駅から1〜2駅、徒歩約5〜10分"
+          },
+          "fare": {
+            "zh": "以札幌市交通局官网为准",
+            "en": "See Sapporo City Transportation",
+            "ja": "札幌市交通局で確認"
+          }
+        }
+      ],
+      "routeIds": [
+        "sapporo-city-winter"
+      ],
+      "sources": [
+        {
+          "title": "北海道大学（ようこそさっぽろ）",
+          "url": "https://www.sapporo.travel/spot/feature/hokkaido-university/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "札幌農学校第2農場（ようこそさっぽろ）",
+          "url": "https://www.sapporo.travel/spot/facility/sapporo_agricultural_college_farm_no_2/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "北海道大学総合博物館（ようこそさっぽろ）",
+          "url": "https://www.sapporo.travel/spot/facility/hokkaido_university_museum/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "北大卒業生の活躍：内村鑑三（北海道大学附属図書館）",
+          "url": "https://www.lib.hokudai.ac.jp/archive/node/%E5%8C%97%E5%A4%A7%E3%81%AE%E8%8B%B1%E8%AA%9E%E6%95%99%E8%82%B2/%E5%8C%97%E5%A4%A7%E5%8D%92%E6%A5%AD%E7%94%9F%E3%81%AE%E6%B4%BB%E8%BA%8D/%E5%86%85%E6%9D%91",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "いいね！Hokudai：ジンパ",
+          "url": "https://costep.open-ed.hokudai.ac.jp/like_hokudai/?p=7699",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "北海道大学 150周年",
+          "url": "https://150th.hokudai.ac.jp/",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
       "id": "shikotsu",
       "region": "central",
       "emoji": "💧",
