@@ -23,6 +23,8 @@ function arr(file, path, v, each) {
 const files = (await readdir(dir)).filter((f) => f.endsWith('.json'));
 const ids = new Set();
 let placeCount = 0;
+const allPlaceIds = new Set();
+let topicCount = 0;
 
 for (const file of files) {
   let r;
@@ -202,6 +204,46 @@ for (const file of files) {
       });
     });
     placeCount = pids.size;
+    for (const id of pids) allPlaceIds.add(id);
+  }
+}
+
+// 文化专题 data/topics.json
+{
+  const f = 'topics.json';
+  let d;
+  try {
+    d = JSON.parse(await readFile(new URL('../data/topics.json', import.meta.url), 'utf8'));
+  } catch (e) {
+    errors.push(`${f}: 读取或 JSON 格式错误 — ${e.message}`);
+  }
+  if (d) {
+    if (!DATE.test(d.checkedAt ?? '')) errors.push(`${f}: checkedAt 必须是 YYYY-MM-DD`);
+    const tids = new Set();
+    arr(f, 'topics', d.topics, (t, tp) => {
+      if (typeof t.id !== 'string' || !/^[a-z0-9-]+$/.test(t.id)) errors.push(`${f}: ${tp}.id 只能用小写字母、数字和连字符`);
+      if (tids.has(t.id)) errors.push(`${f}: ${tp}.id "${t.id}" 重复`);
+      tids.add(t.id);
+      for (const k of ['title', 'summary']) lt(f, `${tp}.${k}`, t[k]);
+      arr(f, `${tp}.sections`, t.sections, (s, sp) => {
+        lt(f, `${sp}.heading`, s.heading);
+        lt(f, `${sp}.intro`, s.intro, true);
+        arr(f, `${sp}.items`, s.items, (x, xp) => {
+          lt(f, `${xp}.name`, x.name);
+          lt(f, `${xp}.body`, x.body);
+          lt(f, `${xp}.when`, x.when, true);
+          if (x.placeIds !== undefined)
+            arr(f, `${xp}.placeIds`, x.placeIds, (id, ip) => {
+              if (!allPlaceIds.has(id)) errors.push(`${f}: ${ip} 指向不存在的景点 "${id}"`);
+            });
+        });
+      });
+      arr(f, `${tp}.sources`, t.sources, (x, xp) => {
+        if (!/^https?:\/\//.test(x.url ?? '')) errors.push(`${f}: ${xp}.url 不是有效链接`);
+        if (!DATE.test(x.checkedAt ?? '')) errors.push(`${f}: ${xp}.checkedAt 必须是 YYYY-MM-DD`);
+      });
+    });
+    topicCount = tids.size;
   }
 }
 
@@ -209,4 +251,4 @@ if (errors.length) {
   console.error(`数据校验失败（${errors.length} 处）：\n` + errors.map((e) => '  - ' + e).join('\n'));
   process.exit(1);
 }
-console.log(`数据校验通过：${files.length} 条行程 + 北海道总览 + ${placeCount} 个重点景点`);
+console.log(`数据校验通过：${files.length} 条行程 + 北海道总览 + ${placeCount} 个重点景点 + ${topicCount} 个文化专题`);

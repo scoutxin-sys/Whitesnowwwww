@@ -96,6 +96,13 @@ const ui = {
   compassE: { zh: '东', en: 'E', ja: '東' },
   compassW: { zh: '西', en: 'W', ja: '西' },
   compassC: { zh: '中', en: 'C', ja: '中' },
+  cultureTopics: { zh: '文化专题', en: 'Culture guides', ja: '文化特集' },
+  cultureTopicsText: {
+    zh: '阿伊努文化、节日日历、北海道遗产、酒与饮料、拉面地图',
+    en: 'Ainu culture, festival calendar, Hokkaido Heritage, drinks and a ramen map',
+    ja: 'アイヌ文化、まつりカレンダー、北海道遺産、お酒と飲みもの、ラーメンマップ',
+  },
+  moreTopics: { zh: '更多文化专题', en: 'More culture guides', ja: 'ほかの文化特集' },
   keyPlaces: { zh: '重点景点（点开看详情）', en: 'Key places (tap for details)', ja: '主な見どころ（タップで詳細）' },
   bestSeason: { zh: '最佳季节', en: 'Best time', ja: 'ベストシーズン' },
   placeHistory: { zh: '历史发展', en: 'History', ja: '歴史の歩み' },

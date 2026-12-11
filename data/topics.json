@@ -1,0 +1,1527 @@
+{
+  "checkedAt": "2026-12-11",
+  "topics": [
+    {
+      "id": "ainu-culture",
+      "emoji": "🪶",
+      "title": {
+        "zh": "阿伊努文化入门",
+        "en": "An introduction to Ainu culture",
+        "ja": "アイヌ文化入門"
+      },
+      "summary": {
+        "zh": "阿伊努是北海道、库页岛、千岛群岛的原住民族。2019年起日本法律正式承认他们是「原住民族」。北海道很多地名、图案、歌谣都来自阿伊努文化——知道一点，旅途会看到完全不同的风景。",
+        "en": "The Ainu are the indigenous people of Hokkaido, Sakhalin and the Kuril Islands, recognised in Japanese law as an 'indigenous people' since 2019. Many of Hokkaido's place names, patterns and songs come from Ainu culture — knowing a little changes what you see on the road.",
+        "ja": "アイヌは北海道・樺太・千島の先住民族で、2019年から法律でも「先住民族」と明記されています。北海道の地名や文様、歌の多くはアイヌ文化に由来し、少し知るだけで旅の景色が変わります。"
+      },
+      "sections": [
+        {
+          "heading": {
+            "zh": "基本概念",
+            "en": "Key ideas",
+            "ja": "基本のことば"
+          },
+          "items": [
+            {
+              "name": {
+                "zh": "Ainu＝「人」",
+                "en": "Ainu = 'human'",
+                "ja": "アイヌ＝「人間」"
+              },
+              "body": {
+                "zh": "「Ainu」在阿伊努语里是「人」的意思，相对于「Kamuy（神）」而言。",
+                "en": "'Ainu' means 'human' in the Ainu language, as opposed to 'kamuy' (gods).",
+                "ja": "「アイヌ」はアイヌ語で「人間」。「カムイ（神）」に対することばです。"
+              }
+            },
+            {
+              "name": {
+                "zh": "Kamuy（神）",
+                "en": "Kamuy (gods)",
+                "ja": "カムイ（神）"
+              },
+              "body": {
+                "zh": "动物、植物、火、水，甚至工具都被视为神（Kamuy）。熊是从神的国度带着毛皮和肉来访的神，人们用仪式把它的灵魂送回去。",
+                "en": "Animals, plants, fire, water — even tools — are kamuy. The bear is a god who visits bringing fur and meat, and people send its spirit home with ceremony.",
+                "ja": "動物や植物、火や水、道具までもがカムイ。熊は毛皮や肉を携えて神の国から訪れるカムイで、人々は儀礼でその魂を送り返しました。"
+              }
+            },
+            {
+              "name": {
+                "zh": "口传的文化",
+                "en": "An oral culture",
+                "ja": "口で伝える文化"
+              },
+              "body": {
+                "zh": "阿伊努语传统上没有文字，历史、信仰和故事都靠歌谣与讲述一代代传下来。",
+                "en": "Ainu had no traditional writing; history, belief and story were handed down in song and speech.",
+                "ja": "アイヌ語には伝統的に文字がなく、歴史や信仰、物語は歌と語りで受け継がれてきました。"
+              }
+            }
+          ]
+        },
+        {
+          "heading": {
+            "zh": "藏在地名里的阿伊努语",
+            "en": "Ainu hidden in place names",
+            "ja": "地名に残るアイヌ語"
+          },
+          "intro": {
+            "zh": "在北海道读地名，就像在读一张阿伊努语的地图。下面的含义有不少是「一般认为」，学界也有其他说法。",
+            "en": "Reading Hokkaido's place names is like reading an Ainu map. Several meanings below are the common view; scholars offer others too.",
+            "ja": "北海道の地名を読むことは、アイヌ語の地図を読むこと。以下には「とされる」説も含まれ、別の説もあります。"
+          },
+          "items": [
+            {
+              "name": {
+                "zh": "札幌",
+                "en": "Sapporo",
+                "ja": "札幌"
+              },
+              "body": {
+                "zh": "札幌市的说明有两种说法：「Sat-poro（干燥的、广阔的）」和「Sari-poro-pet（大湿地的河）」，市里的态度是「两种都对」。",
+                "en": "The city gives two theories: 'sat-poro' (dry, wide) or 'sari-poro-pet' (river of the great marsh) — and says both are right.",
+                "ja": "札幌市は「サッ・ポロ（乾いた広い）」と「サリ・ポロ・ペッ（大きな湿地の川）」の2説を紹介し、「どっちも正解」としています。"
+              },
+              "placeIds": [
+                "sapporo"
+              ]
+            },
+            {
+              "name": {
+                "zh": "稚内",
+                "en": "Wakkanai",
+                "ja": "稚内"
+              },
+              "body": {
+                "zh": "来自「Yam-wakka-nay（冷水之河）」。",
+                "en": "From 'yam-wakka-nay', 'river of cold water'.",
+                "ja": "「ヤム・ワッカ・ナイ（冷たい水の川）」から。"
+              },
+              "placeIds": [
+                "wakkanai"
+              ]
+            },
+            {
+              "name": {
+                "zh": "知床",
+                "en": "Shiretoko",
+                "ja": "知床"
+              },
+              "body": {
+                "zh": "一般认为来自「Sir-etok」，意思是「大地的尽头」。",
+                "en": "Generally traced to 'sir-etok', 'the end of the land'.",
+                "ja": "「シリ・エトク（大地の突端）」に由来するとされます。"
+              },
+              "placeIds": [
+                "shiretoko"
+              ]
+            },
+            {
+              "name": {
+                "zh": "登别",
+                "en": "Noboribetsu",
+                "ja": "登別"
+              },
+              "body": {
+                "zh": "一般认为来自「Nupur-pet」，意思是「（颜色）浑浊的河」——温泉流进河里，河水变白。",
+                "en": "Generally traced to 'nupur-pet', 'cloudy river' — hot-spring water turns the river milky.",
+                "ja": "「ヌプル・ペッ（濁った川）」に由来するとされ、温泉が流れ込んで川が白く濁ることから。"
+              },
+              "placeIds": [
+                "noboribetsu"
+              ]
+            },
+            {
+              "name": {
+                "zh": "「～别」「～内」",
+                "en": "'-betsu' and '-nai'",
+                "ja": "「〜べつ」「〜ない」"
+              },
+              "body": {
+                "zh": "「pet（别）」和「nay（内）」都是「河」的意思。北海道地图上到处都是：登别、纹别、稚内、岩内……「阿伊努语地名」也是北海道遗产之一。",
+                "en": "Both 'pet' (-betsu) and 'nay' (-nai) mean 'river' — Noboribetsu, Monbetsu, Wakkanai, Iwanai... Ainu place names are themselves a Hokkaido Heritage.",
+                "ja": "「ペッ（別）」も「ナイ（内）」も「川」の意味。登別、紋別、稚内、岩内……。「アイヌ語地名」は北海道遺産の一つです。"
+              },
+              "placeIds": [
+                "monbetsu"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": {
+            "zh": "歌、舞、纹样",
+            "en": "Song, dance and pattern",
+            "ja": "歌・踊り・文様"
+          },
+          "items": [
+            {
+              "name": {
+                "zh": "Yukar（叙事诗）",
+                "en": "Yukar (epics)",
+                "ja": "ユカラ（叙事詩）"
+              },
+              "body": {
+                "zh": "长篇英雄叙事诗，用节奏敲打着吟唱，可以持续好几个晚上。以神为主角的「Kamuy Yukar」由知里幸惠记录成《阿伊努神谣集》。",
+                "en": "Long heroic epics chanted to a beaten rhythm, sometimes over several nights. The kamuy yukar, starring gods, were recorded by Chiri Yukie in the 'Ainu Shin'yoshu'.",
+                "ja": "長い英雄叙事詩で、拍子をとりながら幾晩もかけて語られることも。神が主人公のカムイユカラは知里幸恵が『アイヌ神謡集』に書き留めました。"
+              },
+              "placeIds": [
+                "shiraoi-upopoy"
+              ]
+            },
+            {
+              "name": {
+                "zh": "古式舞蹈",
+                "en": "Traditional dance",
+                "ja": "古式舞踊"
+              },
+              "body": {
+                "zh": "2009年列入联合国教科文组织非物质文化遗产。在Upopoy和阿寒湖Ainu Kotan每天都能看到。",
+                "en": "On UNESCO's Intangible Cultural Heritage list since 2009. See it daily at Upopoy and Akanko Ainu Kotan.",
+                "ja": "2009年にユネスコ無形文化遺産に。ウポポイや阿寒湖アイヌコタンで毎日見られます。"
+              },
+              "placeIds": [
+                "shiraoi-upopoy",
+                "akan-mashu"
+              ]
+            },
+            {
+              "name": {
+                "zh": "Mukkuri（口弦）",
+                "en": "Mukkuri (mouth harp)",
+                "ja": "ムックリ（口琴）"
+              },
+              "body": {
+                "zh": "竹片做的口弦，拉动绳子让竹片振动，用口腔共鸣发出声音，能模仿风声、雨声。不少体验课可以自己做一个带走。",
+                "en": "A bamboo mouth harp: tug the string to vibrate the reed and shape the sound in your mouth, imitating wind or rain. Several workshops let you make one to take home.",
+                "ja": "竹の口琴で、ひもを引いて弁を震わせ口の中で響かせます。風や雨の音もまねられ、手作り体験も各地にあります。"
+              }
+            },
+            {
+              "name": {
+                "zh": "阿伊努纹样",
+                "en": "Ainu patterns",
+                "ja": "アイヌ文様"
+              },
+              "body": {
+                "zh": "漩涡状的「Moreu」和尖刺状的「Ayus」等图案，常绣在袖口、领口、下摆——据说是为了防止恶灵从衣服的开口进来。也是北海道遗产之一。",
+                "en": "Swirling 'moreu' and thorn-like 'ayus' motifs, embroidered around cuffs, collars and hems — said to keep evil spirits from entering through the garment's openings. A Hokkaido Heritage.",
+                "ja": "渦巻きの「モレウ」やとげの「アイウシ」などの文様を袖口や襟、裾に刺繍します。衣服の開いたところから魔が入らないようにといわれ、北海道遺産でもあります。"
+              }
+            }
+          ]
+        },
+        {
+          "heading": {
+            "zh": "在哪里体验",
+            "en": "Where to experience it",
+            "ja": "どこで体験する？"
+          },
+          "items": [
+            {
+              "name": {
+                "zh": "白老・Upopoy",
+                "en": "Shiraoi · Upopoy",
+                "ja": "白老・ウポポイ"
+              },
+              "body": {
+                "zh": "国立阿伊努民族博物馆和公园，最全面的入门地点。",
+                "en": "The national museum and park — the most complete place to start.",
+                "ja": "国立の博物館と公園。いちばん総合的な入門地です。"
+              },
+              "placeIds": [
+                "shiraoi-upopoy"
+              ]
+            },
+            {
+              "name": {
+                "zh": "阿寒湖Ainu Kotan",
+                "en": "Akanko Ainu Kotan",
+                "ja": "阿寒湖アイヌコタン"
+              },
+              "body": {
+                "zh": "北海道最大的阿伊努聚落，有工艺店、剧场「Ikor」和料理。",
+                "en": "Hokkaido's largest Ainu community, with craft shops, the Ikor theatre and food.",
+                "ja": "北海道最大のアイヌコタン。工芸店、劇場「イコロ」、料理も。"
+              },
+              "placeIds": [
+                "akan-mashu"
+              ]
+            },
+            {
+              "name": {
+                "zh": "平取町二风谷",
+                "en": "Nibutani, Biratori",
+                "ja": "平取町二風谷"
+              },
+              "body": {
+                "zh": "萱野茂的故乡，有町立二风谷阿伊努文化博物馆和萱野茂二风谷阿伊努资料馆，木雕和织物「Attus」的产地。离札幌开车约2小时。",
+                "en": "Kayano Shigeru's hometown, with the town's Nibutani Ainu Culture Museum and the Kayano Shigeru Nibutani Ainu Museum; known for woodcarving and attus bark cloth. About 2 h by car from Sapporo.",
+                "ja": "萱野茂の故郷。町立二風谷アイヌ文化博物館や萱野茂二風谷アイヌ資料館があり、木彫やアットゥシ織の産地です。札幌から車で約2時間。"
+              }
+            },
+            {
+              "name": {
+                "zh": "北海道博物馆",
+                "en": "Hokkaido Museum",
+                "ja": "北海道博物館"
+              },
+              "body": {
+                "zh": "在北海道开拓村旁边，有阿伊努文化的常设展示，可以和开拓史对照着看。",
+                "en": "Next to the Historical Village, with permanent Ainu galleries to view alongside the settlement story.",
+                "ja": "北海道開拓の村の隣。アイヌ文化の常設展示を開拓の歴史とあわせて見られます。"
+              },
+              "placeIds": [
+                "kaitaku-mura"
+              ]
+            },
+            {
+              "name": {
+                "zh": "登别・知里幸惠纪念馆",
+                "en": "Noboribetsu · Chiri Yukie Memorial",
+                "ja": "登別・知里幸恵 銀のしずく記念館"
+              },
+              "body": {
+                "zh": "介绍《阿伊努神谣集》和知里幸惠一生的小纪念馆。",
+                "en": "A small memorial to Chiri Yukie and her 'Ainu Shin'yoshu'.",
+                "ja": "『アイヌ神謡集』と知里幸恵の生涯を伝える記念館。"
+              },
+              "placeIds": [
+                "noboribetsu"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": {
+            "zh": "旅行者的礼仪",
+            "en": "Etiquette for travellers",
+            "ja": "旅行者のマナー"
+          },
+          "items": [
+            {
+              "name": {
+                "zh": "阿伊努文化是「现在进行时」",
+                "en": "Ainu culture is living culture",
+                "ja": "アイヌ文化は「いま」の文化"
+              },
+              "body": {
+                "zh": "阿伊努人今天就生活在北海道各地，工艺、音乐、语言复兴都在进行中。不要把它当成「过去的民族」或者异国情调的表演。",
+                "en": "Ainu people live all over Hokkaido today, and crafts, music and language revival are ongoing. Don't treat it as a vanished people or exotic show.",
+                "ja": "アイヌの人々は今も道内各地で暮らし、工芸や音楽、言葉の復興が続いています。「昔の民族」やエキゾチックな見世物として見ないようにしましょう。"
+              }
+            },
+            {
+              "name": {
+                "zh": "拍照前先问",
+                "en": "Ask before you photograph",
+                "ja": "撮影の前にひと声"
+              },
+              "body": {
+                "zh": "仪式和个人请先询问是否可以拍照；演出中能否拍摄以现场说明为准。",
+                "en": "Ask before photographing ceremonies or people; follow on-site rules for performances.",
+                "ja": "儀礼や人を撮るときは必ず確認を。上演中の撮影可否は現地の案内に従いましょう。"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ウポポイ（民族共生象徴空間）公式",
+          "url": "https://ainu-upopoy.jp/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "札幌の地名の由来（札幌市）",
+          "url": "https://www.city.sapporo.jp/keikaku/machibon/machibon6/mamechisiki.html",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "アイヌ文化ガイド（北海道観光振興機構）",
+          "url": "https://visit-hokkaido.jp/ainu-guide/pdf//ainu_guide_p06.pdf",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "アイヌ施策推進法（内閣官房）",
+          "url": "https://www.cas.go.jp/jp/seisakukaigi/ainusuishin/policy.html",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "北海道遺産 各地の北海道遺産",
+          "url": "http://hokkaidoisan.org/heritage.html",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "festival-calendar",
+      "emoji": "🎏",
+      "title": {
+        "zh": "北海道节日日历",
+        "en": "Hokkaido festival calendar",
+        "ja": "北海道まつりカレンダー"
+      },
+      "summary": {
+        "zh": "按月份整理北海道的代表性节日：冬天的雪与冰，初夏的YOSAKOI，盛夏的港祭和山车，秋天的绿球藻祭，年末的灯光。日期每年会变，以各官网为准。",
+        "en": "Hokkaido's signature festivals by month: snow and ice in winter, YOSAKOI in early summer, port festivals and floats in high summer, the marimo festival in autumn, lights at year's end. Dates change each year — check each official site.",
+        "ja": "北海道の代表的なまつりを月別に。冬は雪と氷、初夏はYOSAKOI、盛夏は港まつりや山車、秋はまりも祭り、年末は光の祭典。日程は毎年変わるので各公式サイトで確認を。"
+      },
+      "sections": [
+        {
+          "heading": {
+            "zh": "冬（1～2月）",
+            "en": "Winter (Jan–Feb)",
+            "ja": "冬（1〜2月）"
+          },
+          "items": [
+            {
+              "name": {
+                "zh": "支笏湖冰涛祭",
+                "en": "Lake Shikotsu Ice Festival",
+                "ja": "千歳・支笏湖氷濤まつり"
+              },
+              "body": {
+                "zh": "用湖水喷雾冻成的蓝色冰雕和冰洞，夜里点灯很梦幻。",
+                "en": "Blue ice sculptures and caves formed by spraying lake water, lit beautifully at night.",
+                "ja": "湖水を吹き付けて凍らせた青い氷のオブジェや洞窟。夜のライトアップが幻想的。"
+              },
+              "when": {
+                "zh": "1月下旬～2月中旬",
+                "en": "Late Jan–mid Feb",
+                "ja": "1月下旬〜2月中旬"
+              },
+              "placeIds": [
+                "shikotsu"
+              ]
+            },
+            {
+              "name": {
+                "zh": "札幌雪祭",
+                "en": "Sapporo Snow Festival",
+                "ja": "さっぽろ雪まつり"
+              },
+              "body": {
+                "zh": "1950年由当地初高中生在大通公园做了6座雪像开始，第一届约5万人参观；现在是世界级的冬季节日。",
+                "en": "Began in 1950 when local students built six snow statues in Odori Park, drawing about 50,000; now a world-class winter festival.",
+                "ja": "1950年に地元の中高生が大通公園に6基の雪像を作ったのが始まりで、第1回は約5万人。今や世界的な冬まつりです。"
+              },
+              "when": {
+                "zh": "2月上旬",
+                "en": "Early Feb",
+                "ja": "2月上旬"
+              },
+              "placeIds": [
+                "sapporo"
+              ]
+            },
+            {
+              "name": {
+                "zh": "小樽雪灯之路",
+                "en": "Otaru Snow Light Path",
+                "ja": "小樽雪あかりの路"
+              },
+              "body": {
+                "zh": "运河和旧手宫线沿线摆满蜡烛雪灯，安静又浪漫。",
+                "en": "Candles in snow lanterns line the canal and the old Temiya railway line — quiet and romantic.",
+                "ja": "運河や旧手宮線沿いにスノーキャンドルが並ぶ、静かでロマンチックな夜。"
+              },
+              "when": {
+                "zh": "2月",
+                "en": "February",
+                "ja": "2月"
+              },
+              "placeIds": [
+                "otaru"
+              ]
+            },
+            {
+              "name": {
+                "zh": "旭川冬祭",
+                "en": "Asahikawa Winter Festival",
+                "ja": "旭川冬まつり"
+              },
+              "body": {
+                "zh": "以巨大的雪雕舞台闻名，和雪祭同期。",
+                "en": "Known for a gigantic snow-sculpture stage; held around the same time as Sapporo's.",
+                "ja": "巨大な雪像ステージで知られ、雪まつりと同時期に開催。"
+              },
+              "when": {
+                "zh": "2月上旬",
+                "en": "Early Feb",
+                "ja": "2月上旬"
+              },
+              "placeIds": [
+                "asahikawa"
+              ]
+            },
+            {
+              "name": {
+                "zh": "网走・纹别流冰祭",
+                "en": "Abashiri & Monbetsu drift-ice festivals",
+                "ja": "網走・紋別の流氷まつり"
+              },
+              "body": {
+                "zh": "和流冰观光船一起安排，最有鄂霍次克味道。",
+                "en": "Pair with an icebreaker cruise for the full Okhotsk experience.",
+                "ja": "流氷観光船と組み合わせてオホーツクを満喫。"
+              },
+              "when": {
+                "zh": "2月",
+                "en": "February",
+                "ja": "2月"
+              },
+              "placeIds": [
+                "abashiri",
+                "monbetsu"
+              ]
+            },
+            {
+              "name": {
+                "zh": "北见严寒烤肉祭",
+                "en": "Kitami midwinter yakiniku festival",
+                "ja": "北見厳寒の焼肉まつり"
+              },
+              "body": {
+                "zh": "在零下的室外围着炭炉吃烤肉，北见特有的冬季活动。",
+                "en": "Grilling over charcoal outdoors in sub-zero air — a Kitami winter original.",
+                "ja": "氷点下の屋外で七輪を囲む、北見ならではの冬のイベント。"
+              },
+              "when": {
+                "zh": "2月前后",
+                "en": "Around February",
+                "ja": "2月ごろ"
+              },
+              "placeIds": [
+                "kitami"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": {
+            "zh": "春～初夏（4～6月）",
+            "en": "Spring–early summer (Apr–Jun)",
+            "ja": "春〜初夏（4〜6月）"
+          },
+          "items": [
+            {
+              "name": {
+                "zh": "松前樱花",
+                "en": "Matsumae cherry blossoms",
+                "ja": "松前の桜"
+              },
+              "body": {
+                "zh": "北海道代表性的赏樱地之一，品种多、花期长，城下町和樱花很相配。",
+                "en": "One of Hokkaido's signature blossom spots, with many varieties and a long season around the castle town.",
+                "ja": "北海道を代表する桜の名所の一つ。品種が多く花期も長く、城下町によく似合います。"
+              },
+              "when": {
+                "zh": "4月下旬～5月中旬",
+                "en": "Late Apr–mid May",
+                "ja": "4月下旬〜5月中旬"
+              },
+              "placeIds": [
+                "matsumae"
+              ]
+            },
+            {
+              "name": {
+                "zh": "二十间道路樱花并木",
+                "en": "Nijikken Road cherry avenue",
+                "ja": "二十間道路桜並木"
+              },
+              "body": {
+                "zh": "新冠・静内一带约7公里笔直的虾夷山樱林荫道，樱花祭期间有摊位。",
+                "en": "About 7 km of Ezo mountain cherries lining a straight road near Shizunai, with stalls during the cherry festival.",
+                "ja": "静内の約7kmにわたるエゾヤマザクラの並木道。桜まつりの期間は露店も。"
+              },
+              "when": {
+                "zh": "5月上旬前后",
+                "en": "Around early May",
+                "ja": "5月上旬ごろ"
+              },
+              "placeIds": [
+                "hidaka"
+              ]
+            },
+            {
+              "name": {
+                "zh": "YOSAKOI Soran祭",
+                "en": "YOSAKOI Soran Festival",
+                "ja": "YOSAKOIソーラン祭り"
+              },
+              "body": {
+                "zh": "1992年由北海道大学学生发起，把高知的「Yosakoi祭」和北海道民谣「Soran节」结合起来。第一届只有10队约1000人，现在约3万人参加。",
+                "en": "Started in 1992 by Hokkaido University students, combining Kochi's Yosakoi festival with Hokkaido's Soran folk song. The first had 10 teams and about 1,000 dancers; now around 30,000 take part.",
+                "ja": "1992年に北大生が高知のよさこい祭りと北海道のソーラン節を組み合わせて始めました。第1回は10チーム約1,000人、今は約3万人が参加します。"
+              },
+              "when": {
+                "zh": "6月",
+                "en": "June",
+                "ja": "6月"
+              },
+              "placeIds": [
+                "sapporo",
+                "hokkaido-university"
+              ]
+            },
+            {
+              "name": {
+                "zh": "北海道神宫例祭（札幌祭）",
+                "en": "Hokkaido Shrine Festival (Sapporo Festival)",
+                "ja": "北海道神宮例祭（札幌まつり）"
+              },
+              "body": {
+                "zh": "神舆和山车在市区巡游，中岛公园有很多摊位。",
+                "en": "Portable shrines and floats parade through the city, with many stalls in Nakajima Park.",
+                "ja": "神輿や山車が市内を巡り、中島公園に露店が並びます。"
+              },
+              "when": {
+                "zh": "6月14～16日",
+                "en": "14–16 June",
+                "ja": "6月14〜16日"
+              },
+              "placeIds": [
+                "sapporo"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": {
+            "zh": "夏（7～8月）",
+            "en": "Summer (Jul–Aug)",
+            "ja": "夏（7〜8月）"
+          },
+          "items": [
+            {
+              "name": {
+                "zh": "夕张哈密瓜季",
+                "en": "Yubari melon season",
+                "ja": "夕張メロンの季節"
+              },
+              "body": {
+                "zh": "初夏的初次拍卖常拍出天价，夏天在夕张的直卖所能买到当季的哈密瓜。",
+                "en": "The first auction of early summer often sets record prices; in summer Yubari's farm shops sell melons at their peak.",
+                "ja": "初夏の初競りはご祝儀価格がニュースに。夏は夕張の直売所で旬のメロンが買えます。"
+              },
+              "when": {
+                "zh": "约6～8月",
+                "en": "About Jun–Aug",
+                "ja": "6〜8月ごろ"
+              },
+              "placeIds": [
+                "yubari"
+              ]
+            },
+            {
+              "name": {
+                "zh": "北海肚脐祭",
+                "en": "Hokkai Heso Festival",
+                "ja": "北海へそ祭り"
+              },
+              "body": {
+                "zh": "富良野位于北海道正中间，所以有「肚脐」之称。人们在肚子上画脸跳舞，非常欢乐。",
+                "en": "Furano sits at Hokkaido's centre — its 'navel' — so dancers paint faces on their bellies. Pure fun.",
+                "ja": "富良野は北海道の真ん中＝「へそ」。お腹に顔を描いて踊る、愉快なまつりです。"
+              },
+              "when": {
+                "zh": "7月28～29日",
+                "en": "28–29 July",
+                "ja": "7月28〜29日"
+              },
+              "placeIds": [
+                "furano-biei"
+              ]
+            },
+            {
+              "name": {
+                "zh": "札幌夏祭・大通啤酒花园",
+                "en": "Sapporo Summer Festival & Odori beer gardens",
+                "ja": "さっぽろ夏まつり・大通ビアガーデン"
+              },
+              "body": {
+                "zh": "大通公园摆满啤酒花园，各啤酒公司各占一段。",
+                "en": "Odori Park fills with beer gardens, each brewery taking its own block.",
+                "ja": "大通公園にビアガーデンが並び、ビール会社ごとに会場が分かれます。"
+              },
+              "when": {
+                "zh": "7月下旬～8月中旬",
+                "en": "Late Jul–mid Aug",
+                "ja": "7月下旬〜8月中旬"
+              },
+              "placeIds": [
+                "sapporo"
+              ]
+            },
+            {
+              "name": {
+                "zh": "函馆港祭",
+                "en": "Hakodate Port Festival",
+                "ja": "函館港まつり"
+              },
+              "body": {
+                "zh": "烟花和「乌贼舞」游行，游客也能一起跳。",
+                "en": "Fireworks and the 'squid dance' parade — visitors can join.",
+                "ja": "花火と「いか踊り」パレード。観光客も参加できます。"
+              },
+              "when": {
+                "zh": "8月上旬",
+                "en": "Early Aug",
+                "ja": "8月上旬"
+              },
+              "placeIds": [
+                "hakodate"
+              ]
+            },
+            {
+              "name": {
+                "zh": "姥神大神宫渡御祭",
+                "en": "Ubagami Daijingu Togyo Festival",
+                "ja": "姥神大神宮渡御祭"
+              },
+              "body": {
+                "zh": "据说有约380年历史，北海道最古老的祭典之一，十几台山车巡游江差。",
+                "en": "Said to be about 380 years old — among Hokkaido's oldest — with a dozen or so floats parading through Esashi.",
+                "ja": "約380年の歴史があるといわれる北海道最古級の祭り。十数台の山車が江差を巡ります。"
+              },
+              "when": {
+                "zh": "8月9～11日",
+                "en": "9–11 August",
+                "ja": "8月9〜11日"
+              },
+              "placeIds": [
+                "esashi"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": {
+            "zh": "秋～年末（9～12月）",
+            "en": "Autumn–year's end (Sep–Dec)",
+            "ja": "秋〜年末（9〜12月）"
+          },
+          "items": [
+            {
+              "name": {
+                "zh": "江差追分全国大会",
+                "en": "Esashi Oiwake National Contest",
+                "ja": "江差追分全国大会"
+              },
+              "body": {
+                "zh": "全国的民谣歌手来比试「民谣之王」江差追分。",
+                "en": "Folk singers from all over Japan compete in Esashi Oiwake, the 'king of folk songs'.",
+                "ja": "全国の唄い手が民謡の王様・江差追分を競います。"
+              },
+              "when": {
+                "zh": "9月",
+                "en": "September",
+                "ja": "9月"
+              },
+              "placeIds": [
+                "esashi"
+              ]
+            },
+            {
+              "name": {
+                "zh": "阿寒湖绿球藻祭",
+                "en": "Lake Akan Marimo Festival",
+                "ja": "阿寒湖まりも祭り"
+              },
+              "body": {
+                "zh": "阿伊努人主持、祈愿保护绿球藻的节日，有火把游行和仪式。",
+                "en": "An Ainu-led festival praying for the protection of marimo, with torch parades and ceremonies.",
+                "ja": "アイヌの人々が中心となり、マリモの保護を願う祭り。たいまつ行進や儀式があります。"
+              },
+              "when": {
+                "zh": "10月",
+                "en": "October",
+                "ja": "10月"
+              },
+              "placeIds": [
+                "akan-mashu"
+              ]
+            },
+            {
+              "name": {
+                "zh": "札幌白色灯饰",
+                "en": "Sapporo White Illumination",
+                "ja": "さっぽろホワイトイルミネーション"
+              },
+              "body": {
+                "zh": "1981年开始，大通公园和站前大道的冬季灯饰，同期还有慕尼黑圣诞市集。",
+                "en": "Since 1981, winter lights along Odori Park and the station boulevard, alongside a Munich Christmas market.",
+                "ja": "1981年に始まった大通公園や駅前通の冬のイルミネーション。ミュンヘン・クリスマス市も同時期に。"
+              },
+              "when": {
+                "zh": "11月下旬起",
+                "en": "From late Nov",
+                "ja": "11月下旬から"
+              },
+              "placeIds": [
+                "sapporo"
+              ]
+            },
+            {
+              "name": {
+                "zh": "挽曳赛马",
+                "en": "Ban'ei racing",
+                "ja": "ばんえい競馬"
+              },
+              "body": {
+                "zh": "全年在带广赛马场举行（主要在周末），冬天马喷着白气拉雪橇特别有气势。",
+                "en": "Held year-round at Obihiro racecourse (mainly weekends); horses snorting steam in winter are especially dramatic.",
+                "ja": "帯広競馬場で通年（主に週末）開催。冬に白い息を吐いて走る姿は迫力満点。"
+              },
+              "when": {
+                "zh": "全年",
+                "en": "Year-round",
+                "ja": "通年"
+              },
+              "placeIds": [
+                "obihiro-tokachi"
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "さっぽろ雪まつりの歴史（観光庁 多言語解説文DB）",
+          "url": "https://www.mlit.go.jp/tagengo-db/en/R2-00960.html",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "YOSAKOIソーラン祭り（ようこそさっぽろ）",
+          "url": "https://www.sapporo.travel/event/summer/yosakoi_soran_festival/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "新しい祭りの行方：YOSAKOIソーラン祭りの現在（nippon.com）",
+          "url": "https://www.nippon.com/ja/column/g00442/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "さっぽろ雪まつり 50のこと 歴史編（ようこそさっぽろ）",
+          "url": "https://www.sapporo.travel/ja/event/feature/festival_trivia_history/",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "hokkaido-heritage",
+      "emoji": "🏅",
+      "title": {
+        "zh": "北海道遗产",
+        "en": "Hokkaido Heritage",
+        "ja": "北海道遺産"
+      },
+      "summary": {
+        "zh": "由北海道民众参与评选、想留给下一代的「北海道之宝」：自然、建筑、技术、饮食、节日都有。2001、2004、2018、2022年分四次选出，目前共74件。这里挑出和本应用景点有关的一部分。",
+        "en": "Hokkaido's 'treasures for the next generation', chosen with citizen participation: nature, buildings, technology, food and festivals. Selected in 2001, 2004, 2018 and 2022 — 74 in all. Here are the ones linked to places in this app.",
+        "ja": "道民参加で選ばれた、次の世代へ引き継ぎたい「北海道の宝もの」。自然・建物・技術・食・祭りまで、2001・2004・2018・2022年の4回で計74件。ここではこのアプリの景点に関わるものを紹介します。"
+      },
+      "sections": [
+        {
+          "heading": {
+            "zh": "文化与语言",
+            "en": "Culture and language",
+            "ja": "文化・ことば"
+          },
+          "items": [
+            {
+              "name": {
+                "zh": "阿伊努语地名",
+                "en": "Ainu place names",
+                "ja": "アイヌ語地名"
+              },
+              "body": {
+                "zh": "北海道大部分地名来自阿伊努语，读懂地名就能读懂土地的样子。",
+                "en": "Most of Hokkaido's place names come from Ainu — read them and you read the land.",
+                "ja": "北海道の地名の多くはアイヌ語に由来し、地名を読めば土地の姿が見えてきます。"
+              },
+              "when": {
+                "zh": "第1次（2001）",
+                "en": "1st round (2001)",
+                "ja": "第1回（2001）"
+              },
+              "placeIds": [
+                "shiraoi-upopoy"
+              ]
+            },
+            {
+              "name": {
+                "zh": "阿伊努纹样",
+                "en": "Ainu patterns",
+                "ja": "アイヌ文様"
+              },
+              "body": {
+                "zh": "衣服上的漩涡和尖刺图案，兼具美感和护身的意义。",
+                "en": "Swirls and thorns on clothing — beautiful and protective.",
+                "ja": "衣服の渦巻きやとげの文様。美しさと魔よけの意味をあわせ持ちます。"
+              },
+              "placeIds": [
+                "shiraoi-upopoy",
+                "akan-mashu"
+              ]
+            },
+            {
+              "name": {
+                "zh": "江差追分",
+                "en": "Esashi Oiwake",
+                "ja": "江差追分"
+              },
+              "body": {
+                "zh": "被称为「民谣之王」的江差民谣。",
+                "en": "Esashi's folk song, the 'king of folk songs'.",
+                "ja": "民謡の王様と呼ばれる江差の唄。"
+              },
+              "when": {
+                "zh": "第2次（2004）",
+                "en": "2nd round (2004)",
+                "ja": "第2回（2004）"
+              },
+              "placeIds": [
+                "esashi"
+              ]
+            },
+            {
+              "name": {
+                "zh": "姥神大神宫渡御祭",
+                "en": "Ubagami Daijingu Togyo Festival",
+                "ja": "姥神大神宮渡御祭"
+              },
+              "body": {
+                "zh": "原本和江差追分合在一起，2022年应江差町要求分开，成为独立的遗产。",
+                "en": "Originally listed together with Esashi Oiwake, split into its own heritage item in 2022 at Esashi's request.",
+                "ja": "もとは江差追分と一体でしたが、2022年に江差町の要望で分かれ、独立した遺産に。"
+              },
+              "placeIds": [
+                "esashi"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": {
+            "zh": "饮食",
+            "en": "Food",
+            "ja": "食"
+          },
+          "items": [
+            {
+              "name": {
+                "zh": "北海道的拉面",
+                "en": "Hokkaido ramen",
+                "ja": "北海道のラーメン"
+              },
+              "body": {
+                "zh": "札幌味噌、旭川酱油、函馆盐等各地的拉面文化。",
+                "en": "The ramen cultures of Sapporo miso, Asahikawa shoyu, Hakodate shio and more.",
+                "ja": "札幌の味噌、旭川の醤油、函館の塩など各地のラーメン文化。"
+              },
+              "when": {
+                "zh": "第1次（2001）",
+                "en": "1st round (2001)",
+                "ja": "第1回（2001）"
+              },
+              "placeIds": [
+                "sapporo",
+                "asahikawa",
+                "hakodate"
+              ]
+            },
+            {
+              "name": {
+                "zh": "成吉思汗烤羊肉",
+                "en": "Genghis Khan (jingisukan) lamb barbecue",
+                "ja": "ジンギスカン"
+              },
+              "body": {
+                "zh": "北海道人在家里、野外和赏花时都会吃的「灵魂料理」。",
+                "en": "Hokkaido's soul food — at home, outdoors and under cherry blossoms.",
+                "ja": "家庭でも野外でも花見でも食べる、道民のソウルフード。"
+              },
+              "when": {
+                "zh": "第2次（2004）",
+                "en": "2nd round (2004)",
+                "ja": "第2回（2004）"
+              },
+              "placeIds": [
+                "sapporo",
+                "hokkaido-university"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": {
+            "zh": "自然、温泉与港口",
+            "en": "Nature, hot springs and ports",
+            "ja": "自然・温泉・港"
+          },
+          "items": [
+            {
+              "name": {
+                "zh": "流冰",
+                "en": "Drift ice",
+                "ja": "流氷"
+              },
+              "body": {
+                "zh": "每年冬天从鄂霍次克海北部漂来的海冰，带来丰富的海洋生物。",
+                "en": "Sea ice drifting down from the northern Okhotsk each winter, carrying rich marine life.",
+                "ja": "毎冬オホーツク海北部から流れてくる海氷。豊かな海の恵みを運びます。"
+              },
+              "when": {
+                "zh": "第2次（2004）",
+                "en": "2nd round (2004)",
+                "ja": "第2回（2004）"
+              },
+              "placeIds": [
+                "abashiri",
+                "monbetsu"
+              ]
+            },
+            {
+              "name": {
+                "zh": "流冰与Garinko号",
+                "en": "Drift ice and the Garinko",
+                "ja": "流氷とガリンコ号"
+              },
+              "body": {
+                "zh": "在纹别把流冰变成观光资源的破冰船。",
+                "en": "The icebreaker that turned Monbetsu's drift ice into a sight to see.",
+                "ja": "紋別で流氷を観光資源に変えた砕氷船。"
+              },
+              "placeIds": [
+                "monbetsu"
+              ]
+            },
+            {
+              "name": {
+                "zh": "Moor温泉",
+                "en": "Moor hot springs",
+                "ja": "モール温泉"
+              },
+              "body": {
+                "zh": "十胜川温泉含植物成分的褐色温泉，滑溜溜的。",
+                "en": "Tokachigawa Onsen's silky brown water, rich in plant matter.",
+                "ja": "十勝川温泉の植物由来の褐色の湯。つるつるの肌ざわり。"
+              },
+              "when": {
+                "zh": "第2次（2004）",
+                "en": "2nd round (2004)",
+                "ja": "第2回（2004）"
+              },
+              "placeIds": [
+                "obihiro-tokachi"
+              ]
+            },
+            {
+              "name": {
+                "zh": "小樽港与防波堤／小樽的铁道遗产",
+                "en": "Otaru Port breakwater / Otaru railway heritage",
+                "ja": "小樽港と防波堤／小樽の鉄道遺産"
+              },
+              "body": {
+                "zh": "明治时代的防波堤和北海道最早的铁路遗迹，支撑了小樽的繁荣。",
+                "en": "The Meiji-era breakwater and relics of Hokkaido's first railway, which underpinned Otaru's boom.",
+                "ja": "明治の防波堤と北海道最初期の鉄道の遺構。小樽の繁栄を支えました。"
+              },
+              "placeIds": [
+                "otaru"
+              ]
+            },
+            {
+              "name": {
+                "zh": "二十间道路樱花并木",
+                "en": "Nijikken Road cherry avenue",
+                "ja": "二十間道路桜並木"
+              },
+              "body": {
+                "zh": "约100年前为皇室牧场修建的道路两旁种下的虾夷山樱，全长约7公里。",
+                "en": "Ezo mountain cherries planted about a century ago along a road built for the imperial stud farm, some 7 km long.",
+                "ja": "約100年前に御料牧場のための道沿いに植えられたエゾヤマザクラ。全長約7km。"
+              },
+              "placeIds": [
+                "hidaka"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": {
+            "zh": "城、技与赛",
+            "en": "Castles, skills and racing",
+            "ja": "城・技・競馬"
+          },
+          "items": [
+            {
+              "name": {
+                "zh": "福山（松前）城与寺町",
+                "en": "Fukuyama (Matsumae) Castle and temple town",
+                "ja": "福山（松前）城と寺町"
+              },
+              "body": {
+                "zh": "日本最后建成的传统日式城郭和周边的寺院群。",
+                "en": "Japan's last traditional castle and its temple quarter.",
+                "ja": "日本最後の日本式城郭と寺院群。"
+              },
+              "placeIds": [
+                "matsumae"
+              ]
+            },
+            {
+              "name": {
+                "zh": "挽曳赛马",
+                "en": "Ban'ei racing",
+                "ja": "ばんえい競馬"
+              },
+              "body": {
+                "zh": "开拓时代农耕马力气比赛发展而来，现在只在带广举办。",
+                "en": "Grown from pioneer-era farm-horse strength contests; today held only in Obihiro.",
+                "ja": "開拓時代の農耕馬の力比べから生まれ、今は帯広だけで開催。"
+              },
+              "when": {
+                "zh": "第2次（2004）",
+                "en": "2nd round (2004)",
+                "ja": "第2回（2004）"
+              },
+              "placeIds": [
+                "obihiro-tokachi"
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "北海道遺産 各地の北海道遺産（北海道遺産協議会）",
+          "url": "http://hokkaidoisan.org/heritage.html",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "北海道遺産 第4回選定の決定（北海道遺産協議会）",
+          "url": "https://www.hokkaidoisan.org/news.php?num=57",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "北海道遺産（北海道庁）",
+          "url": "https://www.pref.hokkaido.lg.jp/category/d008/c053/s240/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "北大のジンパ（いいね！Hokudai）",
+          "url": "https://costep.open-ed.hokudai.ac.jp/like_hokudai/?p=7699",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "hokkaido-drinks",
+      "emoji": "🍺",
+      "title": {
+        "zh": "北海道的酒与饮料",
+        "en": "Hokkaido's drinks",
+        "ja": "北海道のお酒と飲みもの"
+      },
+      "summary": {
+        "zh": "开拓使在札幌建的啤酒厂、竹鹤政孝在余市实现的威士忌梦、日本第一个由町政府经营的酒庄，还有北海道人从小喝到大的「Guarana」汽水。",
+        "en": "The beer brewery founded by the Colonisation Commission in Sapporo, Masataka Taketsuru's whisky dream in Yoichi, Japan's first town-run winery — and the guarana soda Hokkaido kids grow up on.",
+        "ja": "開拓使が札幌に建てたビール工場、竹鶴政孝が余市でかなえたウイスキーの夢、日本初の自治体ワイナリー、そして道民が子どものころから飲むガラナまで。"
+      },
+      "sections": [
+        {
+          "heading": {
+            "zh": "啤酒",
+            "en": "Beer",
+            "ja": "ビール"
+          },
+          "items": [
+            {
+              "name": {
+                "zh": "札幌啤酒的起点",
+                "en": "Where Sapporo Beer began",
+                "ja": "サッポロビールのはじまり"
+              },
+              "body": {
+                "zh": "1876年，开拓使在札幌设立「开拓使麦酒酿造所」，是日本最早的官营啤酒厂之一；第二年推出「冷制札幌啤酒」。罐子上的红色五角星，来自开拓使的标志「北辰旗」。",
+                "en": "In 1876 the Colonisation Commission opened a brewery in Sapporo — among Japan's first government breweries — releasing 'Cold Sapporo Beer' the next year. The red star on the can comes from the Commission's emblem.",
+                "ja": "1876年、開拓使が札幌に「開拓使麦酒醸造所」を開設し、翌年「冷製札幌ビール」を発売。缶の赤い星は開拓使のシンボルに由来します。"
+              },
+              "when": {
+                "zh": "1876年",
+                "en": "1876",
+                "ja": "1876年"
+              },
+              "placeIds": [
+                "sapporo"
+              ]
+            },
+            {
+              "name": {
+                "zh": "札幌啤酒博物馆",
+                "en": "Sapporo Beer Museum",
+                "ja": "サッポロビール博物館"
+              },
+              "body": {
+                "zh": "红砖建筑原本是制麦所，可以了解北海道啤酒史，最后还能试饮比较。旁边的啤酒园可以吃成吉思汗烤肉。",
+                "en": "The red-brick building was once a malt house; learn Hokkaido's beer history and finish with a tasting. The beer garden next door serves jingisukan.",
+                "ja": "赤れんがの建物はもと製麦所。北海道のビールの歴史を知り、最後に飲み比べも。隣のビール園ではジンギスカンを。"
+              },
+              "placeIds": [
+                "sapporo"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": {
+            "zh": "威士忌",
+            "en": "Whisky",
+            "ja": "ウイスキー"
+          },
+          "items": [
+            {
+              "name": {
+                "zh": "Nikka余市蒸馏所",
+                "en": "Nikka Yoichi Distillery",
+                "ja": "ニッカウヰスキー余市蒸溜所"
+              },
+              "body": {
+                "zh": "1934年，在苏格兰学习酿酒的竹鹤政孝和苏格兰妻子Rita选中了气候与苏格兰相似的余市建厂。至今坚持用煤炭直火蒸馏，让酒带有浓郁和焦香。2014年NHK晨间剧《阿政》就是以他们为原型。",
+                "en": "In 1934 Masataka Taketsuru, who had trained in Scotland, and his Scottish wife Rita chose Yoichi for its Scotland-like climate. The distillery still fires its stills directly with coal for a rich, smoky depth. NHK's 2014 morning drama 'Massan' was based on them.",
+                "ja": "1934年、スコットランドで学んだ竹鶴政孝とスコットランド出身の妻リタは、スコットランドに似た気候の余市を選びました。今も石炭直火蒸溜を続け、コクと香ばしさを生んでいます。2014年の朝ドラ「マッサン」のモデルです。"
+              },
+              "when": {
+                "zh": "1934年",
+                "en": "1934",
+                "ja": "1934年"
+              },
+              "placeIds": [
+                "yoichi"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": {
+            "zh": "葡萄酒与日本酒",
+            "en": "Wine and sake",
+            "ja": "ワインと日本酒"
+          },
+          "items": [
+            {
+              "name": {
+                "zh": "池田町・十胜葡萄酒",
+                "en": "Ikeda · Tokachi Wine",
+                "ja": "池田町・十勝ワイン"
+              },
+              "body": {
+                "zh": "1963年池田町开始由町政府经营的葡萄酒事业，被认为是日本第一个自治体酒庄。1974年建成的研究所外观像欧洲古堡，人称「葡萄酒城」。还培育出耐寒品种「山幸」。",
+                "en": "In 1963 the town of Ikeda began a town-run wine business, considered Japan's first municipal winery. Its 1974 research building, shaped like a European castle, is nicknamed the 'Wine Castle'. It also bred the cold-hardy Yamasachi grape.",
+                "ja": "1963年に池田町が始めた町営のワイン事業は、国内初の自治体ワイナリーとされます。1974年完成の研究所は古城のような外観から「ワイン城」と呼ばれ、耐寒品種「山幸」も生まれました。"
+              },
+              "when": {
+                "zh": "1963年",
+                "en": "1963",
+                "ja": "1963年"
+              },
+              "placeIds": [
+                "obihiro-tokachi"
+              ]
+            },
+            {
+              "name": {
+                "zh": "余市・二世古一带的酒庄",
+                "en": "Wineries around Yoichi and Niseko",
+                "ja": "余市・ニセコ周辺のワイナリー"
+              },
+              "body": {
+                "zh": "凉爽的气候适合欧洲品种，余市一带近年小酒庄越来越多。",
+                "en": "The cool climate suits European grapes, and small wineries have multiplied around Yoichi in recent years.",
+                "ja": "冷涼な気候がヨーロッパ品種に合い、余市周辺では近年小さなワイナリーが増えています。"
+              },
+              "placeIds": [
+                "yoichi",
+                "niseko"
+              ]
+            },
+            {
+              "name": {
+                "zh": "北海道的日本酒",
+                "en": "Hokkaido sake",
+                "ja": "北海道の日本酒"
+              },
+              "body": {
+                "zh": "北海道酒藏不多，但各具特色：增毛的「国稀」1882年创业，是日本最北的酒藏；旭川、上川等地也用雪融水和道产米酿酒。",
+                "en": "Hokkaido has few breweries, but distinctive ones: Mashike's Kunimare, founded in 1882, is Japan's northernmost, and Asahikawa and Kamikawa also brew with snowmelt and local rice.",
+                "ja": "北海道の酒蔵は多くありませんが個性的。増毛の「國稀」は1882年創業の日本最北の酒蔵で、旭川や上川でも雪どけ水と道産米で仕込んでいます。"
+              },
+              "placeIds": [
+                "asahikawa",
+                "rumoi-mashike",
+                "daisetsuzan"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": {
+            "zh": "不喝酒的人",
+            "en": "For non-drinkers",
+            "ja": "お酒を飲まない人に"
+          },
+          "items": [
+            {
+              "name": {
+                "zh": "Guarana汽水",
+                "en": "Guarana soda",
+                "ja": "ガラナ"
+              },
+              "body": {
+                "zh": "用南美植物Guarana做的碳酸饮料，在北海道特别受欢迎，超市和便利店都有，配成吉思汗烤肉是经典组合。",
+                "en": "A soda made from the South American guarana plant, especially popular in Hokkaido — in every supermarket and konbini, and a classic with jingisukan.",
+                "ja": "南米の植物ガラナを使った炭酸飲料。北海道で特に人気で、スーパーやコンビニの定番。ジンギスカンとの組み合わせも定番です。"
+              }
+            },
+            {
+              "name": {
+                "zh": "牧场牛奶",
+                "en": "Farm milk",
+                "ja": "牧場の牛乳"
+              },
+              "body": {
+                "zh": "北海道生乳产量占全日本一半以上。泡完温泉喝一瓶，或去牧场直营店喝现挤的牛奶。",
+                "en": "Hokkaido produces over half of Japan's raw milk. Have a bottle after a hot-spring soak, or fresh milk at a farm shop.",
+                "ja": "北海道の生乳生産量は全国の半分以上。湯上がりに一本、牧場直営店でしぼりたてを。"
+              },
+              "placeIds": [
+                "niseko",
+                "hokkaido-university"
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "サッポロビールの歴史（nippon.com）",
+          "url": "https://www.nippon.com/ja/japan-data/h01668/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "札幌のビール（ようこそさっぽろ）",
+          "url": "https://www.sapporo.travel/spot/feature/beer/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "ニッカウヰスキー余市蒸溜所（政府広報 Highlighting Japan）",
+          "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202010/202010_12_jp.html",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "北海道のワイン＆お酒（るるぶ&more.）",
+          "url": "https://rurubu.jp/andmore/article/22490",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "十勝ワイン（グルメ Watch）",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2085538.html",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "ramen-map",
+      "emoji": "🍜",
+      "title": {
+        "zh": "北海道拉面地图",
+        "en": "Hokkaido ramen map",
+        "ja": "北海道ラーメンマップ"
+      },
+      "summary": {
+        "zh": "「北海道的拉面」本身就是北海道遗产。札幌味噌、旭川酱油、函馆盐是三大拉面，再加上钏路、室兰等各地风味——一页比较，吃遍北海道。",
+        "en": "'Hokkaido ramen' is itself a Hokkaido Heritage. Sapporo miso, Asahikawa shoyu and Hakodate shio are the big three, plus Kushiro, Muroran and more — compare them on one page.",
+        "ja": "「北海道のラーメン」はそれ自体が北海道遺産。札幌の味噌、旭川の醤油、函館の塩の三大ラーメンに、釧路や室蘭のご当地ラーメンも。1ページで食べ比べ。"
+      },
+      "sections": [
+        {
+          "heading": {
+            "zh": "三大拉面",
+            "en": "The big three",
+            "ja": "三大ラーメン"
+          },
+          "items": [
+            {
+              "name": {
+                "zh": "札幌・味噌",
+                "en": "Sapporo · miso",
+                "ja": "札幌・味噌"
+              },
+              "body": {
+                "zh": "浓厚的味噌汤头，配粗卷面、炒过的蔬菜和猪油。据说1950年代札幌的「味之三平」开始做味噌拉面，后来随着电视和速食面传遍全国。",
+                "en": "Rich miso broth with thick wavy noodles, stir-fried vegetables and lard. Miso ramen is said to have begun at Sapporo's Aji no Sanpei in the 1950s, spreading nationwide via TV and instant noodles.",
+                "ja": "濃厚な味噌スープに太めの縮れ麺、炒め野菜とラード。1950年代に札幌の「味の三平」で生まれたといわれ、テレビやインスタント麺で全国に広まりました。"
+              },
+              "placeIds": [
+                "sapporo"
+              ]
+            },
+            {
+              "name": {
+                "zh": "旭川・酱油",
+                "en": "Asahikawa · shoyu",
+                "ja": "旭川・醤油"
+              },
+              "body": {
+                "zh": "猪骨加鱼干的「双汤头」，表面一层猪油保温——在零下二三十度的旭川，最后一口也是热的。旭川拉面村（1996年开业）集合了多家名店。",
+                "en": "A 'double soup' of pork bone and dried fish, sealed with a layer of lard to keep it hot — in Asahikawa's −20s °C, the last sip is still warm. Asahikawa Ramen Village (opened 1996) gathers famous shops.",
+                "ja": "豚骨と魚介の「ダブルスープ」に、表面のラードで熱を閉じ込めます。氷点下20度を下回る旭川でも最後まで熱々。旭川ラーメン村（1996年開業）に名店が集まります。"
+              },
+              "placeIds": [
+                "asahikawa"
+              ]
+            },
+            {
+              "name": {
+                "zh": "函馆・盐",
+                "en": "Hakodate · shio",
+                "ja": "函館・塩"
+              },
+              "body": {
+                "zh": "像中式清汤一样透明的盐味汤头配直面，一般认为和开港后来到函馆的华人有关。",
+                "en": "Clear, consommé-like salt broth with straight noodles, generally linked to Chinese residents who came after the port opened.",
+                "ja": "中華の清湯のように澄んだ塩スープにストレート麺。開港後に来た中国の人々との関わりがいわれます。"
+              },
+              "placeIds": [
+                "hakodate"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": {
+            "zh": "各地风味",
+            "en": "Regional styles",
+            "ja": "ご当地ラーメン"
+          },
+          "items": [
+            {
+              "name": {
+                "zh": "钏路・细面酱油",
+                "en": "Kushiro · thin-noodle shoyu",
+                "ja": "釧路・細麺醤油"
+              },
+              "body": {
+                "zh": "清爽的鲣鱼酱油汤配极细的卷面，据说是为了让忙碌的渔港工人快点吃上。",
+                "en": "Light bonito-shoyu broth with very thin wavy noodles — said to cook fast for busy fishing-port workers.",
+                "ja": "かつお風味のあっさり醤油に極細の縮れ麺。忙しい漁港の人がすぐ食べられるようにといわれます。"
+              },
+              "placeIds": [
+                "kushiro"
+              ]
+            },
+            {
+              "name": {
+                "zh": "室兰・咖喱拉面",
+                "en": "Muroran · curry ramen",
+                "ja": "室蘭・カレーラーメン"
+              },
+              "body": {
+                "zh": "浓稠的咖喱汤配粗面，工业城市的暖身料理。",
+                "en": "Thick curry broth with chunky noodles — the industrial city's warmer.",
+                "ja": "とろみのあるカレースープに太麺。工業都市の体を温める一杯。"
+              },
+              "placeIds": [
+                "noboribetsu"
+              ]
+            },
+            {
+              "name": {
+                "zh": "一次比较多种",
+                "en": "Try many in one go",
+                "ja": "まとめて食べ比べ"
+              },
+              "body": {
+                "zh": "札幌薄野的「拉面横丁」、新千岁机场「拉面道场」都集合了各地的店，适合时间不多的人。",
+                "en": "Susukino's Ramen Yokocho in Sapporo and New Chitose Airport's Ramen Dojo gather shops from across Hokkaido — ideal when time is short.",
+                "ja": "札幌すすきのの「ラーメン横丁」や新千歳空港の「ラーメン道場」には各地の店が集まり、時間がない人にぴったり。"
+              },
+              "placeIds": [
+                "sapporo",
+                "shikotsu"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": {
+            "zh": "吃拉面的小贴士",
+            "en": "Ramen tips",
+            "ja": "ラーメンのコツ"
+          },
+          "items": [
+            {
+              "name": {
+                "zh": "先买餐券",
+                "en": "Buy a ticket first",
+                "ja": "まず食券を"
+              },
+              "body": {
+                "zh": "很多店进门先在自动售票机买券，再交给店员。有的机器只收现金。",
+                "en": "Many shops have you buy a ticket from a machine at the door and hand it over. Some machines take cash only.",
+                "ja": "入口の券売機で食券を買って店員に渡す店が多く、現金のみの機械もあります。"
+              }
+            },
+            {
+              "name": {
+                "zh": "吸面出声没关系",
+                "en": "Slurping is fine",
+                "ja": "すすってOK"
+              },
+              "body": {
+                "zh": "在日本吃面发出声音不算失礼，反而能带出香气。",
+                "en": "Slurping noodles isn't rude in Japan — it even brings out the aroma.",
+                "ja": "日本では麺をすすっても失礼ではなく、香りも立ちます。"
+              }
+            },
+            {
+              "name": {
+                "zh": "排队高峰",
+                "en": "Queue times",
+                "ja": "行列の時間"
+              },
+              "body": {
+                "zh": "名店中午和晚饭时间常排长队，冬天要穿暖一点等。",
+                "en": "Popular shops queue at lunch and dinner; dress warmly to wait in winter.",
+                "ja": "人気店は昼と夕方に行列。冬は暖かくして並びましょう。"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "北海道遺産 北海道のラーメン（北海道遺産協議会）",
+          "url": "http://hokkaidoisan.org/heritage.html",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "札幌ラーメン（ようこそさっぽろ）",
+          "url": "https://www.sapporo.travel/sapporo-ramen/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "味の三平（旅行読売）",
+          "url": "https://tabi-mag.jp/ho1214/",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    }
+  ]
+}

@@ -188,3 +188,28 @@ export interface PlacesData {
   checkedAt: string;
   places: Place[];
 }
+
+/** 文化专题 data/topics.json */
+export interface TopicItem {
+  name: LText;
+  body: LText;
+  when?: LText;
+  placeIds?: string[];
+}
+export interface TopicSection {
+  heading: LText;
+  intro?: LText;
+  items: TopicItem[];
+}
+export interface Topic {
+  id: string;
+  emoji: string;
+  title: LText;
+  summary: LText;
+  sections: TopicSection[];
+  sources: Source[];
+}
+export interface TopicsData {
+  checkedAt: string;
+  topics: Topic[];
+}
