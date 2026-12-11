@@ -477,6 +477,26 @@
                 "abashiri",
                 "monbetsu"
               ]
+            },
+            {
+              "name": {
+                "zh": "北见严寒烤肉祭",
+                "en": "Kitami midwinter yakiniku festival",
+                "ja": "北見厳寒の焼肉まつり"
+              },
+              "body": {
+                "zh": "在零下的室外围着炭炉吃烤肉，北见特有的冬季活动。",
+                "en": "Grilling over charcoal outdoors in sub-zero air — a Kitami winter original.",
+                "ja": "氷点下の屋外で七輪を囲む、北見ならではの冬のイベント。"
+              },
+              "when": {
+                "zh": "2月前后",
+                "en": "Around February",
+                "ja": "2月ごろ"
+              },
+              "placeIds": [
+                "kitami"
+              ]
             }
           ]
         },
@@ -505,6 +525,26 @@
               },
               "placeIds": [
                 "matsumae"
+              ]
+            },
+            {
+              "name": {
+                "zh": "二十间道路樱花并木",
+                "en": "Nijikken Road cherry avenue",
+                "ja": "二十間道路桜並木"
+              },
+              "body": {
+                "zh": "新冠・静内一带约7公里笔直的虾夷山樱林荫道，樱花祭期间有摊位。",
+                "en": "About 7 km of Ezo mountain cherries lining a straight road near Shizunai, with stalls during the cherry festival.",
+                "ja": "静内の約7kmにわたるエゾヤマザクラの並木道。桜まつりの期間は露店も。"
+              },
+              "when": {
+                "zh": "5月上旬前后",
+                "en": "Around early May",
+                "ja": "5月上旬ごろ"
+              },
+              "placeIds": [
+                "hidaka"
               ]
             },
             {
@@ -557,6 +597,26 @@
             "ja": "夏（7〜8月）"
           },
           "items": [
+            {
+              "name": {
+                "zh": "夕张哈密瓜季",
+                "en": "Yubari melon season",
+                "ja": "夕張メロンの季節"
+              },
+              "body": {
+                "zh": "初夏的初次拍卖常拍出天价，夏天在夕张的直卖所能买到当季的哈密瓜。",
+                "en": "The first auction of early summer often sets record prices; in summer Yubari's farm shops sell melons at their peak.",
+                "ja": "初夏の初競りはご祝儀価格がニュースに。夏は夕張の直売所で旬のメロンが買えます。"
+              },
+              "when": {
+                "zh": "约6～8月",
+                "en": "About Jun–Aug",
+                "ja": "6〜8月ごろ"
+              },
+              "placeIds": [
+                "yubari"
+              ]
+            },
             {
               "name": {
                 "zh": "北海肚脐祭",
@@ -975,6 +1035,21 @@
               "placeIds": [
                 "otaru"
               ]
+            },
+            {
+              "name": {
+                "zh": "二十间道路樱花并木",
+                "en": "Nijikken Road cherry avenue",
+                "ja": "二十間道路桜並木"
+              },
+              "body": {
+                "zh": "约100年前为皇室牧场修建的道路两旁种下的虾夷山樱，全长约7公里。",
+                "en": "Ezo mountain cherries planted about a century ago along a road built for the imperial stud farm, some 7 km long.",
+                "ja": "約100年前に御料牧場のための道沿いに植えられたエゾヤマザクラ。全長約7km。"
+              },
+              "placeIds": [
+                "hidaka"
+              ]
             }
           ]
         },
@@ -1183,12 +1258,13 @@
                 "ja": "北海道の日本酒"
               },
               "body": {
-                "zh": "北海道酒藏不多，但有旭川、增毛、上川等各具特色的酒藏，用雪融水和道产米酿造。",
-                "en": "Hokkaido has few breweries, but distinctive ones in Asahikawa, Mashike, Kamikawa and elsewhere use snowmelt and local rice.",
-                "ja": "酒蔵は多くありませんが、旭川・増毛・上川などに個性的な蔵があり、雪どけ水と道産米で仕込んでいます。"
+                "zh": "北海道酒藏不多，但各具特色：增毛的「国稀」1882年创业，是日本最北的酒藏；旭川、上川等地也用雪融水和道产米酿酒。",
+                "en": "Hokkaido has few breweries, but distinctive ones: Mashike's Kunimare, founded in 1882, is Japan's northernmost, and Asahikawa and Kamikawa also brew with snowmelt and local rice.",
+                "ja": "北海道の酒蔵は多くありませんが個性的。増毛の「國稀」は1882年創業の日本最北の酒蔵で、旭川や上川でも雪どけ水と道産米で仕込んでいます。"
               },
               "placeIds": [
                 "asahikawa",
+                "rumoi-mashike",
                 "daisetsuzan"
               ]
             }

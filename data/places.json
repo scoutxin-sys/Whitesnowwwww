@@ -542,6 +542,254 @@
       ]
     },
     {
+      "id": "rumoi-mashike",
+      "region": "north",
+      "emoji": "🍶",
+      "name": {
+        "zh": "留萌・增毛",
+        "en": "Rumoi · Mashike",
+        "ja": "留萌・増毛"
+      },
+      "summary": {
+        "zh": "日本海沿岸的鲱鱼之乡。增毛有日本最北的酒藏「国稀」和重要文化财「旧商家丸一本间家」，老街像时间停住了一样；留萌以鲱鱼子加工和黄金岬的夕阳闻名。",
+        "en": "Herring country on the Sea of Japan. Mashike has Kunimare, Japan's northernmost sake brewery, and the Honma merchant house, an Important Cultural Property, in streets where time seems to have stopped; Rumoi is known for herring roe and sunsets at Cape Ogon.",
+        "ja": "日本海のニシンの町。増毛には日本最北の酒蔵「國稀」や重要文化財「旧商家丸一本間家」が残り、時が止まったような町並み。留萌は数の子と黄金岬の夕日で知られます。"
+      },
+      "bestSeason": {
+        "zh": "夏～秋（海鲜、夕阳）",
+        "en": "Summer–autumn (seafood and sunsets)",
+        "ja": "夏〜秋（海の幸と夕日）"
+      },
+      "highlights": [
+        {
+          "zh": "国稀酒造：1882年创业的日本最北酒藏，可以参观和试饮",
+          "en": "Kunimare Brewery: Japan's northernmost, founded 1882 — tours and tastings",
+          "ja": "國稀酒造：1882年創業の日本最北の酒蔵。見学・試飲も"
+        },
+        {
+          "zh": "旧商家丸一本间家（国家重要文化财）",
+          "en": "The Honma merchant house (Important Cultural Property)",
+          "ja": "旧商家丸一本間家（国の重要文化財）"
+        },
+        {
+          "zh": "旧增毛站和电影《驿 STATION》的外景地",
+          "en": "The old Mashike Station and locations from the film 'Station'",
+          "ja": "旧増毛駅と映画『駅 STATION』のロケ地"
+        },
+        {
+          "zh": "留萌黄金岬的日本海夕阳",
+          "en": "Sea of Japan sunsets at Cape Ogon, Rumoi",
+          "ja": "留萌・黄金岬の日本海に沈む夕日"
+        }
+      ],
+      "history": [
+        {
+          "period": {
+            "zh": "江户～明治",
+            "en": "Edo–Meiji",
+            "ja": "江戸〜明治"
+          },
+          "text": {
+            "zh": "鲱鱼渔业兴盛，增毛成为日本海沿岸的繁华港町。",
+            "en": "Herring fishing made Mashike a thriving Sea of Japan port.",
+            "ja": "ニシン漁で増毛は日本海有数のにぎわう港町に。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1882年",
+            "en": "1882",
+            "ja": "1882年"
+          },
+          "text": {
+            "zh": "本间泰藏创办酒藏（今国稀酒造）。",
+            "en": "Honma Taizo founded the brewery now known as Kunimare.",
+            "ja": "本間泰蔵が酒造業を始める（現・國稀酒造）。"
+          }
+        },
+        {
+          "period": {
+            "zh": "2003年",
+            "en": "2003",
+            "ja": "2003年"
+          },
+          "text": {
+            "zh": "旧商家丸一本间家被指定为国家重要文化财。",
+            "en": "The Honma merchant house was designated an Important Cultural Property.",
+            "ja": "旧商家丸一本間家が国の重要文化財に。"
+          }
+        },
+        {
+          "period": {
+            "zh": "2016年12月",
+            "en": "Dec 2016",
+            "ja": "2016年12月"
+          },
+          "text": {
+            "zh": "JR留萌本线留萌～增毛区间废止，增毛站结束了约95年的历史。",
+            "en": "The Rumoi–Mashike section of the JR Rumoi Line closed, ending Mashike Station's history.",
+            "ja": "留萌本線の留萌〜増毛間が廃止され、増毛駅が役目を終える。"
+          }
+        },
+        {
+          "period": {
+            "zh": "2023年4月",
+            "en": "Apr 2023",
+            "ja": "2023年4月"
+          },
+          "text": {
+            "zh": "石狩沼田～留萌区间也废止，现在到留萌主要靠巴士。",
+            "en": "The Ishikari-Numata–Rumoi section also closed; buses are now the main link to Rumoi.",
+            "ja": "石狩沼田〜留萌間も廃止され、留萌へはバスが中心に。"
+          }
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "高仓健的《驿 STATION》",
+            "en": "Ken Takakura's 'Station'",
+            "ja": "高倉健の『駅 STATION』"
+          },
+          "body": {
+            "zh": "1981年的电影《驿 STATION》以增毛为舞台，高仓健饰演的警察在年末的小酒馆遇到了一位女店主。电影里的老街、车站和港口至今还能找到，很多影迷专程来「巡礼」。",
+            "en": "The 1981 film 'Station' is set in Mashike, where Takakura's detective meets the owner of a small bar at year's end. The streets, station and harbour from the film can still be found, and fans come on pilgrimage.",
+            "ja": "1981年の映画『駅 STATION』は増毛が舞台。高倉健演じる刑事が年の瀬に小さな居酒屋の女将と出会います。映画の町並みや駅、港は今も残り、ファンが訪れます。"
+          }
+        }
+      ],
+      "people": [
+        {
+          "name": {
+            "zh": "本间泰藏",
+            "en": "Honma Taizo",
+            "ja": "本間泰蔵"
+          },
+          "body": {
+            "zh": "从佐渡来到增毛的商人，1875年开杂货店起家，后来经营和服、网元（渔业主）、海运和酿酒。据说他为了让鲱鱼季来打工的渔工「Yanshu」喝上好酒，才开始自己酿酒。",
+            "en": "A merchant from Sado who opened a general store in Mashike in 1875, then expanded into kimono, fishing-fleet ownership, shipping and brewing. He reportedly began brewing so the seasonal herring workers, the 'yanshu', would have good sake.",
+            "ja": "佐渡から来た商人で、1875年に雑貨店を開き、呉服・網元・海運・酒造へ事業を広げました。ニシン漁のヤン衆に飲ませる酒を自ら造ろうとしたのが酒造りの始まりとされます。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "鲱鱼御殿与「Yanshu」",
+            "en": "Herring mansions and the 'yanshu'",
+            "ja": "ニシン御殿とヤン衆"
+          },
+          "body": {
+            "zh": "鲱鱼季节，从本州东北来的季节渔工「Yanshu」挤满了日本海沿岸。网元赚了大钱盖起豪华的「鲱鱼御殿」。后来鲱鱼几乎消失，只留下这些建筑和民谣《Soran节》诉说当年。",
+            "en": "In herring season, seasonal workers from northern Honshu — the 'yanshu' — crowded the coast, and fleet owners built lavish 'herring mansions'. The herring later all but vanished, leaving the buildings and the Soran folk song to tell the tale.",
+            "ja": "ニシンの季節には東北から出稼ぎのヤン衆が押し寄せ、網元は豪華なニシン御殿を建てました。その後ニシンはほとんど姿を消し、建物とソーラン節が当時を伝えています。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "增毛的牡丹虾和甜虾",
+            "en": "Mashike botan and sweet shrimp",
+            "ja": "増毛のぼたんえび・甘えび"
+          },
+          "description": {
+            "zh": "增毛港据说是牡丹虾渔获量日本第一的港口，甜虾也很有名。",
+            "en": "Mashike port is said to land more botan shrimp than any other in Japan; its sweet shrimp are famous too.",
+            "ja": "増毛港はぼたんえびの漁獲高日本一といわれ、甘えびも名物です。"
+          },
+          "story": {
+            "zh": "秋天常有海鲜相关的活动，街上的海鲜店可以吃到刚捕上来的虾做的盖饭。",
+            "en": "In autumn there are often seafood events, and shops in town serve bowls of just-landed shrimp.",
+            "ja": "秋には海の幸のイベントが開かれることも多く、町の店ではとれたてのえびの丼が味わえます。"
+          }
+        },
+        {
+          "name": {
+            "zh": "留萌的鲱鱼子（数の子）",
+            "en": "Rumoi kazunoko (herring roe)",
+            "ja": "留萌の数の子"
+          },
+          "description": {
+            "zh": "鲱鱼卵用盐腌后的年节料理，口感脆。留萌是有名的鲱鱼子加工地。",
+            "en": "Salt-cured herring roe with a crunchy bite, a New Year's dish; Rumoi is a well-known processing centre.",
+            "ja": "ニシンの卵を塩漬けにした正月料理。コリコリの食感。留萌は数の子加工で知られます。"
+          },
+          "story": {
+            "zh": "鱼卵多象征「子孙繁荣」，所以是日本新年料理的必备。北海道近海的鲱鱼减少后，现在多用进口原料在留萌加工，留萌也因此以「鲱鱼子之城」自称。",
+            "en": "Many eggs symbolise many descendants, so it's a New Year staple. With local herring scarce, Rumoi now mostly processes imported roe — and still calls itself the kazunoko town.",
+            "ja": "卵が多いことから子孫繁栄の縁起物として正月に欠かせません。近海のニシンが減った今は輸入原料を留萌で加工し、「数の子のまち」を名乗っています。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "札幌 → 留萌（高速巴士）",
+            "en": "Sapporo → Rumoi (express bus)",
+            "ja": "札幌→留萌（高速バス）"
+          },
+          "time": {
+            "zh": "约2.5～3小时",
+            "en": "About 2.5–3 h",
+            "ja": "約2時間30分〜3時間"
+          },
+          "fare": {
+            "zh": "以各巴士公司官网为准",
+            "en": "See the bus company",
+            "ja": "各バス会社で確認"
+          },
+          "note": {
+            "zh": "留萌到增毛再坐当地巴士约30分钟。铁路大部分已废止，自驾更方便。",
+            "en": "Rumoi to Mashike is about 30 min by local bus. Most of the railway has closed, so driving is easier.",
+            "ja": "留萌から増毛へは路線バスで約30分。鉄道の多くが廃止されたので車が便利です。"
+          }
+        },
+        {
+          "icon": "🚗",
+          "name": {
+            "zh": "札幌开车（经深川留萌自动车道）",
+            "en": "Drive from Sapporo (via the Fukagawa–Rumoi Expressway)",
+            "ja": "札幌から車（深川留萌道経由）"
+          },
+          "time": {
+            "zh": "约2～2.5小时",
+            "en": "About 2–2.5 h",
+            "ja": "約2時間〜2時間30分"
+          },
+          "fare": {
+            "zh": "以NEXCO东日本官网为准",
+            "en": "See NEXCO East",
+            "ja": "NEXCO東日本で確認"
+          }
+        }
+      ],
+      "routeIds": [],
+      "sources": [
+        {
+          "title": "増毛の歴史的建造物（北海道開発局 留萌開発建設部）",
+          "url": "https://www.hkd.mlit.go.jp/rm/tiiki_sinkou/c2dl9l0000000po1-att/c2dl9l000000101s.pdf",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "増毛町の見どころ（まっぷる）",
+          "url": "https://www.mapple.net/pref/01481/spot/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "留萌本線 石狩沼田〜留萌間の廃止（マイナビニュース）",
+          "url": "https://news.mynavi.jp/article/20230331-rumoihonsen/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "増毛（北海道公式観光サイト）",
+          "url": "https://www.visit-hokkaido.jp/tw/spot/detail_12196.html",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
       "id": "otaru",
       "region": "west",
       "emoji": "🏮",
@@ -1451,6 +1699,174 @@
         {
           "title": "札幌からニセコ（NEWT）",
           "url": "https://newt.net/jpn/hokkaido/mag-940070232939",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "rusutsu",
+      "region": "west",
+      "emoji": "🎢",
+      "name": {
+        "zh": "留寿都",
+        "en": "Rusutsu",
+        "ja": "留寿都（ルスツ）"
+      },
+      "summary": {
+        "zh": "羊蹄山和洞爷湖之间的高原村庄。冬天是横跨3座山的大型滑雪场，夏天变成有过山车的游乐园和高尔夫度假区——一年四季都适合家庭出游。",
+        "en": "A highland village between Mt Yotei and Lake Toya. In winter it's a big ski resort across three mountains; in summer an amusement park with rollercoasters and golf — good for families in every season.",
+        "ja": "羊蹄山と洞爺湖のあいだの高原の村。冬は3つの山にまたがる大きなスキー場、夏はジェットコースターのある遊園地とゴルフのリゾートに。一年中家族で楽しめます。"
+      },
+      "bestSeason": {
+        "zh": "冬（滑雪12～4月）／夏（游乐园）",
+        "en": "Winter (skiing Dec–Apr) / summer (amusement park)",
+        "ja": "冬（スキー12〜4月）／夏（遊園地）"
+      },
+      "highlights": [
+        {
+          "zh": "横跨3座山、约37条雪道的滑雪场，能边滑边看羊蹄山和洞爷湖",
+          "en": "Skiing across three mountains and about 37 runs, with views of Mt Yotei and Lake Toya",
+          "ja": "3つの山・約37コースのスキー場。羊蹄山や洞爺湖を眺めながら滑走"
+        },
+        {
+          "zh": "夏季游乐园和72洞高尔夫",
+          "en": "Summer amusement park and 72 holes of golf",
+          "ja": "夏の遊園地と72ホールのゴルフ"
+        },
+        {
+          "zh": "附近的京极「吹出公园」：羊蹄山的涌泉",
+          "en": "Nearby Fukidashi Park in Kyogoku: Mt Yotei spring water",
+          "ja": "近くの京極「ふきだし公園」：羊蹄山の湧き水"
+        }
+      ],
+      "history": [
+        {
+          "period": {
+            "zh": "明治时代",
+            "en": "Meiji era",
+            "ja": "明治時代"
+          },
+          "text": {
+            "zh": "移民来到羊蹄山南麓的高原开垦，以畑作为主。",
+            "en": "Settlers came to clear the highland south of Mt Yotei, mainly for field crops.",
+            "ja": "羊蹄山南麓の高原に移住者が入り、畑作中心の開拓が進む。"
+          }
+        },
+        {
+          "period": {
+            "zh": "现在",
+            "en": "Today",
+            "ja": "現在"
+          },
+          "text": {
+            "zh": "以大型度假区和高原蔬菜闻名，冬季吸引大量海外滑雪客。",
+            "en": "Known for its big resort and highland vegetables, drawing many overseas skiers in winter.",
+            "ja": "大型リゾートと高原野菜で知られ、冬は海外からのスキー客も多く訪れます。"
+          }
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "「宝石一样的粉雪」与家庭旅行",
+            "en": "Powder snow and family trips",
+            "ja": "パウダースノーと家族旅行"
+          },
+          "body": {
+            "zh": "留寿都和二世古一样有很干的粉雪，但离札幌和新千岁机场都比较近，又有游乐园、室内泳池等设施，常被推荐给带小孩的家庭。冬天有从札幌出发的免费巴士（需预约），夏天可以和洞爷湖、登别温泉连在一起玩。",
+            "en": "Rusutsu has dry powder like Niseko, but it's closer to Sapporo and New Chitose and has an amusement park and indoor pool, so it's often recommended for families with kids. In winter there's a free bus from Sapporo (booking required); in summer it pairs well with Lake Toya and Noboribetsu.",
+            "ja": "ルスツもニセコと同じく軽いパウダースノーですが、札幌や新千歳空港から比較的近く、遊園地や屋内プールもあり子ども連れにおすすめ。冬は札幌から無料バス（要予約）、夏は洞爺湖や登別温泉と組み合わせて。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "羊蹄山的涌泉",
+            "en": "Mt Yotei's spring water",
+            "ja": "羊蹄山の湧き水"
+          },
+          "body": {
+            "zh": "羊蹄山上的雪水渗入地下，据说经过几十年才在山脚涌出。附近的京极町吹出公园每天涌出大量泉水，当地人和游客都会带着水瓶来接。",
+            "en": "Snowmelt from Mt Yotei seeps underground and is said to take decades to emerge at its foot. At Fukidashi Park in nearby Kyogoku huge volumes gush out every day, and locals and visitors come with bottles to fill.",
+            "ja": "羊蹄山の雪どけ水は地下にしみ込み、何十年もかけてふもとに湧き出すといわれます。近くの京極町ふきだし公園には毎日大量の水が湧き、地元の人も旅行者もボトルを持って汲みに来ます。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "羊蹄山麓的高原蔬菜",
+            "en": "Highland vegetables of the Yotei foothills",
+            "ja": "羊蹄山麓の高原野菜"
+          },
+          "description": {
+            "zh": "火山灰土壤和昼夜温差，让马铃薯、萝卜、芦笋等特别甜。",
+            "en": "Volcanic soil and big day–night swings make potatoes, daikon and asparagus extra sweet.",
+            "ja": "火山灰の土と寒暖差で、じゃがいも・大根・アスパラが甘く育ちます。"
+          },
+          "story": {
+            "zh": "夏秋沿路的道之驿和直卖所可以买到刚收的蔬菜，在度假区的餐厅也常用当地食材。",
+            "en": "In summer and autumn, roadside stations and farm stands sell just-picked produce, and the resort's restaurants use local ingredients too.",
+            "ja": "夏から秋は道の駅や直売所でとれたて野菜が買え、リゾートのレストランでも地元の食材が使われます。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "札幌 → 留寿都（度假区巴士「Rusutsu号」）",
+            "en": "Sapporo → Rusutsu (resort bus 'Rusutsu-go')",
+            "ja": "札幌→ルスツ（リゾートバス「ルスツ号」）"
+          },
+          "time": {
+            "zh": "约90分钟～2小时",
+            "en": "About 90 min–2 h",
+            "ja": "約90分〜2時間"
+          },
+          "fare": {
+            "zh": "冬季免费（需网上预约），以官网为准",
+            "en": "Free in winter (online booking required) — see official site",
+            "ja": "冬季は無料（要Web予約）、公式サイトで確認"
+          }
+        },
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "新千岁机场 → 留寿都（巴士「Big Lands号」）",
+            "en": "New Chitose Airport → Rusutsu ('Big Lands' bus)",
+            "ja": "新千歳空港→ルスツ（バス「ビッグランズ号」）"
+          },
+          "time": {
+            "zh": "约2小时",
+            "en": "About 2 h",
+            "ja": "約2時間"
+          },
+          "fare": {
+            "zh": "收费，以官网为准",
+            "en": "Paid — see official site",
+            "ja": "有料、公式サイトで確認"
+          }
+        }
+      ],
+      "routeIds": [
+        "hokkaido-ski-resorts"
+      ],
+      "sources": [
+        {
+          "title": "ルスツリゾートの詳細データ（ウォーカープラス）",
+          "url": "https://summer.walkerplus.com/odekake/detail/ar0101s14410/data.html",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "留寿都滑雪場（LIVE JAPAN）",
+          "url": "https://livejapan.com/zh-cn/in-hokkaido/in-pref-hokkaido/in-niseko_rusutsu/spot-lj0007779/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "ウェスティン ルスツリゾート",
+          "url": "https://www.marriott.com/ja/hotels/ctswi-the-westin-rusutsu-resort/",
           "checkedAt": "2026-12-11"
         }
       ]
@@ -2973,6 +3389,441 @@
         {
           "title": "北海道開拓の村で「馬そり」に乗車（旅行読売）",
           "url": "https://tabi-mag.jp/kaitaku-horsesleigh/",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "yubari",
+      "region": "central",
+      "emoji": "🍈",
+      "name": {
+        "zh": "夕张",
+        "en": "Yubari",
+        "ja": "夕張"
+      },
+      "summary": {
+        "zh": "曾经的煤都，鼎盛时期人口超过10万；煤矿关闭后经历了财政破产，至今仍在重建。煤矿博物馆、电影《幸福的黄手帕》外景地，还有日本最有名的哈密瓜——一座让人思考城市兴衰的小城。",
+        "en": "A former coal capital whose population once topped 100,000; after the mines closed it went bankrupt and is still rebuilding. A coal museum, the set of the film 'The Yellow Handkerchief', and Japan's most famous melons — a small town that makes you think about how places rise and fall.",
+        "ja": "かつて人口10万人を超えた炭都。閉山後に財政破綻を経験し、今も再建の途上です。石炭博物館、映画『幸福の黄色いハンカチ』のロケ地、そして日本一有名なメロン――まちの盛衰を考えさせる小さな町です。"
+      },
+      "bestSeason": {
+        "zh": "夏（哈密瓜季约6～8月）",
+        "en": "Summer (melon season about Jun–Aug)",
+        "ja": "夏（メロンの旬は6〜8月ごろ）"
+      },
+      "highlights": [
+        {
+          "zh": "夕张市石炭博物馆：据称是日本规模最大的煤矿博物馆，可以走进模拟坑道",
+          "en": "Yubari Coal Mine Museum — billed as Japan's largest — with a walk-in mock mine",
+          "ja": "夕張市石炭博物館：国内最大規模の炭鉱博物館とされ、模擬坑道も"
+        },
+        {
+          "zh": "《幸福的黄手帕》思い出广场：电影里的旧矿工住宅和满墙黄手帕",
+          "en": "'Yellow Handkerchief' memorial square: the film's old miners' house, walls covered in yellow notes",
+          "ja": "幸福の黄色いハンカチ想い出ひろば：映画の炭鉱住宅と黄色いメッセージ"
+        },
+        {
+          "zh": "道之驿「夕张Melode」：夕张哈密瓜的甜点和周边",
+          "en": "Michi-no-eki Yubari Melord: melon sweets and goods",
+          "ja": "道の駅「夕張メロード」：メロンスイーツやグッズ"
+        }
+      ],
+      "history": [
+        {
+          "period": {
+            "zh": "1888年",
+            "en": "1888",
+            "ja": "1888年"
+          },
+          "text": {
+            "zh": "据说这一年在夕张发现了煤层，此后大型煤矿陆续开采。",
+            "en": "Coal seams were reportedly discovered in Yubari, and large mines soon followed.",
+            "ja": "この年に夕張で石炭の露頭が見つかったとされ、その後大規模な炭鉱開発が進む。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1960年前后",
+            "en": "Around 1960",
+            "ja": "1960年ごろ"
+          },
+          "text": {
+            "zh": "人口达到约11万多人的高峰。",
+            "en": "Population peaked at over 110,000.",
+            "ja": "人口が11万人を超えてピークに。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1990年",
+            "en": "1990",
+            "ja": "1990年"
+          },
+          "text": {
+            "zh": "市内最后的煤矿关闭，城市转向「从煤矿到观光」。",
+            "en": "The last mine closed and the city turned 'from coal to tourism'.",
+            "ja": "市内最後の炭鉱が閉山し、「炭鉱から観光へ」を掲げる。"
+          }
+        },
+        {
+          "period": {
+            "zh": "2006～2007年",
+            "en": "2006–07",
+            "ja": "2006〜07年"
+          },
+          "text": {
+            "zh": "大规模观光投资失败、借款膨胀，约353亿日元的赤字曝光，夕张事实上破产。",
+            "en": "Failed tourism investment and hidden borrowing left a deficit of about ¥35.3 billion; Yubari effectively went bankrupt.",
+            "ja": "観光開発の失敗と借金の膨張で約353億円の赤字が表面化し、事実上の財政破綻。"
+          }
+        },
+        {
+          "period": {
+            "zh": "2010年起",
+            "en": "From 2010",
+            "ja": "2010年〜"
+          },
+          "text": {
+            "zh": "成为全国唯一的「财政再生团体」，一边缩减行政一边还债，人口已不到6千人。",
+            "en": "Japan's only 'fiscal rehabilitation' municipality, cutting services while repaying debt; population is now under 6,000.",
+            "ja": "全国唯一の財政再生団体として返済を続け、人口は6千人を割り込む。"
+          }
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "《幸福的黄手帕》",
+            "en": "'The Yellow Handkerchief'",
+            "ja": "『幸福の黄色いハンカチ』"
+          },
+          "body": {
+            "zh": "1977年山田洋次导演的电影：刚出狱的男人（高仓健饰）写信给妻子，「如果你还愿意等我，就在家门口挂上黄手帕」。结尾满天飘扬的黄手帕就拍摄于夕张的旧矿工住宅。现在这里还挂着黄手帕，访客可以写下自己的留言贴在墙上。",
+            "en": "Yoji Yamada's 1977 film: a man just out of prison (Ken Takakura) writes to his wife, 'if you'll still have me, hang a yellow handkerchief outside the house'. The finale's sky full of yellow handkerchiefs was shot at an old miners' house in Yubari. They still fly there, and visitors pin their own messages to the walls.",
+            "ja": "1977年の山田洋次監督作品。出所した男（高倉健）が妻に「まだ待っていてくれるなら、黄色いハンカチを掲げてくれ」と手紙を送ります。ラストの空いっぱいのハンカチは夕張の炭鉱住宅で撮影されました。今もハンカチがはためき、訪れた人が黄色いメッセージを壁に貼っていきます。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "矿工的「炭住」文化",
+            "en": "Mining-town life",
+            "ja": "炭住の暮らし"
+          },
+          "body": {
+            "zh": "煤矿时代，工人和家属住在公司提供的长屋「炭住」里，澡堂、医院、电影院都由公司经营，邻里之间像大家庭一样。石炭博物馆和城里残留的炭住，可以感受那种生活。",
+            "en": "In the coal era, miners' families lived in company row houses ('tanju'), with company-run baths, hospitals and cinemas — neighbours like one big family. The museum and the remaining houses let you sense that life.",
+            "ja": "炭鉱時代、労働者と家族は会社の長屋「炭住」に住み、風呂も病院も映画館も会社が運営、近所は大家族のようでした。石炭博物館や残る炭住でその暮らしにふれられます。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "夕张哈密瓜",
+            "en": "Yubari melon",
+            "ja": "夕張メロン"
+          },
+          "description": {
+            "zh": "红肉、香气浓郁、入口即化的高级哈密瓜，品种是「夕张King」。",
+            "en": "Orange-fleshed, intensely fragrant, melt-in-the-mouth luxury melons of the Yubari King variety.",
+            "ja": "赤肉で香り高く、とろけるような食感の高級メロン。品種は「夕張キング」。"
+          },
+          "story": {
+            "zh": "煤矿地带的火山灰土壤不适合种稻，农民们在1960年代初组织起来专攻哈密瓜，后来成了日本第一个取得地域品牌的水果之一。初上市的一对哈密瓜在拍卖会上常拍出天价，是每年的新闻。",
+            "en": "The volcanic-ash soil of the coalfield was poor for rice, so farmers organised in the early 1960s to specialise in melons — later one of Japan's first regional-brand fruits. Each year's first pair fetches a record price at auction and makes the news.",
+            "ja": "火山灰の土地は稲作に向かず、農家が1960年代初めに組合をつくってメロンに特化。のちに地域ブランドの先駆けの一つとなり、初競りのご祝儀価格は毎年ニュースになります。"
+          }
+        },
+        {
+          "name": {
+            "zh": "夕张咖喱荞麦面",
+            "en": "Yubari curry soba",
+            "ja": "夕張カレーそば"
+          },
+          "description": {
+            "zh": "浓稠的咖喱汤配荞麦面，夕张的本地味道。",
+            "en": "Thick curry broth over soba noodles — Yubari's local taste.",
+            "ja": "とろみのあるカレーとそば。夕張のご当地の味。"
+          },
+          "story": {
+            "zh": "据说是给从井下上来的矿工吃的，能快速暖身、填饱肚子。现在当地有推广团体，好几家店各有做法。",
+            "en": "Said to have fed miners coming up from the pits — warming and filling, fast. A local promotion group now champions it, and several shops each have their own version.",
+            "ja": "坑内から上がった炭鉱マンが手早く温まり腹を満たせるよう生まれたといわれます。今は普及団体もあり、店ごとに味が違います。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "札幌 → 夕张（高速巴士／JR＋巴士）",
+            "en": "Sapporo → Yubari (express bus / JR + bus)",
+            "ja": "札幌→夕張（高速バス／JR＋バス）"
+          },
+          "time": {
+            "zh": "约1.5～2小时",
+            "en": "About 1.5–2 h",
+            "ja": "約1時間30分〜2時間"
+          },
+          "fare": {
+            "zh": "以各巴士公司官网为准",
+            "en": "See the bus company",
+            "ja": "各バス会社で確認"
+          },
+          "note": {
+            "zh": "JR夕张支线已于2019年废止，现在主要靠巴士。班次不多，回程请提前确认。",
+            "en": "The JR Yubari branch line closed in 2019; buses are now the main link. Services are few — check your return in advance.",
+            "ja": "JR夕張支線は2019年に廃止され、今はバスが中心。本数が少ないので帰りの便も事前に確認を。"
+          }
+        }
+      ],
+      "routeIds": [],
+      "sources": [
+        {
+          "title": "幸福の黄色いハンカチ想い出ひろば（北海道公式観光サイト）",
+          "url": "https://www.visit-hokkaido.jp/spot/detail_10260.html",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "夕張市の財政再建の現状と課題（関西大学）",
+          "url": "https://kansai-u.repo.nii.ac.jp/record/8563/files/KU-1100-20140910-04.pdf",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "夕張市への財政再建支援（北海道庁）",
+          "url": "https://www.pref.hokkaido.lg.jp/ss/scs/saiken.html",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "夕張市の見どころ（まっぷる）",
+          "url": "https://www.mapple.net/pref/01209/spot/",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "hidaka",
+      "region": "central",
+      "emoji": "🐎",
+      "name": {
+        "zh": "日高（新冠・静内・浦河・襟裳）",
+        "en": "Hidaka (Niikappu, Shizunai, Urakawa, Erimo)",
+        "ja": "日高（新冠・静内・浦河・えりも）"
+      },
+      "summary": {
+        "zh": "日本赛马的故乡：日高地区出生的轻种马约占全国八成，海边牧场里随处可见母马和小马。春天有约7公里的「二十间道路樱花并木」，南端是风很大的襟裳岬，还有联合国教科文组织世界地质公园「Apoi岳」。",
+        "en": "The cradle of Japanese racing: about 80% of the country's light horses are born in Hidaka, and mares and foals graze in seaside paddocks everywhere. Spring brings the 7-km Nijikken cherry avenue; at the tip lies windswept Cape Erimo, plus the Mt Apoi UNESCO Global Geopark.",
+        "ja": "日本の競走馬のふるさと。日高で生まれる軽種馬は全国の約8割で、海沿いの牧場には母馬と仔馬の姿。春は約7kmの二十間道路桜並木、南端には風の岬・襟裳岬、ユネスコ世界ジオパークのアポイ岳もあります。"
+      },
+      "bestSeason": {
+        "zh": "春（樱花5月上旬前后、小马）～夏",
+        "en": "Spring (cherries around early May, foals) to summer",
+        "ja": "春（桜は5月上旬ごろ、仔馬）〜夏"
+      },
+      "highlights": [
+        {
+          "zh": "新冠・静内一带的牧场风景（参观请遵守规定）",
+          "en": "Stud-farm landscapes around Niikappu and Shizunai (follow visiting rules)",
+          "ja": "新冠・静内周辺の牧場風景（見学はルールを守って）"
+        },
+        {
+          "zh": "二十间道路樱花并木：约7公里的虾夷山樱，北海道遗产",
+          "en": "Nijikken Road cherry avenue: about 7 km of Ezo mountain cherries, a Hokkaido Heritage",
+          "ja": "二十間道路桜並木：約7kmのエゾヤマザクラ、北海道遺産"
+        },
+        {
+          "zh": "Apoi岳世界地质公园：地幔岩「橄榄岩」和稀有高山植物",
+          "en": "Mt Apoi Geopark: mantle peridotite and rare alpine plants",
+          "ja": "アポイ岳ジオパーク：マントル由来のかんらん岩と希少な高山植物"
+        },
+        {
+          "zh": "襟裳岬：强风、海豹和延伸入海的岩礁",
+          "en": "Cape Erimo: fierce wind, seals and reefs running out to sea",
+          "ja": "襟裳岬：強風、アザラシ、海へ延びる岩礁"
+        }
+      ],
+      "history": [
+        {
+          "period": {
+            "zh": "明治～大正",
+            "en": "Meiji–Taisho",
+            "ja": "明治〜大正"
+          },
+          "text": {
+            "zh": "皇室的新冠御料牧场设立，日高的马产业由此发展；二十间道路是当年为御料牧场修建的道路，约100年前种下了樱花。",
+            "en": "The imperial Niikappu stud farm was set up, launching Hidaka's horse industry; the Nijikken Road was built for it, and its cherries were planted about a century ago.",
+            "ja": "皇室の新冠御料牧場が置かれ、日高の馬産が発展。二十間道路は御料牧場のための道で、約100年前に桜が植えられました。"
+          }
+        },
+        {
+          "period": {
+            "zh": "2015年",
+            "en": "2015",
+            "ja": "2015年"
+          },
+          "text": {
+            "zh": "Apoi岳地质公园被认定为联合国教科文组织世界地质公园。",
+            "en": "Mt Apoi Geopark became a UNESCO Global Geopark.",
+            "ja": "アポイ岳ジオパークがユネスコ世界ジオパークに。"
+          }
+        },
+        {
+          "period": {
+            "zh": "2024年",
+            "en": "2024",
+            "ja": "2024年"
+          },
+          "text": {
+            "zh": "日高山脉一带升格为「日高山脉襟裳十胜国立公园」，是日本面积最大的国立公园之一。",
+            "en": "The Hidaka Mountains became Hidaka-sanmyaku Erimo Tokachi National Park, among Japan's largest.",
+            "ja": "日高山脈一帯が「日高山脈襟裳十勝国立公園」に。国内最大級の国立公園です。"
+          }
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "Apoi岳：从地幔来的山",
+            "en": "Mt Apoi: a mountain from the mantle",
+            "ja": "アポイ岳：マントルから来た山"
+          },
+          "body": {
+            "zh": "大约1300万年前两个板块碰撞，把原本在地下深处的地幔岩石推上了地表，这就是Apoi岳的「幌满橄榄岩」。这种岩石让一般植物难以生长，反而让许多高山植物在海拔只有810米的地方生存下来，高山植物群落是国家特别天然纪念物。",
+            "en": "About 13 million years ago two plates collided and pushed mantle rock from deep underground to the surface: Mt Apoi's Horoman peridotite. The rock is hostile to ordinary plants, letting alpine species survive at just 810 m; its alpine flora is a Special Natural Monument.",
+            "ja": "約1300万年前、二つのプレートの衝突で地下深くのマントルの岩が地表へ押し上げられました。これがアポイ岳の「幌満かんらん岩体」。ふつうの植物が育ちにくい岩のため、標高810mでも高山植物が生き残り、その群落は国の特別天然記念物です。"
+          }
+        }
+      ],
+      "people": [
+        {
+          "name": {
+            "zh": "小栗帽（Oguri Cap）",
+            "en": "Oguri Cap",
+            "ja": "オグリキャップ"
+          },
+          "body": {
+            "zh": "1980年代末到1990年的超人气赛马，出身于日高地区的小牧场，从地方赛马一路打进中央赛马，掀起了日本的赛马热潮。日高的很多小牧场都梦想着培养出下一匹「小栗帽」。",
+            "en": "A wildly popular racehorse of the late 1980s–1990, bred on a small Hidaka farm, who rose from regional racing to the top of the national circuit and sparked a racing boom. Many small Hidaka farms still dream of raising the next one.",
+            "ja": "1980年代末〜1990年の大人気競走馬で、日高の小さな牧場の生まれ。地方競馬から中央へ駆け上がり、競馬ブームを巻き起こしました。日高の多くの小さな牧場が「次のオグリ」を夢見ています。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "参观牧场的礼仪",
+            "en": "Stud-farm etiquette",
+            "ja": "牧場見学のマナー"
+          },
+          "body": {
+            "zh": "赛马是很昂贵、很敏感的动物。不要擅自进入牧场、不要喂食或触摸马、不要用闪光灯、在路边停车不要挡住农用车。有些牧场和设施提供正式的参观机会，事先确认。",
+            "en": "Racehorses are valuable and sensitive. Don't enter paddocks uninvited, feed or touch horses, or use flash, and don't block farm vehicles when parking. Some farms and facilities offer official visits — check ahead.",
+            "ja": "競走馬は高価で繊細な動物です。無断で牧場に入らない、餌をやったり触ったりしない、フラッシュを使わない、路上駐車で農作業車をふさがない。公式の見学ができる牧場や施設もあるので事前に確認を。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "日高海带（三石昆布）",
+            "en": "Hidaka kombu (Mitsuishi kombu)",
+            "ja": "日高昆布（三石昆布）"
+          },
+          "description": {
+            "zh": "容易煮软、适合炖煮和做海带卷的海带，也能熬出温和的高汤。",
+            "en": "Kombu that softens quickly — ideal for simmered dishes and kombu rolls — and makes a gentle stock.",
+            "ja": "やわらかく煮えやすく、煮物や昆布巻きに向き、やさしいだしも取れる昆布。"
+          },
+          "story": {
+            "zh": "夏天日高沿岸的海滩上，渔民一家把采来的海带铺在石滩上晒干，是这里夏天的风景。",
+            "en": "In summer, fishing families spread freshly harvested kombu on the pebble beaches to dry — the season's signature scene on this coast.",
+            "ja": "夏の日高の浜では、漁師の家族がとった昆布を玉石の浜に並べて干す光景が見られます。"
+          }
+        },
+        {
+          "name": {
+            "zh": "襟裳的海鲜",
+            "en": "Erimo seafood",
+            "ja": "えりもの海の幸"
+          },
+          "description": {
+            "zh": "襟裳岬一带的海胆、海带和鱼类，岬角的食堂可以吃到。",
+            "en": "Sea urchin, kombu and fish from around Cape Erimo, served at the cape's eateries.",
+            "ja": "襟裳岬周辺のウニや昆布、魚。岬の食堂で味わえます。"
+          },
+          "story": {
+            "zh": "寒流和暖流在襟裳岬附近交汇，海产丰富；岬上一年里有很多天风速超过10米，被称为「风之岬」。",
+            "en": "Cold and warm currents meet off Cape Erimo, making for rich seafood — and the cape is so often blasted by winds over 10 m/s that it's called the 'cape of wind'.",
+            "ja": "寒流と暖流が出会う襟裳岬沖は海の幸が豊富。風速10m以上の日が多く「風の岬」と呼ばれます。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚗",
+          "name": {
+            "zh": "札幌开车（经日高自动车道）",
+            "en": "Drive from Sapporo (via the Hidaka Expressway)",
+            "ja": "札幌から車（日高道経由）"
+          },
+          "time": {
+            "zh": "到静内约2.5小时，到襟裳岬约4小时",
+            "en": "About 2.5 h to Shizunai, 4 h to Cape Erimo",
+            "ja": "静内まで約2時間30分、襟裳岬まで約4時間"
+          },
+          "fare": {
+            "zh": "以NEXCO东日本官网为准",
+            "en": "See NEXCO East",
+            "ja": "NEXCO東日本で確認"
+          },
+          "note": {
+            "zh": "日高本线鹉川～样似区间已于2021年废止，景点分散，自驾最方便。",
+            "en": "The JR Hidaka Line beyond Mukawa closed in 2021; sights are spread out, so a car is easiest.",
+            "ja": "日高本線の鵡川〜様似間は2021年に廃止。見どころが点在するので車が便利です。"
+          }
+        },
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "札幌 → 静内・浦河（高速巴士）",
+            "en": "Sapporo → Shizunai / Urakawa (express bus)",
+            "ja": "札幌→静内・浦河（高速バス）"
+          },
+          "time": {
+            "zh": "约3～4小时",
+            "en": "About 3–4 h",
+            "ja": "約3〜4時間"
+          },
+          "fare": {
+            "zh": "以各巴士公司官网为准",
+            "en": "See the bus company",
+            "ja": "各バス会社で確認"
+          }
+        }
+      ],
+      "routeIds": [],
+      "sources": [
+        {
+          "title": "二十間道路桜並木（ウェザーニュース）",
+          "url": "https://weathernews.jp/s/sakura/spot/3/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "日高の軽種馬生産（北海道開発局 室蘭開発建設部）",
+          "url": "https://www.hkd.mlit.go.jp/mr/tiiki_sinkou/tn6s9g0000004m1h-att/c5b1ee000000169x.pdf",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "アポイ岳ジオパーク（様似町）",
+          "url": "https://www.apoi-geopark.jp/file/pdf/samanipanhu.pdf",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "アポイ岳ジオパークビジターセンター（北海道公式観光サイト）",
+          "url": "https://www.visit-hokkaido.jp/spot/detail_13030.html",
           "checkedAt": "2026-12-11"
         }
       ]
@@ -5427,6 +6278,243 @@
         "drift-ice-okhotsk"
       ],
       "sources": []
+    },
+    {
+      "id": "kitami",
+      "region": "east",
+      "emoji": "🌿",
+      "name": {
+        "zh": "北见",
+        "en": "Kitami",
+        "ja": "北見"
+      },
+      "summary": {
+        "zh": "鄂霍次克地区最大的城市。1939年前后，北见的薄荷曾占世界市场约七成；现在是日本第一的洋葱产地，还有居民爱到出名的烤肉文化。去网走、知床的途中很适合停一站。",
+        "en": "The largest city in the Okhotsk region. Around 1939 Kitami mint held about 70% of the world market; today it's Japan's top onion producer, with a famously beloved yakiniku culture. A good stop on the way to Abashiri and Shiretoko.",
+        "ja": "オホーツク地域最大の都市。1939年ごろには北見のハッカが世界市場の約7割を占め、今は日本一の玉ねぎ産地。焼肉好きの町としても知られ、網走・知床への途中に立ち寄るのにぴったりです。"
+      },
+      "bestSeason": {
+        "zh": "全年（冬季-20℃也不稀奇）",
+        "en": "Year-round (−20°C is not unusual in winter)",
+        "ja": "通年（冬は−20℃も珍しくない）"
+      },
+      "highlights": [
+        {
+          "zh": "北见薄荷纪念馆・薄荷蒸馏馆：1935年建的洋风建筑，可看蒸馏示范",
+          "en": "Kitami Mint Memorial Museum & Distillery: a 1935 Western-style building with distilling demonstrations",
+          "ja": "北見ハッカ記念館・薄荷蒸溜館：1935年築の洋館、蒸溜の実演も"
+        },
+        {
+          "zh": "北见烤肉：冬天也在室外烤的「冬季烤肉」",
+          "en": "Kitami yakiniku — even grilled outdoors in winter",
+          "ja": "北見焼肉：冬に屋外で焼く「真冬の焼肉」も"
+        },
+        {
+          "zh": "鄂霍次克北见盐炒面",
+          "en": "Okhotsk Kitami shio yakisoba",
+          "ja": "オホーツク北見塩焼きそば"
+        }
+      ],
+      "history": [
+        {
+          "period": {
+            "zh": "1897年",
+            "en": "1897",
+            "ja": "1897年"
+          },
+          "text": {
+            "zh": "屯田兵入植「野付牛」（北见的旧称），开始开垦。",
+            "en": "Tondenhei settled 'Nokkeushi' (Kitami's old name) and began clearing land.",
+            "ja": "屯田兵が野付牛（北見の旧称）に入植し、開墾が始まる。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1939年前后",
+            "en": "Around 1939",
+            "ja": "1939年ごろ"
+          },
+          "text": {
+            "zh": "薄荷产业达到顶峰，占世界市场约七成。",
+            "en": "Mint production peaked at about 70% of the world market.",
+            "ja": "ハッカ産業が最盛期を迎え、世界シェアの約7割に。"
+          }
+        },
+        {
+          "period": {
+            "zh": "战后",
+            "en": "Post-war",
+            "ja": "戦後"
+          },
+          "text": {
+            "zh": "合成薄荷醇和进口品让产业衰退，薄荷工厂关闭后，1983年建筑捐赠给北见市。",
+            "en": "Synthetic menthol and imports caused decline; after the mint factory closed, its buildings were donated to the city in 1983.",
+            "ja": "合成ハッカや輸入品で衰退。工場閉鎖後、1983年に建物が北見市へ寄贈される。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1986年",
+            "en": "1986",
+            "ja": "1986年"
+          },
+          "text": {
+            "zh": "工厂的研究所改建为北见薄荷纪念馆开放。",
+            "en": "The factory's laboratory reopened as the Kitami Mint Memorial Museum.",
+            "ja": "工場の研究所が北見ハッカ記念館として公開。"
+          }
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "薄荷王国",
+            "en": "The mint kingdom",
+            "ja": "ハッカ王国"
+          },
+          "body": {
+            "zh": "寒冷干燥的北见很适合种薄荷，昭和初期北见的薄荷油出口到世界各地，城市因此繁荣。薄荷纪念馆里展示着当年的蒸馏设备和出口用的标签，在隔壁的蒸馏馆还能闻到刚蒸出来的薄荷香，也可以买薄荷油做伴手礼。",
+            "en": "Cold, dry Kitami suited mint perfectly, and in the early Showa era its mint oil was exported worldwide, making the city rich. The museum displays old stills and export labels; next door you can smell freshly distilled mint and buy mint oil to take home.",
+            "ja": "冷涼で乾燥した北見はハッカ栽培に適し、昭和初期には北見のハッカ油が世界中に輸出され町を潤しました。記念館には当時の蒸溜装置や輸出用ラベルが並び、隣の蒸溜館では蒸したてのハッカの香りが。ハッカ油はおみやげにも。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "「冬季烤肉」",
+            "en": "'Midwinter yakiniku'",
+            "ja": "真冬の焼肉"
+          },
+          "body": {
+            "zh": "北见人特别爱吃烤肉，据说人均烤肉店数量在北海道名列前茅。冬天还有在零下的室外围着炭炉烤肉的活动「冬季烤肉祭」，穿着羽绒服吃烤肉是北见的特色。日期以北见市观光协会为准。",
+            "en": "Kitami loves yakiniku — it's said to have one of Hokkaido's highest numbers of yakiniku restaurants per person. In winter there's even an outdoor festival grilling over charcoal in sub-zero air, down jackets on. Check the Kitami tourism association for dates.",
+            "ja": "北見の人は焼肉好きで、人口あたりの焼肉店数は道内有数といわれます。冬には氷点下の屋外で七輪を囲む「北見厳寒の焼肉まつり」も。ダウンを着て焼肉、が北見流です。日程は北見市観光協会で確認を。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "鄂霍次克北见盐炒面",
+            "en": "Okhotsk Kitami shio yakisoba",
+            "ja": "オホーツク北見塩焼きそば"
+          },
+          "description": {
+            "zh": "用大颗扇贝和北见洋葱做的盐味炒面，有的店会附上洋葱可乐饼。",
+            "en": "Salt-seasoned fried noodles with big scallops and Kitami onions; some shops add an onion croquette.",
+            "ja": "大ぶりのホタテと北見の玉ねぎを使った塩焼きそば。玉ねぎコロッケがのる店も。"
+          },
+          "story": {
+            "zh": "为了用当地特产振兴地方，北见的餐厅们联合推出了这道菜，有统一的规则（如使用鄂霍次克的扇贝和北见的洋葱），各店在规则内发挥。",
+            "en": "Kitami restaurants created it together to promote local produce, with shared rules (Okhotsk scallops, Kitami onions) and room for each shop's creativity.",
+            "ja": "地元の特産品で町を盛り上げようと北見の飲食店が共同で開発。オホーツクのホタテや北見の玉ねぎを使うなどのルールの中で、店ごとに工夫しています。"
+          }
+        },
+        {
+          "name": {
+            "zh": "北见洋葱",
+            "en": "Kitami onions",
+            "ja": "北見の玉ねぎ"
+          },
+          "description": {
+            "zh": "北见是日本最大的洋葱产地，甜而多汁，秋天到处可见堆积如山的洋葱袋。",
+            "en": "Kitami is Japan's biggest onion producer — sweet and juicy, with mountains of onion sacks everywhere in autumn.",
+            "ja": "北見は日本一の玉ねぎ産地。甘くてみずみずしく、秋には玉ねぎの袋が山積みに。"
+          },
+          "story": {
+            "zh": "日照时间长、昼夜温差大，让洋葱特别甜。北见的洋葱也用在烤肉的蘸酱里，和烤肉文化分不开。",
+            "en": "Long sunshine and big day–night swings make them extra sweet. Kitami onions also go into the yakiniku dipping sauces — the two cultures are inseparable.",
+            "ja": "日照時間の長さと寒暖差が甘さを生みます。焼肉のたれにも北見の玉ねぎが使われ、焼肉文化と切り離せません。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚆",
+          "name": {
+            "zh": "札幌 → 北见（JR特急「鄂霍次克」）",
+            "en": "Sapporo → Kitami (JR Ltd. Exp. Okhotsk)",
+            "ja": "札幌→北見（JR特急「オホーツク」）"
+          },
+          "time": {
+            "zh": "约4.5小时",
+            "en": "About 4.5 h",
+            "ja": "約4時間30分"
+          },
+          "fare": {
+            "zh": "普通车指定席约9,990日元（2026年4月），以JR北海道官网为准",
+            "en": "About ¥9,990 reserved seat (Apr 2026) — see JR Hokkaido",
+            "ja": "普通車指定席で約9,990円（2026年4月）、JR北海道で確認"
+          },
+          "note": {
+            "zh": "北见站步行约10分钟到薄荷纪念馆。",
+            "en": "The Mint Memorial Museum is about a 10-min walk from Kitami Station.",
+            "ja": "北見駅からハッカ記念館まで徒歩約10分。"
+          }
+        },
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "札幌 → 北见（高速巴士「Dreamint鄂霍次克号」）",
+            "en": "Sapporo → Kitami (express bus 'Dreamint Okhotsk')",
+            "ja": "札幌→北見（高速バス「ドリーミントオホーツク号」）"
+          },
+          "time": {
+            "zh": "约4.5小时",
+            "en": "About 4.5 h",
+            "ja": "約4時間30分"
+          },
+          "fare": {
+            "zh": "大人单程约4,520日元起（网上购票，依日期变动）",
+            "en": "From about ¥4,520 one way online (varies by date)",
+            "ja": "大人片道4,520円〜（WEB、日によって変動）"
+          }
+        },
+        {
+          "icon": "✈️",
+          "name": {
+            "zh": "飞往女满别机场",
+            "en": "Fly to Memanbetsu Airport",
+            "ja": "女満別空港へ"
+          },
+          "time": {
+            "zh": "机场到北见开车约30分钟",
+            "en": "About 30 min by car to Kitami",
+            "ja": "空港から北見まで車で約30分"
+          },
+          "fare": {
+            "zh": "以航空公司官网为准",
+            "en": "See airline websites",
+            "ja": "航空会社公式サイトで確認"
+          }
+        }
+      ],
+      "routeIds": [
+        "drift-ice-okhotsk"
+      ],
+      "sources": [
+        {
+          "title": "北見ハッカ記念館・薄荷蒸溜館（北海道公式観光サイト）",
+          "url": "https://www.visit-hokkaido.jp/spot/detail_10131.html",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "北見ハッカ記念館が40周年（北海道新聞）",
+          "url": "https://www.hokkaido-np.co.jp/article/1302455/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "特急オホーツク 料金（JRグループ）",
+          "url": "https://jr-group.jp/ohotsuku-ryokin/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "北見の名物料理（食べログまとめ）",
+          "url": "https://tabelog.com/matome/22042/",
+          "checkedAt": "2026-12-11"
+        }
+      ]
     },
     {
       "id": "monbetsu",
