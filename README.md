@@ -62,3 +62,7 @@ npm run icons      # 由 public/icons/favicon.svg 重新生成图标
 ## 重点景点
 
 总览页每个区域（北・西・中・东・南）下面列出重点景点，点开是详情页（`#/place/<id>`），数据在 `data/places.json`：介绍、看点、背后的故事、乡土美食（含由来与小故事）、从札幌出发的交通方式，以及相关行程链接。还可以写可选的 `history`（历史发展时间线：`period` + `text`）、`people`（名人故事：`name` + `body`）、`customs`（乡土风俗：`name` + `body`），页面会显示为「🏛️ 历史发展」「👤 名人故事」「🎎 乡土风俗」。`region` 要对应 `data/overview.json` 里的区域 id；校验脚本会检查三语、交通至少一种、行程链接是否存在。这个文件也包含在新鲜度检查里。
+
+## 文化专题
+
+首页和总览页都有「📚 文化专题」入口（`#/topics`、`#/topic/<id>`），数据在 `data/topics.json`：每个专题有 `sections`（`heading`、可选 `intro`、`items`），每个条目有 `name`、`body`、可选的 `when`（时期）和 `placeIds`（链接到重点景点）。现有专题：阿伊努文化入门、北海道节日日历、北海道遗产、北海道的酒与饮料、北海道拉面地图。校验脚本会检查三语和景点链接，这个文件也包含在新鲜度检查里。

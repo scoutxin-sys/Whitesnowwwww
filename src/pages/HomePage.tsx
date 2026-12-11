@@ -92,6 +92,15 @@ export default function HomePage() {
             <p className="muted">{t('overviewCardText')}</p>
           </div>
         </Link>
+        <Link to="/topics" className="route-card overview-entry">
+          <span className="route-card-emoji" aria-hidden>
+            📚
+          </span>
+          <div>
+            <h2>{t('cultureTopics')} ›</h2>
+            <p className="muted">{t('cultureTopicsText')}</p>
+          </div>
+        </Link>
         {groups.length === 0 ? (
           <p className="empty">{t('noRoutes')}</p>
         ) : (

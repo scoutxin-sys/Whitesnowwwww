@@ -28,6 +28,8 @@ docs.push(['overview.json', JSON.parse(await readFile(new URL('../data/overview.
   // 重点景点：整个文件一个 checkedAt，各景点的来源分别检查
   const pd = JSON.parse(await readFile(new URL('../data/places.json', import.meta.url), 'utf8'));
   docs.push(['places.json', { checkedAt: pd.checkedAt, sources: pd.places.flatMap((p) => p.sources) }]);
+  const td = JSON.parse(await readFile(new URL('../data/topics.json', import.meta.url), 'utf8'));
+  docs.push(['topics.json', { checkedAt: td.checkedAt, sources: td.topics.flatMap((t) => t.sources) }]);
 }
 
 for (const [file, r] of docs) {

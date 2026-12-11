@@ -8,6 +8,7 @@ import { seasonLabel, type UiKey } from '../i18n/ui';
 import type { OverviewCategory, Season } from '../types/route';
 import LangSwitcher from '../components/LangSwitcher';
 import SourceList from '../components/SourceList';
+import TopicList from '../components/TopicList';
 import { isStale } from '../utils/freshness';
 
 const seasons: Season[] = ['spring', 'summer', 'autumn', 'winter'];
@@ -195,6 +196,11 @@ export default function OverviewPage() {
               })}
             </ul>
           )}
+        </section>
+        <section className="card">
+          <h3>📚 {t('cultureTopics')}</h3>
+          <p className="muted">{t('cultureTopicsText')}</p>
+          <TopicList />
         </section>
         <SourceList route={overview} />
       </main>
