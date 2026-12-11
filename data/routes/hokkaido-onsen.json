@@ -1,0 +1,1793 @@
+{
+  "id": "hokkaido-onsen",
+  "title": {
+    "zh": "北海道温泉合集：12处值得泡的好温泉",
+    "en": "Hokkaido Hot Springs: 12 Places Worth the Soak",
+    "ja": "北海道温泉めぐり：入りたい名湯12選"
+  },
+  "region": {
+    "id": "onsen",
+    "name": {
+      "zh": "全北海道・温泉",
+      "en": "All Hokkaido · Hot springs",
+      "ja": "北海道全域・温泉"
+    },
+    "order": 9
+  },
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "summary": {
+    "zh": "北海道是火山之地，温泉数量在日本数一数二。这里挑了12处：札幌近郊的定山溪、有9种泉质的登别、看烟花的洞爷湖、有猴子的汤之川、植物性的十胜川Moor温泉、强酸性的川汤、知床的免费露天「熊之汤」，还有挖石油挖出来的丰富温泉。每处都有泉质、故事和四季的看点。",
+    "en": "Hokkaido is volcanic country with among the most hot springs in Japan. Here are 12: Jozankei near Sapporo, Noboribetsu with nine kinds of water, Toya with its fireworks, Yunokawa and its monkeys, the plant-based moor water of Tokachigawa, strongly acidic Kawayu, Shiretoko's free open-air Kuma-no-yu — and Toyotomi, found while drilling for oil. Each comes with its water type, story and seasons.",
+    "ja": "火山の大地・北海道は温泉数も日本有数。札幌の奥座敷・定山渓、9種の泉質の登別、花火の洞爺湖、サルのいる湯の川、植物性のモール泉・十勝川、強酸性の川湯、知床の無料露天「熊の湯」、そして石油を掘って出た豊富温泉まで12か所。泉質と物語、四季の見どころを紹介します。"
+  },
+  "duration": {
+    "zh": "合集（一日～多日自由组合）",
+    "en": "Collection (mix day trips and overnights)",
+    "ja": "まとめ（日帰り〜複数泊を自由に）"
+  },
+  "emoji": "♨️",
+  "checkedAt": "2026-12-11",
+  "timeline": [
+    {
+      "day": 1,
+      "time": "09:00",
+      "title": {
+        "zh": "例：札幌出发，坐「河童Liner号」去定山溪",
+        "en": "Example: Kappa Liner bus from Sapporo to Jozankei",
+        "ja": "例：札幌から「かっぱライナー号」で定山渓へ"
+      },
+      "note": {
+        "zh": "约60分钟，需预约。",
+        "en": "About 60 min; reservation required.",
+        "ja": "約60分、要予約。"
+      }
+    },
+    {
+      "day": 1,
+      "time": "10:30",
+      "title": {
+        "zh": "溪谷散步、足汤、日归温泉",
+        "en": "Gorge walk, foot baths, day bathing",
+        "ja": "渓谷散策、足湯、日帰り入浴"
+      }
+    },
+    {
+      "day": 1,
+      "time": "13:30",
+      "title": {
+        "zh": "回札幌，坐高速温泉号去登别",
+        "en": "Back to Sapporo; highway bus to Noboribetsu",
+        "ja": "札幌へ戻り、高速おんせん号で登別へ"
+      },
+      "note": {
+        "zh": "约1小时40分～2小时20分，需预约。",
+        "en": "About 1 hr 40 min – 2 hr 20 min; reservation required.",
+        "ja": "約1時間40分〜2時間20分、要予約。"
+      }
+    },
+    {
+      "day": 1,
+      "time": "16:30",
+      "title": {
+        "zh": "地狱谷散步，住登别温泉",
+        "en": "Walk Hell Valley; stay at Noboribetsu",
+        "ja": "地獄谷を散策、登別温泉泊"
+      }
+    },
+    {
+      "day": 2,
+      "time": "09:30",
+      "title": {
+        "zh": "登别 → 洞爷湖（巴士到登别站，坐JR特急到洞爷站，再转巴士）",
+        "en": "Noboribetsu → Lake Toya (bus to Noboribetsu Station, JR express to Toya, then bus)",
+        "ja": "登別→洞爺湖（バスで登別駅、特急で洞爺駅、バスに乗り継ぎ）"
+      }
+    },
+    {
+      "day": 2,
+      "time": "12:00",
+      "title": {
+        "zh": "有珠山缆车、昭和新山",
+        "en": "Mt. Usu Ropeway and Showa-shinzan",
+        "ja": "有珠山ロープウェイ、昭和新山"
+      }
+    },
+    {
+      "day": 2,
+      "time": "20:45",
+      "title": {
+        "zh": "住洞爷湖温泉，泡着温泉看湖上烟花（约4月底～10月）",
+        "en": "Stay at Toyako Onsen and watch the fireworks from the bath (about late Apr – Oct)",
+        "ja": "洞爺湖温泉泊、湯船から花火（4月末〜10月ごろ）"
+      }
+    },
+    {
+      "day": 3,
+      "time": "10:00",
+      "title": {
+        "zh": "坐JR特急「北斗」回札幌（约1小时50分）",
+        "en": "JR Hokuto back to Sapporo (about 1 hr 50 min)",
+        "ja": "特急北斗で札幌へ（約1時間50分）"
+      }
+    }
+  ],
+  "transportOptions": [
+    {
+      "id": "onsen-circuit",
+      "icon": "🚌",
+      "name": {
+        "zh": "札幌近郊・道南温泉三连泡（巴士+JR）",
+        "en": "Sapporo-area & southern spa circuit (bus + JR)",
+        "ja": "札幌近郊・道南の湯めぐり（バス＋JR）"
+      },
+      "summary": {
+        "zh": "时间表用的走法：定山溪 → 登别 → 洞爷湖，全程不用开车。",
+        "en": "The schedule's route: Jozankei → Noboribetsu → Toya, no car needed.",
+        "ja": "スケジュールのルート。定山渓→登別→洞爺湖、車なしで。"
+      },
+      "totalTime": {
+        "zh": "三天两夜",
+        "en": "3 days, 2 nights",
+        "ja": "2泊3日"
+      },
+      "totalFare": {
+        "zh": "以官网为准",
+        "en": "See official site",
+        "ja": "公式サイトで確認"
+      },
+      "pros": [
+        {
+          "zh": "不用开雪路",
+          "en": "No snowy driving",
+          "ja": "雪道を運転しなくていい"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "巴士需提前预约，班次有限",
+          "en": "Buses need booking and are limited",
+          "ja": "バスは要予約で本数限定"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "札幌站",
+            "en": "Sapporo Station",
+            "ja": "札幌駅"
+          },
+          "to": {
+            "zh": "定山溪温泉",
+            "en": "Jozankei Onsen",
+            "ja": "定山渓温泉"
+          },
+          "mode": {
+            "zh": "河童Liner号（定铁巴士）",
+            "en": "Kappa Liner (Jotetsu Bus)",
+            "ja": "かっぱライナー号（じょうてつバス）"
+          },
+          "duration": {
+            "zh": "约60分钟",
+            "en": "About 60 min",
+            "ja": "約60分"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "boardingPoint": {
+            "zh": "札幌站前",
+            "en": "Sapporo Station area",
+            "ja": "札幌駅前"
+          },
+          "note": {
+            "zh": "需预约。",
+            "en": "Reservation required.",
+            "ja": "要予約。"
+          }
+        },
+        {
+          "from": {
+            "zh": "札幌站前巴士总站",
+            "en": "Sapporo Ekimae Bus Terminal",
+            "ja": "札幌駅前バスターミナル"
+          },
+          "to": {
+            "zh": "登别温泉",
+            "en": "Noboribetsu Onsen",
+            "ja": "登別温泉"
+          },
+          "mode": {
+            "zh": "高速温泉号（道南巴士）",
+            "en": "Highway bus Onsen-go (Donan Bus)",
+            "ja": "高速おんせん号（道南バス）"
+          },
+          "duration": {
+            "zh": "约1小时40分～2小时20分",
+            "en": "About 1 hr 40 min – 2 hr 20 min",
+            "ja": "約1時間40分〜2時間20分"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "boardingPoint": {
+            "zh": "札幌站前巴士总站",
+            "en": "Sapporo Ekimae Bus Terminal",
+            "ja": "札幌駅前バスターミナル"
+          },
+          "note": {
+            "zh": "需预约。",
+            "en": "Reservation required.",
+            "ja": "要予約。"
+          }
+        },
+        {
+          "from": {
+            "zh": "洞爷站",
+            "en": "Toya Station",
+            "ja": "洞爺駅"
+          },
+          "to": {
+            "zh": "札幌站",
+            "en": "Sapporo Station",
+            "ja": "札幌駅"
+          },
+          "mode": {
+            "zh": "JR特急「北斗」",
+            "en": "JR Hokuto",
+            "ja": "JR特急「北斗」"
+          },
+          "duration": {
+            "zh": "约1小时50分",
+            "en": "About 1 hr 50 min",
+            "ja": "約1時間50分"
+          },
+          "fare": {
+            "zh": "以JR北海道官网为准",
+            "en": "See JR Hokkaido",
+            "ja": "JR北海道で確認"
+          },
+          "boardingPoint": {
+            "zh": "洞爷站（从温泉街坐巴士约20分钟）",
+            "en": "Toya Station (about 20 min by bus from the spa town)",
+            "ja": "洞爺駅（温泉街からバス約20分）"
+          }
+        }
+      ],
+      "usedInTimeline": true
+    },
+    {
+      "id": "far-spas",
+      "icon": "✈️",
+      "name": {
+        "zh": "远一点的温泉（道东・道北）",
+        "en": "Farther afield (east & north)",
+        "ja": "遠くの温泉（道東・道北）"
+      },
+      "summary": {
+        "zh": "十胜川、川汤、罗臼、丰富都离札幌很远，建议配合「重点景点」里的带广、阿寒・摩周、知床、稚内页面安排。",
+        "en": "Tokachigawa, Kawayu, Rausu and Toyotomi are far from Sapporo — plan them with the Obihiro, Akan-Mashu, Shiretoko and Wakkanai pages under Key places.",
+        "ja": "十勝川・川湯・羅臼・豊富は札幌から遠いので、「主な見どころ」の帯広、阿寒・摩周、知床、稚内のページと合わせて計画を。"
+      },
+      "totalTime": {
+        "zh": "各1～2天",
+        "en": "1–2 days each",
+        "ja": "各1〜2日"
+      },
+      "totalFare": {
+        "zh": "以官网为准",
+        "en": "See official site",
+        "ja": "公式サイトで確認"
+      },
+      "pros": [
+        {
+          "zh": "人少、泉质特别",
+          "en": "Fewer people, unusual water",
+          "ja": "人が少なく泉質が個性的"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "交通时间长，很多地方开车更方便",
+          "en": "Long journeys; often easier by car",
+          "ja": "移動が長く、車が便利な場所が多い"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "札幌",
+            "en": "Sapporo",
+            "ja": "札幌"
+          },
+          "to": {
+            "zh": "带广（十胜川温泉）",
+            "en": "Obihiro (Tokachigawa Onsen)",
+            "ja": "帯広（十勝川温泉）"
+          },
+          "mode": {
+            "zh": "JR特急「Tokachi」「Ozora」+ 巴士",
+            "en": "JR Tokachi / Ozora + bus",
+            "ja": "JR特急「とかち」「おおぞら」＋バス"
+          },
+          "duration": {
+            "zh": "约2.5小时 + 巴士约30分",
+            "en": "About 2.5 hr + about 30 min bus",
+            "ja": "約2.5時間＋バス約30分"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "boardingPoint": {
+            "zh": "JR札幌站",
+            "en": "JR Sapporo Station",
+            "ja": "JR札幌駅"
+          }
+        },
+        {
+          "from": {
+            "zh": "钏路机场",
+            "en": "Kushiro Airport",
+            "ja": "釧路空港"
+          },
+          "to": {
+            "zh": "川汤温泉",
+            "en": "Kawayu Onsen",
+            "ja": "川湯温泉"
+          },
+          "mode": {
+            "zh": "租车",
+            "en": "Rental car",
+            "ja": "レンタカー"
+          },
+          "duration": {
+            "zh": "约1小时30分",
+            "en": "About 1 hr 30 min",
+            "ja": "約1時間30分"
+          },
+          "fare": {
+            "zh": "—",
+            "en": "—",
+            "ja": "—"
+          },
+          "boardingPoint": {
+            "zh": "钏路机场",
+            "en": "Kushiro Airport",
+            "ja": "釧路空港"
+          }
+        },
+        {
+          "from": {
+            "zh": "札幌",
+            "en": "Sapporo",
+            "ja": "札幌"
+          },
+          "to": {
+            "zh": "罗臼",
+            "en": "Rausu",
+            "ja": "羅臼"
+          },
+          "mode": {
+            "zh": "飞中标津机场 + 巴士/租车",
+            "en": "Fly to Nakashibetsu + bus or car",
+            "ja": "中標津空港へ飛行機＋バスかレンタカー"
+          },
+          "duration": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "boardingPoint": {
+            "zh": "丘珠/新千岁机场",
+            "en": "Okadama / New Chitose Airport",
+            "ja": "丘珠・新千歳空港"
+          }
+        },
+        {
+          "from": {
+            "zh": "稚内",
+            "en": "Wakkanai",
+            "ja": "稚内"
+          },
+          "to": {
+            "zh": "丰富温泉",
+            "en": "Toyotomi Onsen",
+            "ja": "豊富温泉"
+          },
+          "mode": {
+            "zh": "JR宗谷线 + 巴士",
+            "en": "JR Soya Line + bus",
+            "ja": "JR宗谷線＋バス"
+          },
+          "duration": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "boardingPoint": {
+            "zh": "JR稚内站",
+            "en": "JR Wakkanai Station",
+            "ja": "JR稚内駅"
+          },
+          "note": {
+            "zh": "2026年10月底宗谷线发生事故，部分区间改为代行巴士，以JR官网为准。",
+            "en": "After an accident in late Oct 2026, parts of the Soya Line run as replacement buses — check JR.",
+            "ja": "2026年10月末の事故で宗谷線は一部代行バス、JRで確認を。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rental-car",
+      "icon": "🚗",
+      "name": {
+        "zh": "自驾汤巡",
+        "en": "Self-drive spa hopping",
+        "ja": "レンタカーで湯めぐり"
+      },
+      "summary": {
+        "zh": "二世古温泉乡、白金温泉、川汤等山间温泉，自驾最自由。",
+        "en": "For mountain spas like Niseko, Shirogane and Kawayu, driving gives the most freedom.",
+        "ja": "ニセコ温泉郷、白金、川湯など山あいの温泉は車がいちばん自由。"
+      },
+      "totalTime": {
+        "zh": "自由安排",
+        "en": "Flexible",
+        "ja": "自由"
+      },
+      "totalFare": {
+        "zh": "以官网为准",
+        "en": "See official site",
+        "ja": "公式サイトで確認"
+      },
+      "pros": [
+        {
+          "zh": "可以一天泡好几处",
+          "en": "Several baths in a day",
+          "ja": "1日に何か所も入れる"
+        }
+      ],
+      "cons": [
+        {
+          "zh": "冬季雪路危险，泡完温泉别马上开长途",
+          "en": "Winter roads are dangerous; don't drive far right after a hot soak",
+          "ja": "冬の雪道は危険、湯上がりすぐの長距離運転は避けて"
+        }
+      ],
+      "legs": [
+        {
+          "from": {
+            "zh": "新千岁机场等",
+            "en": "New Chitose Airport etc.",
+            "ja": "新千歳空港など"
+          },
+          "to": {
+            "zh": "各温泉",
+            "en": "Each spa",
+            "ja": "各温泉"
+          },
+          "mode": {
+            "zh": "租车",
+            "en": "Rental car",
+            "ja": "レンタカー"
+          },
+          "duration": {
+            "zh": "视路线而定",
+            "en": "Depends on route",
+            "ja": "ルート次第"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "boardingPoint": {
+            "zh": "机场租车柜台",
+            "en": "Airport rental counters",
+            "ja": "空港のレンタカーカウンター"
+          }
+        }
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "area": {
+        "zh": "道央・札幌近郊",
+        "en": "Central · near Sapporo",
+        "ja": "道央・札幌近郊"
+      },
+      "name": {
+        "zh": "定山溪温泉（札幌）",
+        "en": "Jozankei Onsen (Sapporo)",
+        "ja": "定山渓温泉（札幌）"
+      },
+      "openingHours": {
+        "zh": "日归入浴时间以各设施为准",
+        "en": "Day-bathing hours vary by facility",
+        "ja": "日帰り入浴の時間は施設ごとに確認"
+      },
+      "ticket": {
+        "zh": "日归入浴费用以各设施为准",
+        "en": "Day-bathing fees vary by facility",
+        "ja": "日帰り入浴料は施設ごとに確認"
+      },
+      "highlights": [
+        {
+          "zh": "札幌市区坐巴士约1小时，札幌的「后花园」温泉",
+          "en": "About an hour by bus from central Sapporo — the city's backyard spa",
+          "ja": "札幌中心部からバスで約1時間、札幌の奥座敷"
+        },
+        {
+          "zh": "泉质：钠-氯化物泉（盐泉），暖身不易凉",
+          "en": "Sodium-chloride (salt) springs that keep you warm",
+          "ja": "泉質：ナトリウム-塩化物泉、湯冷めしにくい"
+        },
+        {
+          "zh": "温泉街到处是河童像，有免费足汤",
+          "en": "Kappa statues all over town, and free foot baths",
+          "ja": "温泉街にはかっぱ像、無料の足湯も"
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "新绿的溪谷",
+            "en": "Fresh green gorge",
+            "ja": "新緑の渓谷"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "溪流边散步、河童祭",
+            "en": "Riverside walks; kappa festival",
+            "ja": "渓流沿いの散策"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "溪谷红叶最有名（10月中旬前后）",
+            "en": "Famous autumn colour in the gorge (around mid-Oct)",
+            "ja": "渓谷の紅葉が名物（10月中旬ごろ）"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "1～2月的雪灯笼「雪灯路」",
+            "en": "Snow-lantern path in Jan–Feb",
+            "ja": "1〜2月の「雪灯路」"
+          }
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "修行僧美泉定山",
+            "en": "The ascetic monk Jozan",
+            "ja": "修験僧・美泉定山"
+          },
+          "body": {
+            "zh": "1866年，修行僧美泉定山在阿伊努人的带领下来到这个溪谷，发现了温泉源头。他决心把这里建成能治病的温泉场，克服许多困难打下了基础。后来人们为了纪念他，把这里叫做「定山溪」。温泉街到处可见的河童，则来自当地「河童渊」的传说。",
+            "en": "In 1866 the ascetic monk Jozan Misen, guided by Ainu people, came to this gorge and found the source. Determined to make it a healing spa, he overcame many hardships to lay its foundations, and the place was named Jozankei — 'Jozan's gorge' — in his honour. The kappa you see everywhere come from the local legend of the 'Kappa Pool'.",
+            "ja": "1866年、修験僧・美泉定山はアイヌの人々の案内でこの渓谷を訪れ、源泉に出会いました。湯治場として開こうと数々の困難を乗り越えて礎を築き、その功績から「定山渓」と名付けられました。街のあちこちにいるかっぱは、地元の「かっぱ淵」の伝説から。"
+          }
+        }
+      ]
+    },
+    {
+      "area": {
+        "zh": "道央・札幌近郊",
+        "en": "Central · near Sapporo",
+        "ja": "道央・札幌近郊"
+      },
+      "name": {
+        "zh": "丸驹温泉（支笏湖）",
+        "en": "Marukoma Onsen (Lake Shikotsu)",
+        "ja": "丸駒温泉（支笏湖）"
+      },
+      "openingHours": {
+        "zh": "日归入浴时间以各设施为准",
+        "en": "Day-bathing hours vary by facility",
+        "ja": "日帰り入浴の時間は施設ごとに確認"
+      },
+      "ticket": {
+        "zh": "日归入浴费用以各设施为准",
+        "en": "Day-bathing fees vary by facility",
+        "ja": "日帰り入浴料は施設ごとに確認"
+      },
+      "highlights": [
+        {
+          "zh": "湖边的天然露天浴池，温泉从脚下的石头里直接涌出",
+          "en": "A natural lakeside open-air bath, with hot water welling up from the stones underfoot",
+          "ja": "湖畔の天然露天風呂。足元の岩から直接湧き出る"
+        },
+        {
+          "zh": "浴池深度会随支笏湖的水位变化",
+          "en": "The bath's depth rises and falls with the lake level",
+          "ja": "支笏湖の水位に合わせて湯の深さが変わる"
+        },
+        {
+          "zh": "1915年开业的独栋老旅馆",
+          "en": "A single historic inn, open since 1915",
+          "ja": "1915年創業の一軒宿"
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "残雪的惠庭岳",
+            "en": "Lingering snow on Mt. Eniwa",
+            "ja": "残雪の恵庭岳"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "湖水透明，夕阳",
+            "en": "Clear water and sunsets",
+            "ja": "澄んだ湖と夕日"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "湖畔红叶",
+            "en": "Lakeside autumn colour",
+            "ja": "湖畔の紅葉"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "雪中露天、冰涛节",
+            "en": "Open-air bath in the snow; ice festival nearby",
+            "ja": "雪見露天と氷濤まつり"
+          }
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "马发现的温泉",
+            "en": "A spring found by horses",
+            "ja": "馬が見つけた温泉"
+          },
+          "body": {
+            "zh": "据说大正初期，惠庭岳山脚开采硫磺，运硫磺的马受了伤，就在这里的热水里休养恢复，人们因此知道了这个温泉。",
+            "en": "It's said that in the early Taisho era, horses hauling sulphur mined at the foot of Mt. Eniwa healed their injuries in the warm water here — which is how the spring became known.",
+            "ja": "大正初期、恵庭岳のふもとで採れた硫黄を運ぶ馬がけがをした際、ここで傷を癒したのが始まりと伝えられます。"
+          }
+        }
+      ]
+    },
+    {
+      "area": {
+        "zh": "道央西部・道南",
+        "en": "West & south",
+        "ja": "道央西部・道南"
+      },
+      "name": {
+        "zh": "登别温泉",
+        "en": "Noboribetsu Onsen",
+        "ja": "登別温泉"
+      },
+      "openingHours": {
+        "zh": "日归入浴时间以各设施为准",
+        "en": "Day-bathing hours vary by facility",
+        "ja": "日帰り入浴の時間は施設ごとに確認"
+      },
+      "ticket": {
+        "zh": "日归入浴费用以各设施为准",
+        "en": "Day-bathing fees vary by facility",
+        "ja": "日帰り入浴料は施設ごとに確認"
+      },
+      "highlights": [
+        {
+          "zh": "一个地方涌出约9种泉质，被称为「温泉百货公司」",
+          "en": "About nine types of spring water in one place — the 'department store of hot springs'",
+          "ja": "約9種類の泉質が湧く「温泉のデパート」"
+        },
+        {
+          "zh": "地狱谷、大汤沼的天然足汤",
+          "en": "Hell Valley and the Oyunuma natural foot bath",
+          "ja": "地獄谷、大湯沼の天然足湯"
+        },
+        {
+          "zh": "8月的「地狱祭」，鬼神游行",
+          "en": "The Hell Festival in August, with a parade of oni",
+          "ja": "8月の「地獄まつり」、鬼の練り歩き"
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "新绿中的地狱谷",
+            "en": "Hell Valley among fresh green",
+            "ja": "新緑の地獄谷"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "8月地狱祭",
+            "en": "Hell Festival in August",
+            "ja": "8月の地獄まつり"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "红叶配白烟",
+            "en": "Autumn colour and white steam",
+            "ja": "紅葉と湯けむり"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "雪见温泉",
+            "en": "Snow-view baths",
+            "ja": "雪見風呂"
+          }
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "为妻子治病的滝本金藏",
+            "en": "Takimoto Kinzo and his wife's cure",
+            "ja": "妻のために湯を開いた滝本金蔵"
+          },
+          "body": {
+            "zh": "江户末期，滝本金藏带着患皮肤病的妻子来登别温泉疗养，妻子的病好了。他惊讶于温泉的效果，1858年自己出钱建了汤屋，还修路方便人来。这就是今天登别温泉最老的旅馆的起源。",
+            "en": "In the late Edo period Takimoto Kinzo brought his wife, who suffered from a skin disease, to bathe at Noboribetsu — and she recovered. Amazed, in 1858 he built a bathhouse at his own expense and improved the road so others could come. It was the start of Noboribetsu's oldest inn.",
+            "ja": "江戸時代末期、滝本金蔵は皮膚病に苦しむ妻を連れて湯治に訪れ、妻の病が治りました。その効能に驚いた金蔵は1858年に私財を投じて湯小屋を建て、道も整備しました。これが登別温泉最古の旅館の始まりです。"
+          }
+        }
+      ]
+    },
+    {
+      "area": {
+        "zh": "道央西部・道南",
+        "en": "West & south",
+        "ja": "道央西部・道南"
+      },
+      "name": {
+        "zh": "洞爷湖温泉",
+        "en": "Toyako Onsen",
+        "ja": "洞爺湖温泉"
+      },
+      "openingHours": {
+        "zh": "日归入浴时间以各设施为准",
+        "en": "Day-bathing hours vary by facility",
+        "ja": "日帰り入浴の時間は施設ごとに確認"
+      },
+      "ticket": {
+        "zh": "日归入浴费用以各设施为准",
+        "en": "Day-bathing fees vary by facility",
+        "ja": "日帰り入浴料は施設ごとに確認"
+      },
+      "highlights": [
+        {
+          "zh": "湖畔温泉街，客房和露天浴池面对湖和中岛",
+          "en": "Lakeside spa town — rooms and open-air baths face the lake and islands",
+          "ja": "湖畔の温泉街、部屋や露天から湖と中島"
+        },
+        {
+          "zh": "约4月底～10月每晚的湖上烟花，可以泡着温泉看",
+          "en": "Nightly fireworks about late Apr – Oct, visible from the bath",
+          "ja": "4月末〜10月ごろは毎晩の花火を湯船から"
+        },
+        {
+          "zh": "温泉是有珠山火山活动的礼物",
+          "en": "The springs are a gift of Mt. Usu's volcanic activity",
+          "ja": "有珠山の火山活動がもたらした温泉"
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "湖边樱花",
+            "en": "Cherry blossom by the lake",
+            "ja": "湖畔の桜"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "湖上烟花",
+            "en": "Fireworks over the lake",
+            "ja": "湖上の花火"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "红叶和湖",
+            "en": "Autumn colour and the lake",
+            "ja": "紅葉と湖"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "冬季灯饰，湖不结冰",
+            "en": "Winter illuminations; the lake doesn't freeze",
+            "ja": "冬のイルミネーション、湖は凍らない"
+          }
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "火山喷发带来的温泉",
+            "en": "Hot springs born of an eruption",
+            "ja": "噴火が生んだ温泉"
+          },
+          "body": {
+            "zh": "1910年有珠山喷发后，湖边开始涌出温泉，几年后旅馆开业，形成了今天的温泉街。有珠山后来又多次喷发（最近一次是2000年），这里和火山一起生活，2009年成为日本第一批世界地质公园之一。",
+            "en": "After Mt. Usu erupted in 1910, hot water began to well up by the lake, and within a few years inns opened — the start of today's spa town. Usu has erupted several times since (most recently in 2000); living alongside the volcano, the area became one of Japan's first UNESCO Global Geoparks in 2009.",
+            "ja": "1910年の有珠山噴火のあと湖畔に温泉が湧き、数年後に旅館が開業して今の温泉街が生まれました。有珠山はその後も噴火を繰り返し（直近は2000年）、火山とともに暮らすこの地は2009年、日本初の世界ジオパークの一つに認定されました。"
+          }
+        }
+      ]
+    },
+    {
+      "area": {
+        "zh": "道央西部・道南",
+        "en": "West & south",
+        "ja": "道央西部・道南"
+      },
+      "name": {
+        "zh": "二世古温泉乡",
+        "en": "Niseko hot springs",
+        "ja": "ニセコ温泉郷"
+      },
+      "openingHours": {
+        "zh": "日归入浴时间以各设施为准",
+        "en": "Day-bathing hours vary by facility",
+        "ja": "日帰り入浴の時間は施設ごとに確認"
+      },
+      "ticket": {
+        "zh": "日归入浴费用以各设施为准",
+        "en": "Day-bathing fees vary by facility",
+        "ja": "日帰り入浴料は施設ごとに確認"
+      },
+      "highlights": [
+        {
+          "zh": "山间散布着十几处温泉，泉质各不相同，可以「汤巡」",
+          "en": "A dozen-plus scattered mountain springs, each different — perfect for hopping between them",
+          "ja": "山あいに十数か所の温泉が点在、泉質もさまざまで湯めぐり向き"
+        },
+        {
+          "zh": "滑雪后泡温泉是二世古的固定行程",
+          "en": "A soak after skiing is the Niseko ritual",
+          "ja": "スキーのあとの温泉がニセコの定番"
+        },
+        {
+          "zh": "山上的五色温泉是硫磺泉，冒着白烟",
+          "en": "Goshiki Onsen high up is a steaming sulphur spring",
+          "ja": "山の上の五色温泉は湯けむりの硫黄泉"
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "残雪和新绿",
+            "en": "Lingering snow and new leaves",
+            "ja": "残雪と新緑"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "登山后泡汤",
+            "en": "A soak after hiking",
+            "ja": "登山のあとの温泉"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "红叶中的露天",
+            "en": "Open-air baths amid autumn leaves",
+            "ja": "紅葉の露天"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "滑雪后的雪见温泉",
+            "en": "Snow-view bath after skiing",
+            "ja": "スキー後の雪見風呂"
+          }
+        }
+      ]
+    },
+    {
+      "area": {
+        "zh": "道央西部・道南",
+        "en": "West & south",
+        "ja": "道央西部・道南"
+      },
+      "name": {
+        "zh": "汤之川温泉（函馆）",
+        "en": "Yunokawa Onsen (Hakodate)",
+        "ja": "湯の川温泉（函館）"
+      },
+      "openingHours": {
+        "zh": "日归入浴时间以各设施为准",
+        "en": "Day-bathing hours vary by facility",
+        "ja": "日帰り入浴の時間は施設ごとに確認"
+      },
+      "ticket": {
+        "zh": "日归入浴费用以各设施为准",
+        "en": "Day-bathing fees vary by facility",
+        "ja": "日帰り入浴料は施設ごとに確認"
+      },
+      "highlights": [
+        {
+          "zh": "离函馆机场很近，市电就能到",
+          "en": "Close to Hakodate Airport, reachable by streetcar",
+          "ja": "函館空港から近く市電で行ける"
+        },
+        {
+          "zh": "海边的温泉街，可以看津轻海峡和渔火",
+          "en": "A seaside spa town with views of the Tsugaru Strait and squid-boat lights",
+          "ja": "海辺の温泉街、津軽海峡と漁火"
+        },
+        {
+          "zh": "热带植物园的猴子温泉（约12月～5月黄金周）",
+          "en": "The monkeys' hot spring at the Tropical Botanical Garden (about Dec – early May)",
+          "ja": "熱帯植物園のサル山温泉（12月〜GWごろ）"
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "五棱郭樱花之后来泡汤",
+            "en": "A soak after Goryokaku's blossoms",
+            "ja": "五稜郭の桜のあとに"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "海边夜晚的渔火",
+            "en": "Squid-boat lights on summer nights",
+            "ja": "夏の夜の漁火"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "凉爽的海风",
+            "en": "Cool sea breezes",
+            "ja": "涼しい海風"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "看猴子泡温泉",
+            "en": "Watch the monkeys bathe",
+            "ja": "サルの入浴を見に"
+          }
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "治好藩主之子的温泉",
+            "en": "The spring that cured a lord's son",
+            "ja": "藩主の子を癒した湯"
+          },
+          "body": {
+            "zh": "传说1653年，松前藩主的幼子（幼名千胜丸）得了重病，母亲梦见神明指示去汤之川温泉，孩子泡了温泉后痊愈。松前藩后来在温泉边重建了药师堂表示感谢。这让汤之川成为北海道历史最悠久的温泉之一。箱馆战争时，受伤的士兵也在这里疗养。",
+            "en": "Legend says that in 1653 the young son of the Matsumae lord (childhood name Senkatsumaru) fell gravely ill; his mother dreamed she should take him to Yunokawa, and after bathing he recovered. The clan rebuilt a Yakushi hall by the spring in thanks, making Yunokawa one of Hokkaido's oldest spas. During the Battle of Hakodate, wounded soldiers also recovered here.",
+            "ja": "1653年、松前藩主の幼い子（幼名・千勝丸）が重い病にかかり、母が夢のお告げで湯の川で湯治させたところ全快したと伝えられます。藩は感謝して薬師堂を再建。湯の川は北海道でも特に歴史の古い温泉となりました。箱館戦争では負傷兵の療養にも使われました。"
+          }
+        }
+      ]
+    },
+    {
+      "area": {
+        "zh": "大雪山・美瑛",
+        "en": "Daisetsuzan & Biei",
+        "ja": "大雪山・美瑛"
+      },
+      "name": {
+        "zh": "层云峡温泉",
+        "en": "Sounkyo Onsen",
+        "ja": "層雲峡温泉"
+      },
+      "openingHours": {
+        "zh": "日归入浴时间以各设施为准",
+        "en": "Day-bathing hours vary by facility",
+        "ja": "日帰り入浴の時間は施設ごとに確認"
+      },
+      "ticket": {
+        "zh": "日归入浴费用以各设施为准",
+        "en": "Day-bathing fees vary by facility",
+        "ja": "日帰り入浴料は施設ごとに確認"
+      },
+      "highlights": [
+        {
+          "zh": "两侧100多米断崖的峡谷里的温泉街",
+          "en": "A spa town in a gorge walled by 100-metre-plus cliffs",
+          "ja": "100m超の断崖が続く峡谷の温泉街"
+        },
+        {
+          "zh": "坐缆车上黑岳，夏天高山花、秋天红叶",
+          "en": "Ropeway up Mt. Kurodake for alpine flowers and autumn colour",
+          "ja": "黒岳ロープウェイで高山植物や紅葉"
+        },
+        {
+          "zh": "冬季「层云峡冰瀑祭」：冰雕和点灯",
+          "en": "Sounkyo Ice Fall Festival in winter: ice sculptures and lights",
+          "ja": "冬の「層雲峡温泉氷瀑まつり」"
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "银河・流星瀑布融雪水量大",
+            "en": "Ginga and Ryusei falls in full spate",
+            "ja": "雪解けで銀河・流星の滝が豪快"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "黑岳高山花",
+            "en": "Alpine flowers on Mt. Kurodake",
+            "ja": "黒岳の高山植物"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "9月下旬起日本最早的红叶",
+            "en": "Japan's earliest autumn colour from late September",
+            "ja": "9月下旬から日本で最も早い紅葉"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "冰瀑祭",
+            "en": "Ice Fall Festival",
+            "ja": "氷瀑まつり"
+          }
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "文人起的名字",
+            "en": "A name given by a writer",
+            "ja": "文人がつけた名"
+          },
+          "body": {
+            "zh": "这里的温泉原本以发现者的名字叫「盐谷温泉」。1921年，文人大町桂月来访，根据附近的地名「层云别」（阿伊努语「有瀑布的河」）把峡谷命名为「层云峡」，他还留下名言：「登富士山谈山之高，登大雪山谈山之大。」2021年是命名一百周年。",
+            "en": "The spring was first called Shioya Onsen after its discoverer. In 1921 the writer Omachi Keigetsu visited and named the gorge Sounkyo after the nearby place Sounbetsu — Ainu for 'river with waterfalls'. He also left the famous line: 'Climb Fuji to speak of a mountain's height; climb Daisetsuzan to speak of its breadth.' 2021 marked the name's centenary.",
+            "ja": "もとは発見者の名から「塩谷温泉」と呼ばれていました。1921年に文人・大町桂月が訪れ、近くの「層雲別」（アイヌ語で「滝のある川」）から「層雲峡」と命名。「富士山に登って山岳の高さを語れ、大雪山に登って山岳の大きさを語れ」の言葉も残しました。2021年に命名百年。"
+          }
+        }
+      ]
+    },
+    {
+      "area": {
+        "zh": "大雪山・美瑛",
+        "en": "Daisetsuzan & Biei",
+        "ja": "大雪山・美瑛"
+      },
+      "name": {
+        "zh": "白金温泉（美瑛）",
+        "en": "Shirogane Onsen (Biei)",
+        "ja": "白金温泉（美瑛）"
+      },
+      "openingHours": {
+        "zh": "日归入浴时间以各设施为准",
+        "en": "Day-bathing hours vary by facility",
+        "ja": "日帰り入浴の時間は施設ごとに確認"
+      },
+      "ticket": {
+        "zh": "日归入浴费用以各设施为准",
+        "en": "Day-bathing fees vary by facility",
+        "ja": "日帰り入浴料は施設ごとに確認"
+      },
+      "highlights": [
+        {
+          "zh": "十胜岳山脚，离青池和白须瀑布很近",
+          "en": "At the foot of Mt. Tokachi, close to the Blue Pond and Shirahige Falls",
+          "ja": "十勝岳のふもと、青い池・白ひげの滝のすぐ近く"
+        },
+        {
+          "zh": "茶褐色的含铁温泉",
+          "en": "Rust-brown, iron-rich water",
+          "ja": "茶褐色の含鉄泉"
+        },
+        {
+          "zh": "看完青池点灯后住一晚",
+          "en": "Stay the night after the Blue Pond illuminations",
+          "ja": "青い池のライトアップのあとに一泊"
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "新绿中的白桦",
+            "en": "Birches in new leaf",
+            "ja": "新緑の白樺"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "十胜岳登山口",
+            "en": "Trailhead for Mt. Tokachi",
+            "ja": "十勝岳の登山口"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "山间红叶",
+            "en": "Mountain autumn colour",
+            "ja": "山の紅葉"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "雪中露天，冬季点灯",
+            "en": "Snowy open-air baths, winter illuminations",
+            "ja": "雪見露天と冬のライトアップ"
+          }
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "「像挖到白金一样珍贵」",
+            "en": "'As precious as striking platinum'",
+            "ja": "「プラチナを得たよう」"
+          },
+          "body": {
+            "zh": "1950年在这里试挖泉源时温泉喷出，人们说「像从地下挖到了白金（Platinum）一样珍贵」，于是命名为「白金温泉」。",
+            "en": "When a test well struck hot water here in 1950, people said it was 'as precious as striking platinum underground' — so it was named Shirogane, 'platinum', Onsen.",
+            "ja": "1950年に泉源開発で温泉が噴き出した際、「地下から湧いたプラチナの価値を得たようだ」と評され、白金温泉と名付けられました。"
+          }
+        }
+      ]
+    },
+    {
+      "area": {
+        "zh": "道东",
+        "en": "East",
+        "ja": "道東"
+      },
+      "name": {
+        "zh": "十胜川温泉（带广）",
+        "en": "Tokachigawa Onsen (Obihiro)",
+        "ja": "十勝川温泉（帯広）"
+      },
+      "openingHours": {
+        "zh": "日归入浴时间以各设施为准",
+        "en": "Day-bathing hours vary by facility",
+        "ja": "日帰り入浴の時間は施設ごとに確認"
+      },
+      "ticket": {
+        "zh": "日归入浴费用以各设施为准",
+        "en": "Day-bathing fees vary by facility",
+        "ja": "日帰り入浴料は施設ごとに確認"
+      },
+      "highlights": [
+        {
+          "zh": "世界少见的植物性「Moor温泉」，琥珀色、滑溜溜",
+          "en": "Rare plant-derived 'moor' water — amber-coloured and silky",
+          "ja": "世界でも珍しい植物性の「モール温泉」、琥珀色でつるつる"
+        },
+        {
+          "zh": "2004年被选为「北海道遗产」",
+          "en": "Selected as a Hokkaido Heritage in 2004",
+          "ja": "2004年に北海道遺産に選定"
+        },
+        {
+          "zh": "号称「美肌之汤」",
+          "en": "Known as a 'beautiful-skin' spring",
+          "ja": "「美肌の湯」として人気"
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "十胜平原的新绿",
+            "en": "Fresh green of the Tokachi plain",
+            "ja": "十勝平野の新緑"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "花园街道之旅的据点",
+            "en": "Base for the Garden Path",
+            "ja": "ガーデン街道巡りの拠点"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "收获季的美食",
+            "en": "Harvest-season food",
+            "ja": "収穫期のグルメ"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "十胜川河边的白鸟和雾凇",
+            "en": "Swans and rime on the Tokachi River",
+            "ja": "十勝川の白鳥や霧氷"
+          }
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "「Moor」是什么？",
+            "en": "What is 'moor' water?",
+            "ja": "「モール」とは？"
+          },
+          "body": {
+            "zh": "很久以前，十胜川河边的芦苇等植物一层层堆积，变成了褐炭层。温泉穿过这层古老植物形成的地层涌出，带着植物性的有机物，所以颜色像红茶、摸起来滑滑的。「Moor」在德语里是「泥炭地、沼泽」的意思。",
+            "en": "Long ago, reeds and other plants along the Tokachi River piled up layer upon layer and became lignite. The hot water rises through this ancient plant layer and carries its organic matter — which is why it's the colour of tea and feels silky. 'Moor' is German for bog or peatland.",
+            "ja": "はるか昔、十勝川河畔の葦などの植物が堆積して亜炭層になりました。温泉はこの植物由来の地層を通って湧き出るため、植物性の有機物を含み、紅茶のような色でぬるぬるとした肌ざわりに。「モール」はドイツ語で湿原・泥炭地のことです。"
+          }
+        }
+      ]
+    },
+    {
+      "area": {
+        "zh": "道东",
+        "en": "East",
+        "ja": "道東"
+      },
+      "name": {
+        "zh": "川汤温泉（弟子屈）",
+        "en": "Kawayu Onsen (Teshikaga)",
+        "ja": "川湯温泉（弟子屈）"
+      },
+      "openingHours": {
+        "zh": "日归入浴时间以各设施为准",
+        "en": "Day-bathing hours vary by facility",
+        "ja": "日帰り入浴の時間は施設ごとに確認"
+      },
+      "ticket": {
+        "zh": "日归入浴费用以各设施为准",
+        "en": "Day-bathing fees vary by facility",
+        "ja": "日帰り入浴料は施設ごとに確認"
+      },
+      "highlights": [
+        {
+          "zh": "pH约1.7的强酸性硫磺泉，日本数一数二的酸",
+          "en": "Strongly acidic sulphur water around pH 1.7 — among Japan's most acidic",
+          "ja": "pH1.7前後の強酸性の硫黄泉、日本屈指の酸性泉"
+        },
+        {
+          "zh": "温泉水汇成小河流过街道，冬天冒着白烟",
+          "en": "Hot water runs through town as a stream, steaming in winter",
+          "ja": "温泉が川になって街を流れ、冬は湯けむり"
+        },
+        {
+          "zh": "离摩周湖、屈斜路湖、硫黄山都很近",
+          "en": "Close to Lakes Mashu and Kussharo and Mt. Io",
+          "ja": "摩周湖・屈斜路湖・硫黄山のすぐ近く"
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "硫黄山的白烟",
+            "en": "Steam from Mt. Io",
+            "ja": "硫黄山の噴気"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "摩周湖的蓝",
+            "en": "Lake Mashu's blue",
+            "ja": "摩周湖の青"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "红叶",
+            "en": "Autumn colour",
+            "ja": "紅葉"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "雾凇、钻石星尘",
+            "en": "Rime and diamond dust",
+            "ja": "霧氷とダイヤモンドダスト"
+          }
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "从摩周湖来的水",
+            "en": "Water from Lake Mashu",
+            "ja": "摩周湖から来た湯"
+          },
+          "body": {
+            "zh": "一般认为，摩周湖的地下水被硫黄山下的岩浆加热，穿过岩层，在约4公里外的川汤自然涌出。酸性太强，连硬币放进去都会变亮，所以泡完要用清水冲一冲，皮肤敏感的人要小心。",
+            "en": "It's thought that groundwater from Lake Mashu is heated by magma under Mt. Io, then rises through the rock about 4 km away at Kawayu. It's so acidic it can brighten a coin — rinse off with fresh water afterwards, and take care if you have sensitive skin.",
+            "ja": "摩周湖の伏流水が硫黄山地下のマグマに熱せられ、岩盤を通って約4km先の川湯で自噴したものと考えられています。硬貨がピカピカになるほどの強酸性なので、入浴後は真水で流し、肌の弱い人は注意を。"
+          }
+        }
+      ]
+    },
+    {
+      "area": {
+        "zh": "道东",
+        "en": "East",
+        "ja": "道東"
+      },
+      "name": {
+        "zh": "罗臼「熊之汤」",
+        "en": "Rausu 'Kuma-no-yu'",
+        "ja": "羅臼「熊の湯」"
+      },
+      "openingHours": {
+        "zh": "24小时开放，早上有清扫时间不能泡（时间以官网为准）",
+        "en": "Open 24 hours, except during morning cleaning (see official site for times)",
+        "ja": "24時間（早朝の清掃時間は入浴不可、時間は公式サイトで確認）"
+      },
+      "ticket": {
+        "zh": "免费（有维护用的捐款箱）",
+        "en": "Free (donation box for upkeep)",
+        "ja": "無料（維持管理の協力金箱あり）"
+      },
+      "highlights": [
+        {
+          "zh": "知床森林里溪边的免费露天温泉",
+          "en": "A free open-air bath beside a stream in the Shiretoko forest",
+          "ja": "知床の森の渓流沿いにある無料の露天風呂"
+        },
+        {
+          "zh": "当地爱好者会自己出钱、出力维护",
+          "en": "Kept up by a local enthusiasts' club, at their own cost",
+          "ja": "地元の愛好会が維持管理"
+        },
+        {
+          "zh": "水温很烫",
+          "en": "The water is very hot",
+          "ja": "湯温はかなり熱め"
+        }
+      ],
+      "note": {
+        "zh": "在知床国立公园里，可能有棕熊出没。",
+        "en": "Inside Shiretoko National Park — bears may be about.",
+        "ja": "知床国立公園内、ヒグマが出没することも。"
+      },
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "融雪后的溪流",
+            "en": "Streams swollen with snowmelt",
+            "ja": "雪解けの渓流"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "林间的凉风",
+            "en": "Cool forest air",
+            "ja": "森の涼風"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "红叶",
+            "en": "Autumn colour",
+            "ja": "紅葉"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "雪中露天",
+            "en": "Snowy open-air bath",
+            "ja": "雪の露天"
+          }
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "当地人的浴场，请守规矩",
+            "en": "The locals' bath — mind the rules",
+            "ja": "地元の湯、マナーを守って"
+          },
+          "body": {
+            "zh": "「熊之汤」是罗臼居民日常泡的共同浴场，由当地的「熊之汤爱好会」义务打扫维护。进去前一定要先冲身体（「かけ湯」），毛巾不进浴池，不要大声喧哗。守规矩的游客会被热情欢迎，不守规矩会被当地人直接提醒。",
+            "en": "Kuma-no-yu is the everyday communal bath of Rausu residents, cleaned and maintained by the volunteer 'Kuma-no-yu Club'. Always rinse yourself before getting in (kakeyu), keep towels out of the water and keep your voice down. Visitors who follow the rules are warmly welcomed; those who don't will be told so by the locals.",
+            "ja": "「熊の湯」は羅臼の人々が日常的に使う共同浴場で、地元の「熊の湯愛好会」がボランティアで清掃・管理しています。入る前は必ずかけ湯、タオルは湯船に入れず、大声を出さない。マナーを守れば歓迎されますが、守らないと地元の人に注意されます。"
+          }
+        }
+      ]
+    },
+    {
+      "area": {
+        "zh": "道北",
+        "en": "Far north",
+        "ja": "道北"
+      },
+      "name": {
+        "zh": "丰富温泉（道北）",
+        "en": "Toyotomi Onsen (far north)",
+        "ja": "豊富温泉（道北）"
+      },
+      "openingHours": {
+        "zh": "日归入浴时间以各设施为准",
+        "en": "Day-bathing hours vary by facility",
+        "ja": "日帰り入浴の時間は施設ごとに確認"
+      },
+      "ticket": {
+        "zh": "日归入浴费用以各设施为准",
+        "en": "Day-bathing fees vary by facility",
+        "ja": "日帰り入浴料は施設ごとに確認"
+      },
+      "highlights": [
+        {
+          "zh": "日本最北的温泉乡，水面浮着一层油的「天然油浴」",
+          "en": "Japan's northernmost spa — a natural 'oil bath' with a film of oil on the water",
+          "ja": "日本最北の温泉郷、湯に油が浮く「天然オイルバス」"
+        },
+        {
+          "zh": "全国的皮肤病（异位性皮炎、干癣）患者来长期汤治",
+          "en": "People with eczema and psoriasis come from all over Japan for long stays",
+          "ja": "アトピーや乾癬の湯治客が全国から"
+        },
+        {
+          "zh": "1992年被指定为「国民保养温泉地」",
+          "en": "Designated a National Health Resort Spa in 1992",
+          "ja": "1992年に国民保養温泉地に指定"
+        }
+      ],
+      "fourSeasons": [
+        {
+          "season": "spring",
+          "text": {
+            "zh": "佐吕别原野的春天",
+            "en": "Spring on the Sarobetsu plain",
+            "ja": "サロベツ原野の春"
+          }
+        },
+        {
+          "season": "summer",
+          "text": {
+            "zh": "佐吕别原野的萱草花海",
+            "en": "Day-lilies on the Sarobetsu plain",
+            "ja": "サロベツのエゾカンゾウ"
+          }
+        },
+        {
+          "season": "autumn",
+          "text": {
+            "zh": "候鸟",
+            "en": "Migrating birds",
+            "ja": "渡り鳥"
+          }
+        },
+        {
+          "season": "winter",
+          "text": {
+            "zh": "一片雪原，安静汤治",
+            "en": "Snowfields and quiet healing stays",
+            "ja": "雪原の中の静かな湯治"
+          }
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "挖石油挖出了温泉",
+            "en": "Drilling for oil, they struck hot water",
+            "ja": "石油を掘ったら温泉が"
+          },
+          "body": {
+            "zh": "1925年前后，这里为了找石油试钻，结果从地下约1,000米喷出带着天然气的温泉。所以丰富温泉的水有淡淡的石油味、浮着一层油，是世界上很少见的泉质。油分被认为有保湿作用，碳酸氢钠成分能去角质，于是成了皮肤病患者的「最后的希望」（效果因人而异）。",
+            "en": "Around 1925, drilling here for oil brought up hot water and natural gas from about 1,000 m down. That's why Toyotomi's water smells faintly of oil and has an oily film — a rarity worldwide. The oil is thought to moisturise and the bicarbonate to exfoliate, so it has become a 'last hope' for people with skin conditions (results vary).",
+            "ja": "1925年ごろ、石油の試掘中に地下約1,000mから天然ガスを伴った温泉が噴き出しました。そのため湯には石油の香りがあり油分が浮く、世界でも珍しい泉質に。油分は保湿、重曹成分は角質を落とすと考えられ、皮膚病に悩む人々の「最後の砦」とも（効果には個人差があります）。"
+          }
+        }
+      ]
+    }
+  ],
+  "limitedEvents": [
+    {
+      "name": {
+        "zh": "定山溪「雪灯路」",
+        "en": "Jozankei Snow Lantern Path",
+        "ja": "定山渓「雪灯路」"
+      },
+      "period": {
+        "zh": "约1～2月（以官网为准）",
+        "en": "About Jan–Feb (see official site)",
+        "ja": "1〜2月ごろ（公式サイトで確認）"
+      },
+      "description": {
+        "zh": "温泉街排满雪做的灯笼。",
+        "en": "The spa town lined with snow lanterns.",
+        "ja": "温泉街に雪の灯籠が並ぶ。"
+      }
+    },
+    {
+      "name": {
+        "zh": "登别地狱祭",
+        "en": "Noboribetsu Hell Festival",
+        "ja": "登別地獄まつり"
+      },
+      "period": {
+        "zh": "每年8月下旬（以官网为准）",
+        "en": "Late August each year (see official site)",
+        "ja": "毎年8月下旬（公式サイトで確認）"
+      },
+      "description": {
+        "zh": "鬼神和阎魔大王游行的夏季祭典。",
+        "en": "A summer festival with parades of oni and King Enma.",
+        "ja": "鬼や閻魔大王が練り歩く夏祭り。"
+      }
+    },
+    {
+      "name": {
+        "zh": "层云峡冰瀑祭",
+        "en": "Sounkyo Ice Fall Festival",
+        "ja": "層雲峡温泉氷瀑まつり"
+      },
+      "period": {
+        "zh": "约1月下旬～3月中旬（以官网为准）",
+        "en": "About late Jan – mid-Mar (see official site)",
+        "ja": "1月下旬〜3月中旬ごろ（公式サイトで確認）"
+      },
+      "description": {
+        "zh": "冰柱、冰屋和彩灯。",
+        "en": "Ice pillars, ice houses and coloured lights.",
+        "ja": "氷の柱や氷のドームとライトアップ。"
+      }
+    },
+    {
+      "name": {
+        "zh": "洞爷湖长期烟花大会",
+        "en": "Lake Toya long-run fireworks",
+        "ja": "洞爺湖ロングラン花火大会"
+      },
+      "period": {
+        "zh": "约4月底～10月每晚（以官网为准）",
+        "en": "Nightly about late Apr – Oct (see official site)",
+        "ja": "4月末〜10月ごろの毎晩（公式サイトで確認）"
+      },
+      "description": {
+        "zh": "从湖上的船放烟花。",
+        "en": "Fireworks launched from a boat on the lake.",
+        "ja": "湖上の船から花火。"
+      }
+    }
+  ],
+  "foodCulture": [
+    {
+      "kind": "culture",
+      "name": {
+        "zh": "日本温泉的基本礼仪",
+        "en": "Basic onsen etiquette",
+        "ja": "温泉の基本マナー"
+      },
+      "description": {
+        "zh": "进浴池前先冲洗身体（かけ湯）；毛巾不要放进浴池，可以放头上；长发要扎起来；不要在浴池里洗东西或游泳。很多设施不接受有纹身的人入浴，可以先问，或者选包租浴池。",
+        "en": "Rinse off before getting in (kakeyu); keep your towel out of the water (on your head is fine); tie up long hair; no washing or swimming in the bath. Many places refuse tattooed bathers — ask first, or book a private bath.",
+        "ja": "湯船に入る前にかけ湯。タオルは湯船に入れない（頭にのせるのはOK）。長い髪はまとめる。湯船で洗ったり泳いだりしない。タトゥーお断りの施設も多いので事前に確認するか貸切風呂を。"
+      }
+    },
+    {
+      "kind": "culture",
+      "name": {
+        "zh": "「汤治」文化",
+        "en": "The culture of 'toji' (therapeutic stays)",
+        "ja": "湯治文化"
+      },
+      "description": {
+        "zh": "日本人自古有住在温泉地好几天甚至几周、每天泡汤养病的习惯，叫「汤治」。丰富温泉、川汤至今还保留着这种文化，有专门的汤治宿和长期住宿方案。",
+        "en": "For centuries Japanese people have stayed days or weeks at a spa, bathing daily to heal — 'toji'. Toyotomi and Kawayu still keep the tradition, with dedicated toji inns and long-stay plans.",
+        "ja": "何日も、時には何週間も温泉地に滞在して毎日入浴し体を癒やすのが「湯治」。豊富や川湯には今も湯治宿や長期滞在プランがあります。"
+      }
+    },
+    {
+      "kind": "food",
+      "name": {
+        "zh": "温泉蛋",
+        "en": "Onsen eggs",
+        "ja": "温泉卵"
+      },
+      "description": {
+        "zh": "用温泉的热度慢慢煮的鸡蛋，蛋白半凝固、蛋黄软滑。很多温泉街都有卖。",
+        "en": "Eggs slowly cooked in hot-spring heat: whites barely set, yolks silky. Sold in many spa towns.",
+        "ja": "温泉の熱でじっくり加熱した卵。白身はとろり、黄身はなめらか。多くの温泉街で。"
+      }
+    },
+    {
+      "kind": "food",
+      "name": {
+        "zh": "泡完汤的一杯牛奶",
+        "en": "A bottle of milk after the bath",
+        "ja": "湯上がりの牛乳"
+      },
+      "description": {
+        "zh": "日本人泡完温泉习惯叉腰喝一瓶冰牛奶或咖啡牛奶。北海道的牛奶特别浓，一定要试。",
+        "en": "After a soak, Japanese tradition says hand on hip and down a bottle of cold milk or coffee milk. Hokkaido milk is especially rich — don't miss it.",
+        "ja": "湯上がりは腰に手を当てて冷たい牛乳やコーヒー牛乳を。北海道の牛乳は濃厚なのでぜひ。"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "level": "warning",
+      "text": {
+        "zh": "很多温泉设施不接受有纹身的人入浴，可以先查询或选择包租浴池。",
+        "en": "Many facilities refuse tattooed bathers — check ahead or book a private bath.",
+        "ja": "タトゥーお断りの施設が多いので、事前確認か貸切風呂を。"
+      }
+    },
+    {
+      "level": "warning",
+      "text": {
+        "zh": "川汤是强酸性温泉，泡完用清水冲洗，皮肤有伤口或敏感的人小心。",
+        "en": "Kawayu's water is strongly acidic — rinse afterwards and take care with cuts or sensitive skin.",
+        "ja": "川湯は強酸性。入浴後は真水で流し、傷や敏感肌の人は注意。"
+      }
+    },
+    {
+      "level": "warning",
+      "text": {
+        "zh": "泡温泉前后要多喝水；喝酒后不要泡；冬天露天浴池和室内温差大，进出慢一点。",
+        "en": "Drink water before and after; don't bathe after drinking alcohol; in winter move slowly between the hot water and freezing air.",
+        "ja": "入浴前後に水分補給、飲酒後は入らない。冬は露天と外気の温度差に注意してゆっくり。"
+      }
+    },
+    {
+      "level": "info",
+      "text": {
+        "zh": "日归入浴的时间和费用每家都不同，旅馆的日归入浴常在下午结束，出发前查官网。",
+        "en": "Day-bathing hours and fees vary; at inns they often end in the afternoon — check before you go.",
+        "ja": "日帰り入浴の時間と料金は施設ごとに違い、旅館は午後早めに終わることも。事前に確認を。"
+      }
+    },
+    {
+      "level": "info",
+      "text": {
+        "zh": "想看完整的景点介绍和交通，可以从「北海道总览」→「重点景点」进入登别、洞爷湖、带广、阿寒・摩周、知床、稚内页面。",
+        "en": "For full place guides and transport, open Noboribetsu, Toya, Obihiro, Akan-Mashu, Shiretoko or Wakkanai from Hokkaido at a Glance → Key places.",
+        "ja": "詳しい見どころとアクセスは「北海道ガイド」→「主な見どころ」の登別、洞爺湖、帯広、阿寒・摩周、知床、稚内のページへ。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "定山渓温泉（ようこそさっぽろ）",
+      "url": "https://www.sapporo.travel/spot/facility/jozankei_onsen/",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "title": "定山渓 構想（札幌市）",
+      "url": "https://www.city.sapporo.jp/keizai/kanko/jozankei/documents/jozankeikousouan.pdf",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "title": "かっぱライナー号（ググっとぐるめ）",
+      "url": "https://www.gltjp.com/ja/directory/item/13932/",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "title": "丸駒温泉（HOKKAIDO LOVE!）",
+      "url": "https://www.visit-hokkaido.jp/spa/spot/detail_10627.html",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "title": "登別温泉 第一滝本館（日本旅行）",
+      "url": "https://www.nta.co.jp/media/tripa/articles/OxLMd",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "title": "登別温泉（HOKKAIDO LOVE!）",
+      "url": "https://www.visit-hokkaido.jp/cn/spa/spot/detail_10614.html",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "title": "湯の川温泉（HOKKAIDO LOVE!）",
+      "url": "https://www.visit-hokkaido.jp/spa/spot/detail_10615.html",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "title": "湯の川温泉（ググっとぐるめ）",
+      "url": "https://www.gltjp.com/ja/directory/item/14001/",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "title": "層雲峡が「名所」になるまで（国立国会図書館）",
+      "url": "https://www.ndl.go.jp/landmarks/column/sounkyo",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "title": "びえい白金温泉（るるぶ&more）",
+      "url": "https://rurubu.jp/andmore/spot/70000954",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "title": "十勝川温泉（HOKKAIDO LOVE!）",
+      "url": "https://www.visit-hokkaido.jp/spa/spot/detail_10609.html",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "title": "川湯温泉（環境省資料）",
+      "url": "https://hokkaido.env.go.jp/kushiro/content/000292659.pdf",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "title": "熊の湯（HOKKAIDO LOVE!）",
+      "url": "https://www.visit-hokkaido.jp/spa/spot/detail_10507.html",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "title": "豊富温泉（環境省 国民保養温泉地）",
+      "url": "https://www.env.go.jp/nature/onsen/area/pdf/hoyo_003.pdf",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "title": "豊富温泉（ニフティ温泉）",
+      "url": "https://onsen.nifty.com/onsen-matome/240511282109/",
+      "checkedAt": "2026-12-11"
+    }
+  ]
+}

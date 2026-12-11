@@ -175,6 +175,9 @@ export interface Place {
   bestSeason: LText;
   highlights: LText[];
   stories: { title: LText; body: LText }[];
+  history?: { period: LText; text: LText }[]; // 历史发展时间线
+  people?: { name: LText; body: LText }[]; // 名人故事
+  customs?: { name: LText; body: LText }[]; // 乡土风俗
   foods: PlaceFood[];
   access: PlaceAccess[];
   routeIds: string[];

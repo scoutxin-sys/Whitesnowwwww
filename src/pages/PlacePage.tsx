@@ -78,6 +78,20 @@ export default function PlacePage() {
           </ul>
         </article>
 
+        {place.history && place.history.length > 0 && (
+          <>
+            <h2 className="section-title">🏛️ {t('placeHistory')}</h2>
+            <ol className="place-timeline card">
+              {place.history.map((h, i) => (
+                <li key={i}>
+                  <span className="place-timeline-period">{l(h.period)}</span>
+                  <p>{l(h.text)}</p>
+                </li>
+              ))}
+            </ol>
+          </>
+        )}
+
         {place.stories.length > 0 && (
           <>
             <h2 className="section-title">📖 {t('backstory')}</h2>
@@ -85,6 +99,30 @@ export default function PlacePage() {
               <article key={i} className="card story-card">
                 <h3>{l(s.title)}</h3>
                 <p className="prose">{l(s.body)}</p>
+              </article>
+            ))}
+          </>
+        )}
+
+        {place.people && place.people.length > 0 && (
+          <>
+            <h2 className="section-title">👤 {t('famousPeople')}</h2>
+            {place.people.map((p, i) => (
+              <article key={i} className="card story-card">
+                <h3>{l(p.name)}</h3>
+                <p className="prose">{l(p.body)}</p>
+              </article>
+            ))}
+          </>
+        )}
+
+        {place.customs && place.customs.length > 0 && (
+          <>
+            <h2 className="section-title">🎎 {t('localCustoms')}</h2>
+            {place.customs.map((c, i) => (
+              <article key={i} className="card">
+                <h3>{l(c.name)}</h3>
+                <p className="prose">{l(c.body)}</p>
               </article>
             ))}
           </>
