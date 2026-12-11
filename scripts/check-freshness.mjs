@@ -24,6 +24,11 @@ const urls = new Map(); // url -> [file, title]
 const docs = [];
 for (const file of files) docs.push([file, JSON.parse(await readFile(new URL(file, dir), 'utf8'))]);
 docs.push(['overview.json', JSON.parse(await readFile(new URL('../data/overview.json', import.meta.url), 'utf8'))]);
+{
+  // 重点景点：整个文件一个 checkedAt，各景点的来源分别检查
+  const pd = JSON.parse(await readFile(new URL('../data/places.json', import.meta.url), 'utf8'));
+  docs.push(['places.json', { checkedAt: pd.checkedAt, sources: pd.places.flatMap((p) => p.sources) }]);
+}
 
 for (const [file, r] of docs) {
   if (age(r.checkedAt) > STALE_DAYS) staleRoutes.push(`- \`${file}\`：行程核对日期 ${r.checkedAt}（${age(r.checkedAt)} 天前）`);

@@ -22,6 +22,7 @@ function arr(file, path, v, each) {
 
 const files = (await readdir(dir)).filter((f) => f.endsWith('.json'));
 const ids = new Set();
+let placeCount = 0;
 
 for (const file of files) {
   let r;
@@ -146,8 +147,56 @@ for (const file of files) {
   }
 }
 
+// 重点景点 data/places.json
+{
+  const f = 'places.json';
+  let d;
+  try {
+    d = JSON.parse(await readFile(new URL('../data/places.json', import.meta.url), 'utf8'));
+  } catch (e) {
+    errors.push(`${f}: 读取或 JSON 格式错误 — ${e.message}`);
+  }
+  if (d) {
+    const regionIds = new Set();
+    try {
+      const o = JSON.parse(await readFile(new URL('../data/overview.json', import.meta.url), 'utf8'));
+      for (const r of o.regions ?? []) regionIds.add(r.id);
+    } catch {}
+    if (!DATE.test(d.checkedAt ?? '')) errors.push(`${f}: checkedAt 必须是 YYYY-MM-DD`);
+    const pids = new Set();
+    arr(f, 'places', d.places, (p, pp) => {
+      if (typeof p.id !== 'string' || !/^[a-z0-9-]+$/.test(p.id)) errors.push(`${f}: ${pp}.id 只能用小写字母、数字和连字符`);
+      if (pids.has(p.id)) errors.push(`${f}: ${pp}.id "${p.id}" 重复`);
+      pids.add(p.id);
+      if (!regionIds.has(p.region)) errors.push(`${f}: ${pp}.region "${p.region}" 不是总览里的区域`);
+      for (const k of ['name', 'summary', 'bestSeason']) lt(f, `${pp}.${k}`, p[k]);
+      arr(f, `${pp}.highlights`, p.highlights, (x, xp) => lt(f, xp, x));
+      arr(f, `${pp}.stories`, p.stories, (x, xp) => {
+        lt(f, `${xp}.title`, x.title);
+        lt(f, `${xp}.body`, x.body);
+      });
+      arr(f, `${pp}.foods`, p.foods, (x, xp) => {
+        for (const k of ['name', 'description', 'story']) lt(f, `${xp}.${k}`, x[k]);
+      });
+      arr(f, `${pp}.access`, p.access, (x, xp) => {
+        for (const k of ['name', 'time', 'fare']) lt(f, `${xp}.${k}`, x[k]);
+        lt(f, `${xp}.note`, x.note, true);
+      });
+      if (!p.access?.length) errors.push(`${f}: ${pp}.access 至少要有一种交通方式`);
+      arr(f, `${pp}.routeIds`, p.routeIds, (id, ip) => {
+        if (!ids.has(id)) errors.push(`${f}: ${ip} 指向不存在的行程 "${id}"`);
+      });
+      arr(f, `${pp}.sources`, p.sources, (x, xp) => {
+        if (!/^https?:\/\//.test(x.url ?? '')) errors.push(`${f}: ${xp}.url 不是有效链接`);
+        if (!DATE.test(x.checkedAt ?? '')) errors.push(`${f}: ${xp}.checkedAt 必须是 YYYY-MM-DD`);
+      });
+    });
+    placeCount = pids.size;
+  }
+}
+
 if (errors.length) {
   console.error(`数据校验失败（${errors.length} 处）：\n` + errors.map((e) => '  - ' + e).join('\n'));
   process.exit(1);
 }
-console.log(`数据校验通过：${files.length} 条行程 + 北海道总览`);
+console.log(`数据校验通过：${files.length} 条行程 + 北海道总览 + ${placeCount} 个重点景点`);

@@ -1,0 +1,3164 @@
+{
+  "checkedAt": "2026-12-11",
+  "places": [
+    {
+      "id": "wakkanai",
+      "region": "north",
+      "emoji": "🧭",
+      "name": {
+        "zh": "稚内・宗谷岬",
+        "en": "Wakkanai & Cape Soya",
+        "ja": "稚内・宗谷岬"
+      },
+      "summary": {
+        "zh": "日本本土最北端的城市。宗谷岬立着「日本最北端之地」碑，晴天能望见43公里外的库页岛（萨哈林）。港口有俄语路牌，是带着国境气息的港町。",
+        "en": "Japan's northernmost city. Cape Soya bears the 'Northernmost Point of Japan' monument, and on clear days you can see Sakhalin 43 km away. Russian road signs give the port a frontier feel.",
+        "ja": "日本本土最北端の街。宗谷岬には「日本最北端の地の碑」があり、晴れれば43km先のサハリンが見えます。ロシア語の看板もある国境の港町です。"
+      },
+      "bestSeason": {
+        "zh": "夏季（6～9月）",
+        "en": "Summer (Jun–Sep)",
+        "ja": "夏（6〜9月）"
+      },
+      "highlights": [
+        {
+          "zh": "宗谷岬：日本最北端之碑",
+          "en": "Cape Soya: Japan's northernmost monument",
+          "ja": "宗谷岬：日本最北端の地の碑"
+        },
+        {
+          "zh": "宗谷丘陵：冰河时期形成的缓坡草原和白贝壳路",
+          "en": "Soya Hills: gentle Ice-Age grassland and a road of white shells",
+          "ja": "宗谷丘陵：氷河期にできたなだらかな丘と白い道"
+        },
+        {
+          "zh": "稚内港北防波堤穹顶：古罗马风格的半拱形长廊",
+          "en": "North Breakwater Dome: a Roman-style arcade on the harbour",
+          "ja": "稚内港北防波堤ドーム：古代ローマ風の回廊"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "通往库页岛的港口",
+            "en": "The port to Sakhalin",
+            "ja": "樺太への港"
+          },
+          "body": {
+            "zh": "战前库页岛南半部属于日本，稚内港是开往库页岛的渡轮起点。北防波堤穹顶就是为了让乘客在风浪中安全换乘火车和船而在1930年代建造的。现在它成了稚内的地标。",
+            "en": "Before the war, southern Sakhalin was Japanese territory and Wakkanai was the ferry port to it. The North Breakwater Dome was built in the 1930s so passengers could transfer between train and ship sheltered from wind and waves; today it is the city's landmark.",
+            "ja": "戦前、樺太の南半分は日本領で、稚内港は樺太への連絡船の発着地でした。北防波堤ドームは、風や波から乗客を守りながら列車と船を乗り継げるよう1930年代に造られたもので、今は稚内のシンボルです。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "章鱼涮涮锅（たこしゃぶ）",
+            "en": "Octopus shabu-shabu (tako-shabu)",
+            "ja": "たこしゃぶ"
+          },
+          "description": {
+            "zh": "把宗谷海的水章鱼切成薄片，在昆布汤里涮一下，蘸橙醋或芝麻酱吃。",
+            "en": "Thin slices of giant Pacific octopus from the Soya Sea, swished in kelp broth and dipped in ponzu or sesame sauce.",
+            "ja": "宗谷の海のミズダコを薄切りにし、昆布だしにくぐらせてポン酢やごまだれで。"
+          },
+          "story": {
+            "zh": "稚内是日本章鱼水揚量最多的港口之一，这里的水章鱼体长可达3米、重20公斤。这么大的章鱼，切成薄片涮着吃反而最能吃出甜味和弹性，于是成了稚内的代表乡土料理。",
+            "en": "Wakkanai lands more octopus than almost anywhere in Japan, and its giant Pacific octopus can reach 3 m and 20 kg. Sliced paper-thin and barely cooked, it is sweet and springy — which is how it became the town's signature dish.",
+            "ja": "稚内はタコの水揚げ量日本一級の港で、ミズダコは全長3m・重さ20kgにもなります。大きなタコを薄く切ってさっとしゃぶしゃぶにすると甘みと歯ごたえが際立ち、稚内を代表する郷土料理になりました。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "✈️",
+          "name": {
+            "zh": "新千岁机场 → 稚内机场（飞机）",
+            "en": "New Chitose → Wakkanai (flight)",
+            "ja": "新千歳空港→稚内空港（飛行機）"
+          },
+          "time": {
+            "zh": "约1小时",
+            "en": "About 1 hr",
+            "ja": "約1時間"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          }
+        },
+        {
+          "icon": "🚄",
+          "name": {
+            "zh": "JR特急「宗谷」（札幌→稚内）",
+            "en": "JR Limited Express Soya (Sapporo → Wakkanai)",
+            "ja": "JR特急「宗谷」（札幌→稚内）"
+          },
+          "time": {
+            "zh": "平常约5小时多",
+            "en": "Normally a little over 5 hr",
+            "ja": "通常5時間あまり"
+          },
+          "fare": {
+            "zh": "以JR北海道官网为准",
+            "en": "See JR Hokkaido",
+            "ja": "JR北海道で確認"
+          },
+          "note": {
+            "zh": "⚠️ 2026年10月30日宗谷线发生脱轨事故，旭川～稚内的特急「宗谷」「Sarobetsu」停运、改为代行巴士。恢复情况请看JR北海道官网。",
+            "en": "⚠️ After a derailment on 30 Oct 2026, the Soya and Sarobetsu expresses between Asahikawa and Wakkanai were suspended and replaced by buses. Check JR Hokkaido for the latest.",
+            "ja": "⚠️ 2026年10月30日の宗谷線脱線事故により、旭川〜稚内の特急「宗谷」「サロベツ」は運休・代行バス。再開状況はJR北海道で確認を。"
+          }
+        },
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "稚内站 → 宗谷岬（路线巴士）",
+            "en": "Wakkanai Station → Cape Soya (local bus)",
+            "ja": "稚内駅→宗谷岬（路線バス）"
+          },
+          "time": {
+            "zh": "约50分钟",
+            "en": "About 50 min",
+            "ja": "約50分"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "note": {
+            "zh": "班次少，冬季更少。",
+            "en": "Few buses, even fewer in winter.",
+            "ja": "本数が少なく、冬はさらに減便。"
+          }
+        }
+      ],
+      "routeIds": [],
+      "sources": [
+        {
+          "title": "特急宗谷 時刻表（JRグループ）",
+          "url": "https://jr-group.jp/soya-timetable/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "宗谷線 運転再開について（JR北海道）",
+          "url": "https://www.jrhokkaido.co.jp/CM/Info/unkou_gl/pdf/20261101_EN_souyasenuntensaikai.pdf",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "特急SOYA（駅探）",
+          "url": "https://ekitan.com/zh-cn/article/soya",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "たこしゃぶ（HOKKAIDO LOVE!）",
+          "url": "https://www.visit-hokkaido.jp/spot/detail_12828.html",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "rishiri-rebun",
+      "region": "north",
+      "emoji": "🏝️",
+      "name": {
+        "zh": "利尻岛・礼文岛",
+        "en": "Rishiri & Rebun Islands",
+        "ja": "利尻島・礼文島"
+      },
+      "summary": {
+        "zh": "从稚内坐渡轮约两小时。利尻岛是海上拔地而起的利尻山（1,721米），礼文岛被称为「花之浮岛」，海拔很低就能看到高山植物。",
+        "en": "About two hours by ferry from Wakkanai. Rishiri is Mt. Rishiri (1,721 m) rising straight from the sea; Rebun, 'the floating island of flowers', has alpine flowers almost at sea level.",
+        "ja": "稚内からフェリーで約2時間。利尻島は海からそびえる利尻山（1,721m）、礼文島は「花の浮島」と呼ばれ、海抜の低い場所で高山植物が咲きます。"
+      },
+      "bestSeason": {
+        "zh": "6～8月（花和海胆的季节）",
+        "en": "Jun–Aug (flowers and sea urchin)",
+        "ja": "6〜8月（花とウニの季節）"
+      },
+      "highlights": [
+        {
+          "zh": "礼文岛的桃岩步道、澄海岬",
+          "en": "Rebun's Momoiwa trail and Sukai Cape",
+          "ja": "礼文島の桃岩歩道、澄海岬"
+        },
+        {
+          "zh": "利尻岛的姬沼，倒映利尻山",
+          "en": "Lake Himenuma reflecting Mt. Rishiri",
+          "ja": "利尻山を映す姫沼"
+        },
+        {
+          "zh": "礼文敦盛草等约300种花（6～8月）",
+          "en": "About 300 kinds of flowers including Rebun lady's slipper (Jun–Aug)",
+          "ja": "レブンアツモリソウなど約300種の花（6〜8月）"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "北前船运走的昆布",
+            "en": "Kelp carried south by the Kitamae ships",
+            "ja": "北前船が運んだ昆布"
+          },
+          "body": {
+            "zh": "江户时代，「北前船」从北海道把鲱鱼和昆布运到大阪、京都。利尻昆布熬出的高汤清澈不浑，京都的汤豆腐、怀石料理到今天都偏爱它。一片海带，连起了最北的小岛和千年古都的厨房。",
+            "en": "In the Edo period, Kitamae trading ships carried herring and kelp from Hokkaido to Osaka and Kyoto. Rishiri kombu makes an especially clear stock, and Kyoto's yudofu and kaiseki kitchens still prize it — a strip of seaweed linking Japan's northernmost islands to the old capital.",
+            "ja": "江戸時代、北前船は北海道のニシンや昆布を大阪・京都へ運びました。利尻昆布のだしは澄んで濁らず、京都の湯豆腐や懐石では今も好んで使われます。一枚の昆布が最北の島と古都の台所を結んでいます。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "利尻・礼文的海胆",
+            "en": "Rishiri and Rebun sea urchin",
+            "ja": "利尻・礼文のウニ"
+          },
+          "description": {
+            "zh": "约6～8月当季，海胆丼、带壳生海胆。",
+            "en": "In season around Jun–Aug: urchin bowls and fresh urchin in the shell.",
+            "ja": "6〜8月ごろが旬。ウニ丼や殻付きの生ウニ。"
+          },
+          "story": {
+            "zh": "这里的海胆吃的就是利尻昆布，所以味道特别甜。岛上有「剥海胆体验」，可以自己打开海胆当场吃。",
+            "en": "These urchins graze on Rishiri kombu, which is why they taste so sweet. Some places let you crack one open yourself and eat it on the spot.",
+            "ja": "ここのウニは利尻昆布を食べて育つので甘みが強いといわれます。自分で殻をむいて食べる「ウニむき体験」も。"
+          }
+        },
+        {
+          "name": {
+            "zh": "利尻昆布",
+            "en": "Rishiri kombu",
+            "ja": "利尻昆布"
+          },
+          "description": {
+            "zh": "最好的伴手礼之一，用来熬高汤。",
+            "en": "One of the best souvenirs — for making stock.",
+            "ja": "だし用に人気のおみやげ。"
+          },
+          "story": {
+            "zh": "见上面「北前船运走的昆布」。",
+            "en": "See 'Kelp carried south by the Kitamae ships' above.",
+            "ja": "上の「北前船が運んだ昆布」を参照。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚄",
+          "name": {
+            "zh": "札幌 → 稚内（飞机或JR，见「稚内」）",
+            "en": "Sapporo → Wakkanai (flight or JR — see Wakkanai)",
+            "ja": "札幌→稚内（飛行機かJR、「稚内」参照）"
+          },
+          "time": {
+            "zh": "飞机约1小时",
+            "en": "About 1 hr by air",
+            "ja": "飛行機で約1時間"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          }
+        },
+        {
+          "icon": "⛴️",
+          "name": {
+            "zh": "稚内港 → 利尻岛鸳泊港（Heartland Ferry）",
+            "en": "Wakkanai → Oshidomari, Rishiri (Heartland Ferry)",
+            "ja": "稚内港→利尻島・鴛泊港（ハートランドフェリー）"
+          },
+          "time": {
+            "zh": "约1小时40分",
+            "en": "About 1 hr 40 min",
+            "ja": "約1時間40分"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          }
+        },
+        {
+          "icon": "⛴️",
+          "name": {
+            "zh": "稚内港 → 礼文岛香深港",
+            "en": "Wakkanai → Kafuka, Rebun",
+            "ja": "稚内港→礼文島・香深港"
+          },
+          "time": {
+            "zh": "约1小时55分",
+            "en": "About 1 hr 55 min",
+            "ja": "約1時間55分"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "note": {
+            "zh": "利尻↔礼文之间约45分钟。",
+            "en": "Rishiri ↔ Rebun about 45 min.",
+            "ja": "利尻↔礼文は約45分。"
+          }
+        },
+        {
+          "icon": "✈️",
+          "name": {
+            "zh": "新千岁机场 → 利尻机场（夏季航班）",
+            "en": "New Chitose → Rishiri (summer flights)",
+            "ja": "新千歳空港→利尻空港（夏季便）"
+          },
+          "time": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          }
+        }
+      ],
+      "routeIds": [],
+      "sources": [
+        {
+          "title": "フェリーで行く北海道（HOKKAIDO LOVE!）",
+          "url": "https://www.visit-hokkaido.jp/ferry/model_course07/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "鴛泊港フェリーターミナル（旅行読売）",
+          "url": "https://tabi-mag.jp/ho1195/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "香深港フェリーターミナル（旅行読売）",
+          "url": "https://tabi-mag.jp/ho1193/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "礼文島観光協会",
+          "url": "https://www.rebun-island.jp/",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "otaru",
+      "region": "west",
+      "emoji": "🏮",
+      "name": {
+        "zh": "小樽",
+        "en": "Otaru",
+        "ja": "小樽"
+      },
+      "summary": {
+        "zh": "运河、石造仓库、玻璃和音乐盒。明治到昭和初期，小樽是北海道的金融和贸易中心，被称为「北方的华尔街」，现在是怀旧风情的观光城市。",
+        "en": "Canal, stone warehouses, glass and music boxes. From Meiji to early Showa Otaru was Hokkaido's financial and trading hub — 'the Wall Street of the North' — and is now a nostalgic tourist town.",
+        "ja": "運河、石造倉庫、ガラスとオルゴール。明治〜昭和初期には北海道の金融・貿易の中心で「北のウォール街」と呼ばれ、今はレトロな観光の街です。"
+      },
+      "bestSeason": {
+        "zh": "全年（2月雪灯之路）",
+        "en": "Year-round (Snow Light Path in Feb)",
+        "ja": "通年（2月は雪あかりの路）"
+      },
+      "highlights": [
+        {
+          "zh": "小樽运河与煤气灯",
+          "en": "The canal and gas lamps",
+          "ja": "小樽運河とガス灯"
+        },
+        {
+          "zh": "堺町通的玻璃店、音乐盒堂",
+          "en": "Sakaimachi's glass shops and Music Box Museum",
+          "ja": "堺町通りのガラス店とオルゴール堂"
+        },
+        {
+          "zh": "旧日本银行小樽分店等石造银行建筑",
+          "en": "Stone bank buildings like the former Bank of Japan branch",
+          "ja": "旧日本銀行小樽支店などの石造りの銀行建築"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "差点被填平的运河",
+            "en": "The canal that was nearly filled in",
+            "ja": "埋め立てられかけた運河"
+          },
+          "body": {
+            "zh": "战后港口没落，运河变成脏水沟，1960～70年代市政府计划把它填平修路。市民发起长达十多年的「运河保存运动」，最后只填了一半，留下了今天的散步道和煤气灯，小樽也因此变成观光城市。",
+            "en": "After the war the port declined and the canal became a stagnant ditch; in the 1960s–70s the city planned to fill it in for a road. Citizens campaigned for over a decade, and in the end only half was filled — leaving today's promenade and gas lamps, and turning Otaru into a tourist town.",
+            "ja": "戦後港が衰え、運河はどぶ川に。1960〜70年代に市は埋め立てて道路にする計画を立てましたが、市民による十数年の「運河保存運動」の末、半分だけの埋め立てに。今の散策路とガス灯が残り、小樽は観光の街になりました。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "小樽寿司",
+            "en": "Otaru sushi",
+            "ja": "小樽の寿司"
+          },
+          "description": {
+            "zh": "寿司屋通一带有很多寿司店，用近海的海鲜。",
+            "en": "Sushi-ya Dori and around are lined with sushi bars using local seafood.",
+            "ja": "寿司屋通りを中心に、近海のネタを使う店が並びます。"
+          },
+          "story": {
+            "zh": "鲱鱼渔业和港口贸易繁荣的年代，有钱的商人和渔场主撑起了高级寿司店，这个传统一直留到现在。",
+            "en": "In the days of the herring boom and port trade, wealthy merchants and fishery owners supported upscale sushi bars — a tradition that lives on.",
+            "ja": "ニシン漁と港の交易で栄えた時代、裕福な商人や網元が高級な寿司店を支え、その伝統が今も続いています。"
+          }
+        },
+        {
+          "name": {
+            "zh": "半只炸鸡（若鶏半身揚げ）",
+            "en": "Half-chicken fry (wakadori hanshin-age)",
+            "ja": "若鶏の半身揚げ"
+          },
+          "description": {
+            "zh": "把半只鸡整个下锅炸，外皮酥脆。",
+            "en": "Half a chicken deep-fried whole, with crackling skin.",
+            "ja": "鶏の半身を丸ごと揚げた、皮がパリパリの一品。"
+          },
+          "story": {
+            "zh": "小樽老店「なると屋」的招牌，成了小樽人的庶民美食。用手撕着吃最过瘾。",
+            "en": "The signature of Otaru's long-running Naruto-ya, it became a local everyday favourite. Best torn apart by hand.",
+            "ja": "小樽の老舗「なると屋」の名物で、市民の定番グルメに。手でちぎって豪快に。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚃",
+          "name": {
+            "zh": "JR快速Airport / 普通列车（札幌→小樽）",
+            "en": "JR Rapid Airport / local train (Sapporo → Otaru)",
+            "ja": "JR快速エアポート・普通列車（札幌→小樽）"
+          },
+          "time": {
+            "zh": "约33～46分钟",
+            "en": "About 33–46 min",
+            "ja": "約33〜46分"
+          },
+          "fare": {
+            "zh": "以JR北海道官网为准",
+            "en": "See JR Hokkaido",
+            "ja": "JR北海道で確認"
+          },
+          "note": {
+            "zh": "右手边可以看到日本海。",
+            "en": "Sea of Japan views on the right.",
+            "ja": "右手に日本海。"
+          }
+        },
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "高速巴士（札幌→小樽）",
+            "en": "Highway bus (Sapporo → Otaru)",
+            "ja": "高速バス（札幌→小樽）"
+          },
+          "time": {
+            "zh": "约1小时",
+            "en": "About 1 hr",
+            "ja": "約1時間"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          }
+        }
+      ],
+      "routeIds": [
+        "otaru-winter"
+      ],
+      "sources": [
+        {
+          "title": "交通情報/札幌に来る（ようこそさっぽろ）",
+          "url": "https://www.sapporo.travel/ja/travel-info/transportation/",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "yoichi",
+      "region": "west",
+      "emoji": "🥃",
+      "name": {
+        "zh": "余市",
+        "en": "Yoichi",
+        "ja": "余市"
+      },
+      "summary": {
+        "zh": "小樽再往西约25分钟，日本威士忌的故乡之一：Nikka余市蒸馏所。这里也是北海道很早开始种苹果的地方，秋天果园里结满苹果和葡萄。",
+        "en": "About 25 minutes west of Otaru, one of the homes of Japanese whisky: the Nikka Yoichi distillery. It is also one of Hokkaido's earliest apple-growing areas — in autumn the orchards are heavy with apples and grapes.",
+        "ja": "小樽から西へ約25分、日本のウイスキーのふるさと・ニッカウヰスキー余市蒸溜所の町。北海道でも早くからりんご栽培が始まった土地で、秋は果樹園がりんごやぶどうで色づきます。"
+      },
+      "bestSeason": {
+        "zh": "秋季（水果收获）",
+        "en": "Autumn (fruit harvest)",
+        "ja": "秋（果物の収穫期）"
+      },
+      "highlights": [
+        {
+          "zh": "Nikka余市蒸馏所：石造的蒸馏塔和煤炭直火蒸馏",
+          "en": "Nikka Yoichi distillery: stone kiln towers and coal-fired stills",
+          "ja": "ニッカ余市蒸溜所：石造りのキルン塔と石炭直火蒸溜"
+        },
+        {
+          "zh": "果园采摘（秋季）",
+          "en": "Fruit picking (autumn)",
+          "ja": "果物狩り（秋）"
+        },
+        {
+          "zh": "附近的「蜡烛岩」海岸",
+          "en": "The Candle Rock coast nearby",
+          "ja": "近くのローソク岩の海岸"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "先卖苹果汁，再卖威士忌",
+            "en": "Apple juice first, whisky later",
+            "ja": "まずりんごジュース、それからウイスキー"
+          },
+          "body": {
+            "zh": "竹鹤政孝在苏格兰学习威士忌，娶了苏格兰妻子丽塔。他寻找气候像苏格兰的地方，选中了寒冷湿润、有泥炭的余市。1934年他成立「大日本果汁」：威士忌要熟成好几年才能卖，于是先用余市的苹果做果汁维持公司，1935年推出「Nikka苹果汁」。「Nikka（日果）」这个名字就来自「大日本果汁」。",
+            "en": "Masataka Taketsuru studied whisky-making in Scotland and married a Scot, Rita. Looking for somewhere with a Scottish climate, he chose cold, damp, peat-rich Yoichi. In 1934 he founded Dai Nippon Kaju — 'Great Japan Fruit Juice': whisky needs years to mature, so the company survived by pressing Yoichi apples, launching Nikka apple juice in 1935. The name 'Nikka' comes from 'Nip-pon Ka-ju'.",
+            "ja": "竹鶴政孝はスコットランドでウイスキーづくりを学び、スコットランド人のリタと結婚。気候がスコットランドに似た土地を探し、冷涼で湿潤、ピートもある余市を選びました。1934年に「大日本果汁」を設立。ウイスキーは熟成に何年もかかるため、まず余市のりんごでジュースを作って会社を支え、1935年に「ニッカりんご汁」を発売。「ニッカ」の名は「日果」＝大日本果汁に由来します。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "余市的苹果与葡萄",
+            "en": "Yoichi apples and grapes",
+            "ja": "余市のりんごとぶどう"
+          },
+          "description": {
+            "zh": "秋天路边直卖所很多，也有本地葡萄酒庄。",
+            "en": "Plenty of roadside farm stands in autumn, and local wineries.",
+            "ja": "秋は直売所が並び、ワイナリーも。"
+          },
+          "story": {
+            "zh": "据说明治初期来到余市的会津藩旧武士，在这里种出了北海道最早一批西洋苹果，余市从此成为果乡。",
+            "en": "It is said that former samurai of the Aizu domain who settled in Yoichi in early Meiji grew some of Hokkaido's first Western apples here, making Yoichi a fruit town.",
+            "ja": "明治初期に余市へ入植した旧会津藩士が、北海道でも早い時期に西洋りんごを実らせたと伝えられ、余市は果樹の町になりました。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚃",
+          "name": {
+            "zh": "JR（札幌→小樽→余市，小樽换乘）",
+            "en": "JR (Sapporo → Otaru → Yoichi, change at Otaru)",
+            "ja": "JR（札幌→小樽→余市、小樽乗り換え）"
+          },
+          "time": {
+            "zh": "约1小时～1小时20分",
+            "en": "About 1 hr – 1 hr 20 min",
+            "ja": "約1時間〜1時間20分"
+          },
+          "fare": {
+            "zh": "以JR北海道官网为准",
+            "en": "See JR Hokkaido",
+            "ja": "JR北海道で確認"
+          },
+          "note": {
+            "zh": "北海道新干线延伸到札幌后，长万部～小樽的JR线预定改为巴士。",
+            "en": "When the Shinkansen reaches Sapporo, the JR line between Oshamambe and Otaru is set to be replaced by buses.",
+            "ja": "北海道新幹線の札幌延伸後、長万部〜小樽のJR線はバス転換の予定です。"
+          }
+        },
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "高速余市号（中央巴士）",
+            "en": "Highway bus 'Yoichi' (Chuo Bus)",
+            "ja": "高速よいち号（北海道中央バス）"
+          },
+          "time": {
+            "zh": "约1小时45分",
+            "en": "About 1 hr 45 min",
+            "ja": "約1時間45分"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          }
+        }
+      ],
+      "routeIds": [],
+      "sources": [
+        {
+          "title": "ニッカウヰスキーの歴史（the社史）",
+          "url": "https://the-shashi.com/tse/2541/chapter-1/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "ニッカ 蒸溜所（ニッカウヰスキー）",
+          "url": "https://nikka.com/products/malt/yoichi_miyagikyo/sp/distilleries/index.html",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "余市町 公共交通資料",
+          "url": "https://www.town.yoichi.hokkaido.jp/chousei/jouhou/files/koukyoukyougi18siryo2.pdf",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "shakotan",
+      "region": "west",
+      "emoji": "🌊",
+      "name": {
+        "zh": "积丹半岛・神威岬",
+        "en": "Shakotan Peninsula & Cape Kamui",
+        "ja": "積丹半島・神威岬"
+      },
+      "summary": {
+        "zh": "被称为「积丹蓝」的透明海水，断崖上的步道一直走到神威岬尖端，海上立着神威岩。夏天是海胆季节。",
+        "en": "Water so clear it has its own name — 'Shakotan blue'. A clifftop path runs out to the tip of Cape Kamui, with the Kamui Rock standing in the sea. Summer is sea-urchin season.",
+        "ja": "「積丹ブルー」と呼ばれる透明な海。断崖の遊歩道を神威岬の先端まで歩くと、海に神威岩が立っています。夏はウニの季節。"
+      },
+      "bestSeason": {
+        "zh": "6～8月",
+        "en": "Jun–Aug",
+        "ja": "6〜8月"
+      },
+      "highlights": [
+        {
+          "zh": "神威岬的「Charenka步道」和神威岩",
+          "en": "Cape Kamui's Charenka path and Kamui Rock",
+          "ja": "神威岬の「チャレンカの小道」と神威岩"
+        },
+        {
+          "zh": "岛武意海岸：穿过小隧道看到的海湾",
+          "en": "Shimamui coast: a cove seen through a tiny tunnel",
+          "ja": "島武意海岸：小さなトンネルを抜けた先の入り江"
+        },
+        {
+          "zh": "夏天的海胆丼",
+          "en": "Sea-urchin bowls in summer",
+          "ja": "夏のウニ丼"
+        },
+        {
+          "zh": "⚠️ 2026年10月上旬起到明年春天，神威岬「女人禁制之门」以后的步道改修施工，可能走不到尖端。",
+          "en": "⚠️ From early Oct 2026 until spring, the path beyond the gate at Cape Kamui is under repair — you may not reach the tip.",
+          "ja": "⚠️ 2026年10月上旬〜来春、神威岬の女人禁制の門より先の遊歩道は改修工事で先端まで行けない場合があります。"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "「女人禁制」的岬角",
+            "en": "A cape once closed to women",
+            "ja": "「女人禁制」の岬"
+          },
+          "body": {
+            "zh": "传说源义经逃到北海道，阿伊努首领的女儿Charenka爱上了他。义经乘船离开后，她追到岬角，诅咒「载着女人的船会翻覆」，然后投海化成了神威岩。从此这里禁止女性进入，直到江户末期才解除。岬角入口的「女人禁制之门」就是那段历史的纪念。",
+            "en": "Legend says Minamoto no Yoshitsune fled to Hokkaido, where Charenka, daughter of an Ainu chief, fell in love with him. When he sailed away she ran to the cape, cursed any boat carrying a woman, and threw herself into the sea, becoming Kamui Rock. Women were barred from the cape until the late Edo period; the 'Gate of No Women' at the entrance recalls it.",
+            "ja": "源義経が北海道へ逃れた際、アイヌの首長の娘チャレンカが恋をしたという伝説があります。義経が船で去ると彼女は岬へ追い、「女を乗せた船は転覆する」と恨んで海に身を投げ、神威岩になったと伝えられます。以来、江戸時代末期まで女人禁制。入口の「女人禁制の門」がその名残です。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "积丹海胆丼",
+            "en": "Shakotan sea-urchin bowl",
+            "ja": "積丹のウニ丼"
+          },
+          "description": {
+            "zh": "约6～8月的捕捞季才有生海胆，有紫海胆和马粪海胆。",
+            "en": "Fresh urchin only during the fishing season, about Jun–Aug: purple and bafun varieties.",
+            "ja": "生ウニは6〜8月ごろの漁期限定。ムラサキウニとバフンウニ。"
+          },
+          "story": {
+            "zh": "积丹的海胆吃半岛周围茂盛的昆布长大。为了保护资源，海胆只能在规定的季节捕捞，所以夏天来积丹吃海胆的人会排长队。",
+            "en": "Shakotan's urchins feed on the kelp forests around the peninsula. To protect stocks they may only be caught in a set season — hence the summer queues.",
+            "ja": "積丹のウニは半島を囲む昆布を食べて育ちます。資源保護のため漁期が決まっていて、夏は行列ができるほど。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "中央巴士定期观光巴士（札幌出发一日游，约5～9月）",
+            "en": "Chuo Bus sightseeing tour from Sapporo (about May–Sep)",
+            "ja": "中央バス定期観光バス（札幌発日帰り、5〜9月ごろ）"
+          },
+          "time": {
+            "zh": "全程约10小时",
+            "en": "About 10 hr round trip",
+            "ja": "全行程約10時間"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "note": {
+            "zh": "最省心，含神威岬约80分钟。",
+            "en": "Easiest option; about 80 min at Cape Kamui.",
+            "ja": "いちばん手軽。神威岬に約80分滞在。"
+          }
+        },
+        {
+          "icon": "🚗",
+          "name": {
+            "zh": "自驾",
+            "en": "By car",
+            "ja": "車"
+          },
+          "time": {
+            "zh": "单程约2～2.5小时",
+            "en": "About 2–2.5 hr each way",
+            "ja": "片道約2〜2.5時間"
+          },
+          "fare": {
+            "zh": "—",
+            "en": "—",
+            "ja": "—"
+          }
+        },
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "路线巴士（札幌・小樽→积丹）",
+            "en": "Route bus (Sapporo / Otaru → Shakotan)",
+            "ja": "路線バス（札幌・小樽→積丹）"
+          },
+          "time": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          }
+        }
+      ],
+      "routeIds": [],
+      "sources": [
+        {
+          "title": "中央バス 定期観光バス 2026春〜秋",
+          "url": "https://odekake.chuo-bus.co.jp/wp-content/uploads/2026/04/定期観光バス・2026春～秋リリース_お知らせ.pdf",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "積丹半島 日帰りバスツアー（VELTRA）",
+          "url": "https://www.veltra.com/jp/a/179118",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "niseko",
+      "region": "west",
+      "emoji": "⛷️",
+      "name": {
+        "zh": "二世古（Niseko）・羊蹄山",
+        "en": "Niseko & Mt. Yotei",
+        "ja": "ニセコ・羊蹄山"
+      },
+      "summary": {
+        "zh": "被称为「虾夷富士」的羊蹄山脚下，冬天是世界闻名的粉雪滑雪场，夏天可以漂流、骑车、喝羊蹄山的涌泉水。",
+        "en": "At the foot of Mt. Yotei, the 'Ezo Fuji': world-famous powder in winter, and rafting, cycling and Yotei's spring water in summer.",
+        "ja": "「蝦夷富士」羊蹄山のふもと。冬は世界的なパウダースノー、夏はラフティングやサイクリング、羊蹄山の湧き水。"
+      },
+      "bestSeason": {
+        "zh": "冬季（12～3月）、夏季",
+        "en": "Winter (Dec–Mar) and summer",
+        "ja": "冬（12〜3月）と夏"
+      },
+      "highlights": [
+        {
+          "zh": "Niseko United的粉雪",
+          "en": "Niseko United's powder",
+          "ja": "ニセコユナイテッドのパウダースノー"
+        },
+        {
+          "zh": "京极町「吹出公园」的羊蹄山涌泉",
+          "en": "Yotei spring water at Fukidashi Park, Kyogoku",
+          "ja": "京極町ふきだし公園の羊蹄山の湧水"
+        },
+        {
+          "zh": "尻别川漂流（夏）",
+          "en": "Rafting on the Shiribetsu River (summer)",
+          "ja": "尻別川のラフティング（夏）"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "澳大利亚人发现的粉雪",
+            "en": "Powder discovered by Australians",
+            "ja": "オーストラリア人が見つけたパウダー"
+          },
+          "body": {
+            "zh": "二世古的滑雪场早就有了，但真正让它出名的是2000年前后大量来滑雪的澳大利亚人。他们在家乡的夏天（日本的冬天）飞来，时差只有一两个小时，又被干爽的粉雪迷住，口耳相传之后，二世古成了亚洲最国际化的滑雪胜地，街上英语招牌比日语还多。",
+            "en": "Niseko's slopes had long existed, but what made it famous was a wave of Australian skiers around 2000. Flying in during their summer with only a hour or two of time difference, they fell for the dry powder; word spread, and Niseko became Asia's most international ski town, with more English signs than Japanese in places.",
+            "ja": "ニセコのスキー場は昔からありましたが、有名にしたのは2000年前後から急増したオーストラリア人。南半球の夏に時差1〜2時間で来られ、乾いたパウダーに魅了されて口コミで広まり、ニセコはアジア屈指の国際リゾートに。英語の看板が日本語より多い通りもあります。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "俱知安马铃薯",
+            "en": "Kutchan potatoes",
+            "ja": "倶知安のじゃがいも"
+          },
+          "description": {
+            "zh": "火山灰土壤和温差种出的松软马铃薯，烤着吃配黄油。",
+            "en": "Fluffy potatoes from volcanic soil and big day–night swings; bake with butter.",
+            "ja": "火山灰土と寒暖差が育てるほくほくのじゃがいも。じゃがバターで。"
+          },
+          "story": {
+            "zh": "俱知安一带是北海道有名的马铃薯产地，秋天田边能看到收获。冬季滑雪客最爱的暖胃小吃就是黄油土豆。",
+            "en": "Kutchan is one of Hokkaido's best-known potato areas; you'll see the harvest in autumn, and in winter a baked potato with butter is the skiers' favourite warmer.",
+            "ja": "倶知安は道内有数のじゃがいも産地。秋は収穫風景が見られ、冬はスキー客にじゃがバターが人気。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚃",
+          "name": {
+            "zh": "JR函馆本线（札幌→小樽→俱知安/二世古，需换乘）",
+            "en": "JR Hakodate Line (Sapporo → Otaru → Kutchan/Niseko, change needed)",
+            "ja": "JR函館本線（札幌→小樽→倶知安・ニセコ、乗り換えあり）"
+          },
+          "time": {
+            "zh": "约2～2.5小时",
+            "en": "About 2–2.5 hr",
+            "ja": "約2〜2.5時間"
+          },
+          "fare": {
+            "zh": "以JR北海道官网为准",
+            "en": "See JR Hokkaido",
+            "ja": "JR北海道で確認"
+          },
+          "note": {
+            "zh": "班次少；秋季部分日子有临时特急「二世古号」。",
+            "en": "Infrequent; a seasonal limited express 'Niseko' runs on some autumn days.",
+            "ja": "本数少なめ。秋の一部の日は臨時特急「ニセコ号」も。"
+          }
+        },
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "高速二世古号（中央巴士）",
+            "en": "Highway bus 'Niseko' (Chuo Bus)",
+            "ja": "高速ニセコ号（北海道中央バス）"
+          },
+          "time": {
+            "zh": "约3小时",
+            "en": "About 3 hr",
+            "ja": "約3時間"
+          },
+          "fare": {
+            "zh": "约 ¥2,130起",
+            "en": "From about ¥2,130",
+            "ja": "約2,130円〜"
+          }
+        },
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "冬季滑雪巴士（新千岁机场・札幌→各雪场）",
+            "en": "Winter ski buses (New Chitose / Sapporo → resorts)",
+            "ja": "冬季スキーバス（新千歳空港・札幌→各スキー場）"
+          },
+          "time": {
+            "zh": "约2.5～3小时",
+            "en": "About 2.5–3 hr",
+            "ja": "約2.5〜3時間"
+          },
+          "fare": {
+            "zh": "需预约，以官网为准",
+            "en": "Reservation required — see official site",
+            "ja": "要予約、公式サイトで確認"
+          }
+        }
+      ],
+      "routeIds": [
+        "hokkaido-ski-resorts"
+      ],
+      "sources": [
+        {
+          "title": "札幌からニセコへのアクセス（cotaru）",
+          "url": "https://www.cotaru.co/post/sapporo-niseko-access",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "札幌〜ニセコ 高速ニセコ号（ジョルダン）",
+          "url": "https://mb.jorudan.co.jp/os/bexp/line/0141/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "札幌からニセコ（NEWT）",
+          "url": "https://newt.net/jpn/hokkaido/mag-940070232939",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "toya",
+      "region": "west",
+      "emoji": "🌋",
+      "name": {
+        "zh": "洞爷湖・昭和新山・有珠山",
+        "en": "Lake Toya, Showa-shinzan & Mt. Usu",
+        "ja": "洞爺湖・昭和新山・有珠山"
+      },
+      "summary": {
+        "zh": "圆形的火山口湖，湖中有小岛，岸边是温泉街。旁边的昭和新山是1940年代从麦田里长出来的火山，有珠山缆车可以看到火山口和湖景。2008年八国峰会在这里举行。",
+        "en": "A round caldera lake with islands in the middle and a hot-spring town on its shore. Next door, Showa-shinzan grew out of a wheat field in the 1940s, and the Mt. Usu ropeway looks over craters and the lake. The 2008 G8 summit was held here.",
+        "ja": "丸いカルデラ湖に島が浮かび、湖畔に温泉街。隣の昭和新山は1940年代に麦畑から生まれた火山で、有珠山ロープウェイからは火口と湖を一望。2008年にはサミットの会場に。"
+      },
+      "bestSeason": {
+        "zh": "4月底～10月（每晚烟花）",
+        "en": "Late Apr – Oct (nightly fireworks)",
+        "ja": "4月末〜10月（毎晩花火）"
+      },
+      "highlights": [
+        {
+          "zh": "约4月底～10月每晚湖上烟花",
+          "en": "Nightly fireworks over the lake, about late Apr – Oct",
+          "ja": "4月末〜10月ごろの毎晩のロングラン花火"
+        },
+        {
+          "zh": "有珠山缆车",
+          "en": "Mt. Usu Ropeway",
+          "ja": "有珠山ロープウェイ"
+        },
+        {
+          "zh": "湖中岛游船",
+          "en": "Boat to the lake's islands",
+          "ja": "中島への遊覧船"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "邮局局长画下的火山",
+            "en": "The postmaster who sketched a volcano",
+            "ja": "郵便局長が描いた火山"
+          },
+          "body": {
+            "zh": "1943年起，壮瞥町的麦田开始隆起，两年内长成了一座400米左右的新火山——昭和新山。战争期间火山被当作军事机密不能报道，当地邮局局长三松正夫每天在同一个位置观察、画下山的高度变化，留下了世界罕见的珍贵记录「三松图」。后来他还自己买下了这座山来保护它。",
+            "en": "From 1943 a wheat field in Sobetsu began to swell, and within two years a new volcano of roughly 400 m stood there — Showa-shinzan. As a wartime secret it couldn't be reported, so local postmaster Masao Mimatsu sketched its height from the same spot day after day, producing the world-famous 'Mimatsu Diagram'. He later bought the mountain himself to protect it.",
+            "ja": "1943年から壮瞥町の麦畑が隆起し、2年ほどで約400mの新しい火山・昭和新山が誕生。戦時中で報道できなかったため、郵便局長の三松正夫が同じ場所から毎日その高さを記録し、世界的に貴重な「ミマツダイヤグラム」を残しました。のちに彼は山を自ら買い取って守りました。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "若狭芋（わかさいも）",
+            "en": "Wakasaimo",
+            "ja": "わかさいも"
+          },
+          "description": {
+            "zh": "看起来像烤红薯、里面却没有红薯的点心，洞爷湖的代表伴手礼。",
+            "en": "A sweet that looks exactly like a roasted sweet potato yet contains none — Toya's classic souvenir.",
+            "ja": "焼き芋そっくりなのに芋を使わないお菓子。洞爺湖の定番みやげ。"
+          },
+          "story": {
+            "zh": "北海道几乎种不出红薯。1930年，创始人若狭函寿想「在没有红薯的土地上做出烤红薯」，用洞爷湖产的大福豆做白豆沙，加入切成细丝的昆布来模仿红薯的纤维，表面刷蛋液和酱油烤出焦色。",
+            "en": "Sweet potatoes barely grow in Hokkaido. In 1930 founder Hakosu Wakasa set out to make 'roast sweet potato in a land without sweet potatoes': white bean paste from Toya's ofuku beans, with fine threads of kelp to mimic the fibres, brushed with egg and soy and baked to a golden crust.",
+            "ja": "北海道ではサツマイモがほとんど採れません。1930年、創業者の若狭函寿は「芋の採れない土地で焼き芋を」と考え、洞爺湖産の大福豆の白あんに細く刻んだ昆布を入れて芋の筋を表現、卵と醤油を塗って焼き色をつけました。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚄",
+          "name": {
+            "zh": "JR特急「北斗」（札幌→洞爷）+ 巴士",
+            "en": "JR Hokuto (Sapporo → Toya) + bus",
+            "ja": "JR特急「北斗」（札幌→洞爺）＋バス"
+          },
+          "time": {
+            "zh": "约1小时50分 + 巴士约20分",
+            "en": "About 1 hr 50 min + 20 min bus",
+            "ja": "約1時間50分＋バス約20分"
+          },
+          "fare": {
+            "zh": "以JR北海道官网为准",
+            "en": "See JR Hokkaido",
+            "ja": "JR北海道で確認"
+          }
+        },
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "高速巴士（道南巴士，札幌→洞爷湖温泉）",
+            "en": "Highway bus (Donan Bus, Sapporo → Toyako Onsen)",
+            "ja": "高速バス（道南バス、札幌→洞爺湖温泉）"
+          },
+          "time": {
+            "zh": "约2小时40分",
+            "en": "About 2 hr 40 min",
+            "ja": "約2時間40分"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "note": {
+            "zh": "需提前预约。",
+            "en": "Advance reservation required.",
+            "ja": "要予約。"
+          }
+        }
+      ],
+      "routeIds": [],
+      "sources": [
+        {
+          "title": "札幌から洞爺湖（NEWT）",
+          "url": "https://newt.net/jpn/hokkaido/mag-181631838",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "札幌〜洞爺湖 高速バス（ジョルダン）",
+          "url": "https://mb.jorudan.co.jp/os/bexp/line/2045/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "わかさいも（農林水産省 にっぽん伝統食図鑑）",
+          "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/wakasaimo.html",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "わかさいも（北海道新聞）",
+          "url": "https://www.hokkaido-np.co.jp/article/1213621/",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "noboribetsu",
+      "region": "west",
+      "emoji": "♨️",
+      "name": {
+        "zh": "登别温泉・地狱谷",
+        "en": "Noboribetsu Onsen & Hell Valley",
+        "ja": "登別温泉・地獄谷"
+      },
+      "summary": {
+        "zh": "北海道最有名的温泉乡之一，一个地方涌出多种不同泉质。地狱谷冒着白烟和硫磺味，街上到处是鬼的雕像。",
+        "en": "One of Hokkaido's most famous spa towns, with many different kinds of spring water in one place. Hell Valley steams and smells of sulphur, and statues of oni demons line the streets.",
+        "ja": "北海道屈指の温泉地で、さまざまな泉質の湯が一か所に湧きます。湯けむりと硫黄の香りの地獄谷、街には鬼の像。"
+      },
+      "bestSeason": {
+        "zh": "全年（冬季雪见温泉）",
+        "en": "Year-round (snow-view baths in winter)",
+        "ja": "通年（冬は雪見風呂）"
+      },
+      "highlights": [
+        {
+          "zh": "地狱谷的木栈道",
+          "en": "Boardwalk through Hell Valley",
+          "ja": "地獄谷の遊歩道"
+        },
+        {
+          "zh": "大汤沼川天然足汤",
+          "en": "Natural foot bath in the Oyunuma River",
+          "ja": "大湯沼川天然足湯"
+        },
+        {
+          "zh": "温泉街的鬼像",
+          "en": "Oni statues in town",
+          "ja": "温泉街の鬼の像"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "为什么到处都是鬼？",
+            "en": "Why are there demons everywhere?",
+            "ja": "なぜ鬼だらけ？"
+          },
+          "body": {
+            "zh": "冒烟沸腾的地狱谷看起来就像佛教里的「地狱」，所以人们说这里住着鬼（「汤鬼神」）。登别的鬼不是坏蛋，而是守护温泉、带来福气的神。名字「登别」来自阿伊努语「Nupur-pet」，意思是「颜色浓（混浊）的河」，因为温泉流进河里，河水是白浊的。",
+            "en": "Steaming, bubbling Jigokudani looks just like a Buddhist hell, so people said demons — 'yu-kijin', hot-spring oni — lived here. Noboribetsu's oni aren't villains but guardians who protect the springs and bring good luck. The name comes from the Ainu 'Nupur-pet', 'cloudy (strongly coloured) river', because hot water turns the river milky.",
+            "ja": "湯けむりが噴き出す地獄谷は仏教の「地獄」そのものに見えたため、鬼（湯鬼神）が住むといわれるように。登別の鬼は悪者ではなく、温泉を守り福を呼ぶ神様です。地名はアイヌ語の「ヌプル・ペツ（色の濃い川）」から。温泉が流れ込み川が白く濁っていたためです。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "室兰烤鸡串（其实是猪肉）",
+            "en": "Muroran 'yakitori' (actually pork)",
+            "ja": "室蘭やきとり（実は豚肉）"
+          },
+          "description": {
+            "zh": "邻市室兰的名物：猪肉和洋葱串在一起，刷甜咸酱汁，蘸西式芥末吃。",
+            "en": "From neighbouring Muroran: pork and onion skewers in sweet-salty sauce, eaten with Western mustard.",
+            "ja": "隣の室蘭名物。豚肉と玉ねぎを串に刺して甘辛いタレで焼き、洋がらしをつけて。"
+          },
+          "story": {
+            "zh": "1930年代钢铁业兴盛的室兰，路边摊用比鸡肉便宜、好买的猪肉和内脏烤串给工人吃。战争时期为了用猪皮做军靴，这一带养猪场很多，于是「烤鸡串＝猪肉」就这样定了下来。",
+            "en": "In 1930s Muroran, a booming steel town, street stalls grilled pork and offal — cheaper and easier to get than chicken — for the workers. In wartime many pig farms here supplied hides for army boots, and so 'yakitori' came to mean pork.",
+            "ja": "1930年代、製鉄で栄えた室蘭の屋台で、鶏より手に入りやすい豚肉やモツを焼いて労働者に出したのが始まりとされます。戦時中は軍靴用の豚皮のため養豚場が多く、「やきとり＝豚」が定着しました。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "高速温泉号（道南巴士，札幌→登别温泉）",
+            "en": "Highway bus 'Onsen-go' (Donan Bus, Sapporo → Noboribetsu Onsen)",
+            "ja": "高速おんせん号（道南バス、札幌→登別温泉）"
+          },
+          "time": {
+            "zh": "约1小时40分～2小时20分",
+            "en": "About 1 hr 40 min – 2 hr 20 min",
+            "ja": "約1時間40分〜2時間20分"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "note": {
+            "zh": "需预约；停温泉街多个站。",
+            "en": "Reservation required; several stops in the spa town.",
+            "ja": "要予約。温泉街の複数の停留所に停車。"
+          }
+        },
+        {
+          "icon": "🚄",
+          "name": {
+            "zh": "JR特急「北斗」「铃兰」（札幌→登别）+ 巴士",
+            "en": "JR Hokuto / Suzuran (Sapporo → Noboribetsu) + bus",
+            "ja": "JR特急「北斗」「すずらん」（札幌→登別）＋バス"
+          },
+          "time": {
+            "zh": "约1小时15分 + 巴士约22分",
+            "en": "About 1 hr 15 min + 22 min bus",
+            "ja": "約1時間15分＋バス約22分"
+          },
+          "fare": {
+            "zh": "以JR北海道官网为准",
+            "en": "See JR Hokkaido",
+            "ja": "JR北海道で確認"
+          }
+        }
+      ],
+      "routeIds": [],
+      "sources": [
+        {
+          "title": "札幌から登別温泉（NEWT）",
+          "url": "https://newt.net/jpn/nbt/mag-239734998632",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "札幌〜登別温泉 高速おんせん号（ジョルダン）",
+          "url": "https://mb.jorudan.co.jp/os/bexp/line/0166/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "室蘭やきとり（HOKKAIDO LOVE!）",
+          "url": "https://www.visit-hokkaido.jp/spot/detail_12815.html",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "sapporo",
+      "region": "central",
+      "emoji": "🏙️",
+      "name": {
+        "zh": "札幌",
+        "en": "Sapporo",
+        "ja": "札幌"
+      },
+      "summary": {
+        "zh": "北海道首府，人口约200万。棋盘式街道、大通公园、钟楼、雪祭，加上拉面、汤咖喱、成吉思汗烤肉，是北海道旅行的起点。",
+        "en": "Hokkaido's capital, home to about 2 million people. Grid streets, Odori Park, the Clock Tower and the Snow Festival — plus ramen, soup curry and Genghis Khan lamb — make it the starting point of any Hokkaido trip.",
+        "ja": "人口約200万の道都。碁盤の目の街並み、大通公園、時計台、雪まつり、そしてラーメン、スープカレー、ジンギスカン。北海道旅行の起点です。"
+      },
+      "bestSeason": {
+        "zh": "全年（2月雪祭）",
+        "en": "Year-round (Snow Festival in Feb)",
+        "ja": "通年（2月は雪まつり）"
+      },
+      "highlights": [
+        {
+          "zh": "大通公园与电视塔",
+          "en": "Odori Park and the TV Tower",
+          "ja": "大通公園とテレビ塔"
+        },
+        {
+          "zh": "札幌钟楼（旧札幌农学校演武场）",
+          "en": "Clock Tower (former Sapporo Agricultural College drill hall)",
+          "ja": "時計台（旧札幌農学校演武場）"
+        },
+        {
+          "zh": "北海道神宫、二条市场、狸小路",
+          "en": "Hokkaido Shrine, Nijo Market, Tanukikoji",
+          "ja": "北海道神宮、二条市場、狸小路"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "「少年们，要胸怀大志！」",
+            "en": "'Boys, be ambitious!'",
+            "ja": "「少年よ、大志を抱け」"
+          },
+          "body": {
+            "zh": "1876年，美国的克拉克博士来到札幌农学校（今北海道大学）任教，只待了约8个月。离开时他对送行的学生说「Boys, be ambitious!」，这句话成了日本人人都知道的名言。羊之丘展望台上有他指向远方的雕像。",
+            "en": "In 1876 Dr. William Clark came from America to teach at Sapporo Agricultural College (now Hokkaido University), staying only about eight months. Leaving, he told the students who saw him off 'Boys, be ambitious!' — words every Japanese person now knows. His statue, pointing into the distance, stands at Hitsujigaoka.",
+            "ja": "1876年、アメリカのクラーク博士が札幌農学校（現・北海道大学）に赴任。滞在はわずか8か月ほどでしたが、見送る学生に残した「Boys, be ambitious!」は誰もが知る言葉に。羊ヶ丘展望台には遠くを指さす像があります。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "札幌味噌拉面",
+            "en": "Sapporo miso ramen",
+            "ja": "札幌味噌ラーメン"
+          },
+          "description": {
+            "zh": "浓厚的味噌汤底，配炒过的豆芽、洋葱和粗卷面，表面一层油保温。",
+            "en": "Rich miso broth with stir-fried bean sprouts and onion, thick curly noodles, and a film of fat that keeps it hot.",
+            "ja": "濃厚な味噌スープに炒めたもやしと玉ねぎ、太いちぢれ麺。表面の油が冷めにくくします。"
+          },
+          "story": {
+            "zh": "战后札幌出现很多拉面摊。原本是满洲铁路司机的大宫守人1948年先开了「螺贝乌冬」摊，跟隔壁拉面摊「龙凤」学做拉面，后来在薄野开了「味之三平」，想出了加满蔬菜的味噌拉面——这就是味噌拉面的起点。",
+            "en": "After the war Sapporo filled with ramen stalls. Morito Omiya, formerly a South Manchuria Railway engineer, opened a whelk-udon stall in 1948, learned ramen from the neighbouring 'Ryuho' stall, then opened 'Aji no Sanpei' in Susukino and created a vegetable-laden miso ramen — the start of miso ramen.",
+            "ja": "戦後、札幌には屋台のラーメン店が次々に。元満鉄の機関士・大宮守人は1948年に「つぶ貝うどん」の屋台を始め、隣の屋台「龍鳳」でラーメンを学び、すすきので「味の三平」を開業。野菜たっぷりの味噌ラーメンを考案しました。これが味噌ラーメンの始まりです。"
+          }
+        },
+        {
+          "name": {
+            "zh": "成吉思汗烤羊肉（ジンギスカン）",
+            "en": "Genghis Khan lamb barbecue",
+            "ja": "ジンギスカン"
+          },
+          "description": {
+            "zh": "在中间鼓起的铁锅上烤羊肉，周围的蔬菜吸收肉汁。",
+            "en": "Lamb grilled on a domed iron pan, the vegetables around the edge soaking up the juices.",
+            "ja": "中央が盛り上がった鍋で羊肉を焼き、周りの野菜に肉汁がしみる。"
+          },
+          "story": {
+            "zh": "大正时代日本为了自产羊毛在北海道大量养羊，羊肉就成了副产品。怎么吃羊肉？人们想出了这种烤法，并借用了「成吉思汗」的名字。现在赏花、烧烤都少不了它。",
+            "en": "In the Taisho era Japan raised sheep in Hokkaido for home-grown wool, leaving plenty of mutton. This grill-pan method was the answer to 'how do we eat it?', borrowing the name of Genghis Khan. Now no cherry-blossom picnic is complete without it.",
+            "ja": "大正時代、羊毛の自給のため北海道で羊が多く飼われ、肉の食べ方として生まれたのがこの料理。チンギス・ハンの名を借りて名付けられ、今では花見やバーベキューに欠かせません。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "✈️",
+          "name": {
+            "zh": "新千岁机场 → 札幌站（JR快速Airport）",
+            "en": "New Chitose Airport → Sapporo (JR Rapid Airport)",
+            "ja": "新千歳空港→札幌駅（JR快速エアポート）"
+          },
+          "time": {
+            "zh": "约37～40分钟",
+            "en": "About 37–40 min",
+            "ja": "約37〜40分"
+          },
+          "fare": {
+            "zh": "以JR北海道官网为准",
+            "en": "See JR Hokkaido",
+            "ja": "JR北海道で確認"
+          }
+        }
+      ],
+      "routeIds": [
+        "sapporo-city-winter"
+      ],
+      "sources": [
+        {
+          "title": "札幌ラーメン（ようこそさっぽろ）",
+          "url": "https://www.sapporo.travel/sapporo-ramen/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "味の三平（旅行読売）",
+          "url": "https://tabi-mag.jp/ho1214/",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "shikotsu",
+      "region": "central",
+      "emoji": "💧",
+      "name": {
+        "zh": "支笏湖",
+        "en": "Lake Shikotsu",
+        "ja": "支笏湖"
+      },
+      "summary": {
+        "zh": "离新千岁机场约50分钟车程的火山口湖。深约360米，是日本第二深的湖，也是日本最北的不冻湖，湖水蓝得透明，被称为「支笏湖蓝」。",
+        "en": "A caldera lake about 50 minutes' drive from New Chitose Airport. Around 360 m deep — Japan's second-deepest lake — and its northernmost lake that never freezes, its clear water is known as 'Shikotsu blue'.",
+        "ja": "新千歳空港から車で約50分のカルデラ湖。深さ約360mで日本で2番目に深く、日本最北の不凍湖。透明な「支笏湖ブルー」。"
+      },
+      "bestSeason": {
+        "zh": "夏季、1～2月冰涛节",
+        "en": "Summer; Ice Festival in Jan–Feb",
+        "ja": "夏、1〜2月の氷濤まつり"
+      },
+      "highlights": [
+        {
+          "zh": "湖水透明度极高，可以坐水中观光船看湖底",
+          "en": "Exceptionally clear water — see the lakebed from an underwater-view boat",
+          "ja": "透明度が高く、水中遊覧船で湖底を見られる"
+        },
+        {
+          "zh": "冬季「千岁・支笏湖冰涛节」：用湖水喷成的冰雕",
+          "en": "Chitose-Lake Shikotsu Ice Festival: ice sculptures sprayed from lake water",
+          "ja": "冬の「千歳・支笏湖氷濤まつり」：湖水を吹き付けた氷の造形"
+        },
+        {
+          "zh": "湖畔温泉",
+          "en": "Lakeside hot springs",
+          "ja": "湖畔の温泉"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "「大洼地」与红色的桥",
+            "en": "'The big hollow' and the red bridge",
+            "ja": "「大きな窪地」と赤い橋"
+          },
+          "body": {
+            "zh": "「支笏」来自阿伊努语「Shikot」，意思是「大的洼地」，正是火山喷发后塌陷形成的巨大火山口。湖畔的红色铁桥「山线铁桥」原本是明治时代从英国进口的铁路桥，后来移到这里给运木材的小铁路用，现在是北海道现存最古老的铁桥之一。",
+            "en": "'Shikotsu' comes from the Ainu 'Shikot', 'big hollow' — exactly what the collapsed caldera is. The red Yamasen Iron Bridge by the lake was a Meiji-era railway bridge imported from Britain and later moved here for a small timber railway; it's among the oldest iron bridges left in Hokkaido.",
+            "ja": "「支笏」はアイヌ語の「シコッ（大きな窪地）」から。まさに噴火で陥没したカルデラです。湖畔の赤い「山線鉄橋」は明治時代にイギリスから輸入された鉄道橋で、のちに木材運搬の鉄道用に移設されたもの。道内に残る最古級の鉄橋です。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "支笏湖姬鳟（Chippu）",
+            "en": "Shikotsu kokanee 'chippu'",
+            "ja": "支笏湖のヒメマス（チップ）"
+          },
+          "description": {
+            "zh": "初夏是当季，盐烤或做成生鱼片。",
+            "en": "In season in early summer; salt-grilled or as sashimi.",
+            "ja": "初夏が旬。塩焼きや刺身で。"
+          },
+          "story": {
+            "zh": "姬鳟原本不是支笏湖的鱼，据说是明治时期从阿寒湖移殖过来的。清冷的湖水让它长得肉质细嫩，当地人亲切地叫它「Chippu」。",
+            "en": "Kokanee aren't native here — they were reportedly transplanted from Lake Akan in the Meiji era. The cold, clean water makes the flesh delicate; locals fondly call them 'chippu'.",
+            "ja": "ヒメマスはもともと支笏湖の魚ではなく、明治時代に阿寒湖から移殖されたといわれます。冷たく澄んだ水で身がきめ細かく育ち、地元では「チップ」と呼ばれ親しまれています。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚗",
+          "name": {
+            "zh": "新千岁机场 → 支笏湖（自驾）",
+            "en": "New Chitose → Lake Shikotsu (car)",
+            "ja": "新千歳空港→支笏湖（車）"
+          },
+          "time": {
+            "zh": "约50分钟",
+            "en": "About 50 min",
+            "ja": "約50分"
+          },
+          "fare": {
+            "zh": "—",
+            "en": "—",
+            "ja": "—"
+          }
+        },
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "新千岁机场 → 支笏湖（路线巴士）",
+            "en": "New Chitose → Lake Shikotsu (bus)",
+            "ja": "新千歳空港→支笏湖（路線バス）"
+          },
+          "time": {
+            "zh": "约1小时",
+            "en": "About 1 hr",
+            "ja": "約1時間"
+          },
+          "fare": {
+            "zh": "约 ¥1,260（以官网为准）",
+            "en": "About ¥1,260 (see official site)",
+            "ja": "約1,260円（公式サイトで確認）"
+          },
+          "note": {
+            "zh": "一天约4班。",
+            "en": "About 4 buses a day.",
+            "ja": "1日4本程度。"
+          }
+        },
+        {
+          "icon": "🚗",
+          "name": {
+            "zh": "札幌市区 → 支笏湖（自驾）",
+            "en": "Central Sapporo → Lake Shikotsu (car)",
+            "ja": "札幌市内→支笏湖（車）"
+          },
+          "time": {
+            "zh": "约1小时20分",
+            "en": "About 1 hr 20 min",
+            "ja": "約1時間20分"
+          },
+          "fare": {
+            "zh": "—",
+            "en": "—",
+            "ja": "—"
+          }
+        }
+      ],
+      "routeIds": [],
+      "sources": [
+        {
+          "title": "新千歳空港から千歳の観光地へ（cotaru）",
+          "url": "https://www.cotaru.co/post/cts-nb-02-chitose-local-sightseeing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "新千歳空港 バスのりば",
+          "url": "https://www.hokkaido-airports.com/ja/new-chitose/access/bus/",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "asahikawa",
+      "region": "central",
+      "emoji": "🐧",
+      "name": {
+        "zh": "旭川・旭山动物园",
+        "en": "Asahikawa & Asahiyama Zoo",
+        "ja": "旭川・旭山動物園"
+      },
+      "summary": {
+        "zh": "北海道第二大城市，大雪山的门户。旭山动物园以「行动展示」闻名，冬天有企鹅散步。",
+        "en": "Hokkaido's second city and gateway to Daisetsuzan. Asahiyama Zoo is famous for showing animals' natural behaviour — and its winter penguin walk.",
+        "ja": "道内第2の都市で大雪山の玄関口。「行動展示」で知られる旭山動物園、冬はペンギンの散歩。"
+      },
+      "bestSeason": {
+        "zh": "全年（冬季企鹅散步）",
+        "en": "Year-round (penguin walk in winter)",
+        "ja": "通年（冬はペンギンの散歩）"
+      },
+      "highlights": [
+        {
+          "zh": "旭山动物园",
+          "en": "Asahiyama Zoo",
+          "ja": "旭山動物園"
+        },
+        {
+          "zh": "2月旭川冬祭",
+          "en": "Asahikawa Winter Festival in February",
+          "ja": "2月の旭川冬まつり"
+        },
+        {
+          "zh": "拉面村",
+          "en": "Ramen Village",
+          "ja": "あさひかわラーメン村"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "日本最冷的城市纪录",
+            "en": "Japan's coldest recorded temperature",
+            "ja": "日本最低気温の記録"
+          },
+          "body": {
+            "zh": "1902年1月25日，旭川测到−41.0℃，至今仍是日本官方的最低气温纪录。旭川位于盆地，冬天冷空气积在底部，所以特别冷——但也因此常能看到空气中闪闪发光的「钻石星尘」。",
+            "en": "On 25 January 1902 Asahikawa recorded −41.0 °C, still Japan's official lowest temperature. Sitting in a basin where cold air pools in winter, it gets bitterly cold — which is also why you can often see glittering 'diamond dust' in the air.",
+            "ja": "1902年1月25日、旭川で−41.0℃を記録。今も日本の公式最低気温です。盆地のため冬は冷気がたまって冷え込みますが、そのおかげで空気がきらめく「ダイヤモンドダスト」が見られることも。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "旭川酱油拉面",
+            "en": "Asahikawa soy-sauce ramen",
+            "ja": "旭川醤油ラーメン"
+          },
+          "description": {
+            "zh": "猪骨鸡骨加海鲜的「双汤」，酱油味，表面一层猪油。",
+            "en": "A 'double soup' of pork/chicken and seafood stocks, seasoned with soy, under a layer of lard.",
+            "ja": "豚骨・鶏ガラと魚介の「Wスープ」に醤油味、表面にラード。"
+          },
+          "story": {
+            "zh": "在日本最冷的城市，拉面一端上来就要防止变凉——据说表面那层厚厚的猪油就是为了「盖住汤、保住热」而来的。配上低含水率的卷面，吸汤又不易软。",
+            "en": "In Japan's coldest city, ramen has to stay hot: the thick layer of lard is said to be there to seal in the heat, and the low-moisture curly noodles soak up soup without going soggy.",
+            "ja": "日本一寒い街では、ラーメンが冷めないことが大切。表面の厚いラードはスープにふたをして熱を逃がさないためといわれます。加水率の低いちぢれ麺はスープを吸ってものびにくい。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚄",
+          "name": {
+            "zh": "JR特急「Kamui」「Lilac」（札幌→旭川）",
+            "en": "JR Kamui / Lilac (Sapporo → Asahikawa)",
+            "ja": "JR特急「カムイ」「ライラック」（札幌→旭川）"
+          },
+          "time": {
+            "zh": "约1小时25分",
+            "en": "About 1 hr 25 min",
+            "ja": "約1時間25分"
+          },
+          "fare": {
+            "zh": "以JR北海道官网为准",
+            "en": "See JR Hokkaido",
+            "ja": "JR北海道で確認"
+          }
+        },
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "高速旭川号（札幌→旭川）",
+            "en": "Highway bus 'Asahikawa' (Sapporo → Asahikawa)",
+            "ja": "高速あさひかわ号（札幌→旭川）"
+          },
+          "time": {
+            "zh": "约2小时",
+            "en": "About 2 hr",
+            "ja": "約2時間"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          }
+        }
+      ],
+      "routeIds": [
+        "sapporo-asahiyama-winter"
+      ],
+      "sources": []
+    },
+    {
+      "id": "daisetsuzan",
+      "region": "central",
+      "emoji": "🏔️",
+      "name": {
+        "zh": "大雪山・旭岳・层云峡",
+        "en": "Daisetsuzan: Mt. Asahi & Sounkyo",
+        "ja": "大雪山・旭岳・層雲峡"
+      },
+      "summary": {
+        "zh": "北海道的屋顶，日本最大的国立公园。最高峰旭岳（2,291米）有缆车，9月中旬开始是日本最早的红叶；层云峡是两侧断崖绵延的峡谷温泉。",
+        "en": "The roof of Hokkaido and Japan's largest national park. Mt. Asahi (2,291 m), the highest peak, has a ropeway and Japan's earliest autumn colour from mid-September; Sounkyo is a hot-spring town in a gorge of towering cliffs.",
+        "ja": "北海道の屋根、日本最大の国立公園。最高峰・旭岳（2,291m）にはロープウェイがあり、9月中旬から日本一早い紅葉。層雲峡は断崖が続く峡谷の温泉地。"
+      },
+      "bestSeason": {
+        "zh": "夏季高山花、9月红叶、冬季冰瀑节",
+        "en": "Summer alpine flowers, Sept foliage, winter ice festival",
+        "ja": "夏の高山植物、9月の紅葉、冬の氷瀑まつり"
+      },
+      "highlights": [
+        {
+          "zh": "旭岳缆车、姿见池和冒烟的火山口",
+          "en": "Asahidake Ropeway, Sugatami Pond and steaming vents",
+          "ja": "旭岳ロープウェイと姿見の池、噴気孔"
+        },
+        {
+          "zh": "层云峡的银河瀑布・流星瀑布",
+          "en": "Sounkyo's Ginga and Ryusei waterfalls",
+          "ja": "層雲峡の銀河の滝・流星の滝"
+        },
+        {
+          "zh": "冬季层云峡冰瀑节",
+          "en": "Sounkyo Ice Fall Festival in winter",
+          "ja": "冬の層雲峡温泉氷瀑まつり"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "「众神游玩的庭院」",
+            "en": "'The garden where the gods play'",
+            "ja": "「神々の遊ぶ庭」"
+          },
+          "body": {
+            "zh": "阿伊努人把大雪山叫做「Kamui Mintara」，意思是「众神游玩的庭院」。夏天融雪后，高山花田、残雪、火山的蒸汽和鼠兔、北狐一起出现，确实像神仙的花园。",
+            "en": "The Ainu called Daisetsuzan 'Kamui Mintara' — 'the garden where the gods play'. When the snow melts in summer, alpine meadows, lingering snowfields, volcanic steam, pikas and foxes appear together; it truly looks like a garden of the gods.",
+            "ja": "アイヌの人々は大雪山を「カムイミンタラ（神々の遊ぶ庭）」と呼びました。夏、雪が解けると高山植物のお花畑、残雪、噴気、ナキウサギやキタキツネが現れ、まさに神々の庭です。"
+          }
+        }
+      ],
+      "foods": [],
+      "access": [
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "旭川站 → 层云峡（道北巴士）",
+            "en": "Asahikawa Station → Sounkyo (Dohoku Bus)",
+            "ja": "旭川駅→層雲峡（道北バス）"
+          },
+          "time": {
+            "zh": "约1小时50～55分",
+            "en": "About 1 hr 50–55 min",
+            "ja": "約1時間50〜55分"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          }
+        },
+        {
+          "icon": "🚃",
+          "name": {
+            "zh": "JR石北线（旭川→上川）+ 巴士",
+            "en": "JR Sekihoku Line (Asahikawa → Kamikawa) + bus",
+            "ja": "JR石北本線（旭川→上川）＋バス"
+          },
+          "time": {
+            "zh": "约2小时（巴士约30分）",
+            "en": "About 2 hr (bus about 30 min)",
+            "ja": "約2時間（バス約30分）"
+          },
+          "fare": {
+            "zh": "约 ¥2,270（以官网为准）",
+            "en": "About ¥2,270 (see official site)",
+            "ja": "約2,270円（公式サイトで確認）"
+          }
+        },
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "旭川站 → 旭岳温泉（巴士）",
+            "en": "Asahikawa Station → Asahidake Onsen (bus)",
+            "ja": "旭川駅→旭岳温泉（バス）"
+          },
+          "time": {
+            "zh": "约1小时30分",
+            "en": "About 1 hr 30 min",
+            "ja": "約1時間30分"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          }
+        },
+        {
+          "icon": "🚄",
+          "name": {
+            "zh": "札幌 → 旭川（见「旭川」）",
+            "en": "Sapporo → Asahikawa (see Asahikawa)",
+            "ja": "札幌→旭川（「旭川」参照）"
+          },
+          "time": {
+            "zh": "约1小时25分",
+            "en": "About 1 hr 25 min",
+            "ja": "約1時間25分"
+          },
+          "fare": {
+            "zh": "以JR北海道官网为准",
+            "en": "See JR Hokkaido",
+            "ja": "JR北海道で確認"
+          }
+        }
+      ],
+      "routeIds": [],
+      "sources": [
+        {
+          "title": "層雲峡温泉（マップル）",
+          "url": "https://www.mapple.net/article/43121/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "旭川から層雲峡（NEWT）",
+          "url": "https://newt.net/jpn/hokkaido/mag-5239642301",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "furano-biei",
+      "region": "central",
+      "emoji": "💜",
+      "name": {
+        "zh": "富良野・美瑛",
+        "en": "Furano & Biei",
+        "ja": "富良野・美瑛"
+      },
+      "summary": {
+        "zh": "北海道最像风景明信片的地方：夏天的薰衣草和花田，美瑛的丘陵与青池，冬天的粉雪和宁格尔小屋。",
+        "en": "Hokkaido's picture-postcard heart: lavender and flower fields in summer, Biei's rolling hills and Blue Pond, and powder snow and the Ningle Terrace in winter.",
+        "ja": "北海道でいちばん絵はがきのような場所。夏のラベンダーと花畑、美瑛の丘と青い池、冬のパウダースノーとニングルテラス。"
+      },
+      "bestSeason": {
+        "zh": "7月（薰衣草）、冬季",
+        "en": "July (lavender) and winter",
+        "ja": "7月（ラベンダー）と冬"
+      },
+      "highlights": [
+        {
+          "zh": "富田农场的薰衣草（7月）",
+          "en": "Lavender at Farm Tomita (July)",
+          "ja": "ファーム富田のラベンダー（7月）"
+        },
+        {
+          "zh": "四季彩之丘、青池",
+          "en": "Shikisai Hill and the Blue Pond",
+          "ja": "四季彩の丘、青い池"
+        },
+        {
+          "zh": "电视剧《来自北国》的拍摄地",
+          "en": "Locations of the TV drama 'Kita no Kuni kara'",
+          "ja": "ドラマ『北の国から』のロケ地"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "一张月历救回的薰衣草",
+            "en": "The calendar photo that saved the lavender",
+            "ja": "カレンダーの写真が救ったラベンダー"
+          },
+          "body": {
+            "zh": "富良野曾为了提炼香料大量种植薰衣草，后来合成香料普及，农家纷纷改种。就在几乎要全部铲掉的时候，1976年国铁（今JR）的月历刊出了富田农场的薰衣草田照片，游客蜂拥而来，薰衣草田就这样被保存了下来。",
+            "en": "Furano once grew lavender for perfume oil, but synthetic fragrance made it unprofitable and farmers began pulling it up. Just as it was about to vanish, a 1976 Japanese National Railways calendar printed a photo of Farm Tomita's fields; visitors flocked in, and the lavender was saved.",
+            "ja": "富良野ではかつて香料用にラベンダーが栽培されましたが、合成香料の普及で農家は次々と転作。ほとんど姿を消しかけた1976年、国鉄のカレンダーにファーム富田のラベンダー畑の写真が載り、観光客が押し寄せて畑は守られました。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "富良野蛋包咖喱（オムカレー）",
+            "en": "Furano omelette curry",
+            "ja": "富良野オムカレー"
+          },
+          "description": {
+            "zh": "蛋包饭配咖喱，每家店都不同。",
+            "en": "Omelette rice with curry — every restaurant's version is different.",
+            "ja": "オムライスにカレー。店ごとに個性が。"
+          },
+          "story": {
+            "zh": "这是当地为推广富良野食材而开发的「新乡土美食」，有一套规则：米和鸡蛋原则上用富良野产、要用富良野的奶酪（或黄油）或葡萄酒、正中央要插一面小旗……所以每一盘上都会插着旗子。",
+            "en": "A 'new local dish' created to promote Furano produce, with rules: Furano rice and (in principle) Furano eggs, Furano cheese or butter or wine — and a little flag planted in the middle. That's why every plate comes with a flag.",
+            "ja": "富良野の食材をPRするために生まれた「新ご当地グルメ」で、ルールがあります。米と卵は原則富良野産、富良野産のチーズ（バター）かワインを使う、真ん中に旗を立てる……。だからどの皿にも旗が立っています。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚃",
+          "name": {
+            "zh": "JR（札幌→泷川换乘→富良野）",
+            "en": "JR (Sapporo → change at Takikawa → Furano)",
+            "ja": "JR（札幌→滝川乗り換え→富良野）"
+          },
+          "time": {
+            "zh": "约2小时",
+            "en": "About 2 hr",
+            "ja": "約2時間"
+          },
+          "fare": {
+            "zh": "以JR北海道官网为准",
+            "en": "See JR Hokkaido",
+            "ja": "JR北海道で確認"
+          },
+          "note": {
+            "zh": "夏季有直达的「富良野薰衣草号」。",
+            "en": "The 'Furano Lavender Express' runs direct in summer.",
+            "ja": "夏は直通の「フラノラベンダーエクスプレス」も。"
+          }
+        },
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "高速富良野号（札幌→富良野）",
+            "en": "Highway bus 'Furano' (Sapporo → Furano)",
+            "ja": "高速ふらの号（札幌→富良野）"
+          },
+          "time": {
+            "zh": "约2小时30分",
+            "en": "About 2 hr 30 min",
+            "ja": "約2時間30分"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          }
+        },
+        {
+          "icon": "🚃",
+          "name": {
+            "zh": "JR（旭川→美瑛）",
+            "en": "JR (Asahikawa → Biei)",
+            "ja": "JR（旭川→美瑛）"
+          },
+          "time": {
+            "zh": "约30分钟",
+            "en": "About 30 min",
+            "ja": "約30分"
+          },
+          "fare": {
+            "zh": "以JR北海道官网为准",
+            "en": "See JR Hokkaido",
+            "ja": "JR北海道で確認"
+          }
+        }
+      ],
+      "routeIds": [
+        "furano-winter"
+      ],
+      "sources": [
+        {
+          "title": "富良野オムカレー（農林水産省資料）",
+          "url": "https://www.maff.go.jp/j/nousin/noukan/nougyo_kinou/attach/pdf/ningenokyouiku-21.pdf",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "tomamu",
+      "region": "central",
+      "emoji": "🧊",
+      "name": {
+        "zh": "TOMAMU（占冠）",
+        "en": "Tomamu (Shimukappu)",
+        "ja": "トマム（占冠）"
+      },
+      "summary": {
+        "zh": "北海道正中央的山间度假村。夏天看云海，冬天滑雪、逛冰之村、看雾凇。",
+        "en": "A mountain resort in the very centre of Hokkaido: a sea of clouds in summer; skiing, the Ice Village and rime ice in winter.",
+        "ja": "北海道のほぼ真ん中の山のリゾート。夏は雲海、冬はスキーとアイスヴィレッジと霧氷。"
+      },
+      "bestSeason": {
+        "zh": "夏季云海、冬季",
+        "en": "Summer clouds and winter",
+        "ja": "夏の雲海と冬"
+      },
+      "highlights": [
+        {
+          "zh": "云海平台（约5～10月）",
+          "en": "Unkai (sea of clouds) Terrace, about May–Oct",
+          "ja": "雲海テラス（5〜10月ごろ）"
+        },
+        {
+          "zh": "冰之村（冬）",
+          "en": "Ice Village (winter)",
+          "ja": "アイスヴィレッジ（冬）"
+        },
+        {
+          "zh": "雾凇平台（冬）",
+          "en": "Rime Ice Terrace (winter)",
+          "ja": "霧氷テラス（冬）"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "工作人员的一句话变成观光景点",
+            "en": "A staff remark that became an attraction",
+            "ja": "スタッフの一言が名所に"
+          },
+          "body": {
+            "zh": "据说云海平台的起点，是缆车维修人员说「早上山顶看到的云海很美」。度假村把这个只有工作人员才看得到的景色开放给游客，现在成了TOMAMU夏天的招牌。",
+            "en": "The Unkai Terrace reportedly began with gondola maintenance staff remarking how beautiful the morning sea of clouds was from the top. The resort opened that staff-only view to guests, and it became Tomamu's summer signature.",
+            "ja": "雲海テラスは、ゴンドラの整備スタッフが「朝の山頂から見る雲海がきれい」と話したのがきっかけといわれます。スタッフだけが見ていた景色をお客さんに開放し、今やトマムの夏の看板に。"
+          }
+        }
+      ],
+      "foods": [],
+      "access": [
+        {
+          "icon": "🚄",
+          "name": {
+            "zh": "JR特急「Ozora」「Tokachi」（札幌→TOMAMU）",
+            "en": "JR Ozora / Tokachi (Sapporo → Tomamu)",
+            "ja": "JR特急「おおぞら」「とかち」（札幌→トマム）"
+          },
+          "time": {
+            "zh": "约1小时30分",
+            "en": "About 1 hr 30 min",
+            "ja": "約1時間30分"
+          },
+          "fare": {
+            "zh": "以JR北海道官网为准",
+            "en": "See JR Hokkaido",
+            "ja": "JR北海道で確認"
+          },
+          "note": {
+            "zh": "从TOMAMU站有度假村免费接驳车。",
+            "en": "Free resort shuttle from Tomamu Station.",
+            "ja": "トマム駅からリゾートの無料送迎バス。"
+          }
+        }
+      ],
+      "routeIds": [
+        "tomamu-hoshino-winter"
+      ],
+      "sources": []
+    },
+    {
+      "id": "obihiro-tokachi",
+      "region": "east",
+      "emoji": "🐷",
+      "name": {
+        "zh": "带广・十胜平原",
+        "en": "Obihiro & the Tokachi Plain",
+        "ja": "帯広・十勝平野"
+      },
+      "summary": {
+        "zh": "日本的粮仓。广阔的十胜平原种着小麦、豆子、马铃薯、甜菜，还有大片牧场，所以带广是甜点和乳制品之城。",
+        "en": "Japan's breadbasket. The vast Tokachi plain grows wheat, beans, potatoes and sugar beet among huge dairy farms — so Obihiro is a city of sweets and dairy.",
+        "ja": "日本の食料庫。広大な十勝平野に小麦、豆、じゃがいも、ビート、牧場が広がり、帯広はスイーツと乳製品の街。"
+      },
+      "bestSeason": {
+        "zh": "夏秋（花园街道、收获）",
+        "en": "Summer–autumn (gardens, harvest)",
+        "ja": "夏〜秋（ガーデン街道、収穫）"
+      },
+      "highlights": [
+        {
+          "zh": "「北海道花园街道」的庭园",
+          "en": "Gardens of the Hokkaido Garden Path",
+          "ja": "「北海道ガーデン街道」の庭園"
+        },
+        {
+          "zh": "幸福站（爱国→幸福的车票）",
+          "en": "Kofuku ('Happiness') Station",
+          "ja": "幸福駅（愛国から幸福ゆき）"
+        },
+        {
+          "zh": "十胜川温泉的植物性「Moor温泉」",
+          "en": "Tokachigawa Onsen's plant-based 'moor' hot spring",
+          "ja": "十勝川温泉のモール温泉"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "「伟大的失败者」依田勉三",
+            "en": "Benzo Yoda, 'the great failure'",
+            "ja": "「偉大なる失敗者」依田勉三"
+          },
+          "body": {
+            "zh": "1883年，依田勉三带领开拓团「晚成社」从静冈来到十胜开垦。蝗灾、霜害、洪水接连而来，他尝试种稻、养牛、做黄油、做罐头，几乎都失败了，被称为「伟大的失败者」。但他打下的基础让十胜成了日本的粮仓，带广人至今把他当作开拓之父。",
+            "en": "In 1883 Benzo Yoda led the Banseisha pioneer group from Shizuoka to farm Tokachi. Locusts, frost and floods followed one after another; he tried rice, cattle, butter and canning, and nearly everything failed, earning him the name 'the great failure'. Yet the groundwork he laid made Tokachi Japan's breadbasket, and Obihiro still honours him as its founding father.",
+            "ja": "1883年、依田勉三は開拓団「晩成社」を率いて静岡から十勝へ。バッタの大群、霜害、洪水が続き、稲作、牧畜、バター、缶詰とほとんどが失敗し「偉大なる失敗者」と呼ばれました。しかし彼が築いた土台が十勝を日本の食料庫にし、帯広では今も開拓の父として敬われています。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "带广猪肉盖饭（豚丼）",
+            "en": "Obihiro pork bowl (butadon)",
+            "ja": "帯広の豚丼"
+          },
+          "description": {
+            "zh": "炭火烤的猪肉片刷上甜咸酱汁，铺在米饭上。",
+            "en": "Charcoal-grilled pork slices glazed with sweet-salty sauce over rice.",
+            "ja": "炭火で焼いた豚肉に甘辛いタレを絡めてご飯に。"
+          },
+          "story": {
+            "zh": "1933年，带广站前的「Panchou（ぱんちょう）」初代老板阿部秀司想：鳗鱼饭太贵，老百姓吃不起，能不能用别的材料做出同样好吃的饭？他用十胜的猪肉炭烤去油、刷上像蒲烧鳗鱼那样的甜咸酱汁，豚丼就此诞生。店名据说来自中文的「饭庄」。",
+            "en": "In 1933 Shuji Abe, first owner of 'Panchou' in front of Obihiro Station, wondered whether ordinary people could have something as good as eel-on-rice, which was far too expensive. He charcoal-grilled Tokachi pork to render the fat and glazed it with a kabayaki-style sweet-salty sauce — and the butadon was born. The shop name reportedly comes from the Chinese 'fan zhuang' (eatery).",
+            "ja": "1933年、帯広駅前の「ぱんちょう」の初代・阿部秀司は、庶民には高嶺の花だったうな丼を、ほかの食材で気軽に食べられないかと考えました。十勝の豚肉を炭火で焼いて脂を落とし、蒲焼きのような甘辛いタレを絡めて豚丼が誕生。店名は中国語の「飯荘」に由来するといわれます。"
+          }
+        },
+        {
+          "name": {
+            "zh": "六花亭「Marusei奶油夹心饼」",
+            "en": "Rokkatei 'Marusei Butter Sandwich'",
+            "ja": "六花亭「マルセイバターサンド」"
+          },
+          "description": {
+            "zh": "葡萄干、白巧克力和北海道黄油夹在饼干里，北海道代表伴手礼。",
+            "en": "Raisins, white chocolate and Hokkaido butter between biscuits — a classic Hokkaido souvenir.",
+            "ja": "レーズンとホワイトチョコ、北海道のバターをビスケットでサンド。北海道の定番みやげ。"
+          },
+          "story": {
+            "zh": "包装上的「マルセイバタ」字样，来自依田勉三的晚成社在明治时代做的罐装黄油「Marusei黄油」。失败者的黄油，百年后变成了一年卖出约6,000万个的点心。",
+            "en": "The 'Marusei Butter' design on the wrapper comes from the canned butter made by Benzo Yoda's Banseisha in the Meiji era. A century later, the 'failure's' butter lives on in a sweet that sells about 60 million a year.",
+            "ja": "包装の「マルセイバタ」の文字は、依田勉三の晩成社が明治時代に作った缶詰バターに由来。百年後、「失敗者」のバターは年間約6,000万個売れるお菓子として生きています。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚄",
+          "name": {
+            "zh": "JR特急「Tokachi」「Ozora」（札幌→带广）",
+            "en": "JR Tokachi / Ozora (Sapporo → Obihiro)",
+            "ja": "JR特急「とかち」「おおぞら」（札幌→帯広）"
+          },
+          "time": {
+            "zh": "约2小时27分～2小时47分",
+            "en": "About 2 hr 27 min – 2 hr 47 min",
+            "ja": "約2時間27分〜2時間47分"
+          },
+          "fare": {
+            "zh": "以JR北海道官网为准",
+            "en": "See JR Hokkaido",
+            "ja": "JR北海道で確認"
+          }
+        },
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "高速巴士（札幌→带广）",
+            "en": "Highway bus (Sapporo → Obihiro)",
+            "ja": "高速バス（札幌→帯広）"
+          },
+          "time": {
+            "zh": "约3小时30分～4小时",
+            "en": "About 3.5–4 hr",
+            "ja": "約3時間30分〜4時間"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          }
+        }
+      ],
+      "routeIds": [],
+      "sources": [
+        {
+          "title": "札幌〜帯広・釧路 特急（JRグループ）",
+          "url": "https://jr-group.jp/ozora-stop/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "豚丼のヒミツ（楽天トラベル）",
+          "url": "https://travel.rakuten.co.jp/mytrip/howto/tv-htb-202606-04",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "元祖豚丼のぱんちょう（ググっとぐるめ）",
+          "url": "https://www.gltjp.com/ja/directory/item/15300/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "マルセイバタ 寄贈史料（北海道新聞）",
+          "url": "https://www.hokkaido-np.co.jp/article/1320720/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "六花亭 社長寄稿（PRESIDENT）",
+          "url": "https://president.jp/articles/-/99374",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "kushiro",
+      "region": "east",
+      "emoji": "🦩",
+      "name": {
+        "zh": "钏路・钏路湿原",
+        "en": "Kushiro & Kushiro Marsh",
+        "ja": "釧路・釧路湿原"
+      },
+      "summary": {
+        "zh": "道东的大门。日本最大的湿原、冬天的丹顶鹤、雾中的港町夕阳，以及炉端烧。",
+        "en": "Gateway to the east: Japan's largest wetland, red-crowned cranes in winter, misty harbour sunsets, and robatayaki.",
+        "ja": "道東の玄関口。日本最大の湿原、冬のタンチョウ、霧の港町の夕日、そして炉端焼き。"
+      },
+      "bestSeason": {
+        "zh": "冬季（丹顶鹤）、夏季（湿原独木舟）",
+        "en": "Winter (cranes) and summer (marsh canoeing)",
+        "ja": "冬（タンチョウ）と夏（湿原カヌー）"
+      },
+      "highlights": [
+        {
+          "zh": "细冈展望台看蛇行的河流",
+          "en": "Hosooka viewpoint over the winding river",
+          "ja": "細岡展望台から蛇行する川"
+        },
+        {
+          "zh": "鹤居村的丹顶鹤（冬）",
+          "en": "Cranes at Tsurui (winter)",
+          "ja": "鶴居村のタンチョウ（冬）"
+        },
+        {
+          "zh": "幣舞桥的夕阳",
+          "en": "Sunset from Nusamai Bridge",
+          "ja": "幣舞橋の夕日"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "「世界三大夕阳」之城",
+            "en": "A city of famous sunsets",
+            "ja": "「世界三大夕日」の街"
+          },
+          "body": {
+            "zh": "钏路的港口朝西南，秋天太阳正好落进海里，雾气让天空染成橙红，当地自称和巴厘岛、马尼拉并列为「世界三大夕阳」。看夕阳最有名的地方是幣舞桥，桥上有四季主题的女性雕像。",
+            "en": "Kushiro's harbour faces southwest, so in autumn the sun sets straight into the sea and the mist turns the sky orange-red. Locals call it one of the 'world's three great sunsets', alongside Bali and Manila. The classic spot is Nusamai Bridge, lined with statues of the four seasons.",
+            "ja": "釧路港は南西に開け、秋は太陽が海に沈み、霧が空を茜色に染めます。地元ではバリ、マニラと並ぶ「世界三大夕日」と呼びます。名所は四季の像が立つ幣舞橋。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "炉端烧",
+            "en": "Robatayaki",
+            "ja": "炉端焼き"
+          },
+          "description": {
+            "zh": "围着炭火炉自己烤鱼贝、花鱼、蔬菜。",
+            "en": "Grill your own fish, shellfish and vegetables round a charcoal hearth.",
+            "ja": "炭火の炉を囲んで魚介や野菜を自分で焼く。"
+          },
+          "story": {
+            "zh": "钏路被称为北海道炉端烧的发祥地，老店「炉ばた」开在战后不久。港口每天卸下新鲜的花鱼、柳叶鱼、秋刀鱼，围着炉子边烤边喝，是渔港城市最自然的吃法。",
+            "en": "Kushiro is known as the birthplace of Hokkaido-style robatayaki; the veteran 'Robata' opened soon after the war. With fresh atka mackerel, shishamo and saury landed daily, grilling them round the hearth with a drink is the most natural way to eat in a fishing town.",
+            "ja": "釧路は北海道の炉端焼き発祥の地として知られ、老舗「炉ばた」は戦後まもなく開店。港に揚がるホッケやシシャモ、サンマを炉で焼きながら一杯――漁港の街らしい食べ方です。"
+          }
+        },
+        {
+          "name": {
+            "zh": "钏路炸鸡块（ザンギ）",
+            "en": "Kushiro zangi (fried chicken)",
+            "ja": "釧路のザンギ"
+          },
+          "description": {
+            "zh": "先腌入味再炸的北海道式炸鸡，蘸特制酱汁吃。",
+            "en": "Hokkaido-style fried chicken, marinated before frying and eaten with a special sauce.",
+            "ja": "下味をつけて揚げる北海道流の唐揚げ。特製ソースをつけて。"
+          },
+          "story": {
+            "zh": "一般认为1960年前后由钏路的「鸟松」创始人桑原清发明：把整只鸡带骨剁块去炸。名字来自中文「炸鸡（zhá jī）」，再加上「运」的「ン」，祝人好运——于是叫「Zangi」。",
+            "en": "Generally credited to Kiyoshi Kuwabara of Kushiro's 'Torimatsu' around 1960, who chopped a whole chicken on the bone and fried it. The name comes from the Chinese 'zhá jī' (fried chicken), with an 'n' from 'un' (luck) added for good fortune — 'zangi'.",
+            "ja": "1960年ごろ、釧路の「鳥松」の初代・桑原清が鶏を丸ごと骨付きでぶつ切りにして揚げたのが始まりとされます。名前は中国語の「炸鶏（ザージー）」に、運の「ン」を加えて縁起をかついだものだそうです。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚄",
+          "name": {
+            "zh": "JR特急「Ozora」（札幌→钏路）",
+            "en": "JR Ozora (Sapporo → Kushiro)",
+            "ja": "JR特急「おおぞら」（札幌→釧路）"
+          },
+          "time": {
+            "zh": "约4小时～4小时30分",
+            "en": "About 4–4.5 hr",
+            "ja": "約4時間〜4時間30分"
+          },
+          "fare": {
+            "zh": "以JR北海道官网为准",
+            "en": "See JR Hokkaido",
+            "ja": "JR北海道で確認"
+          }
+        },
+        {
+          "icon": "✈️",
+          "name": {
+            "zh": "札幌（丘珠/新千岁）→ 钏路机场",
+            "en": "Sapporo (Okadama / New Chitose) → Kushiro",
+            "ja": "札幌（丘珠・新千歳）→釧路空港"
+          },
+          "time": {
+            "zh": "约45分钟",
+            "en": "About 45 min",
+            "ja": "約45分"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          }
+        }
+      ],
+      "routeIds": [
+        "eastern-hokkaido"
+      ],
+      "sources": [
+        {
+          "title": "札幌〜釧路 特急（HOKKAIDO LOVE!）",
+          "url": "https://www.visit-hokkaido.jp/access/in_hokkaido_1_12_8.html",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "ザンギ発祥（トレたび）",
+          "url": "https://www.toretabi.jp/zipangclub/page/localcuisine015.html",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "ザンギ発祥店（ウォーカープラス）",
+          "url": "https://www.walkerplus.com/article/119397/",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "akan-mashu",
+      "region": "east",
+      "emoji": "🫧",
+      "name": {
+        "zh": "阿寒湖・摩周湖・屈斜路湖",
+        "en": "Lakes Akan, Mashu & Kussharo",
+        "ja": "阿寒湖・摩周湖・屈斜路湖"
+      },
+      "summary": {
+        "zh": "阿寒摩周国立公园的三座火山湖：有绿球藻和阿伊努村的阿寒湖、透明度曾是世界第一的「雾之摩周湖」、可以挖沙泡温泉的屈斜路湖。",
+        "en": "Three volcanic lakes of Akan-Mashu National Park: Akan with its marimo and Ainu village, 'misty' Mashu once the world's clearest lake, and Kussharo, where you dig your own hot spring in the sand.",
+        "ja": "阿寒摩周国立公園の3つの火山湖。マリモとアイヌコタンの阿寒湖、かつて透明度世界一の「霧の摩周湖」、砂を掘ると温泉が湧く屈斜路湖。"
+      },
+      "bestSeason": {
+        "zh": "全年（冬季冰上烟花、夏秋湖景）",
+        "en": "Year-round (ice fireworks in winter, lakes in summer–autumn)",
+        "ja": "通年（冬は氷上花火、夏秋は湖）"
+      },
+      "highlights": [
+        {
+          "zh": "阿寒湖Ainu Kotan的舞蹈和工艺",
+          "en": "Dance and crafts at Akanko Ainu Kotan",
+          "ja": "阿寒湖アイヌコタンの舞踊と工芸"
+        },
+        {
+          "zh": "摩周湖第一展望台",
+          "en": "Lake Mashu Observatory No. 1",
+          "ja": "摩周湖第一展望台"
+        },
+        {
+          "zh": "屈斜路湖砂汤、硫黄山",
+          "en": "Kussharo's Sunayu and Mt. Io",
+          "ja": "屈斜路湖の砂湯、硫黄山"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "绿球藻的恋爱传说",
+            "en": "The marimo love legend",
+            "ja": "マリモの恋の伝説"
+          },
+          "body": {
+            "zh": "阿寒湖的绿球藻是天然的圆形藻球，1952年被指定为特别天然纪念物。当地流传一个传说：阿伊努族长的女儿和身份不同的青年相爱，不被允许，两人一起沉入湖中，化成了圆圆的绿球藻。每年10月的「绿球藻节」会把绿球藻送回湖里。",
+            "en": "Lake Akan's marimo are natural balls of algae, designated a Special Natural Monument in 1952. A local legend tells of an Ainu chief's daughter who loved a young man of lower standing; forbidden to marry, they sank into the lake together and became the round marimo. Every October the Marimo Festival returns marimo to the lake.",
+            "ja": "阿寒湖のマリモは天然の球状の藻で、1952年に特別天然記念物に。アイヌの首長の娘と身分違いの若者が結ばれず、湖に身を沈めてマリモになったという伝説があります。毎年10月の「まりも祭り」ではマリモを湖へ送り返します。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "阿伊努料理「Ohau」",
+            "en": "Ainu cuisine: ohaw",
+            "ja": "アイヌ料理「オハウ」"
+          },
+          "description": {
+            "zh": "鲑鱼或鹿肉加蔬菜、山野菜煮的汤，阿寒湖Ainu Kotan的餐厅能吃到。",
+            "en": "A soup of salmon or venison with vegetables and wild greens; served at restaurants in Akanko Ainu Kotan.",
+            "ja": "鮭や鹿肉と野菜、山菜を煮た汁物。阿寒湖アイヌコタンの店で。"
+          },
+          "story": {
+            "zh": "阿伊努人认为鲑鱼是神（kamuy）送来的礼物，称它为「Kamuy-chep（神之鱼）」。捕到鲑鱼要感谢神，吃的时候连头带骨都不浪费，这种敬畏自然的心也留在今天的料理里。",
+            "en": "The Ainu see salmon as a gift from the kamuy (gods) and call it 'kamuy-chep', 'the gods' fish'. They give thanks for each catch and waste nothing, head and bones included — a reverence for nature that lives on in the food.",
+            "ja": "アイヌの人々は鮭を神（カムイ）からの贈り物と考え「カムイチェプ（神の魚）」と呼びました。獲れたことに感謝し、頭も骨も無駄にしない。自然への敬意が今の料理にも息づいています。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "钏路站/钏路机场 → 阿寒湖温泉（阿寒巴士）",
+            "en": "Kushiro Station / Airport → Akanko Onsen (Akan Bus)",
+            "ja": "釧路駅・釧路空港→阿寒湖温泉（阿寒バス）"
+          },
+          "time": {
+            "zh": "约2小时",
+            "en": "About 2 hr",
+            "ja": "約2時間"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          }
+        },
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "带广站 → 阿寒湖温泉（Marimo Express带广号）",
+            "en": "Obihiro Station → Akanko Onsen (Marimo Express)",
+            "ja": "帯広駅→阿寒湖温泉（まりもエクスプレス帯広号）"
+          },
+          "time": {
+            "zh": "约3小时10分",
+            "en": "About 3 hr 10 min",
+            "ja": "約3時間10分"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "note": {
+            "zh": "需预约。",
+            "en": "Reservation required.",
+            "ja": "要予約。"
+          }
+        },
+        {
+          "icon": "🚗",
+          "name": {
+            "zh": "钏路机场租车（最方便，可串联三湖）",
+            "en": "Rental car from Kushiro Airport (easiest; links all three lakes)",
+            "ja": "釧路空港からレンタカー（3湖を回るならいちばん便利）"
+          },
+          "time": {
+            "zh": "到阿寒湖约1小时",
+            "en": "About 1 hr to Akan",
+            "ja": "阿寒湖まで約1時間"
+          },
+          "fare": {
+            "zh": "—",
+            "en": "—",
+            "ja": "—"
+          }
+        }
+      ],
+      "routeIds": [
+        "eastern-hokkaido"
+      ],
+      "sources": [
+        {
+          "title": "帯広〜阿寒湖 まりもエクスプレス（HOKKAIDO LOVE!）",
+          "url": "https://www.visit-hokkaido.jp/access/in_hokkaido_1_12_8.html",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "shiretoko",
+      "region": "east",
+      "emoji": "🐻",
+      "name": {
+        "zh": "知床半岛",
+        "en": "Shiretoko Peninsula",
+        "ja": "知床半島"
+      },
+      "summary": {
+        "zh": "2005年登录世界自然遗产。阿伊努语「Sir-etok」意为「大地的尽头」。棕熊、虾夷鹿、海雕和鲸鱼生活在这里，冬天被流冰包围。",
+        "en": "A World Natural Heritage site since 2005. The name comes from the Ainu 'sir-etok', 'the end of the land'. Brown bears, Ezo deer, sea eagles and whales live here, and in winter it is ringed by drift ice.",
+        "ja": "2005年に世界自然遺産に登録。アイヌ語「シリエトク（大地の果て）」が名の由来。ヒグマ、エゾシカ、ワシ、クジラが暮らし、冬は流氷に囲まれます。"
+      },
+      "bestSeason": {
+        "zh": "夏季（五湖、游船）、冬季（流冰）",
+        "en": "Summer (Five Lakes, cruises), winter (drift ice)",
+        "ja": "夏（五湖、クルーズ）、冬（流氷）"
+      },
+      "highlights": [
+        {
+          "zh": "知床五湖（4月下旬～11月上旬）",
+          "en": "Shiretoko Five Lakes (late Apr – early Nov)",
+          "ja": "知床五湖（4月下旬〜11月上旬）"
+        },
+        {
+          "zh": "从宇登吕出发看断崖瀑布的游船",
+          "en": "Cliff-and-waterfall cruises from Utoro",
+          "ja": "ウトロ発の断崖・滝クルーズ"
+        },
+        {
+          "zh": "罗臼的赏鲸（夏）和海雕（冬）",
+          "en": "Whale watching (summer) and sea eagles (winter) at Rausu",
+          "ja": "羅臼のホエールウォッチング（夏）とワシ（冬）"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "「知床100平方米运动」",
+            "en": "The Shiretoko '100 m²' movement",
+            "ja": "「しれとこ100平方メートル運動」"
+          },
+          "body": {
+            "zh": "1970年代，知床的废弃开拓农地面临被开发商收购。1977年斜里町发起「知床100平方米运动」：请全国的人每人出钱「买下」100平方米土地，再把森林种回来。几十年间有数万人参加，这片土地后来成了世界遗产的一部分，是日本「国民信托」运动的先驱。",
+            "en": "In the 1970s Shiretoko's abandoned pioneer farmland faced being bought by developers. In 1977 the town of Shari launched the '100 m² movement', asking people nationwide to fund the purchase of 100 m² each and replant the forest. Tens of thousands joined over the decades; the land became part of the World Heritage site, and the campaign pioneered Japan's national-trust movement.",
+            "ja": "1970年代、知床の開拓跡地が開発業者に買われそうになり、1977年に斜里町が「しれとこ100平方メートル運動」を開始。全国の人に100㎡ずつの土地の買い取りを呼びかけ、森を再生しました。数万人が参加し、その土地は世界遺産の一部に。日本のナショナルトラスト運動の先駆けです。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "罗臼昆布与鲑鱼",
+            "en": "Rausu kombu and salmon",
+            "ja": "羅臼昆布と鮭"
+          },
+          "description": {
+            "zh": "浓郁的罗臼昆布是高汤的顶级品；秋天有新鲜鲑鱼和鲑鱼子。",
+            "en": "Rich Rausu kombu is top-grade for stock; autumn brings fresh salmon and roe.",
+            "ja": "濃厚な羅臼昆布はだしの最高級品。秋は鮭といくら。"
+          },
+          "story": {
+            "zh": "流冰带来的营养让知床的海特别丰饶：浮游生物多→鱼多→海鸟、海豹、棕熊都来吃。秋天棕熊在河里抓洄游的鲑鱼，就是这条食物链最有名的画面。",
+            "en": "Nutrients carried by the drift ice make Shiretoko's sea especially rich: plankton → fish → seabirds, seals and bears. Bears catching salmon in autumn rivers is the most famous image of that food chain.",
+            "ja": "流氷が運ぶ栄養で知床の海は豊か。プランクトン→魚→海鳥やアザラシ、ヒグマへ。秋に川で鮭を捕るヒグマは、その食物連鎖を象徴する光景です。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "高速巴士「Eagle Liner」（札幌→宇登吕）",
+            "en": "Highway bus 'Eagle Liner' (Sapporo → Utoro)",
+            "ja": "高速バス「イーグルライナー」（札幌→ウトロ）"
+          },
+          "time": {
+            "zh": "约7小时多",
+            "en": "A little over 7 hr",
+            "ja": "7時間あまり"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "note": {
+            "zh": "中央巴士・斜里巴士运行，不用换车。",
+            "en": "Run by Chuo Bus and Shari Bus; no changes.",
+            "ja": "中央バス・斜里バス運行、乗り換えなし。"
+          }
+        },
+        {
+          "icon": "✈️",
+          "name": {
+            "zh": "飞女满别机场 + 巴士/租车",
+            "en": "Fly to Memanbetsu + bus or rental car",
+            "ja": "女満別空港へ飛行機＋バスかレンタカー"
+          },
+          "time": {
+            "zh": "飞行约50分钟；机场到宇登吕约2小时",
+            "en": "About 50 min flight; about 2 hr airport → Utoro",
+            "ja": "飛行約50分、空港→ウトロ約2時間"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "note": {
+            "zh": "夏季部分期间有直达宇登吕的「知床Airport Liner」。",
+            "en": "In parts of summer the 'Shiretoko Airport Liner' runs direct to Utoro.",
+            "ja": "夏の一部期間は直行の「知床エアポートライナー」あり。"
+          }
+        },
+        {
+          "icon": "🚄",
+          "name": {
+            "zh": "JR（札幌→网走→知床斜里）+ 巴士",
+            "en": "JR (Sapporo → Abashiri → Shiretoko-Shari) + bus",
+            "ja": "JR（札幌→網走→知床斜里）＋バス"
+          },
+          "time": {
+            "zh": "约7～8小时",
+            "en": "About 7–8 hr",
+            "ja": "約7〜8時間"
+          },
+          "fare": {
+            "zh": "以JR北海道官网为准",
+            "en": "See JR Hokkaido",
+            "ja": "JR北海道で確認"
+          }
+        }
+      ],
+      "routeIds": [
+        "eastern-hokkaido",
+        "drift-ice-okhotsk"
+      ],
+      "sources": [
+        {
+          "title": "札幌〜知床 イーグルライナー（ジョルダン）",
+          "url": "https://mb.jorudan.co.jp/os/bexp/line/0152/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "札幌からウトロへ（skyticket）",
+          "url": "https://skyticket.jp/guide/539527/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "知床世界遺産",
+          "url": "https://shiretoko-whc.com/",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "abashiri",
+      "region": "east",
+      "emoji": "🧊",
+      "name": {
+        "zh": "网走",
+        "en": "Abashiri",
+        "ja": "網走"
+      },
+      "summary": {
+        "zh": "鄂霍次克海边的城市，冬天坐破冰船看流冰，还有网走监狱博物馆和流冰馆。",
+        "en": "A town on the Sea of Okhotsk: icebreaker cruises through drift ice in winter, plus the Abashiri Prison Museum and the Drift Ice Museum.",
+        "ja": "オホーツク海に面した街。冬は砕氷船で流氷へ。博物館網走監獄やオホーツク流氷館も。"
+      },
+      "bestSeason": {
+        "zh": "1月下旬～3月（流冰）",
+        "en": "Late Jan – Mar (drift ice)",
+        "ja": "1月下旬〜3月（流氷）"
+      },
+      "highlights": [
+        {
+          "zh": "破冰船「极光号」",
+          "en": "Icebreaker Aurora",
+          "ja": "砕氷船おーろら"
+        },
+        {
+          "zh": "博物馆网走监狱",
+          "en": "Abashiri Prison Museum",
+          "ja": "博物館網走監獄"
+        },
+        {
+          "zh": "鄂霍次克流冰馆",
+          "en": "Okhotsk Drift Ice Museum",
+          "ja": "オホーツク流氷館"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "犯人修的路",
+            "en": "The road built by prisoners",
+            "ja": "囚人が拓いた道"
+          },
+          "body": {
+            "zh": "明治时期，为了开发北海道内陆、防备北方，政府让网走监狱的犯人开凿连接旭川和网走的「中央道路」。1891年在严寒和恶劣条件下，只用了约一年就修通，但很多犯人因此丧命。沿线至今留有供奉他们的「锁冢」。",
+            "en": "In the Meiji era, to open up Hokkaido's interior and guard the north, the government had Abashiri prisoners cut the Central Road linking Asahikawa and Abashiri. Built in about a year in 1891 in brutal cold and conditions, it cost many prisoners their lives; 'chain mounds' along the route still honour them.",
+            "ja": "明治時代、内陸の開拓と北方の守りのため、網走監獄の囚人に旭川と網走を結ぶ「中央道路」を開削させました。1891年、厳寒と過酷な環境の中わずか1年ほどで開通させましたが、多くの囚人が命を落とし、沿道には彼らを弔う「鎖塚」が残ります。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "监狱食",
+            "en": "Prison lunch",
+            "ja": "監獄食"
+          },
+          "description": {
+            "zh": "在网走监狱博物馆的食堂，可以吃到按照现在网走监狱菜单做的定食：麦饭、烤鱼、小菜。",
+            "en": "At the Prison Museum's canteen you can eat a set meal based on the current Abashiri Prison menu: barley rice, grilled fish and sides.",
+            "ja": "博物館網走監獄の食堂で、現在の網走刑務所の献立を再現した定食（麦飯・焼き魚・小鉢）を。"
+          },
+          "story": {
+            "zh": "麦饭混着大麦，比白米更有营养，这是监狱伙食的传统。很多游客把「吃一顿监狱饭」当成旅行的趣味体验。",
+            "en": "Rice mixed with barley, more nutritious than plain white rice, is a long tradition of prison meals; many visitors treat 'eating prison food' as a fun part of the trip.",
+            "ja": "白米より栄養のある麦飯は監獄食の伝統。「監獄の食事を食べる」体験を楽しみに訪れる人も多いです。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚄",
+          "name": {
+            "zh": "JR特急「Okhotsk」（札幌→网走）",
+            "en": "JR Okhotsk (Sapporo → Abashiri)",
+            "ja": "JR特急「オホーツク」（札幌→網走）"
+          },
+          "time": {
+            "zh": "约5小时20分",
+            "en": "About 5 hr 20 min",
+            "ja": "約5時間20分"
+          },
+          "fare": {
+            "zh": "以JR北海道官网为准",
+            "en": "See JR Hokkaido",
+            "ja": "JR北海道で確認"
+          }
+        },
+        {
+          "icon": "✈️",
+          "name": {
+            "zh": "飞女满别机场 + 机场巴士",
+            "en": "Fly to Memanbetsu + airport bus",
+            "ja": "女満別空港へ飛行機＋空港バス"
+          },
+          "time": {
+            "zh": "飞行约50分钟；巴士到网走站约35分钟",
+            "en": "About 50 min flight; bus to Abashiri Station about 35 min",
+            "ja": "飛行約50分、バスで網走駅まで約35分"
+          },
+          "fare": {
+            "zh": "巴士 ¥1,050",
+            "en": "Bus ¥1,050",
+            "ja": "バス1,050円"
+          }
+        }
+      ],
+      "routeIds": [
+        "drift-ice-okhotsk"
+      ],
+      "sources": []
+    },
+    {
+      "id": "hakodate",
+      "region": "south",
+      "emoji": "🌃",
+      "name": {
+        "zh": "函馆",
+        "en": "Hakodate",
+        "ja": "函館"
+      },
+      "summary": {
+        "zh": "日本最早开放的港口之一。百万夜景、坡道上的教堂、星形的五棱郭和朝市的活乌贼。",
+        "en": "One of Japan's first open ports: the night view, churches on the slopes, star-shaped Goryokaku and live squid at the morning market.",
+        "ja": "日本最初期の開港地。夜景、坂の上の教会、星形の五稜郭、朝市の活イカ。"
+      },
+      "bestSeason": {
+        "zh": "全年",
+        "en": "Year-round",
+        "ja": "通年"
+      },
+      "highlights": [
+        {
+          "zh": "函馆山夜景",
+          "en": "Mt. Hakodate night view",
+          "ja": "函館山の夜景"
+        },
+        {
+          "zh": "元町的教堂和坡道",
+          "en": "Motomachi's churches and slopes",
+          "ja": "元町の教会と坂"
+        },
+        {
+          "zh": "五棱郭",
+          "en": "Goryokaku",
+          "ja": "五稜郭"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "见「函馆四季两日游」",
+            "en": "See 'Hakodate in Any Season'",
+            "ja": "「函館（四季）1泊2日」参照"
+          },
+          "body": {
+            "zh": "东正教堂「当当寺」的钟声、五棱郭和土方岁三的故事，都写在函馆行程的「景点」页里。",
+            "en": "The stories of the Orthodox Church's 'clang-clang' bells and of Goryokaku and Hijikata Toshizo are on the Hakodate route's Spots tab.",
+            "ja": "ハリストス正教会の「ガンガン寺」、五稜郭と土方歳三の物語は函館の旅程の「スポット」タブに。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "乌贼饭（いかめし）",
+            "en": "Squid stuffed with rice (ikameshi)",
+            "ja": "いかめし"
+          },
+          "description": {
+            "zh": "整只乌贼塞满糯米和粳米，用酱油甜汁炖煮。函馆北边森町的车站便当。",
+            "en": "Whole squid stuffed with rice and simmered in sweet soy — the station bento of Mori, north of Hakodate.",
+            "ja": "イカにもち米とうるち米を詰めて甘辛く炊いたもの。函館の北・森町の駅弁。"
+          },
+          "story": {
+            "zh": "1941年战争期间米很难买到，森站的便当店「阿部商店」想到：用眼前海里大量捕到的乌贼塞少量米去煮，米不多也能吃饱。据说一开始还试过塞马铃薯。后来它在东京京王百货的车站便当大会上连续50届卖第一，成了全国最有名的车站便当之一。",
+            "en": "In 1941, with rice hard to come by in wartime, Abe Shoten, the bento seller at Mori Station, hit on stuffing a little rice into the squid that were plentiful offshore — filling, even with less rice. Potatoes were reportedly tried first. It went on to top the sales chart at Tokyo's Keio department-store ekiben fair 50 times in a row, becoming one of Japan's most famous station bentos.",
+            "ja": "1941年、戦時中で米が手に入りにくい中、森駅の駅弁店「阿部商店」は目の前の海でたくさん獲れるイカに少しの米を詰めて炊けば、米が少なくても満足できると考えました。最初はじゃがいもを詰めたこともあったとか。京王百貨店の駅弁大会では50回連続で売上1位、全国屈指の有名駅弁になりました。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚄",
+          "name": {
+            "zh": "JR特急「北斗」（札幌→函馆）",
+            "en": "JR Hokuto (Sapporo → Hakodate)",
+            "ja": "JR特急「北斗」（札幌→函館）"
+          },
+          "time": {
+            "zh": "约3小时45分～4小时",
+            "en": "About 3 hr 45 min – 4 hr",
+            "ja": "約3時間45分〜4時間"
+          },
+          "fare": {
+            "zh": "以JR北海道官网为准",
+            "en": "See JR Hokkaido",
+            "ja": "JR北海道で確認"
+          }
+        },
+        {
+          "icon": "✈️",
+          "name": {
+            "zh": "札幌（丘珠/新千岁）→ 函馆机场",
+            "en": "Sapporo (Okadama / New Chitose) → Hakodate",
+            "ja": "札幌（丘珠・新千歳）→函館空港"
+          },
+          "time": {
+            "zh": "约40分钟",
+            "en": "About 40 min",
+            "ja": "約40分"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          }
+        }
+      ],
+      "routeIds": [
+        "hakodate-four-seasons"
+      ],
+      "sources": [
+        {
+          "title": "いかめし（農林水産省 にっぽん伝統食図鑑）",
+          "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/ikamesi.html",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "いかめし（旅行読売）",
+          "url": "https://tabi-mag.jp/ikameshi/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "いかめし 3代目の挑戦（乗りものニュース）",
+          "url": "https://trafficnews.jp/post/114295/2",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "onuma",
+      "region": "south",
+      "emoji": "🛶",
+      "name": {
+        "zh": "大沼国定公园（七饭町）",
+        "en": "Onuma Quasi-National Park (Nanae)",
+        "ja": "大沼国定公園（七飯町）"
+      },
+      "summary": {
+        "zh": "活火山驹之岳倒映在大沼、小沼里，湖上散布着126座小岛。夏天划独木舟，秋天红叶，冬天冰上钓鱼。",
+        "en": "Active volcano Komagatake reflected in Onuma and Konuma, with 126 islets scattered across the water. Canoeing in summer, autumn colour, ice fishing in winter.",
+        "ja": "活火山・駒ヶ岳が大沼・小沼に映り、湖には126の小島。夏はカヌー、秋は紅葉、冬はワカサギ釣り。"
+      },
+      "bestSeason": {
+        "zh": "10月中旬～11月上旬（红叶）",
+        "en": "Mid-Oct – early Nov (autumn colour)",
+        "ja": "10月中旬〜11月上旬（紅葉）"
+      },
+      "highlights": [
+        {
+          "zh": "湖上小岛间的散步道",
+          "en": "Paths across bridges between the islets",
+          "ja": "島々を橋で巡る散策路"
+        },
+        {
+          "zh": "游览船和独木舟",
+          "en": "Pleasure boats and canoes",
+          "ja": "遊覧船とカヌー"
+        },
+        {
+          "zh": "冬季冰上钓西太公鱼",
+          "en": "Ice fishing for wakasagi in winter",
+          "ja": "冬のワカサギ釣り"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "「男爵马铃薯」的故乡",
+            "en": "Home of the 'Danshaku' potato",
+            "ja": "「男爵いも」のふるさと"
+          },
+          "body": {
+            "zh": "明治末期，曾在英国留学的川田龙吉男爵在七饭町的农场从国外引进多种马铃薯试种，其中一种特别适合北海道，农民就叫它「男爵薯」。今天日本最常见的马铃薯品种之一，就是从这里开始的。",
+            "en": "In the late Meiji era Baron Ryokichi Kawada, who had studied in Britain, trialled imported potato varieties on his farm in Nanae. One suited Hokkaido especially well, and farmers named it 'Danshaku' — 'the Baron'. One of Japan's most common potatoes started here.",
+            "ja": "明治末期、イギリス留学経験のある川田龍吉男爵が七飯町の農場で海外のじゃがいもを試作。その中の一つが北海道によく合い、農家は「男爵いも」と呼ぶように。日本でいちばん身近なじゃがいもの一つはここから始まりました。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "大沼团子",
+            "en": "Onuma dango",
+            "ja": "大沼だんご"
+          },
+          "description": {
+            "zh": "一口大小的团子泡在酱油汁或豆沙里，用牙签一颗颗吃。",
+            "en": "Bite-sized dumplings in soy glaze or bean paste, eaten one by one with a toothpick.",
+            "ja": "一口サイズのだんごを醤油やあんに沈め、楊枝で一粒ずつ。"
+          },
+          "story": {
+            "zh": "1905年创业的老店「沼之家」的名物，已经有120年历史。盒子的格子代表大沼和小沼，一颗颗团子则代表湖上的126座小岛——一盒团子就是一幅大沼地图。",
+            "en": "The speciality of 'Numa-no-ya', founded in 1905 — 120 years of history. The box's compartments represent Onuma and Konuma, and the little dumplings the 126 islets: a box of dango is a map of the lakes.",
+            "ja": "1905年創業の「沼の家」の名物で120年の歴史。箱の仕切りは大沼と小沼、だんごは湖に浮かぶ126の島を表しています。ひと箱が大沼の地図です。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚄",
+          "name": {
+            "zh": "JR特急「北斗」（札幌→大沼公园，部分班次停车）",
+            "en": "JR Hokuto (Sapporo → Onuma-Koen; some trains stop)",
+            "ja": "JR特急「北斗」（札幌→大沼公園、一部停車）"
+          },
+          "time": {
+            "zh": "约3小时",
+            "en": "About 3 hr",
+            "ja": "約3時間"
+          },
+          "fare": {
+            "zh": "以JR北海道官网为准",
+            "en": "See JR Hokkaido",
+            "ja": "JR北海道で確認"
+          }
+        },
+        {
+          "icon": "🚃",
+          "name": {
+            "zh": "JR普通列车（函馆→大沼公园）",
+            "en": "JR local train (Hakodate → Onuma-Koen)",
+            "ja": "JR普通列車（函館→大沼公園）"
+          },
+          "time": {
+            "zh": "约50分钟",
+            "en": "About 50 min",
+            "ja": "約50分"
+          },
+          "fare": {
+            "zh": "以JR北海道官网为准",
+            "en": "See JR Hokkaido",
+            "ja": "JR北海道で確認"
+          }
+        }
+      ],
+      "routeIds": [
+        "hakodate-four-seasons"
+      ],
+      "sources": [
+        {
+          "title": "沼の家 大沼だんご120年（北海道新聞）",
+          "url": "https://www.hokkaido-np.co.jp/article/1154362/",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "沼の家（るるぶ&more）",
+          "url": "https://rurubu.jp/andmore/spot/80001287",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "matsumae",
+      "region": "south",
+      "emoji": "🌸",
+      "name": {
+        "zh": "松前",
+        "en": "Matsumae",
+        "ja": "松前"
+      },
+      "summary": {
+        "zh": "北海道唯一的江户时代城下町，松前藩的所在地。春天松前公园有约250个品种、1万棵樱花，从4月下旬到5月中旬轮流开放。",
+        "en": "Hokkaido's only Edo-period castle town, seat of the Matsumae clan. In spring Matsumae Park has about 10,000 cherry trees of some 250 varieties, blooming in turn from late April to mid-May.",
+        "ja": "北海道唯一の江戸時代の城下町で松前藩の本拠地。春は松前公園で約250種1万本の桜が4月下旬〜5月中旬に次々と咲きます。"
+      },
+      "bestSeason": {
+        "zh": "4月下旬～5月中旬（樱花）",
+        "en": "Late Apr – mid-May (cherry blossom)",
+        "ja": "4月下旬〜5月中旬（桜）"
+      },
+      "highlights": [
+        {
+          "zh": "松前城（福山城）与资料馆",
+          "en": "Matsumae (Fukuyama) Castle and museum",
+          "ja": "松前城（福山城）と資料館"
+        },
+        {
+          "zh": "松前公园的樱花",
+          "en": "Cherry blossom in Matsumae Park",
+          "ja": "松前公園の桜"
+        },
+        {
+          "zh": "寺町的古寺",
+          "en": "Old temples of Teramachi",
+          "ja": "寺町の古寺"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "烧毁的国宝天守",
+            "en": "The national-treasure keep that burned",
+            "ja": "焼失した国宝の天守"
+          },
+          "body": {
+            "zh": "松前城是江户时代末期为了防备外国船而修建的，日本最后建成的传统城郭之一。它的天守曾被列为国宝，但1949年因旁边町公所的火灾延烧而烧毁。现在的天守是1960年前后用钢筋混凝土重建的，里面是资料馆。",
+            "en": "Matsumae Castle was built at the end of the Edo period to guard against foreign ships — one of the last traditional castles built in Japan. Its keep was a National Treasure until 1949, when a fire at the neighbouring town office spread and burned it down. Today's keep was rebuilt in reinforced concrete around 1960 and houses a museum.",
+            "ja": "松前城は幕末に外国船に備えて築かれた、日本で最後期の伝統的な城郭の一つ。天守は国宝でしたが、1949年に隣の町役場の火災が燃え移って焼失。現在の天守は1960年前後に鉄筋コンクリートで再建され、資料館になっています。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "松前渍",
+            "en": "Matsumae-zuke",
+            "ja": "松前漬け"
+          },
+          "description": {
+            "zh": "鱿鱼丝、昆布丝（有时加鲱鱼子）用酱油腌的下饭菜，过年必备。",
+            "en": "Shredded dried squid and kelp (sometimes herring roe) marinated in soy — a New Year staple.",
+            "ja": "スルメと昆布（数の子入りも）を醤油で漬けたご飯のお供。お正月の定番。"
+          },
+          "story": {
+            "zh": "一般认为，名字来自江户时代以松前为中心的昆布、干鱿鱼交易：这两样都是松前藩代表性的海产，所以用它们做的腌菜就叫「松前渍」。昆布泡出的黏液让整道菜变得黏糊糊的，越放越入味。",
+            "en": "The name is generally thought to come from the Edo-period trade in kelp and dried squid centred on Matsumae — the domain's signature sea products — so a pickle made from them became 'Matsumae-zuke'. The kelp's sliminess thickens the marinade, and it tastes better by the day.",
+            "ja": "名前は、江戸時代に松前を中心に取引された昆布とスルメ――松前藩を代表する海産物――に由来するといわれます。昆布のぬめりでとろりとし、日がたつほど味がなじみます。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "函馆站 → 松前（函馆巴士）",
+            "en": "Hakodate Station → Matsumae (Hakodate Bus)",
+            "ja": "函館駅→松前（函館バス）"
+          },
+          "time": {
+            "zh": "约3小时",
+            "en": "About 3 hr",
+            "ja": "約3時間"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "note": {
+            "zh": "经由新干线木古内站；从木古内站上车更快。",
+            "en": "Via Kikonai Shinkansen station — boarding there is quicker.",
+            "ja": "新幹線の木古内駅を経由。木古内から乗ると早い。"
+          }
+        },
+        {
+          "icon": "🚄",
+          "name": {
+            "zh": "札幌 → 函馆（见「函馆」），再转巴士",
+            "en": "Sapporo → Hakodate (see Hakodate), then bus",
+            "ja": "札幌→函館（「函館」参照）、バスに乗り継ぎ"
+          },
+          "time": {
+            "zh": "全程约7小时",
+            "en": "About 7 hr in total",
+            "ja": "合計約7時間"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          }
+        }
+      ],
+      "routeIds": [],
+      "sources": [
+        {
+          "title": "松前城（旅行読売）",
+          "url": "https://tabi-mag.jp/ho1140",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "松前城（HOKKAIDO LOVE!）",
+          "url": "https://www.visit-hokkaido.jp/spot/detail_10159.html",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "松前城跡 発掘報告（奈文研）",
+          "url": "https://sitereports.nabunken.go.jp/ja/article/121979/pdf_page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "函館〜松前 バス（函館市公式観光情報）",
+          "url": "https://hakodate-kankou.com/media/2024/05/matsumae202504.pdf",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "title": "松前町",
+          "url": "https://www.town.matsumae.hokkaido.jp/",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "esashi",
+      "region": "south",
+      "emoji": "🎶",
+      "name": {
+        "zh": "江差",
+        "en": "Esashi",
+        "ja": "江差"
+      },
+      "summary": {
+        "zh": "日本海边的老港町。江户时代靠鲱鱼和北前船贸易极度繁荣，留下了商家老街「Inishie街道」，也是民谣「江差追分」的故乡。",
+        "en": "An old Sea of Japan port. Herring and Kitamae-ship trade made it fabulously rich in the Edo period, leaving the merchant street 'Inishie Kaido' — and it's the home of the folk song Esashi Oiwake.",
+        "ja": "日本海に面した古い港町。江戸時代、ニシンと北前船の交易で大いに栄え、商家の町並み「いにしえ街道」が残ります。民謡「江差追分」のふるさと。"
+      },
+      "bestSeason": {
+        "zh": "夏季～秋季（9月江差追分全国大会）",
+        "en": "Summer–autumn (national Oiwake contest in Sept)",
+        "ja": "夏〜秋（9月は江差追分全国大会）"
+      },
+      "highlights": [
+        {
+          "zh": "Inishie街道的商家和鲱鱼御殿",
+          "en": "Merchant houses and herring mansions on Inishie Kaido",
+          "ja": "いにしえ街道の商家とニシン御殿"
+        },
+        {
+          "zh": "开阳丸纪念馆（复原的军舰）",
+          "en": "Kaiyo Maru memorial (a reconstructed warship)",
+          "ja": "開陽丸記念館（復元された軍艦）"
+        },
+        {
+          "zh": "江差追分会馆的现场演唱",
+          "en": "Live singing at the Esashi Oiwake Hall",
+          "ja": "江差追分会館の実演"
+        }
+      ],
+      "stories": [
+        {
+          "title": {
+            "zh": "「江差的五月，连江户都比不上」",
+            "en": "'Esashi in May outshines even Edo'",
+            "ja": "「江差の五月は江戸にもない」"
+          },
+          "body": {
+            "zh": "江户时代每年春天鲱鱼大群洄游到江差的海边，渔民、商人、船员从各地涌来，街上热闹得连江户（东京）都比不上，于是有了这句俗语。1868年，榎本武扬率领的旧幕府军最强军舰「开阳丸」在江差海上遇暴风雪沉没，这也让旧幕府军在箱馆战争中失去了优势。",
+            "en": "In the Edo period, every spring vast shoals of herring arrived off Esashi; fishermen, merchants and sailors poured in, and the town grew livelier than Edo itself — hence the saying. In 1868 the Kaiyo Maru, flagship of Enomoto Takeaki's shogunate fleet, sank in a storm off Esashi, costing the shogunate forces their edge in the Battle of Hakodate.",
+            "ja": "江戸時代、春になるとニシンの大群が江差の浜に押し寄せ、漁師や商人、船乗りが集まって江戸にも負けない賑わいに。それがこの言葉の由来です。1868年、榎本武揚率いる旧幕府軍の主力艦「開陽丸」が江差沖で嵐に遭い沈没。旧幕府軍は箱館戦争で大きな力を失いました。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "鲱鱼荞麦面（にしんそば）",
+            "en": "Herring soba (nishin soba)",
+            "ja": "にしんそば"
+          },
+          "description": {
+            "zh": "热荞麦面上放一整条甜咸炖的干鲱鱼。",
+            "en": "Hot soba topped with a whole sweet-simmered dried herring.",
+            "ja": "温かいそばに甘辛く煮た身欠きニシンを一本。"
+          },
+          "story": {
+            "zh": "江户时代，北海道的鲱鱼被晒成「身欠鲱」，通过北前船运到京都，在那里诞生了鲱鱼荞麦面。后来这道菜又「回到」了鲱鱼的故乡江差，成为当地的乡土料理——一碗面，往返了整条日本海航路。",
+            "en": "In the Edo period Hokkaido herring were dried and shipped by Kitamae vessels to Kyoto, where nishin soba was born. The dish later 'came home' to Esashi, the herring's own port, and became a local speciality — a bowl of noodles that sailed the whole Sea of Japan route and back.",
+            "ja": "江戸時代、北海道のニシンは身欠きニシンにされ北前船で京都へ運ばれ、そこでにしんそばが生まれました。その料理がやがてニシンのふるさと江差に「里帰り」し、郷土の味に。日本海航路を往復した一杯です。"
+          }
+        }
+      ],
+      "access": [
+        {
+          "icon": "🚌",
+          "name": {
+            "zh": "函馆 → 江差（函馆巴士）",
+            "en": "Hakodate → Esashi (Hakodate Bus)",
+            "ja": "函館→江差（函館バス）"
+          },
+          "time": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          }
+        },
+        {
+          "icon": "🚄",
+          "name": {
+            "zh": "新干线木古内站 → 江差（巴士）",
+            "en": "Kikonai Shinkansen station → Esashi (bus)",
+            "ja": "新幹線木古内駅→江差（バス）"
+          },
+          "time": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          },
+          "fare": {
+            "zh": "以官网为准",
+            "en": "See official site",
+            "ja": "公式サイトで確認"
+          }
+        },
+        {
+          "icon": "🚗",
+          "name": {
+            "zh": "函馆 → 江差（自驾）",
+            "en": "Hakodate → Esashi (car)",
+            "ja": "函館→江差（車）"
+          },
+          "time": {
+            "zh": "约1小时30分",
+            "en": "About 1 hr 30 min",
+            "ja": "約1時間30分"
+          },
+          "fare": {
+            "zh": "—",
+            "en": "—",
+            "ja": "—"
+          }
+        }
+      ],
+      "routeIds": [],
+      "sources": [
+        {
+          "title": "江差・松前へのアクセス（HOKKAIDO LOVE!）",
+          "url": "https://www.visit-hokkaido.jp/access/in_hokkaido_1_8_6.html",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    }
+  ]
+}
