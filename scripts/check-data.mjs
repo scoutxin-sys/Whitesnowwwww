@@ -175,6 +175,16 @@ for (const file of files) {
         lt(f, `${xp}.title`, x.title);
         lt(f, `${xp}.body`, x.body);
       });
+      const named = (key, a, b) => {
+        if (p[key] !== undefined)
+          arr(f, `${pp}.${key}`, p[key], (x, xp) => {
+            lt(f, `${xp}.${a}`, x[a]);
+            lt(f, `${xp}.${b}`, x[b]);
+          });
+      };
+      named('history', 'period', 'text');
+      named('people', 'name', 'body');
+      named('customs', 'name', 'body');
       arr(f, `${pp}.foods`, p.foods, (x, xp) => {
         for (const k of ['name', 'description', 'story']) lt(f, `${xp}.${k}`, x[k]);
       });

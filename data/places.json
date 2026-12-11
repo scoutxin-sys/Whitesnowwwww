@@ -37,6 +37,56 @@
           "ja": "稚内港北防波堤ドーム：古代ローマ風の回廊"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "江户时代",
+            "en": "Edo period",
+            "ja": "江戸時代"
+          },
+          "text": {
+            "zh": "松前藩在宗谷设立与阿伊努人交易的据点，宗谷成为北方的要地。",
+            "en": "The Matsumae clan set up a trading post with the Ainu at Soya, making it a key northern outpost.",
+            "ja": "松前藩が宗谷にアイヌとの交易拠点を置き、北の要地に。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1808年",
+            "en": "1808",
+            "ja": "1808年"
+          },
+          "text": {
+            "zh": "间宫林藏从宗谷出发探察库页岛。",
+            "en": "Mamiya Rinzo set out from Soya to explore Sakhalin.",
+            "ja": "間宮林蔵が宗谷から樺太探検へ。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1923～1945年",
+            "en": "1923–1945",
+            "ja": "1923〜1945年"
+          },
+          "text": {
+            "zh": "稚内与库页岛之间的「稚泊航路」运行，稚内是去库页岛的门户。",
+            "en": "The Wakkanai–Sakhalin ferry linked the two; Wakkanai was the gateway north.",
+            "ja": "稚内と樺太を結ぶ稚泊航路が運航、稚内は樺太への玄関口に。"
+          }
+        },
+        {
+          "period": {
+            "zh": "战后",
+            "en": "Post-war",
+            "ja": "戦後"
+          },
+          "text": {
+            "zh": "成为北方渔业基地，扇贝、章鱼、鳕鱼丰收。",
+            "en": "It became a northern fishing base for scallops, octopus and cod.",
+            "ja": "北の漁業基地としてホタテやタコ、タラが水揚げされる街に。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -48,6 +98,46 @@
             "zh": "战前库页岛南半部属于日本，稚内港是开往库页岛的渡轮起点。北防波堤穹顶就是为了让乘客在风浪中安全换乘火车和船而在1930年代建造的。现在它成了稚内的地标。",
             "en": "Before the war, southern Sakhalin was Japanese territory and Wakkanai was the ferry port to it. The North Breakwater Dome was built in the 1930s so passengers could transfer between train and ship sheltered from wind and waves; today it is the city's landmark.",
             "ja": "戦前、樺太の南半分は日本領で、稚内港は樺太への連絡船の発着地でした。北防波堤ドームは、風や波から乗客を守りながら列車と船を乗り継げるよう1930年代に造られたもので、今は稚内のシンボルです。"
+          }
+        }
+      ],
+      "people": [
+        {
+          "name": {
+            "zh": "间宫林藏",
+            "en": "Mamiya Rinzo",
+            "ja": "間宮林蔵"
+          },
+          "body": {
+            "zh": "江户时代的探险家。1808～1809年他从宗谷渡海，查明库页岛是一个岛而不是大陆的半岛。库页岛和大陆之间的海峡因此在世界地图上被称为「间宫海峡」。宗谷岬上有他眺望大海的雕像。",
+            "en": "An Edo-period explorer who crossed from Soya in 1808–09 and established that Sakhalin is an island, not a peninsula of the mainland. The strait between them is called the Mamiya Strait on maps to this day. His statue gazes out to sea at Cape Soya.",
+            "ja": "江戸時代の探検家。1808〜09年に宗谷から海を渡り、樺太が大陸の半島ではなく島であることを確かめました。樺太と大陸の間の海峡は「間宮海峡」と呼ばれています。宗谷岬には海を見つめる像があります。"
+          }
+        },
+        {
+          "name": {
+            "zh": "南极犬「太郎」和「次郎」",
+            "en": "Taro and Jiro, the Antarctic dogs",
+            "ja": "南極犬タロとジロ"
+          },
+          "body": {
+            "zh": "1956年日本第一次南极观测队的库页犬，就是在稚内训练的。第二年队伍被迫撤退，把15只狗留在南极，一年后再去时，太郎和次郎竟然还活着，感动了全日本。稚内公园里有纪念它们的碑。",
+            "en": "The Sakhalin huskies of Japan's first Antarctic expedition in 1956 were trained in Wakkanai. Forced to withdraw the next year, the team left 15 dogs behind; a year later they found Taro and Jiro still alive, moving the whole country. A memorial stands in Wakkanai Park.",
+            "ja": "1956年の第1次南極観測隊の樺太犬は稚内で訓練されました。翌年、隊はやむなく15頭を残して撤退しましたが、1年後、タロとジロが生きていたことが分かり日本中が感動。稚内公園に記念碑があります。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "「日本最北端」的仪式感",
+            "en": "The 'northernmost' ritual",
+            "ja": "「日本最北端」の記念"
+          },
+          "body": {
+            "zh": "来到宗谷岬的人都会在「日本最北端之地」碑前拍照，附近店里还能买到「日本最北端到达证明书」，是自驾和骑车环北海道的人的终点仪式。",
+            "en": "Everyone poses at the 'Northernmost Point' monument, and shops nearby sell 'northernmost arrival certificates' — the finishing ritual for those touring Hokkaido by car or bike.",
+            "ja": "宗谷岬では誰もが「日本最北端の地の碑」の前で記念撮影。近くの店では「最北端到達証明書」も買え、車やバイク、自転車で北海道を巡る人のゴールの儀式です。"
           }
         }
       ],
@@ -67,6 +157,23 @@
             "zh": "稚内是日本章鱼水揚量最多的港口之一，这里的水章鱼体长可达3米、重20公斤。这么大的章鱼，切成薄片涮着吃反而最能吃出甜味和弹性，于是成了稚内的代表乡土料理。",
             "en": "Wakkanai lands more octopus than almost anywhere in Japan, and its giant Pacific octopus can reach 3 m and 20 kg. Sliced paper-thin and barely cooked, it is sweet and springy — which is how it became the town's signature dish.",
             "ja": "稚内はタコの水揚げ量日本一級の港で、ミズダコは全長3m・重さ20kgにもなります。大きなタコを薄く切ってさっとしゃぶしゃぶにすると甘みと歯ごたえが際立ち、稚内を代表する郷土料理になりました。"
+          }
+        },
+        {
+          "name": {
+            "zh": "猿払的扇贝",
+            "en": "Sarufutsu scallops",
+            "ja": "猿払のホタテ"
+          },
+          "description": {
+            "zh": "稚内南边的猿払村是日本扇贝捕捞量数一数二的地方，扇贝又大又甜。",
+            "en": "Sarufutsu, just south of Wakkanai, lands among the most scallops in Japan — big and sweet.",
+            "ja": "稚内の南・猿払村は日本有数のホタテ産地。大きく甘い。"
+          },
+          "story": {
+            "zh": "猿払的扇贝曾经因为过度捕捞几乎消失。渔民后来改成「把海分成几块、轮流放流和捕捞」的方式，用了很多年才恢复，现在成了资源管理的成功例子。",
+            "en": "Sarufutsu's scallops were once nearly fished out. Fishermen switched to dividing the sea into zones and rotating seeding and harvest; after years of patience stocks recovered, and it's now a model of resource management.",
+            "ja": "猿払のホタテはかつて乱獲でほとんど姿を消しました。漁師たちは海を区画に分けて稚貝の放流と漁獲を輪番で行う方式に改め、長い年月をかけて復活。今では資源管理の成功例です。"
           }
         }
       ],
@@ -136,7 +243,9 @@
           }
         }
       ],
-      "routeIds": [],
+      "routeIds": [
+        "hokkaido-onsen"
+      ],
       "sources": [
         {
           "title": "特急宗谷 時刻表（JRグループ）",
@@ -196,6 +305,44 @@
           "ja": "レブンアツモリソウなど約300種の花（6〜8月）"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "江户时代",
+            "en": "Edo period",
+            "ja": "江戸時代"
+          },
+          "text": {
+            "zh": "鲱鱼和昆布通过北前船运往本州，岛上渔业兴旺。",
+            "en": "Herring and kelp shipped south on Kitamae vessels; the islands' fisheries flourished.",
+            "ja": "ニシンと昆布が北前船で本州へ。島の漁業が栄える。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1848年",
+            "en": "1848",
+            "ja": "1848年"
+          },
+          "text": {
+            "zh": "美国人Ranald MacDonald假装漂流登上利尻岛。",
+            "en": "American Ranald MacDonald came ashore on Rishiri, posing as a castaway.",
+            "ja": "アメリカ人ラナルド・マクドナルドが漂流を装い利尻島に上陸。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1974年",
+            "en": "1974",
+            "ja": "1974年"
+          },
+          "text": {
+            "zh": "利尻礼文佐吕别国立公园指定。",
+            "en": "Rishiri-Rebun-Sarobetsu National Park designated.",
+            "ja": "利尻礼文サロベツ国立公園に指定。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -207,6 +354,34 @@
             "zh": "江户时代，「北前船」从北海道把鲱鱼和昆布运到大阪、京都。利尻昆布熬出的高汤清澈不浑，京都的汤豆腐、怀石料理到今天都偏爱它。一片海带，连起了最北的小岛和千年古都的厨房。",
             "en": "In the Edo period, Kitamae trading ships carried herring and kelp from Hokkaido to Osaka and Kyoto. Rishiri kombu makes an especially clear stock, and Kyoto's yudofu and kaiseki kitchens still prize it — a strip of seaweed linking Japan's northernmost islands to the old capital.",
             "ja": "江戸時代、北前船は北海道のニシンや昆布を大阪・京都へ運びました。利尻昆布のだしは澄んで濁らず、京都の湯豆腐や懐石では今も好んで使われます。一枚の昆布が最北の島と古都の台所を結んでいます。"
+          }
+        }
+      ],
+      "people": [
+        {
+          "name": {
+            "zh": "Ranald MacDonald（日本第一位英语母语教师）",
+            "en": "Ranald MacDonald, Japan's first native English teacher",
+            "ja": "ラナルド・マクドナルド（日本初の英語ネイティブ教師）"
+          },
+          "body": {
+            "zh": "他的母亲是美洲原住民，他相信日本人和自己的祖先有关，一心想去当时锁国的日本。1848年他故意弄翻小船，装作漂流登上利尻岛，被送到长崎关押。在那里他教长崎的翻译官们英语，学生里有后来参与佩里来航谈判的翻译。利尻岛上有他的纪念碑。",
+            "en": "Son of a Native American mother, he believed the Japanese were related to his ancestors and was set on reaching closed Japan. In 1848 he deliberately capsized his boat and landed on Rishiri as a 'castaway'. Sent to Nagasaki in custody, he taught English to the official interpreters — some of whom later interpreted during the Perry negotiations. A monument stands on Rishiri.",
+            "ja": "母は先住民の血をひき、日本人と自分の祖先につながりがあると信じて鎖国中の日本を目指しました。1848年、わざと小舟を転覆させ漂流者として利尻島に上陸。長崎に送られて拘束されている間、通詞たちに英語を教え、その中にはのちのペリー来航時の交渉に関わった通詞もいました。利尻島に記念碑があります。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "夏天全家晒昆布",
+            "en": "Whole families drying kelp in summer",
+            "ja": "夏の昆布干し"
+          },
+          "body": {
+            "zh": "7～8月晴天的早晨，渔民把刚采的昆布一条条铺在海边的石子地上晒干，全家老小一起帮忙。这片晒场叫「干场」，是利尻夏天最有代表性的风景。",
+            "en": "On clear July–August mornings, fishing families lay freshly cut kelp strip by strip on pebbled drying grounds by the shore — everyone helps. These 'hoshiba' are Rishiri's quintessential summer scene.",
+            "ja": "7〜8月の晴れた朝、漁師の家族総出で採れたての昆布を浜の干場に一枚ずつ並べて干します。利尻の夏を代表する風景です。"
           }
         }
       ],
@@ -243,6 +418,23 @@
             "zh": "见上面「北前船运走的昆布」。",
             "en": "See 'Kelp carried south by the Kitamae ships' above.",
             "ja": "上の「北前船が運んだ昆布」を参照。"
+          }
+        },
+        {
+          "name": {
+            "zh": "礼文的花鱼「Chanchan烧」",
+            "en": "Rebun hokke 'chan-chan-yaki'",
+            "ja": "礼文のホッケちゃんちゃん焼き"
+          },
+          "description": {
+            "zh": "整条新鲜花鱼剖开，抹上味噌和葱，在炭火上烤。",
+            "en": "A whole fresh atka mackerel split open, spread with miso and leeks and grilled over charcoal.",
+            "ja": "生のホッケを開いて味噌とネギをのせ炭火で焼く。"
+          },
+          "story": {
+            "zh": "一般吃到的花鱼多是晒干的「开き」，但在礼文能吃到刚捕上来的新鲜花鱼，肉质软嫩，是岛上才有的吃法。",
+            "en": "Most hokke you'll eat is salted and dried, but on Rebun you get it fresh off the boat — soft and tender, an island-only treat.",
+            "ja": "普段食べるホッケは干物が多いですが、礼文では獲れたての生ホッケを。身がふっくら柔らかい、島ならではの味です。"
           }
         }
       ],
@@ -385,6 +577,56 @@
           "ja": "旧日本銀行小樽支店などの石造りの銀行建築"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "1880年",
+            "en": "1880",
+            "ja": "1880年"
+          },
+          "text": {
+            "zh": "小樽（手宫）～札幌之间开通北海道第一条铁路「幌内铁道」。",
+            "en": "Hokkaido's first railway, the Horonai Railway, opened between Otaru (Temiya) and Sapporo.",
+            "ja": "北海道初の鉄道・幌内鉄道が小樽（手宮）〜札幌間に開通。"
+          }
+        },
+        {
+          "period": {
+            "zh": "明治～昭和初期",
+            "en": "Meiji – early Showa",
+            "ja": "明治〜昭和初期"
+          },
+          "text": {
+            "zh": "鲱鱼渔业和港口贸易繁荣，银行林立，被称为「北方的华尔街」。",
+            "en": "Herring and port trade boomed; banks lined the streets — 'the Wall Street of the North'.",
+            "ja": "ニシン漁と港の交易で栄え、銀行が立ち並び「北のウォール街」と呼ばれる。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1923年",
+            "en": "1923",
+            "ja": "1923年"
+          },
+          "text": {
+            "zh": "小樽运河完成。",
+            "en": "The Otaru Canal was completed.",
+            "ja": "小樽運河が完成。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1986年",
+            "en": "1986",
+            "ja": "1986年"
+          },
+          "text": {
+            "zh": "运河一半填平、一半保留，变成今天的散步道。",
+            "en": "Half the canal was filled, half kept — today's promenade.",
+            "ja": "運河は半分埋め立て・半分保存され、今の散策路に。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -396,6 +638,34 @@
             "zh": "战后港口没落，运河变成脏水沟，1960～70年代市政府计划把它填平修路。市民发起长达十多年的「运河保存运动」，最后只填了一半，留下了今天的散步道和煤气灯，小樽也因此变成观光城市。",
             "en": "After the war the port declined and the canal became a stagnant ditch; in the 1960s–70s the city planned to fill it in for a road. Citizens campaigned for over a decade, and in the end only half was filled — leaving today's promenade and gas lamps, and turning Otaru into a tourist town.",
             "ja": "戦後港が衰え、運河はどぶ川に。1960〜70年代に市は埋め立てて道路にする計画を立てましたが、市民による十数年の「運河保存運動」の末、半分だけの埋め立てに。今の散策路とガス灯が残り、小樽は観光の街になりました。"
+          }
+        }
+      ],
+      "people": [
+        {
+          "name": {
+            "zh": "小林多喜二",
+            "en": "Kobayashi Takiji",
+            "ja": "小林多喜二"
+          },
+          "body": {
+            "zh": "在小樽长大的作家，曾在小樽的银行工作。1929年发表小说《蟹工船》，描写在鄂霍次克海捕蟹船上被压榨的工人，成为日本无产阶级文学的代表作。2008年前后这本书在日本年轻人中再度畅销。",
+            "en": "A writer who grew up in Otaru and worked at a bank there. His 1929 novel 'The Crab Cannery Ship', about exploited workers on crab-processing boats in the Sea of Okhotsk, became the landmark of Japanese proletarian literature — and became a bestseller again among young Japanese around 2008.",
+            "ja": "小樽で育ち、小樽の銀行に勤めた作家。1929年の小説『蟹工船』はオホーツク海の蟹工船で搾取される労働者を描き、日本のプロレタリア文学の代表作に。2008年ごろ若者の間で再びベストセラーになりました。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "小樽雪灯之路（2月）",
+            "en": "Otaru Snow Light Path (Feb)",
+            "ja": "小樽雪あかりの路（2月）"
+          },
+          "body": {
+            "zh": "每年2月，市民和志愿者在运河和旧铁路线上摆满雪做的灯笼和蜡烛，运河水面上还漂着「浮球蜡烛」——用的是以前渔民用的玻璃浮球。",
+            "en": "Each February citizens and volunteers fill the canal and old railway line with snow lanterns and candles; on the water float candles set in glass fishing floats once used by Otaru's fishermen.",
+            "ja": "毎年2月、市民やボランティアが運河や旧手宮線に雪のキャンドルを並べ、運河にはかつて漁で使われたガラスの浮き玉にキャンドルを灯して浮かべます。"
           }
         }
       ],
@@ -432,6 +702,23 @@
             "zh": "小樽老店「なると屋」的招牌，成了小樽人的庶民美食。用手撕着吃最过瘾。",
             "en": "The signature of Otaru's long-running Naruto-ya, it became a local everyday favourite. Best torn apart by hand.",
             "ja": "小樽の老舗「なると屋」の名物で、市民の定番グルメに。手でちぎって豪快に。"
+          }
+        },
+        {
+          "name": {
+            "zh": "小樽芡汁炒面（あんかけ焼きそば）",
+            "en": "Otaru ankake yakisoba",
+            "ja": "小樽あんかけ焼きそば"
+          },
+          "description": {
+            "zh": "煎得香脆的炒面上浇满海鲜蔬菜的热芡汁，小樽人的家常味。",
+            "en": "Crisp-fried noodles smothered in a hot, thick sauce of seafood and vegetables — Otaru's everyday comfort food.",
+            "ja": "香ばしく焼いた麺に、海鮮や野菜たっぷりの熱々のあんをかけた小樽の定番。"
+          },
+          "story": {
+            "zh": "小樽市内有很多中华料理店和食堂都有这道菜，分量常常大得惊人。在冬天寒冷的港町，浓稠的芡汁不容易凉，所以特别受欢迎，现在被当作小樽的「本地灵魂美食」推广。",
+            "en": "Dozens of Chinese restaurants and diners in Otaru serve it, often in startling portions. In a cold port town the thick sauce keeps it hot, which made it a favourite; it is now promoted as Otaru's local soul food.",
+            "ja": "市内の多くの中華料理店や食堂で出され、ボリュームたっぷりの店も。寒い港町ではとろみのあんが冷めにくく愛されてきた、小樽のソウルフードです。"
           }
         }
       ],
@@ -525,6 +812,44 @@
           "ja": "近くのローソク岩の海岸"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "1871年",
+            "en": "1871",
+            "ja": "1871年"
+          },
+          "text": {
+            "zh": "戊辰战争后失去领地的会津藩旧武士移居余市开垦。",
+            "en": "After the Boshin War, former Aizu samurai who had lost their domain settled Yoichi to farm.",
+            "ja": "戊辰戦争で故郷を失った旧会津藩士が余市に入植。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1879年前后",
+            "en": "Around 1879",
+            "ja": "1879年ごろ"
+          },
+          "text": {
+            "zh": "据说北海道最早的一批西洋苹果在余市结果。",
+            "en": "Some of Hokkaido's first Western apples are said to have fruited here.",
+            "ja": "北海道でも早い時期に西洋りんごが実ったと伝わる。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1934年",
+            "en": "1934",
+            "ja": "1934年"
+          },
+          "text": {
+            "zh": "竹鹤政孝设立「大日本果汁」，开始建设蒸馏所。",
+            "en": "Masataka Taketsuru founded Dai Nippon Kaju and began building the distillery.",
+            "ja": "竹鶴政孝が大日本果汁を設立、蒸溜所の建設へ。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -536,6 +861,46 @@
             "zh": "竹鹤政孝在苏格兰学习威士忌，娶了苏格兰妻子丽塔。他寻找气候像苏格兰的地方，选中了寒冷湿润、有泥炭的余市。1934年他成立「大日本果汁」：威士忌要熟成好几年才能卖，于是先用余市的苹果做果汁维持公司，1935年推出「Nikka苹果汁」。「Nikka（日果）」这个名字就来自「大日本果汁」。",
             "en": "Masataka Taketsuru studied whisky-making in Scotland and married a Scot, Rita. Looking for somewhere with a Scottish climate, he chose cold, damp, peat-rich Yoichi. In 1934 he founded Dai Nippon Kaju — 'Great Japan Fruit Juice': whisky needs years to mature, so the company survived by pressing Yoichi apples, launching Nikka apple juice in 1935. The name 'Nikka' comes from 'Nip-pon Ka-ju'.",
             "ja": "竹鶴政孝はスコットランドでウイスキーづくりを学び、スコットランド人のリタと結婚。気候がスコットランドに似た土地を探し、冷涼で湿潤、ピートもある余市を選びました。1934年に「大日本果汁」を設立。ウイスキーは熟成に何年もかかるため、まず余市のりんごでジュースを作って会社を支え、1935年に「ニッカりんご汁」を発売。「ニッカ」の名は「日果」＝大日本果汁に由来します。"
+          }
+        }
+      ],
+      "people": [
+        {
+          "name": {
+            "zh": "竹鹤丽塔（Rita）",
+            "en": "Rita Taketsuru",
+            "ja": "竹鶴リタ"
+          },
+          "body": {
+            "zh": "苏格兰人，1920年不顾家人反对和竹鹤政孝结婚来到日本——当时国际婚姻非常少见。她在余市生活了几十年，学会了做日本料理和腌梅子，也用苏格兰的家乡菜招待客人。2014年NHK晨间剧《阿政》就是以这对夫妻为原型。",
+            "en": "A Scot who, against her family's wishes, married Masataka in 1920 and came to Japan — a rare international marriage at the time. She lived in Yoichi for decades, learning Japanese cooking and pickling plums while welcoming guests with Scottish home cooking. NHK's 2014 morning drama 'Massan' was based on the couple.",
+            "ja": "スコットランド出身。家族の反対を押し切って1920年に政孝と結婚し来日。当時は珍しい国際結婚でした。余市で長く暮らし、和食や梅干し作りを覚え、故郷の料理で客をもてなしました。2014年のNHK連続テレビ小説『マッサン』のモデルです。"
+          }
+        },
+        {
+          "name": {
+            "zh": "毛利卫",
+            "en": "Mamoru Mohri",
+            "ja": "毛利衛"
+          },
+          "body": {
+            "zh": "余市出身的宇航员，1992年作为第一位搭乘美国航天飞机的日本人飞上太空。余市有「余市宇宙纪念馆」。",
+            "en": "An astronaut from Yoichi who in 1992 became the first Japanese to fly on a US space shuttle. Yoichi has a space museum in his honour.",
+            "ja": "余市出身の宇宙飛行士。1992年、日本人として初めてスペースシャトルで宇宙へ。余市には宇宙記念館があります。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "秋天的果树园采摘",
+            "en": "Autumn fruit picking",
+            "ja": "秋の果物狩り"
+          },
+          "body": {
+            "zh": "8月底到10月，苹果、葡萄、梨陆续成熟，沿路有很多「观光果园」，可以按重量付费自己采。",
+            "en": "From late August to October apples, grapes and pears ripen in turn; roadside 'tourist orchards' let you pick your own and pay by weight.",
+            "ja": "8月末〜10月、りんご、ぶどう、梨が次々と実り、沿道の観光果樹園で果物狩りが楽しめます。"
           }
         }
       ],
@@ -555,6 +920,23 @@
             "zh": "据说明治初期来到余市的会津藩旧武士，在这里种出了北海道最早一批西洋苹果，余市从此成为果乡。",
             "en": "It is said that former samurai of the Aizu domain who settled in Yoichi in early Meiji grew some of Hokkaido's first Western apples here, making Yoichi a fruit town.",
             "ja": "明治初期に余市へ入植した旧会津藩士が、北海道でも早い時期に西洋りんごを実らせたと伝えられ、余市は果樹の町になりました。"
+          }
+        },
+        {
+          "name": {
+            "zh": "余市葡萄酒",
+            "en": "Yoichi wine",
+            "ja": "余市ワイン"
+          },
+          "description": {
+            "zh": "凉爽的气候适合种酿酒葡萄，近年小型酒庄越来越多。",
+            "en": "The cool climate suits wine grapes, and small wineries keep multiplying.",
+            "ja": "冷涼な気候がワインぶどうに合い、小さなワイナリーが増えています。"
+          },
+          "story": {
+            "zh": "余市本来是给大酒厂供应葡萄的产地。近年有越来越多年轻酿酒师移居这里，自己种葡萄、自己酿酒，余市的黑皮诺开始在日本国内外得到好评。",
+            "en": "Yoichi long grew grapes for big wineries. Recently young winemakers have moved in to grow and make their own, and Yoichi Pinot Noir has begun winning praise at home and abroad.",
+            "ja": "余市はもともと大手ワイナリーにぶどうを供給する産地でした。近年は若い醸造家が移住して自らぶどうを育てワインを造り、余市のピノ・ノワールは国内外で評価され始めています。"
           }
         }
       ],
@@ -661,6 +1043,44 @@
           "ja": "⚠️ 2026年10月上旬〜来春、神威岬の女人禁制の門より先の遊歩道は改修工事で先端まで行けない場合があります。"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "江户时代",
+            "en": "Edo period",
+            "ja": "江戸時代"
+          },
+          "text": {
+            "zh": "神威岬禁止女性进入，据说直到江户末期才解禁。",
+            "en": "Cape Kamui was closed to women until, it's said, the late Edo period.",
+            "ja": "神威岬は女人禁制、江戸時代末期に解かれたと伝わる。"
+          }
+        },
+        {
+          "period": {
+            "zh": "明治～昭和初期",
+            "en": "Meiji – early Showa",
+            "ja": "明治〜昭和初期"
+          },
+          "text": {
+            "zh": "鲱鱼渔业鼎盛，海岸边建起许多渔场。",
+            "en": "Herring fishing peaked; the coast filled with fishing stations.",
+            "ja": "ニシン漁が最盛期を迎え、海岸に番屋が立ち並ぶ。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1963年",
+            "en": "1963",
+            "ja": "1963年"
+          },
+          "text": {
+            "zh": "积丹・二世古・雷电一带成为国定公园。",
+            "en": "Niseko-Shakotan-Otaru Kaigan Quasi-National Park was designated.",
+            "ja": "ニセコ積丹小樽海岸国定公園に指定。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -672,6 +1092,20 @@
             "zh": "传说源义经逃到北海道，阿伊努首领的女儿Charenka爱上了他。义经乘船离开后，她追到岬角，诅咒「载着女人的船会翻覆」，然后投海化成了神威岩。从此这里禁止女性进入，直到江户末期才解除。岬角入口的「女人禁制之门」就是那段历史的纪念。",
             "en": "Legend says Minamoto no Yoshitsune fled to Hokkaido, where Charenka, daughter of an Ainu chief, fell in love with him. When he sailed away she ran to the cape, cursed any boat carrying a woman, and threw herself into the sea, becoming Kamui Rock. Women were barred from the cape until the late Edo period; the 'Gate of No Women' at the entrance recalls it.",
             "ja": "源義経が北海道へ逃れた際、アイヌの首長の娘チャレンカが恋をしたという伝説があります。義経が船で去ると彼女は岬へ追い、「女を乗せた船は転覆する」と恨んで海に身を投げ、神威岩になったと伝えられます。以来、江戸時代末期まで女人禁制。入口の「女人禁制の門」がその名残です。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "海胆季的开渔",
+            "en": "Opening of urchin season",
+            "ja": "ウニ漁の解禁"
+          },
+          "body": {
+            "zh": "每年夏初海胆捕捞解禁，渔民划小船、从箱子形的「箱眼镜」往海里看，用长杆一个个捞海胆。这种传统捕法至今还在用。",
+            "en": "When urchin season opens in early summer, fishermen in small boats peer through box-shaped 'hako-megane' viewers and pick urchins one by one with long poles — a traditional method still in use.",
+            "ja": "初夏にウニ漁が解禁されると、漁師は小舟から箱メガネで海中をのぞき、長い竿でウニを一つずつ獲ります。今も続く伝統的な漁法です。"
           }
         }
       ],
@@ -691,6 +1125,23 @@
             "zh": "积丹的海胆吃半岛周围茂盛的昆布长大。为了保护资源，海胆只能在规定的季节捕捞，所以夏天来积丹吃海胆的人会排长队。",
             "en": "Shakotan's urchins feed on the kelp forests around the peninsula. To protect stocks they may only be caught in a set season — hence the summer queues.",
             "ja": "積丹のウニは半島を囲む昆布を食べて育ちます。資源保護のため漁期が決まっていて、夏は行列ができるほど。"
+          }
+        },
+        {
+          "name": {
+            "zh": "积丹蓝软冰淇淋",
+            "en": "Shakotan Blue soft-serve",
+            "ja": "積丹ブルーソフト"
+          },
+          "description": {
+            "zh": "颜色模仿积丹海水的蓝色软冰淇淋，口味清爽。",
+            "en": "Soft-serve tinted the blue of Shakotan's sea, light and refreshing.",
+            "ja": "積丹の海の青をイメージしたソフトクリーム。さっぱりした味。"
+          },
+          "story": {
+            "zh": "积丹半岛海水透明的蓝被称为「积丹蓝」，当地店家把这种颜色做成冰淇淋，成了夏天到神威岬、岛武意海岸的游客必拍的伴手礼。口味和颜色因店而异，以各店为准。",
+            "en": "The clear blue water off the peninsula is called 'Shakotan Blue', and local shops turned the colour into ice cream — a must-photograph treat for summer visitors to Cape Kamui and Shimamui Coast. Flavour and shade vary by shop.",
+            "ja": "半島の澄んだ海の青は「積丹ブルー」と呼ばれ、地元の店がその色をソフトクリームに。夏に神威岬や島武意海岸を訪れる人の定番です。味や色は店により異なります。"
           }
         }
       ],
@@ -805,6 +1256,44 @@
           "ja": "尻別川のラフティング（夏）"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "1912年",
+            "en": "1912",
+            "ja": "1912年"
+          },
+          "text": {
+            "zh": "奥地利军人莱尔希（Lerch）用滑雪板登上羊蹄山。",
+            "en": "Austrian officer Theodor von Lerch climbed Mt. Yotei on skis.",
+            "ja": "オーストリアのレルヒ少佐がスキーで羊蹄山に登る。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1960～80年代",
+            "en": "1960s–80s",
+            "ja": "1960〜80年代"
+          },
+          "text": {
+            "zh": "滑雪场陆续开业，成为日本国内的滑雪胜地。",
+            "en": "Ski areas opened one after another, making it a domestic ski destination.",
+            "ja": "スキー場が次々と開業し、国内のスキーリゾートに。"
+          }
+        },
+        {
+          "period": {
+            "zh": "2000年前后起",
+            "en": "From around 2000",
+            "ja": "2000年ごろ〜"
+          },
+          "text": {
+            "zh": "澳大利亚滑雪客大增，二世古国际化。",
+            "en": "Australian skiers poured in and Niseko went international.",
+            "ja": "オーストラリアからのスキー客が急増し国際リゾートに。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -816,6 +1305,34 @@
             "zh": "二世古的滑雪场早就有了，但真正让它出名的是2000年前后大量来滑雪的澳大利亚人。他们在家乡的夏天（日本的冬天）飞来，时差只有一两个小时，又被干爽的粉雪迷住，口耳相传之后，二世古成了亚洲最国际化的滑雪胜地，街上英语招牌比日语还多。",
             "en": "Niseko's slopes had long existed, but what made it famous was a wave of Australian skiers around 2000. Flying in during their summer with only a hour or two of time difference, they fell for the dry powder; word spread, and Niseko became Asia's most international ski town, with more English signs than Japanese in places.",
             "ja": "ニセコのスキー場は昔からありましたが、有名にしたのは2000年前後から急増したオーストラリア人。南半球の夏に時差1〜2時間で来られ、乾いたパウダーに魅了されて口コミで広まり、ニセコはアジア屈指の国際リゾートに。英語の看板が日本語より多い通りもあります。"
+          }
+        }
+      ],
+      "people": [
+        {
+          "name": {
+            "zh": "莱尔希少佐",
+            "en": "Major Theodor von Lerch",
+            "ja": "レルヒ少佐"
+          },
+          "body": {
+            "zh": "1911年他在新潟县高田教日本军人滑雪，被称为「日本滑雪之父」。1912年他来到北海道，在旭川一带教滑雪，还用滑雪板登上羊蹄山。北海道的滑雪文化就是从那时开始的。",
+            "en": "In 1911 he taught skiing to Japanese soldiers in Takada, Niigata, earning the title 'father of Japanese skiing'. In 1912 he came to Hokkaido, taught around Asahikawa and climbed Mt. Yotei on skis — the beginnings of Hokkaido's ski culture.",
+            "ja": "1911年に新潟県高田で日本の軍人にスキーを教え「日本スキーの父」と呼ばれます。1912年には北海道へ渡り旭川などで指導し、スキーで羊蹄山にも登りました。北海道のスキー文化はここから始まりました。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "「二世古规则」",
+            "en": "The 'Niseko Rules'",
+            "ja": "ニセコルール"
+          },
+          "body": {
+            "zh": "为了减少雪崩事故，二世古在2001年前后制定了「二世古规则」：滑雪场外的区域只能从指定的门进出，雪崩危险时门会关闭，每天发布雪崩信息。这是日本第一套这样的地方规则。",
+            "en": "To cut avalanche accidents, Niseko adopted the 'Niseko Rules' around 2001: off-piste terrain may only be entered through designated gates, which close when avalanche risk is high, with daily avalanche bulletins — the first such local rules in Japan.",
+            "ja": "雪崩事故を減らすため、ニセコでは2001年ごろ「ニセコルール」を制定。コース外へは指定ゲートからのみ出入りし、危険時はゲートを閉鎖、毎日雪崩情報を発表します。日本初の地域ルールです。"
           }
         }
       ],
@@ -835,6 +1352,23 @@
             "zh": "俱知安一带是北海道有名的马铃薯产地，秋天田边能看到收获。冬季滑雪客最爱的暖胃小吃就是黄油土豆。",
             "en": "Kutchan is one of Hokkaido's best-known potato areas; you'll see the harvest in autumn, and in winter a baked potato with butter is the skiers' favourite warmer.",
             "ja": "倶知安は道内有数のじゃがいも産地。秋は収穫風景が見られ、冬はスキー客にじゃがバターが人気。"
+          }
+        },
+        {
+          "name": {
+            "zh": "高桥牧场的乳制品",
+            "en": "Takahashi Farm dairy",
+            "ja": "高橋牧場のミルク工房"
+          },
+          "description": {
+            "zh": "二世古的牧场直营店，泡芙、酸奶和冰淇淋很受欢迎。",
+            "en": "A farm shop in Niseko loved for its cream puffs, yoghurt and ice cream.",
+            "ja": "ニセコの牧場直営店。シュークリームやのむヨーグルト、ソフトクリームが人気。"
+          },
+          "story": {
+            "zh": "在羊蹄山脚下经营的家族牧场，用自家牛奶做甜点。天气好时可以边吃泡芙边看对面的「虾夷富士」羊蹄山，是自驾游很常停的一站。营业时间以官网为准。",
+            "en": "A family dairy at the foot of Mt Yotei making sweets from its own milk. On a clear day you can eat a cream puff while gazing at 'Ezo Fuji' across the fields — a favourite stop on road trips. Check hours on the official site.",
+            "ja": "羊蹄山のふもとの家族経営の牧場で、自家の牛乳でスイーツを作っています。晴れた日は「蝦夷富士」を眺めながらシュークリームを――ドライブの定番の立ち寄り先です。営業時間は公式サイトで確認を。"
           }
         }
       ],
@@ -900,7 +1434,8 @@
         }
       ],
       "routeIds": [
-        "hokkaido-ski-resorts"
+        "hokkaido-ski-resorts",
+        "hokkaido-onsen"
       ],
       "sources": [
         {
@@ -956,6 +1491,56 @@
           "ja": "中島への遊覧船"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "1910年",
+            "en": "1910",
+            "ja": "1910年"
+          },
+          "text": {
+            "zh": "有珠山喷发，之后湖畔涌出温泉。",
+            "en": "Mt. Usu erupted; hot springs later welled up by the lake.",
+            "ja": "有珠山が噴火、その後湖畔に温泉が湧く。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1943～1945年",
+            "en": "1943–1945",
+            "ja": "1943〜1945年"
+          },
+          "text": {
+            "zh": "麦田隆起，诞生昭和新山。",
+            "en": "A wheat field rose to form Showa-shinzan.",
+            "ja": "麦畑が隆起し昭和新山が誕生。"
+          }
+        },
+        {
+          "period": {
+            "zh": "2000年",
+            "en": "2000",
+            "ja": "2000年"
+          },
+          "text": {
+            "zh": "有珠山再次喷发，因提前预报，居民及时避难，无人死亡。",
+            "en": "Usu erupted again; thanks to advance warnings residents evacuated in time and no one died.",
+            "ja": "有珠山が再び噴火。事前予知で住民が避難し、犠牲者は出ませんでした。"
+          }
+        },
+        {
+          "period": {
+            "zh": "2008～2009年",
+            "en": "2008–2009",
+            "ja": "2008〜2009年"
+          },
+          "text": {
+            "zh": "2008年八国峰会召开；2009年成为日本最早的世界地质公园之一。",
+            "en": "The G8 summit was held in 2008; in 2009 it became one of Japan's first UNESCO Global Geoparks.",
+            "ja": "2008年に洞爺湖サミット、2009年に日本初の世界ジオパークの一つに。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -967,6 +1552,34 @@
             "zh": "1943年起，壮瞥町的麦田开始隆起，两年内长成了一座400米左右的新火山——昭和新山。战争期间火山被当作军事机密不能报道，当地邮局局长三松正夫每天在同一个位置观察、画下山的高度变化，留下了世界罕见的珍贵记录「三松图」。后来他还自己买下了这座山来保护它。",
             "en": "From 1943 a wheat field in Sobetsu began to swell, and within two years a new volcano of roughly 400 m stood there — Showa-shinzan. As a wartime secret it couldn't be reported, so local postmaster Masao Mimatsu sketched its height from the same spot day after day, producing the world-famous 'Mimatsu Diagram'. He later bought the mountain himself to protect it.",
             "ja": "1943年から壮瞥町の麦畑が隆起し、2年ほどで約400mの新しい火山・昭和新山が誕生。戦時中で報道できなかったため、郵便局長の三松正夫が同じ場所から毎日その高さを記録し、世界的に貴重な「ミマツダイヤグラム」を残しました。のちに彼は山を自ら買い取って守りました。"
+          }
+        }
+      ],
+      "people": [
+        {
+          "name": {
+            "zh": "三松正夫",
+            "en": "Masao Mimatsu",
+            "ja": "三松正夫"
+          },
+          "body": {
+            "zh": "壮瞥町的邮局局长。战争期间昭和新山的诞生被列为机密，他每天用同一个角度测量、绘制山的变化，留下了「三松图」，在1948年的国际火山学会议上受到高度评价。后来他自己出钱买下这座山保护起来，今天昭和新山仍是三松家的私有地。",
+            "en": "Postmaster of Sobetsu. With Showa-shinzan's birth a wartime secret, he measured and sketched it daily from the same angle; his 'Mimatsu Diagram' won high praise at an international volcanology congress in 1948. He later bought the mountain with his own money to protect it — it is still privately owned by the Mimatsu family.",
+            "ja": "壮瞥町の郵便局長。昭和新山の誕生は戦時中の秘密とされ、彼は毎日同じ角度から観測・記録した「ミマツダイヤグラム」を残し、1948年の国際火山学会で高く評価されました。のちに私財で山を買い取り、昭和新山は今も三松家の私有地です。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "与火山共生",
+            "en": "Living with the volcano",
+            "ja": "火山との共生"
+          },
+          "body": {
+            "zh": "有珠山大约每30年左右喷发一次。当地小学会教孩子火山知识，2000年喷发留下的被毁道路和建筑也被保留下来，做成「火山遗构散步道」，让人亲眼看到火山的力量。",
+            "en": "Usu tends to erupt every few decades. Local schools teach children about volcanoes, and roads and buildings wrecked in 2000 have been preserved along 'eruption-remains trails' so visitors can see the volcano's power for themselves.",
+            "ja": "有珠山は数十年おきに噴火してきました。地元の学校では火山について学び、2000年噴火で壊れた道路や建物は「火山遺構散策路」として保存され、火山の力を間近に見られます。"
           }
         }
       ],
@@ -986,6 +1599,23 @@
             "zh": "北海道几乎种不出红薯。1930年，创始人若狭函寿想「在没有红薯的土地上做出烤红薯」，用洞爷湖产的大福豆做白豆沙，加入切成细丝的昆布来模仿红薯的纤维，表面刷蛋液和酱油烤出焦色。",
             "en": "Sweet potatoes barely grow in Hokkaido. In 1930 founder Hakosu Wakasa set out to make 'roast sweet potato in a land without sweet potatoes': white bean paste from Toya's ofuku beans, with fine threads of kelp to mimic the fibres, brushed with egg and soy and baked to a golden crust.",
             "ja": "北海道ではサツマイモがほとんど採れません。1930年、創業者の若狭函寿は「芋の採れない土地で焼き芋を」と考え、洞爺湖産の大福豆の白あんに細く刻んだ昆布を入れて芋の筋を表現、卵と醤油を塗って焼き色をつけました。"
+          }
+        },
+        {
+          "name": {
+            "zh": "壮瞥的水果采摘",
+            "en": "Fruit picking in Sobetsu",
+            "ja": "壮瞥のくだもの狩り"
+          },
+          "description": {
+            "zh": "洞爷湖东岸的壮瞥町是果树之乡，夏秋可以摘樱桃、葡萄、苹果。",
+            "en": "Sobetsu, on Lake Toya's east shore, is orchard country — pick cherries, grapes and apples in summer and autumn.",
+            "ja": "洞爺湖東岸の壮瞥町は果樹の里。夏から秋にさくらんぼ・ぶどう・りんご狩り。"
+          },
+          "story": {
+            "zh": "火山带来的温暖土地和湖水调节的气候适合种水果，沿着湖边的「果树园街道」有不少观光果园。开园时期每年不同，以各果园为准。",
+            "en": "Warm volcanic soil and a climate softened by the lake suit fruit growing, and many pick-your-own orchards line the lakeside 'orchard road'. Seasons vary each year — check with each farm.",
+            "ja": "火山の温かい土と湖がやわらげる気候が果樹栽培に向き、湖畔の「果樹園街道」に観光農園が並びます。開園時期は年により異なるので各園で確認を。"
           }
         }
       ],
@@ -1032,7 +1662,9 @@
           }
         }
       ],
-      "routeIds": [],
+      "routeIds": [
+        "hokkaido-onsen"
+      ],
       "sources": [
         {
           "title": "札幌から洞爺湖（NEWT）",
@@ -1092,6 +1724,44 @@
           "ja": "温泉街の鬼の像"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "1858年",
+            "en": "1858",
+            "ja": "1858年"
+          },
+          "text": {
+            "zh": "滝本金藏为治疗妻子的皮肤病建起汤屋。",
+            "en": "Takimoto Kinzo built a bathhouse to cure his wife's skin disease.",
+            "ja": "滝本金蔵が妻の皮膚病のため湯小屋を建てる。"
+          }
+        },
+        {
+          "period": {
+            "zh": "明治～大正",
+            "en": "Meiji – Taisho",
+            "ja": "明治〜大正"
+          },
+          "text": {
+            "zh": "道路和交通改善，成为北海道代表性的温泉乡。",
+            "en": "Better roads and transport made it Hokkaido's best-known spa town.",
+            "ja": "道路や交通が整い、北海道を代表する温泉地に。"
+          }
+        },
+        {
+          "period": {
+            "zh": "现在",
+            "en": "Today",
+            "ja": "現在"
+          },
+          "text": {
+            "zh": "一天的温泉涌出量据说约1万吨，地狱谷是主要的泉源。",
+            "en": "The springs are said to yield about 10,000 tonnes of water a day, mostly from Hell Valley.",
+            "ja": "1日の湧出量は約1万トンといわれ、地獄谷が主な源泉。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -1103,6 +1773,34 @@
             "zh": "冒烟沸腾的地狱谷看起来就像佛教里的「地狱」，所以人们说这里住着鬼（「汤鬼神」）。登别的鬼不是坏蛋，而是守护温泉、带来福气的神。名字「登别」来自阿伊努语「Nupur-pet」，意思是「颜色浓（混浊）的河」，因为温泉流进河里，河水是白浊的。",
             "en": "Steaming, bubbling Jigokudani looks just like a Buddhist hell, so people said demons — 'yu-kijin', hot-spring oni — lived here. Noboribetsu's oni aren't villains but guardians who protect the springs and bring good luck. The name comes from the Ainu 'Nupur-pet', 'cloudy (strongly coloured) river', because hot water turns the river milky.",
             "ja": "湯けむりが噴き出す地獄谷は仏教の「地獄」そのものに見えたため、鬼（湯鬼神）が住むといわれるように。登別の鬼は悪者ではなく、温泉を守り福を呼ぶ神様です。地名はアイヌ語の「ヌプル・ペツ（色の濃い川）」から。温泉が流れ込み川が白く濁っていたためです。"
+          }
+        }
+      ],
+      "people": [
+        {
+          "name": {
+            "zh": "滝本金藏",
+            "en": "Takimoto Kinzo",
+            "ja": "滝本金蔵"
+          },
+          "body": {
+            "zh": "江户末期带着患皮肤病的妻子来登别疗养，妻子康复后他自己出钱开汤屋、修道路，让更多人能来泡温泉。他被视为登别温泉的开拓者，他开的旅馆至今仍在营业。",
+            "en": "He brought his ailing wife to Noboribetsu in the late Edo period; after she recovered, he spent his own money building a bathhouse and roads so others could come. Regarded as the founder of Noboribetsu Onsen, his inn is still in business.",
+            "ja": "江戸時代末期、皮膚病の妻を連れて湯治に訪れ、妻が回復すると私財で湯小屋と道を整え、多くの人が来られるようにしました。登別温泉の開祖とされ、彼の宿は今も営業しています。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "登别地狱祭",
+            "en": "Noboribetsu Hell Festival",
+            "ja": "登別地獄まつり"
+          },
+          "body": {
+            "zh": "每年8月下旬，传说「地狱之门打开、阎魔大王降临温泉街」，鬼神们抬着神轿游行，还有会变脸的阎魔大王机关表演。",
+            "en": "Each late August, legend says the gate of hell opens and King Enma descends on the town: oni parade with portable shrines, and a mechanical Enma changes his face to scare onlookers.",
+            "ja": "毎年8月下旬、「地獄の釜の蓋が開き閻魔大王が温泉街に現れる」とされ、鬼たちが神輿を担いで練り歩き、顔が変わる閻魔大王のからくりも登場します。"
           }
         }
       ],
@@ -1122,6 +1820,23 @@
             "zh": "1930年代钢铁业兴盛的室兰，路边摊用比鸡肉便宜、好买的猪肉和内脏烤串给工人吃。战争时期为了用猪皮做军靴，这一带养猪场很多，于是「烤鸡串＝猪肉」就这样定了下来。",
             "en": "In 1930s Muroran, a booming steel town, street stalls grilled pork and offal — cheaper and easier to get than chicken — for the workers. In wartime many pig farms here supplied hides for army boots, and so 'yakitori' came to mean pork.",
             "ja": "1930年代、製鉄で栄えた室蘭の屋台で、鶏より手に入りやすい豚肉やモツを焼いて労働者に出したのが始まりとされます。戦時中は軍靴用の豚皮のため養豚場が多く、「やきとり＝豚」が定着しました。"
+          }
+        },
+        {
+          "name": {
+            "zh": "室兰咖喱拉面",
+            "en": "Muroran curry ramen",
+            "ja": "室蘭カレーラーメン"
+          },
+          "description": {
+            "zh": "登别隔壁室兰的另一道名物：浓稠的咖喱汤配粗面。",
+            "en": "Another dish from neighbouring Muroran: thick curry broth with chunky noodles.",
+            "ja": "登別の隣・室蘭のもう一つの名物。とろみのあるカレースープに太麺。"
+          },
+          "story": {
+            "zh": "据说1960年代室兰的一家拉面店开始供应，在工业城市的寒冷冬天里很受工人欢迎，后来成了当地的固定吃法，还有专门的推广团体。",
+            "en": "Said to have started at a Muroran ramen shop in the 1960s, it warmed factory workers through the industrial city's cold winters and became a local staple — there's even a promotion group for it.",
+            "ja": "1960年代に室蘭のラーメン店で始まったといわれ、工業都市の寒い冬に働く人々を温め、地元の定番に。普及団体もあります。"
           }
         }
       ],
@@ -1168,7 +1883,9 @@
           }
         }
       ],
-      "routeIds": [],
+      "routeIds": [
+        "hokkaido-onsen"
+      ],
       "sources": [
         {
           "title": "札幌から登別温泉（NEWT）",
@@ -1223,6 +1940,68 @@
           "ja": "北海道神宮、二条市場、狸小路"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "1869年",
+            "en": "1869",
+            "ja": "1869年"
+          },
+          "text": {
+            "zh": "明治政府设立开拓使，「虾夷地」改名「北海道」。",
+            "en": "The Meiji government set up the Development Commission and renamed Ezo 'Hokkaido'.",
+            "ja": "開拓使を設置し、蝦夷地を「北海道」と改称。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1871年",
+            "en": "1871",
+            "ja": "1871年"
+          },
+          "text": {
+            "zh": "开拓使从函馆迁到札幌，按棋盘格规划城市。",
+            "en": "The Commission moved from Hakodate to Sapporo and laid out a grid city.",
+            "ja": "開拓使が函館から札幌へ移り、碁盤の目の街づくり。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1876年",
+            "en": "1876",
+            "ja": "1876年"
+          },
+          "text": {
+            "zh": "开拓使麦酒酿造所成立，札幌啤酒的起点；克拉克博士来札幌。",
+            "en": "The Commission's brewery was founded — the start of Sapporo Beer; Dr. Clark arrived.",
+            "ja": "開拓使麦酒醸造所が誕生（サッポロビールの原点）、クラーク博士来札。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1950年",
+            "en": "1950",
+            "ja": "1950年"
+          },
+          "text": {
+            "zh": "中学生、高中生在大通公园堆了6座雪像，札幌雪祭开始。",
+            "en": "Local students built six snow statues in Odori Park — the first Snow Festival.",
+            "ja": "中高生が大通公園に6基の雪像をつくり、さっぽろ雪まつりが始まる。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1972年",
+            "en": "1972",
+            "ja": "1972年"
+          },
+          "text": {
+            "zh": "札幌冬季奥运会，亚洲首次举办冬奥。",
+            "en": "The Sapporo Winter Olympics — the first Winter Games in Asia.",
+            "ja": "札幌冬季オリンピック、アジア初の冬季五輪。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -1234,6 +2013,34 @@
             "zh": "1876年，美国的克拉克博士来到札幌农学校（今北海道大学）任教，只待了约8个月。离开时他对送行的学生说「Boys, be ambitious!」，这句话成了日本人人都知道的名言。羊之丘展望台上有他指向远方的雕像。",
             "en": "In 1876 Dr. William Clark came from America to teach at Sapporo Agricultural College (now Hokkaido University), staying only about eight months. Leaving, he told the students who saw him off 'Boys, be ambitious!' — words every Japanese person now knows. His statue, pointing into the distance, stands at Hitsujigaoka.",
             "ja": "1876年、アメリカのクラーク博士が札幌農学校（現・北海道大学）に赴任。滞在はわずか8か月ほどでしたが、見送る学生に残した「Boys, be ambitious!」は誰もが知る言葉に。羊ヶ丘展望台には遠くを指さす像があります。"
+          }
+        }
+      ],
+      "people": [
+        {
+          "name": {
+            "zh": "岛义勇",
+            "en": "Shima Yoshitake",
+            "ja": "島義勇"
+          },
+          "body": {
+            "zh": "1869年被派来的开拓判官。当时札幌还是一片荒野，他站在山丘上构想出「五州第一的都市」的蓝图，规划了棋盘式街道。北海道神宫和札幌市政府都有他的雕像，被称为「札幌开拓之父」。",
+            "en": "Sent in 1869 as a Development Commission judge. Sapporo was still wilderness; from a hilltop he envisioned 'the finest city in the world' and laid out its grid of streets. Statues of him stand at Hokkaido Shrine and City Hall — he is called the father of Sapporo.",
+            "ja": "1869年に派遣された開拓判官。まだ原野だった札幌を丘の上から見渡し「五州第一の都」を構想して碁盤の目の街を設計しました。北海道神宮や札幌市役所に像があり、「札幌開拓の父」と呼ばれます。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "札幌雪祭的起点",
+            "en": "How the Snow Festival began",
+            "ja": "雪まつりの始まり"
+          },
+          "body": {
+            "zh": "1950年，札幌的中学生和高中生在大通公园堆了6座雪像，吸引了约5万人。后来自卫队也来帮忙做大雪像，现在每年2月有200万以上的人来参观，是世界知名的冬季祭典。",
+            "en": "In 1950 Sapporo's junior and senior high-school students built six snow statues in Odori Park, drawing about 50,000 people. The Self-Defense Forces later joined in with giant sculptures; today over two million visit each February, making it a world-famous winter festival.",
+            "ja": "1950年、札幌の中高生が大通公園に6基の雪像をつくり約5万人が訪れました。のちに自衛隊も大雪像づくりに加わり、今では毎年2月に200万人以上が訪れる世界的な冬祭りです。"
           }
         }
       ],
@@ -1271,6 +2078,40 @@
             "en": "In the Taisho era Japan raised sheep in Hokkaido for home-grown wool, leaving plenty of mutton. This grill-pan method was the answer to 'how do we eat it?', borrowing the name of Genghis Khan. Now no cherry-blossom picnic is complete without it.",
             "ja": "大正時代、羊毛の自給のため北海道で羊が多く飼われ、肉の食べ方として生まれたのがこの料理。チンギス・ハンの名を借りて名付けられ、今では花見やバーベキューに欠かせません。"
           }
+        },
+        {
+          "name": {
+            "zh": "札幌汤咖喱",
+            "en": "Sapporo soup curry",
+            "ja": "札幌スープカレー"
+          },
+          "description": {
+            "zh": "像汤一样稀的辣咖喱，配大块的鸡腿和炸蔬菜，可以选辣度。",
+            "en": "A thin, soup-like spicy curry with a whole chicken leg and fried vegetables; choose your spice level.",
+            "ja": "スープのようにさらりとしたカレーに骨付きチキンと素揚げ野菜。辛さを選べる。"
+          },
+          "story": {
+            "zh": "一般认为起源于1970年代札幌一家咖啡店推出的「药膳咖喱」，90年代后店越开越多，变成札幌的代表美食。现在札幌有两百家以上的汤咖喱店。",
+            "en": "Generally traced to a 'medicinal curry' served at a Sapporo café in the 1970s; shops multiplied from the 1990s and it became a Sapporo signature — there are now over two hundred.",
+            "ja": "1970年代に札幌の喫茶店が出した「薬膳カリィ」が始まりとされ、90年代以降に店が急増して札幌を代表する料理に。今では市内に200店以上あります。"
+          }
+        },
+        {
+          "name": {
+            "zh": "札幌啤酒（红星）",
+            "en": "Sapporo Beer (the red star)",
+            "ja": "サッポロビール（赤い星）"
+          },
+          "description": {
+            "zh": "札幌啤酒博物馆有历史展示和试饮。",
+            "en": "The Sapporo Beer Museum has history displays and tastings.",
+            "ja": "サッポロビール博物館で歴史展示と試飲。"
+          },
+          "story": {
+            "zh": "瓶子上的红色五角星是开拓使的标志「北辰」（北极星），代表开拓北方的决心。1876年开拓使在札幌建的酿酒厂，是日本人自己经营的第一批啤酒厂之一。",
+            "en": "The red star on the label is the Development Commission's emblem — the North Star — symbolising its resolve to open up the north. The brewery it built in Sapporo in 1876 was among the first run by Japanese.",
+            "ja": "ラベルの赤い星は開拓使のシンボル「北辰（北極星）」で、北の開拓への決意を表しています。1876年に開拓使が札幌に建てた醸造所は、日本人による初期のビール工場の一つです。"
+          }
         }
       ],
       "access": [
@@ -1294,7 +2135,8 @@
         }
       ],
       "routeIds": [
-        "sapporo-city-winter"
+        "sapporo-city-winter",
+        "hokkaido-onsen"
       ],
       "sources": [
         {
@@ -1345,6 +2187,44 @@
           "ja": "湖畔の温泉"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "约4万年前",
+            "en": "About 40,000 years ago",
+            "ja": "約4万年前"
+          },
+          "text": {
+            "zh": "巨大的火山喷发后塌陷，形成支笏火山口。",
+            "en": "A huge eruption collapsed to form the Shikotsu caldera.",
+            "ja": "巨大噴火の後に陥没し支笏カルデラが誕生。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1805年",
+            "en": "1805",
+            "ja": "1805年"
+          },
+          "text": {
+            "zh": "「Shikotsu（支笏）」一带的地名改为「千岁」。",
+            "en": "The area named Shikotsu was renamed Chitose.",
+            "ja": "「シコツ」の地名が「千歳」に改められる。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1949年",
+            "en": "1949",
+            "ja": "1949年"
+          },
+          "text": {
+            "zh": "成为支笏洞爷国立公园的一部分。",
+            "en": "Became part of Shikotsu-Toya National Park.",
+            "ja": "支笏洞爺国立公園の一部に。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -1356,6 +2236,32 @@
             "zh": "「支笏」来自阿伊努语「Shikot」，意思是「大的洼地」，正是火山喷发后塌陷形成的巨大火山口。湖畔的红色铁桥「山线铁桥」原本是明治时代从英国进口的铁路桥，后来移到这里给运木材的小铁路用，现在是北海道现存最古老的铁桥之一。",
             "en": "'Shikotsu' comes from the Ainu 'Shikot', 'big hollow' — exactly what the collapsed caldera is. The red Yamasen Iron Bridge by the lake was a Meiji-era railway bridge imported from Britain and later moved here for a small timber railway; it's among the oldest iron bridges left in Hokkaido.",
             "ja": "「支笏」はアイヌ語の「シコッ（大きな窪地）」から。まさに噴火で陥没したカルデラです。湖畔の赤い「山線鉄橋」は明治時代にイギリスから輸入された鉄道橋で、のちに木材運搬の鉄道用に移設されたもの。道内に残る最古級の鉄橋です。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "千岁的名字来自鹤",
+            "en": "Chitose's name came from cranes",
+            "ja": "千歳の名は鶴から"
+          },
+          "body": {
+            "zh": "「支笏（Shikotsu）」的发音和日语的「死骨」相同，被认为不吉利。1805年，当地官员看到这里有很多鹤飞翔，取「鹤寿千年」的意思把地名改成「千岁」。今天的新千岁机场名字就来自这里。",
+            "en": "'Shikotsu' sounds like the Japanese for 'dead bones', which was thought unlucky. In 1805 an official, seeing many cranes here, renamed the area Chitose — 'a thousand years', after the saying that cranes live a thousand years. New Chitose Airport takes its name from it.",
+            "ja": "「シコツ」は「死骨」に通じて縁起が悪いとされ、1805年、この地に鶴が多く舞うのを見た役人が「鶴は千年」にちなんで「千歳」と改めました。新千歳空港の名もここから。"
+          }
+        },
+        {
+          "name": {
+            "zh": "千岁・支笏湖冰涛节",
+            "en": "Chitose-Lake Shikotsu Ice Festival",
+            "ja": "千歳・支笏湖氷濤まつり"
+          },
+          "body": {
+            "zh": "冬天用支笏湖的湖水一点点喷在骨架上冻成冰雕，因为湖水透明，冰呈现出「支笏湖蓝」。晚上打灯更梦幻。",
+            "en": "Each winter lake water is sprayed bit by bit onto frames until it freezes into sculptures; the clear water gives the ice a 'Shikotsu blue' tint, magical when lit at night.",
+            "ja": "冬、支笏湖の湖水を骨組みに少しずつ吹き付けて凍らせた氷の造形。透明な湖水のため氷は「支笏湖ブルー」に。夜のライトアップは幻想的です。"
           }
         }
       ],
@@ -1375,6 +2281,23 @@
             "zh": "姬鳟原本不是支笏湖的鱼，据说是明治时期从阿寒湖移殖过来的。清冷的湖水让它长得肉质细嫩，当地人亲切地叫它「Chippu」。",
             "en": "Kokanee aren't native here — they were reportedly transplanted from Lake Akan in the Meiji era. The cold, clean water makes the flesh delicate; locals fondly call them 'chippu'.",
             "ja": "ヒメマスはもともと支笏湖の魚ではなく、明治時代に阿寒湖から移殖されたといわれます。冷たく澄んだ水で身がきめ細かく育ち、地元では「チップ」と呼ばれ親しまれています。"
+          }
+        },
+        {
+          "name": {
+            "zh": "新千岁机场「拉面道场」",
+            "en": "New Chitose Airport 'Ramen Dojo'",
+            "ja": "新千歳空港「ラーメン道場」"
+          },
+          "description": {
+            "zh": "机场里集合了北海道各地人气拉面店的美食街。",
+            "en": "An airport food hall gathering popular ramen shops from all over Hokkaido.",
+            "ja": "北海道各地の人気ラーメン店が集まる空港内のフードコーナー。"
+          },
+          "story": {
+            "zh": "离支笏湖最近的玄关就是新千岁机场。没时间跑遍札幌、旭川、函馆的话，可以在这里一次比较味噌、酱油和盐味——回程登机前来一碗，是很多人的「最后一餐」。店铺会更换，以官网为准。",
+            "en": "New Chitose Airport is Shikotsu's nearest gateway. No time to visit Sapporo, Asahikawa and Hakodate? Compare miso, shoyu and shio here in one go — many travellers' last meal before boarding. Shops change; check the official site.",
+            "ja": "支笏湖に一番近い玄関口は新千歳空港。札幌・旭川・函館を回れなくても、味噌・醤油・塩をここで食べ比べ。帰りの搭乗前の「最後の一杯」にする人も多いです。店舗は入れ替わるので公式サイトで確認を。"
           }
         }
       ],
@@ -1439,7 +2362,9 @@
           }
         }
       ],
-      "routeIds": [],
+      "routeIds": [
+        "hokkaido-onsen"
+      ],
       "sources": [
         {
           "title": "新千歳空港から千歳の観光地へ（cotaru）",
@@ -1489,6 +2414,56 @@
           "ja": "あさひかわラーメン村"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "1890年",
+            "en": "1890",
+            "ja": "1890年"
+          },
+          "text": {
+            "zh": "旭川村设立，屯田兵进驻开垦。",
+            "en": "Asahikawa village was founded and soldier-settlers moved in.",
+            "ja": "旭川村が置かれ、屯田兵が入植。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1901年",
+            "en": "1901",
+            "ja": "1901年"
+          },
+          "text": {
+            "zh": "陆军第七师团迁到旭川，成为「军都」。",
+            "en": "The Army's 7th Division moved here, making it a garrison city.",
+            "ja": "陸軍第七師団が移り「軍都」に。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1967年",
+            "en": "1967",
+            "ja": "1967年"
+          },
+          "text": {
+            "zh": "旭山动物园开园。",
+            "en": "Asahiyama Zoo opened.",
+            "ja": "旭山動物園が開園。"
+          }
+        },
+        {
+          "period": {
+            "zh": "2000年代",
+            "en": "2000s",
+            "ja": "2000年代"
+          },
+          "text": {
+            "zh": "一度濒临关闭的动物园靠「行动展示」逆转，入园人数曾和东京上野动物园并列日本前列。",
+            "en": "The once-failing zoo turned itself around with 'behavioural exhibits', its visitor numbers rivalling Tokyo's Ueno Zoo.",
+            "ja": "閉園の危機にあった動物園が「行動展示」で復活、入園者数は上野動物園と並ぶほどに。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -1500,6 +2475,46 @@
             "zh": "1902年1月25日，旭川测到−41.0℃，至今仍是日本官方的最低气温纪录。旭川位于盆地，冬天冷空气积在底部，所以特别冷——但也因此常能看到空气中闪闪发光的「钻石星尘」。",
             "en": "On 25 January 1902 Asahikawa recorded −41.0 °C, still Japan's official lowest temperature. Sitting in a basin where cold air pools in winter, it gets bitterly cold — which is also why you can often see glittering 'diamond dust' in the air.",
             "ja": "1902年1月25日、旭川で−41.0℃を記録。今も日本の公式最低気温です。盆地のため冬は冷気がたまって冷え込みますが、そのおかげで空気がきらめく「ダイヤモンドダスト」が見られることも。"
+          }
+        }
+      ],
+      "people": [
+        {
+          "name": {
+            "zh": "三浦绫子",
+            "en": "Ayako Miura",
+            "ja": "三浦綾子"
+          },
+          "body": {
+            "zh": "旭川出身的小说家。她在旭川开杂货店时写的小说《冰点》在1964年报纸征文中获奖，一举成为畅销作家。小说的舞台就是旭川郊外的外国树种见本林，那里现在有三浦绫子纪念文学馆。",
+            "en": "A novelist from Asahikawa. Her novel 'Hyoten' (Freezing Point), written while she ran a general store, won a newspaper's competition in 1964 and made her a bestselling author. It is set in the foreign-tree arboretum on the edge of the city, now home to the Ayako Miura Literature Museum.",
+            "ja": "旭川出身の小説家。雑貨店を営みながら書いた『氷点』が1964年に新聞社の懸賞小説に入選し、一躍ベストセラー作家に。舞台となった外国樹種見本林には三浦綾子記念文学館があります。"
+          }
+        },
+        {
+          "name": {
+            "zh": "小菅正夫",
+            "en": "Masao Kosuge",
+            "ja": "小菅正夫"
+          },
+          "body": {
+            "zh": "旭山动物园的前园长。动物园在1990年代因为入园人数下滑差点关门，他和饲养员们想出不让动物「被看」、而是展示它们本来行为的「行动展示」——让企鹅在头顶游、北极熊跳进水里。动物园因此起死回生。",
+            "en": "Former director of Asahiyama Zoo. When falling visitor numbers nearly closed it in the 1990s, he and the keepers devised 'behavioural exhibits' that show animals doing what they naturally do — penguins swimming overhead, polar bears diving. The zoo came back to life.",
+            "ja": "旭山動物園の元園長。1990年代に入園者数の減少で閉園寸前になった際、飼育員たちと動物本来の行動を見せる「行動展示」を考案。頭上を泳ぐペンギン、水に飛び込むホッキョクグマ――動物園は奇跡の復活を遂げました。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "旭川家具",
+            "en": "Asahikawa furniture",
+            "ja": "旭川家具"
+          },
+          "body": {
+            "zh": "周围森林丰富，旭川从明治时代起就是木工之城，「旭川家具」是日本五大家具产地之一。市内有很多工房和设计展示馆。",
+            "en": "With forests all around, Asahikawa has been a woodworking town since Meiji; 'Asahikawa furniture' is one of Japan's five great furniture-making regions, with many workshops and design galleries.",
+            "ja": "森に囲まれた旭川は明治時代から木工の街。「旭川家具」は日本五大家具産地の一つで、工房やデザインギャラリーが多くあります。"
           }
         }
       ],
@@ -1519,6 +2534,23 @@
             "zh": "在日本最冷的城市，拉面一端上来就要防止变凉——据说表面那层厚厚的猪油就是为了「盖住汤、保住热」而来的。配上低含水率的卷面，吸汤又不易软。",
             "en": "In Japan's coldest city, ramen has to stay hot: the thick layer of lard is said to be there to seal in the heat, and the low-moisture curly noodles soak up soup without going soggy.",
             "ja": "日本一寒い街では、ラーメンが冷めないことが大切。表面の厚いラードはスープにふたをして熱を逃がさないためといわれます。加水率の低いちぢれ麺はスープを吸ってものびにくい。"
+          }
+        },
+        {
+          "name": {
+            "zh": "旭川「新子烧」",
+            "en": "Asahikawa 'shinko-yaki'",
+            "ja": "旭川の新子焼き"
+          },
+          "description": {
+            "zh": "半只雏鸡整个烤，刷上酱油甜汁或盐，配啤酒。",
+            "en": "Half a young chicken grilled whole, glazed with sweet soy or salted — perfect with beer.",
+            "ja": "若鶏の半身を丸ごと焼き、タレか塩で。ビールのお供に。"
+          },
+          "story": {
+            "zh": "据说战后鸡肉还很贵的年代，旭川的烤串店开始卖便宜的雏鸡半只烤，取名「新子」（小鸡），成了旭川居酒屋的固定菜。",
+            "en": "It's said that just after the war, when chicken was still expensive, Asahikawa's yakitori shops began selling cheap half young chickens, calling them 'shinko' (young ones); they became a fixture of local izakaya.",
+            "ja": "戦後、鶏肉がまだ高価だった時代に、旭川の焼き鳥店が手頃な若鶏の半身焼きを「新子」と名付けて出したのが始まりといわれ、旭川の居酒屋の定番になりました。"
           }
         }
       ],
@@ -1601,6 +2633,44 @@
           "ja": "冬の層雲峡温泉氷瀑まつり"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "1921年",
+            "en": "1921",
+            "ja": "1921年"
+          },
+          "text": {
+            "zh": "大町桂月来访，命名「层云峡」。",
+            "en": "Omachi Keigetsu visited and named Sounkyo.",
+            "ja": "大町桂月が訪れ「層雲峡」と命名。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1927年",
+            "en": "1927",
+            "ja": "1927年"
+          },
+          "text": {
+            "zh": "层云峡入选「日本百景」。",
+            "en": "Sounkyo was chosen as one of Japan's 100 Landscapes.",
+            "ja": "層雲峡が「日本百景」に選ばれる。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1934年",
+            "en": "1934",
+            "ja": "1934年"
+          },
+          "text": {
+            "zh": "大雪山国立公园指定，是日本面积最大的国立公园。",
+            "en": "Daisetsuzan National Park designated — Japan's largest.",
+            "ja": "大雪山国立公園に指定、日本最大の国立公園。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -1615,7 +2685,53 @@
           }
         }
       ],
-      "foods": [],
+      "people": [
+        {
+          "name": {
+            "zh": "大町桂月",
+            "en": "Omachi Keigetsu",
+            "ja": "大町桂月"
+          },
+          "body": {
+            "zh": "明治、大正时期的文人和游记作家，一生爱山爱酒。他登上大雪山后写下「登富士山谈山之高，登大雪山谈山之大」，让大雪山的名字广为人知，还为层云峡命名。",
+            "en": "A Meiji–Taisho writer of essays and travelogues who loved mountains and sake. After climbing Daisetsuzan he wrote 'Climb Fuji to speak of a mountain's height; climb Daisetsuzan to speak of its breadth', making the range famous — and he named Sounkyo.",
+            "ja": "明治・大正の文人・紀行文家で、山と酒をこよなく愛しました。大雪山に登り「富士山に登って山岳の高さを語れ、大雪山に登って山岳の大きさを語れ」と記して名を広め、層雲峡の名付け親にもなりました。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "初雪和初冰",
+            "en": "First snow, first ice",
+            "ja": "初冠雪と初氷"
+          },
+          "body": {
+            "zh": "旭岳通常在9月下旬就会降下日本最早的初雪之一。当地报纸每年会报道「旭岳初冠雪」，宣告北海道冬天的开始。",
+            "en": "Mt. Asahi usually gets one of Japan's first snowfalls in late September; local news reports 'first snow on Asahidake' each year, announcing Hokkaido's winter.",
+            "ja": "旭岳では例年9月下旬に日本で最も早い初冠雪の一つが観測され、毎年ニュースになって北海道の冬の始まりを告げます。"
+          }
+        }
+      ],
+      "foods": [
+        {
+          "name": {
+            "zh": "上川的日本酒",
+            "en": "Kamikawa sake",
+            "ja": "上川の日本酒"
+          },
+          "description": {
+            "zh": "大雪山脚下的上川町有用雪融水酿造的酒藏。",
+            "en": "Kamikawa, at the foot of the Daisetsuzan range, has a brewery making sake with snowmelt water.",
+            "ja": "大雪山のふもと・上川町には雪どけ水で仕込む酒蔵があります。"
+          },
+          "story": {
+            "zh": "北海道的酒藏不多，2017年前后上川町新开了一家，用大雪山的伏流水和北海道产米酿酒，成了层云峡温泉一带的新伴手礼。",
+            "en": "Hokkaido has few sake breweries; one opened in Kamikawa around 2017, brewing with Daisetsuzan spring water and Hokkaido rice — a new souvenir for the Sounkyo area.",
+            "ja": "北海道は酒蔵が少ない土地ですが、2017年ごろ上川町に新しい蔵ができ、大雪山の伏流水と道産米で酒を造っています。層雲峡温泉周辺の新しいおみやげです。"
+          }
+        }
+      ],
       "access": [
         {
           "icon": "🚌",
@@ -1690,7 +2806,9 @@
           }
         }
       ],
-      "routeIds": [],
+      "routeIds": [
+        "hokkaido-onsen"
+      ],
       "sources": [
         {
           "title": "層雲峡温泉（マップル）",
@@ -1740,6 +2858,56 @@
           "ja": "ドラマ『北の国から』のロケ地"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "1897年前后",
+            "en": "Around 1897",
+            "ja": "1897年ごろ"
+          },
+          "text": {
+            "zh": "来自各地的移民开垦富良野盆地。",
+            "en": "Settlers from across Japan began clearing the Furano basin.",
+            "ja": "各地からの入植者が富良野盆地の開拓を始める。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1950～60年代",
+            "en": "1950s–60s",
+            "ja": "1950〜60年代"
+          },
+          "text": {
+            "zh": "为了提炼香料大量种植薰衣草。",
+            "en": "Lavender was grown widely for perfume oil.",
+            "ja": "香料用にラベンダーが盛んに栽培される。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1976年",
+            "en": "1976",
+            "ja": "1976年"
+          },
+          "text": {
+            "zh": "国铁月历刊出富田农场的薰衣草田，游客蜂拥而至。",
+            "en": "A railway calendar photo of Farm Tomita brought crowds of visitors.",
+            "ja": "国鉄のカレンダーにファーム富田が載り、観光客が押し寄せる。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1981年",
+            "en": "1981",
+            "ja": "1981年"
+          },
+          "text": {
+            "zh": "电视剧《来自北国》开播，富良野家喻户晓。",
+            "en": "The drama 'Kita no Kuni kara' began, making Furano a household name.",
+            "ja": "ドラマ『北の国から』が始まり、富良野が全国に知られる。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -1751,6 +2919,34 @@
             "zh": "富良野曾为了提炼香料大量种植薰衣草，后来合成香料普及，农家纷纷改种。就在几乎要全部铲掉的时候，1976年国铁（今JR）的月历刊出了富田农场的薰衣草田照片，游客蜂拥而来，薰衣草田就这样被保存了下来。",
             "en": "Furano once grew lavender for perfume oil, but synthetic fragrance made it unprofitable and farmers began pulling it up. Just as it was about to vanish, a 1976 Japanese National Railways calendar printed a photo of Farm Tomita's fields; visitors flocked in, and the lavender was saved.",
             "ja": "富良野ではかつて香料用にラベンダーが栽培されましたが、合成香料の普及で農家は次々と転作。ほとんど姿を消しかけた1976年、国鉄のカレンダーにファーム富田のラベンダー畑の写真が載り、観光客が押し寄せて畑は守られました。"
+          }
+        }
+      ],
+      "people": [
+        {
+          "name": {
+            "zh": "仓本聪",
+            "en": "So Kuramoto",
+            "ja": "倉本聰"
+          },
+          "body": {
+            "zh": "编剧。他从东京移居富良野，以这里为舞台写了长寿电视剧《来自北国》（1981～2002），讲一个父亲带着两个孩子在北海道山里过简朴生活。他还在富良野开设培养演员和编剧的「富良野塾」。剧中的木屋、石屋现在都能参观。",
+            "en": "A screenwriter who moved from Tokyo to Furano and set the long-running drama 'Kita no Kuni kara' (1981–2002) there — a father raising two children simply in the Hokkaido hills. He also ran the Furano Juku school for actors and writers. The drama's log cabin and stone house can be visited.",
+            "ja": "脚本家。東京から富良野に移り住み、父と二人の子が北海道の山で素朴に暮らす長寿ドラマ『北の国から』（1981〜2002）を書きました。俳優・脚本家を育てる「富良野塾」も開設。ドラマの丸太小屋や石の家は今も見学できます。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "北海肚脐祭",
+            "en": "Hokkai Heso Matsuri (Belly-Button Festival)",
+            "ja": "北海へそ祭り"
+          },
+          "body": {
+            "zh": "富良野位于北海道的地理中心，被称为「北海道的肚脐」。每年7月底，人们在肚子上画上大脸，跳着「肚脐舞」游行，非常欢乐。",
+            "en": "Furano sits at the geographic centre of Hokkaido — 'Hokkaido's belly button'. Every late July, people paint big faces on their bellies and parade doing the belly-button dance.",
+            "ja": "富良野は北海道のほぼ中心にあり「北海道のへそ」。毎年7月末、お腹に大きな顔を描いて「へそ踊り」で練り歩く、にぎやかな祭りです。"
           }
         }
       ],
@@ -1770,6 +2966,57 @@
             "zh": "这是当地为推广富良野食材而开发的「新乡土美食」，有一套规则：米和鸡蛋原则上用富良野产、要用富良野的奶酪（或黄油）或葡萄酒、正中央要插一面小旗……所以每一盘上都会插着旗子。",
             "en": "A 'new local dish' created to promote Furano produce, with rules: Furano rice and (in principle) Furano eggs, Furano cheese or butter or wine — and a little flag planted in the middle. That's why every plate comes with a flag.",
             "ja": "富良野の食材をPRするために生まれた「新ご当地グルメ」で、ルールがあります。米と卵は原則富良野産、富良野産のチーズ（バター）かワインを使う、真ん中に旗を立てる……。だからどの皿にも旗が立っています。"
+          }
+        },
+        {
+          "name": {
+            "zh": "富良野哈密瓜",
+            "en": "Furano melon",
+            "ja": "富良野メロン"
+          },
+          "description": {
+            "zh": "红肉哈密瓜，夏天路边直卖所就能切片吃。",
+            "en": "Orange-fleshed melons, sold by the slice at summer roadside stands.",
+            "ja": "赤肉メロン。夏は直売所で切り売りも。"
+          },
+          "story": {
+            "zh": "富良野盆地白天热、晚上凉，温差大，让哈密瓜积累了很多糖分。夏天薰衣草季节，薰衣草田旁边吃一块冰凉的哈密瓜，是富良野夏天的经典组合。",
+            "en": "The Furano basin's hot days and cool nights help melons build up sugar. A chilled slice beside the lavender fields is Furano's classic summer pairing.",
+            "ja": "富良野盆地は昼は暑く夜は涼しい寒暖差で、メロンが甘く育ちます。ラベンダー畑の横で冷えたメロンを――富良野の夏の定番です。"
+          }
+        },
+        {
+          "name": {
+            "zh": "美瑛咖喱乌冬",
+            "en": "Biei curry udon",
+            "ja": "美瑛カレーうどん"
+          },
+          "description": {
+            "zh": "用美瑛产小麦做的乌冬，配咖喱汤，另附一个焗烤小碗。",
+            "en": "Udon from Biei-grown wheat in curry broth, often served with a small gratin.",
+            "ja": "美瑛産小麦のうどんをカレーで。グラタン風の小鉢がつくことも。"
+          },
+          "story": {
+            "zh": "美瑛是北海道有名的小麦产地，为了宣传当地小麦，2010年代初当地店家联合推出这道菜，各家做法不同。",
+            "en": "Biei is a well-known wheat-growing town, and local restaurants launched this dish together in the early 2010s to promote it; each shop has its own take.",
+            "ja": "美瑛は小麦の産地。地元の小麦を広めようと2010年代初めに店が協力して始めたご当地グルメで、店ごとに工夫があります。"
+          }
+        },
+        {
+          "name": {
+            "zh": "富良野哈密瓜",
+            "en": "Furano melon",
+            "ja": "富良野メロン"
+          },
+          "description": {
+            "zh": "夏天富良野路边随处可见的红肉哈密瓜，又甜又多汁。",
+            "en": "Sweet, juicy orange-fleshed melons sold at roadside stands all over Furano in summer.",
+            "ja": "夏の富良野の道ばたで売られる甘くてジューシーな赤肉メロン。"
+          },
+          "story": {
+            "zh": "盆地昼夜温差大，正适合种出甜度高的哈密瓜。7～8月正好和薰衣草花季重叠，很多人在花田旁的直卖所买一块切好的哈密瓜边走边吃。",
+            "en": "The basin's big day–night temperature swings make for very sweet melons. July–August overlaps with lavender season, and many visitors buy a cut slice at the farm stands beside the fields.",
+            "ja": "盆地の昼夜の寒暖差が甘いメロンを育てます。7〜8月はラベンダーの季節と重なり、花畑横の直売所でカットメロンを食べ歩く人も多いです。"
           }
         }
       ],
@@ -1835,7 +3082,8 @@
         }
       ],
       "routeIds": [
-        "furano-winter"
+        "furano-winter",
+        "hokkaido-onsen"
       ],
       "sources": [
         {
@@ -1881,6 +3129,32 @@
           "ja": "霧氷テラス（冬）"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "1980年代",
+            "en": "1980s",
+            "ja": "1980年代"
+          },
+          "text": {
+            "zh": "泡沫经济时期，在山间开发大型度假村。",
+            "en": "A big mountain resort was developed during Japan's bubble economy.",
+            "ja": "バブル期に山あいに大規模リゾートが開発される。"
+          }
+        },
+        {
+          "period": {
+            "zh": "2000年代",
+            "en": "2000s",
+            "ja": "2000年代"
+          },
+          "text": {
+            "zh": "由星野集团经营后，推出云海平台、冰之村等新玩法。",
+            "en": "Under Hoshino Resorts it introduced the Unkai Terrace, Ice Village and more.",
+            "ja": "星野リゾートの運営となり、雲海テラスやアイスヴィレッジが誕生。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -1895,7 +3169,25 @@
           }
         }
       ],
-      "foods": [],
+      "foods": [
+        {
+          "name": {
+            "zh": "虾夷鹿料理",
+            "en": "Ezo venison",
+            "ja": "エゾシカ料理"
+          },
+          "description": {
+            "zh": "北海道野生虾夷鹿做的烤肉、汉堡和咖喱，在道央、道东的餐厅常见。",
+            "en": "Wild Ezo sika deer served as steak, burgers or curry in central and eastern Hokkaido restaurants.",
+            "ja": "北海道の野生エゾシカをステーキやハンバーグ、カレーで。道央・道東でよく見かけます。"
+          },
+          "story": {
+            "zh": "虾夷鹿数量增长太多，啃食森林和农作物，北海道于是推广把鹿肉当作「吉比耶」（野味）来吃。鹿肉脂肪少、味道清淡，在占冠、富良野一带的餐厅越来越常见。",
+            "en": "Ezo deer numbers have grown so much that they damage forests and crops, so Hokkaido promotes eating venison as 'gibier'. Lean and mild, it's increasingly on menus around Shimukappu and Furano.",
+            "ja": "エゾシカが増えすぎて森や農作物の被害が深刻になり、北海道は鹿肉を「ジビエ」として食べることを広めています。脂が少なく淡白な味で、占冠や富良野周辺の店でも増えています。"
+          }
+        }
+      ],
       "access": [
         {
           "icon": "🚄",
@@ -1962,6 +3254,44 @@
           "ja": "十勝川温泉のモール温泉"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "1883年",
+            "en": "1883",
+            "ja": "1883年"
+          },
+          "text": {
+            "zh": "依田勉三率领晚成社入植带广。",
+            "en": "Benzo Yoda's Banseisha settled Obihiro.",
+            "ja": "依田勉三率いる晩成社が帯広に入植。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1933年",
+            "en": "1933",
+            "ja": "1933年"
+          },
+          "text": {
+            "zh": "「Panchou」创出豚丼。",
+            "en": "Panchou created the butadon.",
+            "ja": "「ぱんちょう」が豚丼を考案。"
+          }
+        },
+        {
+          "period": {
+            "zh": "战后",
+            "en": "Post-war",
+            "ja": "戦後"
+          },
+          "text": {
+            "zh": "十胜成为小麦、豆类、马铃薯、甜菜和乳业的大产地，被称为「日本的粮仓」。",
+            "en": "Tokachi grew into a major producer of wheat, beans, potatoes, sugar beet and dairy — 'Japan's breadbasket'.",
+            "ja": "十勝は小麦・豆・じゃがいも・ビート・酪農の一大産地となり「日本の食料基地」に。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -1973,6 +3303,34 @@
             "zh": "1883年，依田勉三带领开拓团「晚成社」从静冈来到十胜开垦。蝗灾、霜害、洪水接连而来，他尝试种稻、养牛、做黄油、做罐头，几乎都失败了，被称为「伟大的失败者」。但他打下的基础让十胜成了日本的粮仓，带广人至今把他当作开拓之父。",
             "en": "In 1883 Benzo Yoda led the Banseisha pioneer group from Shizuoka to farm Tokachi. Locusts, frost and floods followed one after another; he tried rice, cattle, butter and canning, and nearly everything failed, earning him the name 'the great failure'. Yet the groundwork he laid made Tokachi Japan's breadbasket, and Obihiro still honours him as its founding father.",
             "ja": "1883年、依田勉三は開拓団「晩成社」を率いて静岡から十勝へ。バッタの大群、霜害、洪水が続き、稲作、牧畜、バター、缶詰とほとんどが失敗し「偉大なる失敗者」と呼ばれました。しかし彼が築いた土台が十勝を日本の食料庫にし、帯広では今も開拓の父として敬われています。"
+          }
+        }
+      ],
+      "people": [
+        {
+          "name": {
+            "zh": "坂本直行",
+            "en": "Naoyuki Sakamoto",
+            "ja": "坂本直行"
+          },
+          "body": {
+            "zh": "在十胜开拓农场的画家、登山家，一生画日高山脉和北海道的山野花草。六花亭包装纸上那些清新的花草插画就是他画的，至今仍在使用。",
+            "en": "A painter and mountaineer who farmed in Tokachi and spent his life painting the Hidaka mountains and Hokkaido's wildflowers. The fresh flower illustrations on Rokkatei's wrapping paper are his, still in use today.",
+            "ja": "十勝で開拓農家として暮らした画家・登山家で、日高山脈や北海道の山野草を描き続けました。六花亭の包装紙のさわやかな草花の絵は彼の作品で、今も使われています。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "挽曳赛马（ばんえい競馬）",
+            "en": "Ban'ei horse racing",
+            "ja": "ばんえい競馬"
+          },
+          "body": {
+            "zh": "体重约1吨的大型挽马拉着几百公斤的铁雪橇，在设有两座小坡的直线跑道上比赛。这原本是开拓时代农耕马的力气比赛，现在全世界只有带广在举办，2004年被选为「北海道遗产」。",
+            "en": "Huge draught horses weighing about a tonne haul iron sleds of several hundred kilograms along a straight track with two humps. It grew from pioneer-era contests of farm-horse strength; today Obihiro is the only place in the world it's held, and it became a Hokkaido Heritage in 2004.",
+            "ja": "体重約1トンのばん馬が数百kgの鉄そりを引き、二つの坂がある直線コースで競います。開拓時代の農耕馬の力比べが起源で、今は世界で帯広だけで開催。2004年に北海道遺産に選ばれました。"
           }
         }
       ],
@@ -2050,7 +3408,9 @@
           }
         }
       ],
-      "routeIds": [],
+      "routeIds": [
+        "hokkaido-onsen"
+      ],
       "sources": [
         {
           "title": "札幌〜帯広・釧路 特急（JRグループ）",
@@ -2115,6 +3475,56 @@
           "ja": "幣舞橋の夕日"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "1899年",
+            "en": "1899",
+            "ja": "1899年"
+          },
+          "text": {
+            "zh": "钏路港成为对外开放的贸易港。",
+            "en": "Kushiro became an open trading port.",
+            "ja": "釧路港が開港場（特別輸出港）に。"
+          }
+        },
+        {
+          "period": {
+            "zh": "战后",
+            "en": "Post-war",
+            "ja": "戦後"
+          },
+          "text": {
+            "zh": "渔业、煤矿、造纸繁荣，曾是日本渔获量第一的港口。",
+            "en": "Fishing, coal and paper boomed; it was once Japan's top port by catch.",
+            "ja": "漁業・炭鉱・製紙で栄え、水揚げ量日本一の港に。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1980年",
+            "en": "1980",
+            "ja": "1980年"
+          },
+          "text": {
+            "zh": "钏路湿原成为日本第一个拉姆萨尔湿地。",
+            "en": "Kushiro Marsh became Japan's first Ramsar wetland.",
+            "ja": "釧路湿原が日本初のラムサール条約登録湿地に。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1987年",
+            "en": "1987",
+            "ja": "1987年"
+          },
+          "text": {
+            "zh": "钏路湿原国立公园指定。",
+            "en": "Kushiro Shitsugen National Park designated.",
+            "ja": "釧路湿原国立公園に指定。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -2126,6 +3536,34 @@
             "zh": "钏路的港口朝西南，秋天太阳正好落进海里，雾气让天空染成橙红，当地自称和巴厘岛、马尼拉并列为「世界三大夕阳」。看夕阳最有名的地方是幣舞桥，桥上有四季主题的女性雕像。",
             "en": "Kushiro's harbour faces southwest, so in autumn the sun sets straight into the sea and the mist turns the sky orange-red. Locals call it one of the 'world's three great sunsets', alongside Bali and Manila. The classic spot is Nusamai Bridge, lined with statues of the four seasons.",
             "ja": "釧路港は南西に開け、秋は太陽が海に沈み、霧が空を茜色に染めます。地元ではバリ、マニラと並ぶ「世界三大夕日」と呼びます。名所は四季の像が立つ幣舞橋。"
+          }
+        }
+      ],
+      "people": [
+        {
+          "name": {
+            "zh": "石川啄木",
+            "en": "Takuboku Ishikawa",
+            "ja": "石川啄木"
+          },
+          "body": {
+            "zh": "明治时代的短歌诗人。1908年他作为报社记者在钏路住了大约76天，留下了许多描写钏路冬天和港町的短歌。市内有很多刻着他诗句的歌碑，可以沿着「啄木散步道」一路寻找。",
+            "en": "A Meiji-era tanka poet who spent about 76 days in Kushiro in 1908 as a newspaper reporter, leaving many poems about its winter and harbour. Stones engraved with his verses dot the city along the 'Takuboku walking trail'.",
+            "ja": "明治の歌人。1908年に新聞記者として釧路に約76日間滞在し、冬の港町を詠んだ歌を数多く残しました。市内には歌碑が点在し、「啄木散歩道」でたどれます。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "勝手丼（自选海鲜盖饭）",
+            "en": "Katte-don (build-your-own seafood bowl)",
+            "ja": "勝手丼"
+          },
+          "body": {
+            "zh": "在钏路和商市场先买一碗白饭，再在各个摊位挑喜欢的生鱼片一片片放上去，做成自己的海鲜盖饭。「勝手」就是「随你喜欢」的意思。",
+            "en": "At Kushiro's Washo Market you buy a bowl of rice, then wander the stalls choosing sashimi piece by piece to top it — your own seafood bowl. 'Katte' means 'as you please'.",
+            "ja": "釧路和商市場でご飯を買い、各店で好きな刺身を一切れずつのせて自分だけの海鮮丼に。「勝手」は「好きなように」の意味です。"
           }
         }
       ],
@@ -2162,6 +3600,23 @@
             "zh": "一般认为1960年前后由钏路的「鸟松」创始人桑原清发明：把整只鸡带骨剁块去炸。名字来自中文「炸鸡（zhá jī）」，再加上「运」的「ン」，祝人好运——于是叫「Zangi」。",
             "en": "Generally credited to Kiyoshi Kuwabara of Kushiro's 'Torimatsu' around 1960, who chopped a whole chicken on the bone and fried it. The name comes from the Chinese 'zhá jī' (fried chicken), with an 'n' from 'un' (luck) added for good fortune — 'zangi'.",
             "ja": "1960年ごろ、釧路の「鳥松」の初代・桑原清が鶏を丸ごと骨付きでぶつ切りにして揚げたのが始まりとされます。名前は中国語の「炸鶏（ザージー）」に、運の「ン」を加えて縁起をかついだものだそうです。"
+          }
+        },
+        {
+          "name": {
+            "zh": "Spakatsu（意面炸猪排铁板）",
+            "en": "Spakatsu (spaghetti cutlet on a hot plate)",
+            "ja": "スパカツ"
+          },
+          "description": {
+            "zh": "烧热的铁盘上放肉酱意面，再盖一块炸猪排，钏路的国民美食。",
+            "en": "Meat-sauce spaghetti on a sizzling iron plate topped with a pork cutlet — Kushiro's local favourite.",
+            "ja": "熱々の鉄板にミートソーススパゲティととんかつ。釧路のご当地グルメ。"
+          },
+          "story": {
+            "zh": "据说是钏路一家西餐厅在1960年前后推出的。用铁盘是为了在寒冷的钏路让菜到最后都是热的——热到会「滋滋」作响，所以上菜时店员会提醒小心酱汁溅起来。",
+            "en": "Reportedly created by a Kushiro Western-style restaurant around 1960. The iron plate keeps it hot to the last bite in chilly Kushiro — so hot it sizzles, and staff warn you about splattering sauce.",
+            "ja": "1960年ごろ釧路の洋食店が考案したといわれます。寒い釧路で最後まで冷めないよう鉄板で出し、ジュウジュウ音を立てるのでソースのはねに注意。"
           }
         }
       ],
@@ -2260,6 +3715,56 @@
           "ja": "屈斜路湖の砂湯、硫黄山"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "1934年",
+            "en": "1934",
+            "ja": "1934年"
+          },
+          "text": {
+            "zh": "阿寒国立公园指定（日本最早的国立公园之一）。",
+            "en": "Akan National Park designated — among Japan's first.",
+            "ja": "阿寒国立公園に指定（日本最初期の国立公園の一つ）。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1952年",
+            "en": "1952",
+            "ja": "1952年"
+          },
+          "text": {
+            "zh": "阿寒湖的绿球藻成为特别天然纪念物。",
+            "en": "Lake Akan's marimo became a Special Natural Monument.",
+            "ja": "阿寒湖のマリモが特別天然記念物に。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1959年前后",
+            "en": "Around 1959",
+            "ja": "1959年ごろ"
+          },
+          "text": {
+            "zh": "阿寒湖Ainu Kotan逐渐形成，阿伊努工艺和舞蹈在这里传承。",
+            "en": "Akanko Ainu Kotan took shape, carrying on Ainu crafts and dance.",
+            "ja": "阿寒湖アイヌコタンが形づくられ、工芸や舞踊が受け継がれる。"
+          }
+        },
+        {
+          "period": {
+            "zh": "2017年",
+            "en": "2017",
+            "ja": "2017年"
+          },
+          "text": {
+            "zh": "改名为「阿寒摩周国立公园」。",
+            "en": "Renamed Akan-Mashu National Park.",
+            "ja": "阿寒摩周国立公園に名称変更。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -2271,6 +3776,34 @@
             "zh": "阿寒湖的绿球藻是天然的圆形藻球，1952年被指定为特别天然纪念物。当地流传一个传说：阿伊努族长的女儿和身份不同的青年相爱，不被允许，两人一起沉入湖中，化成了圆圆的绿球藻。每年10月的「绿球藻节」会把绿球藻送回湖里。",
             "en": "Lake Akan's marimo are natural balls of algae, designated a Special Natural Monument in 1952. A local legend tells of an Ainu chief's daughter who loved a young man of lower standing; forbidden to marry, they sank into the lake together and became the round marimo. Every October the Marimo Festival returns marimo to the lake.",
             "ja": "阿寒湖のマリモは天然の球状の藻で、1952年に特別天然記念物に。アイヌの首長の娘と身分違いの若者が結ばれず、湖に身を沈めてマリモになったという伝説があります。毎年10月の「まりも祭り」ではマリモを湖へ送り返します。"
+          }
+        }
+      ],
+      "people": [
+        {
+          "name": {
+            "zh": "前田正名与「前田一步园」",
+            "en": "Maeda Masana and the Maeda Ippoen Foundation",
+            "ja": "前田正名と前田一歩園"
+          },
+          "body": {
+            "zh": "明治时期的官员前田正名买下阿寒湖周边的大片山林。他说「山不是用来砍的，是用来看的」，坚持保护森林。他的后人后来成立「前田一步园财团」，至今管理着阿寒湖畔的森林，阿伊努Kotan的土地也是由财团无偿提供的。",
+            "en": "Meiji-era official Maeda Masana bought vast forests around Lake Akan, insisting 'mountains are for looking at, not for cutting down'. His descendants set up the Maeda Ippoen Foundation, which still manages the lakeside forests — and provided the land for the Ainu Kotan free of charge.",
+            "ja": "明治の官僚・前田正名は阿寒湖周辺の広大な山林を買い取り、「山は伐る山から観る山にすべきである」と森を守りました。子孫が設立した前田一歩園財団は今も湖畔の森を管理し、アイヌコタンの土地も無償で提供しています。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "阿伊努古式舞蹈与「伊欧曼特之火祭」",
+            "en": "Ainu dance and the Iomante fire festival",
+            "ja": "アイヌ古式舞踊と「イオマンテの火まつり」"
+          },
+          "body": {
+            "zh": "阿寒湖Ainu Kotan的剧场「Ikor」每天上演阿伊努古式舞踊（2009年列入联合国非物质文化遗产）。其中「伊欧曼特之火祭」重现了把熊的灵魂送回神的国度的仪式。",
+            "en": "The Ikor theatre in Akanko Ainu Kotan stages traditional Ainu dance daily (on UNESCO's Intangible Cultural Heritage list since 2009). The Iomante fire festival re-enacts the ceremony that sends a bear's spirit back to the world of the gods.",
+            "ja": "阿寒湖アイヌコタンの劇場「イコロ」では毎日アイヌ古式舞踊（2009年にユネスコ無形文化遺産）を上演。「イオマンテの火まつり」は熊の魂を神の国へ送る儀式を再現しています。"
           }
         }
       ],
@@ -2290,6 +3823,23 @@
             "zh": "阿伊努人认为鲑鱼是神（kamuy）送来的礼物，称它为「Kamuy-chep（神之鱼）」。捕到鲑鱼要感谢神，吃的时候连头带骨都不浪费，这种敬畏自然的心也留在今天的料理里。",
             "en": "The Ainu see salmon as a gift from the kamuy (gods) and call it 'kamuy-chep', 'the gods' fish'. They give thanks for each catch and waste nothing, head and bones included — a reverence for nature that lives on in the food.",
             "ja": "アイヌの人々は鮭を神（カムイ）からの贈り物と考え「カムイチェプ（神の魚）」と呼びました。獲れたことに感謝し、頭も骨も無駄にしない。自然への敬意が今の料理にも息づいています。"
+          }
+        },
+        {
+          "name": {
+            "zh": "阿寒湖的西太公鱼天妇罗",
+            "en": "Lake Akan wakasagi tempura",
+            "ja": "阿寒湖のワカサギ天ぷら"
+          },
+          "description": {
+            "zh": "冬天在结冰的湖上凿洞钓，钓上来马上炸成天妇罗。",
+            "en": "Fish through a hole in the frozen lake and have your catch fried as tempura on the spot.",
+            "ja": "冬は凍った湖に穴を開けて釣り、その場で天ぷらに。"
+          },
+          "story": {
+            "zh": "1～3月阿寒湖封冻后，湖面上会开出冰上钓鱼场，还有用帐篷搭的临时小店。现钓现炸的小鱼一口一条，是道东冬天最好玩的「味觉体验」。",
+            "en": "From January to March, when Lake Akan freezes, ice-fishing grounds and tented stalls appear on the lake. Bite-size fish fried minutes after they're caught — eastern Hokkaido's most fun winter taste experience.",
+            "ja": "1〜3月、阿寒湖が結氷すると湖上に釣り場やテントの店が現れます。釣りたてを揚げた小魚を一口で――道東の冬いちばんの楽しい味覚体験です。"
           }
         }
       ],
@@ -2355,7 +3905,8 @@
         }
       ],
       "routeIds": [
-        "eastern-hokkaido"
+        "eastern-hokkaido",
+        "hokkaido-onsen"
       ],
       "sources": [
         {
@@ -2401,6 +3952,44 @@
           "ja": "羅臼のホエールウォッチング（夏）とワシ（冬）"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "1964年",
+            "en": "1964",
+            "ja": "1964年"
+          },
+          "text": {
+            "zh": "知床国立公园指定。",
+            "en": "Shiretoko National Park designated.",
+            "ja": "知床国立公園に指定。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1977年",
+            "en": "1977",
+            "ja": "1977年"
+          },
+          "text": {
+            "zh": "「知床100平方米运动」开始。",
+            "en": "The Shiretoko 100 m² movement began.",
+            "ja": "「しれとこ100平方メートル運動」が始まる。"
+          }
+        },
+        {
+          "period": {
+            "zh": "2005年",
+            "en": "2005",
+            "ja": "2005年"
+          },
+          "text": {
+            "zh": "登录世界自然遗产。",
+            "en": "Inscribed as a World Natural Heritage site.",
+            "ja": "世界自然遺産に登録。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -2412,6 +4001,34 @@
             "zh": "1970年代，知床的废弃开拓农地面临被开发商收购。1977年斜里町发起「知床100平方米运动」：请全国的人每人出钱「买下」100平方米土地，再把森林种回来。几十年间有数万人参加，这片土地后来成了世界遗产的一部分，是日本「国民信托」运动的先驱。",
             "en": "In the 1970s Shiretoko's abandoned pioneer farmland faced being bought by developers. In 1977 the town of Shari launched the '100 m² movement', asking people nationwide to fund the purchase of 100 m² each and replant the forest. Tens of thousands joined over the decades; the land became part of the World Heritage site, and the campaign pioneered Japan's national-trust movement.",
             "ja": "1970年代、知床の開拓跡地が開発業者に買われそうになり、1977年に斜里町が「しれとこ100平方メートル運動」を開始。全国の人に100㎡ずつの土地の買い取りを呼びかけ、森を再生しました。数万人が参加し、その土地は世界遺産の一部に。日本のナショナルトラスト運動の先駆けです。"
+          }
+        }
+      ],
+      "people": [
+        {
+          "name": {
+            "zh": "森繁久弥与《知床旅情》",
+            "en": "Hisaya Morishige and 'Shiretoko Ryojo'",
+            "ja": "森繁久彌と「知床旅情」"
+          },
+          "body": {
+            "zh": "1960年，演员森繁久弥在罗臼拍电影时写下了歌曲《知床旅情》，离开时和当地人一起唱着告别。后来这首歌被歌手加藤登纪子翻唱，1970年代大热，「知床」的名字因此传遍日本。罗臼有他的纪念碑。",
+            "en": "In 1960 actor Hisaya Morishige wrote the song 'Shiretoko Ryojo' while filming in Rausu, singing it with locals as he left. Covered by Tokiko Kato, it became a huge hit in the 1970s and made Shiretoko's name known throughout Japan. A monument stands in Rausu.",
+            "ja": "1960年、俳優の森繁久彌は羅臼での映画撮影の際に「知床旅情」を作り、別れの日に地元の人々と歌いました。のちに加藤登紀子のカバーが1970年代に大ヒットし、知床の名が全国に広まりました。羅臼に記念碑があります。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "和棕熊共处的规矩",
+            "en": "Rules for living with bears",
+            "ja": "ヒグマと共存するルール"
+          },
+          "body": {
+            "zh": "知床半岛据说是世界上棕熊密度最高的地方之一。当地人和游客遵守几条规矩：不喂食、不靠近、垃圾全部带走、在车里也不能停下来围观。2010年代以后，「不给熊食物」被反复强调，因为熊一旦尝到人的食物就可能被迫扑杀。",
+            "en": "Shiretoko has one of the densest brown-bear populations in the world. Locals and visitors follow a few rules: never feed, never approach, take all rubbish away, don't stop your car to gawk. 'Don't let bears taste human food' is stressed again and again — once they do, they may have to be culled.",
+            "ja": "知床は世界でも有数のヒグマ高密度地域といわれます。餌を与えない、近づかない、ゴミは持ち帰る、車を止めて見物しない――人の食べ物の味を覚えた熊は駆除せざるを得なくなるため、繰り返し呼びかけられています。"
           }
         }
       ],
@@ -2431,6 +4048,23 @@
             "zh": "流冰带来的营养让知床的海特别丰饶：浮游生物多→鱼多→海鸟、海豹、棕熊都来吃。秋天棕熊在河里抓洄游的鲑鱼，就是这条食物链最有名的画面。",
             "en": "Nutrients carried by the drift ice make Shiretoko's sea especially rich: plankton → fish → seabirds, seals and bears. Bears catching salmon in autumn rivers is the most famous image of that food chain.",
             "ja": "流氷が運ぶ栄養で知床の海は豊か。プランクトン→魚→海鳥やアザラシ、ヒグマへ。秋に川で鮭を捕るヒグマは、その食物連鎖を象徴する光景です。"
+          }
+        },
+        {
+          "name": {
+            "zh": "鲑鱼干（鮭とば）",
+            "en": "Dried salmon strips (sake-toba)",
+            "ja": "鮭とば"
+          },
+          "description": {
+            "zh": "秋鲑切成条，用海风吹干，越嚼越香，下酒的好伴侣。",
+            "en": "Autumn salmon cut into strips and dried in the sea wind — chewy, savoury and perfect with a drink.",
+            "ja": "秋鮭を細く切って潮風で干したもの。噛むほどにうまい酒の肴。"
+          },
+          "story": {
+            "zh": "原本是阿伊努人和渔民为了在冬天保存鲑鱼而做的保存食。秋天知床、罗臼一带的海边，常常能看到一排排挂着晒干的鲑鱼，像帘子一样。",
+            "en": "Originally a preserved food made by the Ainu and fishermen to keep salmon through winter. In autumn along the Shiretoko and Rausu coasts you'll see rows of salmon hanging to dry like curtains.",
+            "ja": "もともとアイヌや漁師が冬に鮭を保存するための保存食。秋の知床・羅臼の浜では、鮭がすだれのように干されている光景が見られます。"
           }
         }
       ],
@@ -2502,7 +4136,8 @@
       ],
       "routeIds": [
         "eastern-hokkaido",
-        "drift-ice-okhotsk"
+        "drift-ice-okhotsk",
+        "hokkaido-onsen"
       ],
       "sources": [
         {
@@ -2558,6 +4193,56 @@
           "ja": "オホーツク流氷館"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "约5～13世纪",
+            "en": "About 5th–13th c.",
+            "ja": "約5〜13世紀"
+          },
+          "text": {
+            "zh": "鄂霍次克海沿岸出现以海兽狩猎为生的「鄂霍次克文化」，网走的Moyoro贝冢是代表遗迹。",
+            "en": "The 'Okhotsk culture' of sea-mammal hunters flourished on the coast; Abashiri's Moyoro shell mound is its key site.",
+            "ja": "海獣狩猟を営む「オホーツク文化」が栄え、網走のモヨロ貝塚が代表的遺跡。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1890年",
+            "en": "1890",
+            "ja": "1890年"
+          },
+          "text": {
+            "zh": "网走监狱（当时叫「钏路监狱网走囚徒外役所」）设立。",
+            "en": "Abashiri Prison was established (as an outpost of Kushiro Prison).",
+            "ja": "網走監獄（釧路監獄網走囚徒外役所）が設置される。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1891年",
+            "en": "1891",
+            "ja": "1891年"
+          },
+          "text": {
+            "zh": "犯人修通「中央道路」。",
+            "en": "Prisoners completed the Central Road.",
+            "ja": "囚人により中央道路が開通。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1983年",
+            "en": "1983",
+            "ja": "1983年"
+          },
+          "text": {
+            "zh": "旧监狱建筑迁建，开设「博物馆网走监狱」。",
+            "en": "Old prison buildings were moved to create the Abashiri Prison Museum.",
+            "ja": "旧監獄の建物を移築し「博物館網走監獄」開館。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -2569,6 +4254,34 @@
             "zh": "明治时期，为了开发北海道内陆、防备北方，政府让网走监狱的犯人开凿连接旭川和网走的「中央道路」。1891年在严寒和恶劣条件下，只用了约一年就修通，但很多犯人因此丧命。沿线至今留有供奉他们的「锁冢」。",
             "en": "In the Meiji era, to open up Hokkaido's interior and guard the north, the government had Abashiri prisoners cut the Central Road linking Asahikawa and Abashiri. Built in about a year in 1891 in brutal cold and conditions, it cost many prisoners their lives; 'chain mounds' along the route still honour them.",
             "ja": "明治時代、内陸の開拓と北方の守りのため、網走監獄の囚人に旭川と網走を結ぶ「中央道路」を開削させました。1891年、厳寒と過酷な環境の中わずか1年ほどで開通させましたが、多くの囚人が命を落とし、沿道には彼らを弔う「鎖塚」が残ります。"
+          }
+        }
+      ],
+      "people": [
+        {
+          "name": {
+            "zh": "高仓健与《网走番外地》",
+            "en": "Ken Takakura and 'Abashiri Bangaichi'",
+            "ja": "高倉健と「網走番外地」"
+          },
+          "body": {
+            "zh": "1965年，演员高仓健主演的电影《网走番外地》大受欢迎，拍成了十多部系列作品。原本让人害怕的「网走监狱」，因为这部电影变成了全国知名的观光地。",
+            "en": "The 1965 film 'Abashiri Bangaichi', starring Ken Takakura, was such a hit it spawned more than ten sequels. The once-dreaded Abashiri Prison became a nationally known tourist sight because of it.",
+            "ja": "1965年、高倉健主演の映画『網走番外地』が大ヒットし、十数作のシリーズに。恐れられていた網走監獄は、この映画で全国に知られる観光地になりました。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "鄂霍次克网走流冰祭",
+            "en": "Okhotsk Abashiri Drift Ice Festival",
+            "ja": "オホーツク網走流氷まつり"
+          },
+          "body": {
+            "zh": "每年2月流冰季节举办，有冰雕、雪滑梯和当地美食摊，和流冰观光船一起安排最好。",
+            "en": "Held each February in drift-ice season, with ice sculptures, snow slides and local food stalls — pair it with an icebreaker cruise.",
+            "ja": "毎年2月の流氷シーズンに開催。氷像や雪の滑り台、地元グルメの屋台。流氷観光船と合わせてどうぞ。"
           }
         }
       ],
@@ -2588,6 +4301,23 @@
             "zh": "麦饭混着大麦，比白米更有营养，这是监狱伙食的传统。很多游客把「吃一顿监狱饭」当成旅行的趣味体验。",
             "en": "Rice mixed with barley, more nutritious than plain white rice, is a long tradition of prison meals; many visitors treat 'eating prison food' as a fun part of the trip.",
             "ja": "白米より栄養のある麦飯は監獄食の伝統。「監獄の食事を食べる」体験を楽しみに訪れる人も多いです。"
+          }
+        },
+        {
+          "name": {
+            "zh": "流冰啤酒（蓝色的「流冰DRAFT」）",
+            "en": "Drift-ice beer (the blue 'Ryuhyo Draft')",
+            "ja": "流氷ドラフト"
+          },
+          "description": {
+            "zh": "网走当地酿造的蓝色啤酒，颜色就像鄂霍次克海的流冰和海。",
+            "en": "A locally brewed blue beer the colour of the Okhotsk sea and its drift ice.",
+            "ja": "網走の地ビール。オホーツクの海と流氷のような青い色。"
+          },
+          "story": {
+            "zh": "网走的啤酒厂用流冰融化的水来酿造这款啤酒，再用天然色素染成流冰海的蓝色，是很受欢迎的伴手礼。",
+            "en": "The Abashiri brewery uses meltwater from drift ice and natural colouring to give it the blue of the ice-filled sea — a popular souvenir.",
+            "ja": "網走のビール醸造所が流氷を溶かした水で仕込み、天然色素で流氷の海の青に。人気のおみやげです。"
           }
         }
       ],
@@ -2670,6 +4400,68 @@
           "ja": "五稜郭"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "1859年",
+            "en": "1859",
+            "ja": "1859年"
+          },
+          "text": {
+            "zh": "函馆作为日本最早的国际贸易港之一开港。",
+            "en": "Hakodate opened as one of Japan's first international trade ports.",
+            "ja": "日本初の国際貿易港の一つとして開港。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1864年",
+            "en": "1864",
+            "ja": "1864年"
+          },
+          "text": {
+            "zh": "西式城郭五棱郭完工。",
+            "en": "The Western-style star fort Goryokaku was completed.",
+            "ja": "西洋式城郭・五稜郭が完成。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1869年",
+            "en": "1869",
+            "ja": "1869年"
+          },
+          "text": {
+            "zh": "箱馆战争结束，旧幕府军在五棱郭投降。",
+            "en": "The Hakodate War ended with the former shogunate forces surrendering at Goryokaku.",
+            "ja": "箱館戦争が終結し、旧幕府軍が五稜郭で降伏。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1934年",
+            "en": "1934",
+            "ja": "1934年"
+          },
+          "text": {
+            "zh": "函馆大火，市区大半被烧毁，此后重建出今天宽阔的防火道路。",
+            "en": "The great Hakodate fire destroyed much of the city; the wide firebreak streets you see today came from the rebuilding.",
+            "ja": "函館大火で市街の大半が焼失。今の広い防火道路はその復興で生まれました。"
+          }
+        },
+        {
+          "period": {
+            "zh": "2016年",
+            "en": "2016",
+            "ja": "2016年"
+          },
+          "text": {
+            "zh": "北海道新干线开通到新函馆北斗站。",
+            "en": "The Hokkaido Shinkansen opened to Shin-Hakodate-Hokuto.",
+            "ja": "北海道新幹線が新函館北斗駅まで開業。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -2681,6 +4473,34 @@
             "zh": "东正教堂「当当寺」的钟声、五棱郭和土方岁三的故事，都写在函馆行程的「景点」页里。",
             "en": "The stories of the Orthodox Church's 'clang-clang' bells and of Goryokaku and Hijikata Toshizo are on the Hakodate route's Spots tab.",
             "ja": "ハリストス正教会の「ガンガン寺」、五稜郭と土方歳三の物語は函館の旅程の「スポット」タブに。"
+          }
+        }
+      ],
+      "people": [
+        {
+          "name": {
+            "zh": "高田屋嘉兵衛",
+            "en": "Takataya Kahei",
+            "ja": "高田屋嘉兵衛"
+          },
+          "body": {
+            "zh": "江户后期的大商人，以函馆为据点开辟了到择捉岛的航线，让函馆繁荣起来。1812年他被俄国船扣留带到堪察加，却凭着和船长的友谊，促成了被日本关押的俄国舰长戈洛夫宁获释，化解了两国冲突。函馆市内有他的铜像。",
+            "en": "A great late-Edo merchant who based himself in Hakodate, opened a sea route to Etorofu and made the town prosper. Seized by a Russian ship in 1812 and taken to Kamchatka, he used his friendship with its captain to secure the release of Captain Golovnin, held by Japan, defusing a crisis between the two countries. His statue stands in Hakodate.",
+            "ja": "江戸後期の豪商。函館を拠点に択捉航路を開き、町を発展させました。1812年にロシア船に捕らえられカムチャツカへ連行されましたが、艦長との友情を通じて日本に捕らわれていたゴローウニンの釈放を実現し、両国の紛争を収めました。市内に銅像があります。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "函馆港祭与「乌贼舞」",
+            "en": "Hakodate Port Festival and the squid dance",
+            "ja": "函館港まつりといか踊り"
+          },
+          "body": {
+            "zh": "每年8月初举行，最有名的是「乌贼舞」：成千上万的人在街上跳舞，双手在头顶合成三角形模仿乌贼，再做出被钓起来、扭动的动作。旋律简单好记，游客也可以一起跳。",
+            "en": "Held in early August, best known for the 'squid dance': thousands dance through the streets with hands pressed into a triangle above their heads like a squid, then mime being hooked and wriggling. The tune is catchy, and visitors can join in.",
+            "ja": "毎年8月上旬に開催。名物の「いか踊り」は、頭の上で手を三角にしてイカをまね、釣られてくねる動きを数千人が街で踊ります。覚えやすい曲で観光客も参加できます。"
           }
         }
       ],
@@ -2700,6 +4520,40 @@
             "zh": "1941年战争期间米很难买到，森站的便当店「阿部商店」想到：用眼前海里大量捕到的乌贼塞少量米去煮，米不多也能吃饱。据说一开始还试过塞马铃薯。后来它在东京京王百货的车站便当大会上连续50届卖第一，成了全国最有名的车站便当之一。",
             "en": "In 1941, with rice hard to come by in wartime, Abe Shoten, the bento seller at Mori Station, hit on stuffing a little rice into the squid that were plentiful offshore — filling, even with less rice. Potatoes were reportedly tried first. It went on to top the sales chart at Tokyo's Keio department-store ekiben fair 50 times in a row, becoming one of Japan's most famous station bentos.",
             "ja": "1941年、戦時中で米が手に入りにくい中、森駅の駅弁店「阿部商店」は目の前の海でたくさん獲れるイカに少しの米を詰めて炊けば、米が少なくても満足できると考えました。最初はじゃがいもを詰めたこともあったとか。京王百貨店の駅弁大会では50回連続で売上1位、全国屈指の有名駅弁になりました。"
+          }
+        },
+        {
+          "name": {
+            "zh": "函馆盐拉面",
+            "en": "Hakodate shio ramen",
+            "ja": "函館塩ラーメン"
+          },
+          "description": {
+            "zh": "清澈的盐味汤头配直面，北海道三大拉面之一。",
+            "en": "Clear salt-based broth with straight noodles — one of Hokkaido's big three ramen styles.",
+            "ja": "澄んだ塩スープにストレート麺。北海道三大ラーメンの一つ。"
+          },
+          "story": {
+            "zh": "一般认为和开港后来到函馆的中国人带来的汤面有关，所以汤头像中式清汤一样透明。札幌味噌、旭川酱油、函馆盐——吃遍三种就算「北海道拉面毕业」。",
+            "en": "Generally linked to noodle soups brought by Chinese residents after the port opened, which is why the broth is clear like a Chinese consommé. Sapporo miso, Asahikawa shoyu, Hakodate shio — try all three to 'graduate' in Hokkaido ramen.",
+            "ja": "開港後に来た中国の人々の汁そばが由来の一つとされ、スープは中華の清湯のように澄んでいます。札幌の味噌、旭川の醤油、函館の塩――三つ食べれば北海道ラーメン制覇です。"
+          }
+        },
+        {
+          "name": {
+            "zh": "幸运小丑汉堡",
+            "en": "Lucky Pierrot burgers",
+            "ja": "ラッキーピエロ"
+          },
+          "description": {
+            "zh": "只在函馆地区开店的本地汉堡连锁，招牌是中华风炸鸡汉堡。",
+            "en": "A burger chain found only in the Hakodate area; its signature is the Chinese-style fried-chicken burger.",
+            "ja": "函館エリアにしかないご当地バーガー店。看板はチャイニーズチキンバーガー。"
+          },
+          "story": {
+            "zh": "1987年在函馆创业，坚持只在函馆周边开店，每家店装修主题都不一样。不少人说「来函馆不吃这个等于没来」。",
+            "en": "Founded in Hakodate in 1987, it deliberately stays local, and every branch has a different themed interior. Many say a Hakodate trip isn't complete without one.",
+            "ja": "1987年に函館で創業し、函館周辺だけで営業。店ごとに内装のテーマが違います。「函館に来たらこれ」という人も多い名物です。"
           }
         }
       ],
@@ -2742,7 +4596,8 @@
         }
       ],
       "routeIds": [
-        "hakodate-four-seasons"
+        "hakodate-four-seasons",
+        "hokkaido-onsen"
       ],
       "sources": [
         {
@@ -2798,6 +4653,44 @@
           "ja": "冬のワカサギ釣り"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "1903年",
+            "en": "1903",
+            "ja": "1903年"
+          },
+          "text": {
+            "zh": "函馆本线开通，大沼成为铁路观光地。",
+            "en": "The Hakodate Main Line opened, making Onuma a railway resort.",
+            "ja": "函館本線が開通し、大沼は鉄道観光地に。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1958年",
+            "en": "1958",
+            "ja": "1958年"
+          },
+          "text": {
+            "zh": "大沼国定公园指定。",
+            "en": "Onuma Quasi-National Park designated.",
+            "ja": "大沼国定公園に指定。"
+          }
+        },
+        {
+          "period": {
+            "zh": "2012年",
+            "en": "2012",
+            "ja": "2012年"
+          },
+          "text": {
+            "zh": "大沼登录拉姆萨尔湿地。",
+            "en": "Onuma registered as a Ramsar wetland.",
+            "ja": "大沼がラムサール条約湿地に登録。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -2809,6 +4702,34 @@
             "zh": "明治末期，曾在英国留学的川田龙吉男爵在七饭町的农场从国外引进多种马铃薯试种，其中一种特别适合北海道，农民就叫它「男爵薯」。今天日本最常见的马铃薯品种之一，就是从这里开始的。",
             "en": "In the late Meiji era Baron Ryokichi Kawada, who had studied in Britain, trialled imported potato varieties on his farm in Nanae. One suited Hokkaido especially well, and farmers named it 'Danshaku' — 'the Baron'. One of Japan's most common potatoes started here.",
             "ja": "明治末期、イギリス留学経験のある川田龍吉男爵が七飯町の農場で海外のじゃがいもを試作。その中の一つが北海道によく合い、農家は「男爵いも」と呼ぶように。日本でいちばん身近なじゃがいもの一つはここから始まりました。"
+          }
+        }
+      ],
+      "people": [
+        {
+          "name": {
+            "zh": "川田龙吉（男爵薯之父）",
+            "en": "Baron Ryokichi Kawada",
+            "ja": "川田龍吉男爵"
+          },
+          "body": {
+            "zh": "留学英国的造船技师，明治末年在函馆附近的七饭一带试种从国外引进的马铃薯，其中一种在北海道推广开来，人们以他的爵位称它为「男爵薯」。北斗市有男爵资料馆。",
+            "en": "A UK-trained shipbuilding engineer who, in the late Meiji era, trial-grew imported potatoes near Hakodate. One variety spread across Hokkaido and was named after his title: the 'Danshaku' (Baron) potato. A museum stands in Hokuto.",
+            "ja": "英国留学帰りの造船技師。明治末に函館近郊の七飯一帯で輸入じゃがいもを試作し、その一つが北海道中に広まり、爵位にちなみ「男爵いも」と呼ばれました。北斗市に男爵資料館があります。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "冰上钓西太公鱼",
+            "en": "Ice fishing for wakasagi",
+            "ja": "ワカサギ釣り"
+          },
+          "body": {
+            "zh": "冬天湖面冻结后，大沼的冰上会开出钓鱼场，租借钓具就能体验。冰的厚度每年不同，开放与否以当地公告为准。",
+            "en": "When the lake freezes in winter, ice-fishing spots open on Onuma and rental gear is available. Ice thickness varies each year — check local notices for opening.",
+            "ja": "冬に湖が凍ると大沼の氷上に釣り場ができ、道具を借りて体験できます。氷の厚さは年により異なるため、開催は現地の案内で確認を。"
           }
         }
       ],
@@ -2828,6 +4749,23 @@
             "zh": "1905年创业的老店「沼之家」的名物，已经有120年历史。盒子的格子代表大沼和小沼，一颗颗团子则代表湖上的126座小岛——一盒团子就是一幅大沼地图。",
             "en": "The speciality of 'Numa-no-ya', founded in 1905 — 120 years of history. The box's compartments represent Onuma and Konuma, and the little dumplings the 126 islets: a box of dango is a map of the lakes.",
             "ja": "1905年創業の「沼の家」の名物で120年の歴史。箱の仕切りは大沼と小沼、だんごは湖に浮かぶ126の島を表しています。ひと箱が大沼の地図です。"
+          }
+        },
+        {
+          "name": {
+            "zh": "男爵马铃薯（じゃがバター）",
+            "en": "Danshaku potatoes with butter",
+            "ja": "男爵いものじゃがバター"
+          },
+          "description": {
+            "zh": "蒸得松软的男爵薯配一块黄油，最简单的北海道味道。",
+            "en": "Fluffy steamed Danshaku potatoes with a pat of butter — Hokkaido at its simplest.",
+            "ja": "ほくほくに蒸した男爵いもにバターをひとかけ。いちばんシンプルな北海道の味。"
+          },
+          "story": {
+            "zh": "男爵薯就是川田龙吉在这一带试种后推广开来的品种，口感粉糯、适合蒸和做可乐饼。秋天在道南的直卖所可以买到新薯。",
+            "en": "The Danshaku is the variety Ryokichi Kawada trialled in this area; floury and perfect for steaming or croquettes. In autumn, farm stands in southern Hokkaido sell the new crop.",
+            "ja": "男爵いもは川田龍吉がこの地域で試作して広めた品種。粉質で蒸し料理やコロッケに向きます。秋には道南の直売所で新じゃがが買えます。"
           }
         }
       ],
@@ -2921,6 +4859,44 @@
           "ja": "寺町の古寺"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "1599年",
+            "en": "1599",
+            "ja": "1599年"
+          },
+          "text": {
+            "zh": "蛎崎庆广改姓松前，后获德川家康认可对阿伊努交易的专权，松前藩成立。",
+            "en": "Kakizaki Yoshihiro took the name Matsumae and was later granted exclusive Ainu trading rights by Tokugawa Ieyasu, founding the Matsumae domain.",
+            "ja": "蠣崎慶広が松前に改姓し、のちに徳川家康からアイヌ交易の独占を認められ松前藩が成立。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1669年",
+            "en": "1669",
+            "ja": "1669年"
+          },
+          "text": {
+            "zh": "阿伊努首领沙牟奢允发动反抗松前藩的战争（沙牟奢允之战）。",
+            "en": "Ainu leader Shakushain led an uprising against the Matsumae domain.",
+            "ja": "アイヌの首長シャクシャインが松前藩に対し蜂起（シャクシャインの戦い）。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1854年",
+            "en": "1854",
+            "ja": "1854年"
+          },
+          "text": {
+            "zh": "松前城（福山城）完工，是日本最后建成的传统日式城郭。",
+            "en": "Matsumae Castle (Fukuyama Castle) was completed — the last traditional Japanese castle to be built.",
+            "ja": "松前城（福山城）完成。日本最後の日本式城郭。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -2932,6 +4908,34 @@
             "zh": "松前城是江户时代末期为了防备外国船而修建的，日本最后建成的传统城郭之一。它的天守曾被列为国宝，但1949年因旁边町公所的火灾延烧而烧毁。现在的天守是1960年前后用钢筋混凝土重建的，里面是资料馆。",
             "en": "Matsumae Castle was built at the end of the Edo period to guard against foreign ships — one of the last traditional castles built in Japan. Its keep was a National Treasure until 1949, when a fire at the neighbouring town office spread and burned it down. Today's keep was rebuilt in reinforced concrete around 1960 and houses a museum.",
             "ja": "松前城は幕末に外国船に備えて築かれた、日本で最後期の伝統的な城郭の一つ。天守は国宝でしたが、1949年に隣の町役場の火災が燃え移って焼失。現在の天守は1960年前後に鉄筋コンクリートで再建され、資料館になっています。"
+          }
+        }
+      ],
+      "people": [
+        {
+          "name": {
+            "zh": "沙牟奢允（シャクシャイン）",
+            "en": "Shakushain",
+            "ja": "シャクシャイン"
+          },
+          "body": {
+            "zh": "17世纪日高地区的阿伊努首领。因不满松前藩不公平的交易，1669年联合各地阿伊努人起兵，后在和谈的酒宴上被暗杀。这场战争之后，松前藩对阿伊努人的控制更加严厉。新冠町（日高）有他的纪念像，提醒人们记住这段历史的另一面。",
+            "en": "A 17th-century Ainu chief from Hidaka. Angered by the Matsumae domain's unfair trading, in 1669 he united Ainu groups in revolt, and was later assassinated at a peace-talk banquet. Afterwards Matsumae's grip on the Ainu tightened. A statue in Shinkappu (Hidaka) recalls this other side of the story.",
+            "ja": "17世紀の日高のアイヌの首長。松前藩の不公平な交易に反発し1669年に各地のアイヌと蜂起しましたが、和睦の酒宴で謀殺されました。以後、松前藩の支配は強まります。新冠町（日高）の像が歴史のもう一つの面を伝えています。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "松前神乐",
+            "en": "Matsumae Kagura",
+            "ja": "松前神楽"
+          },
+          "body": {
+            "zh": "松前藩时代在城内和神社举行的神乐，由武士和神职人员传承，后来传到道南各地。2018年被指定为国家重要无形民俗文化财，在松前、函馆等地的神社祭典上可以看到。",
+            "en": "Sacred kagura dance performed in the castle and shrines of the Matsumae domain, passed down by samurai and priests, later spreading across southern Hokkaido. Designated a national Important Intangible Folk Cultural Property in 2018; see it at shrine festivals in Matsumae, Hakodate and elsewhere.",
+            "ja": "松前藩時代に城内や神社で奉納された神楽で、藩士や神職が伝え、道南各地に広まりました。2018年に国の重要無形民俗文化財に指定。松前や函館などの神社の祭礼で見られます。"
           }
         }
       ],
@@ -3062,6 +5066,44 @@
           "ja": "江差追分会館の実演"
         }
       ],
+      "history": [
+        {
+          "period": {
+            "zh": "江户时代",
+            "en": "Edo period",
+            "ja": "江戸時代"
+          },
+          "text": {
+            "zh": "鲱鱼渔业兴盛，有「江差的五月，江户也比不上」的说法。",
+            "en": "Herring fishing boomed — 'May in Esashi outshines even Edo', the saying went.",
+            "ja": "ニシン漁で栄え「江差の五月は江戸にもない」とうたわれる。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1868年",
+            "en": "1868",
+            "ja": "1868年"
+          },
+          "text": {
+            "zh": "旧幕府军的军舰「开阳丸」在江差海上触礁沉没。",
+            "en": "The former shogunate warship Kaiyo Maru ran aground and sank off Esashi.",
+            "ja": "旧幕府軍の軍艦「開陽丸」が江差沖で座礁・沈没。"
+          }
+        },
+        {
+          "period": {
+            "zh": "1990年",
+            "en": "1990",
+            "ja": "1990年"
+          },
+          "text": {
+            "zh": "按原尺寸复原的开阳丸作为纪念馆开放。",
+            "en": "A full-size replica of the Kaiyo Maru opened as a museum.",
+            "ja": "実物大で復元された開陽丸が記念館として公開。"
+          }
+        }
+      ],
       "stories": [
         {
           "title": {
@@ -3073,6 +5115,46 @@
             "zh": "江户时代每年春天鲱鱼大群洄游到江差的海边，渔民、商人、船员从各地涌来，街上热闹得连江户（东京）都比不上，于是有了这句俗语。1868年，榎本武扬率领的旧幕府军最强军舰「开阳丸」在江差海上遇暴风雪沉没，这也让旧幕府军在箱馆战争中失去了优势。",
             "en": "In the Edo period, every spring vast shoals of herring arrived off Esashi; fishermen, merchants and sailors poured in, and the town grew livelier than Edo itself — hence the saying. In 1868 the Kaiyo Maru, flagship of Enomoto Takeaki's shogunate fleet, sank in a storm off Esashi, costing the shogunate forces their edge in the Battle of Hakodate.",
             "ja": "江戸時代、春になるとニシンの大群が江差の浜に押し寄せ、漁師や商人、船乗りが集まって江戸にも負けない賑わいに。それがこの言葉の由来です。1868年、榎本武揚率いる旧幕府軍の主力艦「開陽丸」が江差沖で嵐に遭い沈没。旧幕府軍は箱館戦争で大きな力を失いました。"
+          }
+        }
+      ],
+      "people": [
+        {
+          "name": {
+            "zh": "榎本武扬",
+            "en": "Enomoto Takeaki",
+            "ja": "榎本武揚"
+          },
+          "body": {
+            "zh": "旧幕府海军副总裁，率舰队北上虾夷地，在五棱郭成立政权。他最倚重的旗舰开阳丸在江差沉没，被认为是箱馆战争败北的一个转折点。投降后他被赦免，后来成为明治政府的外交官和大臣。",
+            "en": "Vice-commander of the shogunate navy, he led the fleet north to Ezo and set up a government at Goryokaku. The loss of his flagship Kaiyo Maru off Esashi is seen as a turning point toward defeat in the Hakodate War. Pardoned after surrender, he later served the Meiji government as a diplomat and minister.",
+            "ja": "旧幕府海軍副総裁。艦隊を率いて蝦夷地に渡り五稜郭に政権を樹立。旗艦・開陽丸の江差沖での沈没は箱館戦争敗北の転機とされます。降伏後に赦免され、明治政府の外交官・大臣となりました。"
+          }
+        }
+      ],
+      "customs": [
+        {
+          "name": {
+            "zh": "姥神大神宫渡御祭",
+            "en": "Ubagami Daijingu Togyo Festival",
+            "ja": "姥神大神宮渡御祭"
+          },
+          "body": {
+            "zh": "每年8月9～11日举行，据说有约380年历史，是北海道最古老的祭典之一。十几台华丽的山车（曳山）在町内巡游，平时安静的港町这三天会非常热闹，离乡的人也常在这时回来。",
+            "en": "Held 9–11 August each year, said to date back about 380 years — among Hokkaido's oldest festivals. A dozen or so ornate floats parade through town; the quiet port bustles for three days, and many who have moved away come home for it.",
+            "ja": "毎年8月9〜11日。約380年の歴史があるといわれる北海道最古級の祭りで、十数台の豪華な山車（ヤマ）が町を巡ります。静かな港町がにぎわい、帰省する人も多い三日間です。"
+          }
+        },
+        {
+          "name": {
+            "zh": "江差追分",
+            "en": "Esashi Oiwake",
+            "ja": "江差追分"
+          },
+          "body": {
+            "zh": "以悠长、细腻的唱腔闻名的民谣，被誉为日本民谣之王。每年9月举办全国大会，江差追分会馆可以听现场演唱。",
+            "en": "A folk song famed for its long, delicate vocal lines, called the king of Japanese folk songs. A national contest is held each September, and you can hear live performances at the Esashi Oiwake Hall.",
+            "ja": "長く繊細な節回しで知られ、民謡の王様とも称されます。毎年9月に全国大会があり、江差追分会館で実演を聴けます。"
           }
         }
       ],
@@ -3092,6 +5174,23 @@
             "zh": "江户时代，北海道的鲱鱼被晒成「身欠鲱」，通过北前船运到京都，在那里诞生了鲱鱼荞麦面。后来这道菜又「回到」了鲱鱼的故乡江差，成为当地的乡土料理——一碗面，往返了整条日本海航路。",
             "en": "In the Edo period Hokkaido herring were dried and shipped by Kitamae vessels to Kyoto, where nishin soba was born. The dish later 'came home' to Esashi, the herring's own port, and became a local speciality — a bowl of noodles that sailed the whole Sea of Japan route and back.",
             "ja": "江戸時代、北海道のニシンは身欠きニシンにされ北前船で京都へ運ばれ、そこでにしんそばが生まれました。その料理がやがてニシンのふるさと江差に「里帰り」し、郷土の味に。日本海航路を往復した一杯です。"
+          }
+        },
+        {
+          "name": {
+            "zh": "身欠鲱鱼（干鲱鱼）",
+            "en": "Migaki nishin (dried herring)",
+            "ja": "身欠きにしん"
+          },
+          "description": {
+            "zh": "去头去内脏后晒干的鲱鱼，江差繁荣的根源。",
+            "en": "Herring gutted, headed and dried — the root of Esashi's prosperity.",
+            "ja": "頭と内臓を取って干したニシン。江差の繁栄のもと。"
+          },
+          "story": {
+            "zh": "江户时代，江差的鲱鱼被晒成干，通过「北前船」运到大阪、京都。京都名物「鲱鱼荞麦面」用的正是这种北海道干鲱鱼——所以江差和京都，隔着日本海靠一条鱼连在一起。",
+            "en": "In the Edo era Esashi's herring was dried and shipped by kitamaebune trading vessels to Osaka and Kyoto. Kyoto's famous nishin soba uses exactly this Hokkaido dried herring — one fish linking Esashi and Kyoto across the Sea of Japan.",
+            "ja": "江戸時代、江差のニシンは干されて北前船で大坂・京都へ運ばれました。京都名物のにしんそばはこの北海道の身欠きにしん。一匹の魚が日本海を越えて江差と京都を結んでいます。"
           }
         }
       ],
