@@ -2,7 +2,7 @@
 
 手机优先的北海道旅行行程 PWA（Vite + React + TypeScript），支持中文 / English / 日本語，可离线查看、可添加到主屏幕。
 
-网址（开启 GitHub Pages 后）：https://scoutxin-sys.github.io/white_snowwwww/
+网址（开启 GitHub Pages 后）：https://scoutxin-sys.github.io/Whitesnowwwww/
 
 ## 添加一条行程
 
